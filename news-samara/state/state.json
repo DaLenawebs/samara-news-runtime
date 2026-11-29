@@ -3,14 +3,14 @@
   "images": {
     "5b6bf9db8c6a02a2d263f4fa2194e990": "AX-VZrmd3Gd358stnhnihUIcqBND1DodVDimVbjAVEWbgshKs1knHmGBQOSqWX92-7ygOBLnb6NYwpUS7IUW0a7Lr4GiJ9xGCYDJBCqJc4y0GEdyrYFz69yMjVYaS5lc92_c-qbPD1pb75d-3KydsA2EDHrSffsPOf968dE6hqQ",
     "ea4895c9d939b2ce2895f74d1c470b4c": "AYCBlWa5ndxnd-fLLZ4ZpKMyD6IALeB1q-p4Z-cqX6BQA-GoCCRBQrfuUQdZYi9wa9Wm40-9BShzJ3FNM7AY3lLArkcNOAsZzJs9zp4tVDwhCIv_2antzopm1ZS51wjAdugaMOQ56Ojbf-rBce_1slJdIFOI-ptocy97Qwu-t9T3QVg",
-    "25e97c6532496094ab7e5620f3af8596": "AYCElWa5ndxnd-fLLZ4Z9zfmUQTtkulod0piRADQQux8wioSmWaHHu4c8-ZeeQ-MIs0qH_j3V7eh4_nh0xoV8Yu3PkHCPS6aA7MoaCu56oF0a9IPYAqHiH0H4jIGmMgCIunxFZ3AJCBhVU00CNX0dTw_rPnb1XqKi6N_-vS_qc7OKJjDzkE"
+    "25e97c6532496094ab7e5620f3af8596": "AYCElWa5ndxnd-fLLZ4Z9zfmUQTtkulod0piRADQQux8wioSmWaHHu4c8-ZeeQ-MIs0qH_j3V7eh4_nh0xoV8Yu3PkHCPS6aA7MoaCu56oF0a9IPYAqHiH0H4jIGmMgCIunxFZ3AJCBhVU00CNX0dTw_rPnb1XqKi6N_-vS_qc7OKJjDzkE",
+    "5a2590e215a269e0f1f3a3d769254399": "AXSVZrmd3Gd358stnhnSUtKPjjmDVtNAyn1FqDccdbioPygMZHkuZf2JFAhDchrrvzdz7c3AREwKh4F6VDPrvooCKWUT5-tF2pqp583tWPAtgm-WcODONUFh2VsHqWSxpx_yT5JEAtnsclX1AXG2OqPBqG-e"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://progorod43.ru/userfiles/picfullsize/img-67888-15734629771195.jpg",
       "https://content-8.foto.my.mail.ru/community/samara_news/_groupsphoto/h-97378.jpg",
       "https://gtrk-kostroma.ru/upload/iblock/d2c/d2c5a76337047780c0274ae92701f5e1.jpg",
       "https://cdn.radiosputnik.ru/images/07e8/02/0f/1927539544_145:147:3266:1902_1920x1080_80_0_0_d301e8ef8d8dc37cce9c95eb5b353abb.jpg",
@@ -309,10 +309,10 @@
       "https://novvedomosti.ru/images/news/110874-news-image.jpg?1767976761",
       "https://sun9-73.vkuserphoto.ru/vlT8sKZ_C2e8tWD5JmH5NB5BUmZIAfvprvH_xg/bQBx0nw9aAY.jpg",
       "https://samarafirst.ru/sites/default/files/styles/wide/public/2024-03/5be434f27c62a035711732.jpg?itok=HxNYZ9F4",
-      "https://cdn.iportal.ru/news/99/preview/8308d4730b022470930146f64ccd53dc04bb26ee_709.jpg"
+      "https://cdn.iportal.ru/news/99/preview/8308d4730b022470930146f64ccd53dc04bb26ee_709.jpg",
+      "https://metrosamara.ru/images/cms/data/metropoliten/kirovskaya.jpg"
     ],
     "hashes": [
-      "a0185ae49406f955e02bb31548af5a9959b4eaf7",
       "2253aa71467f3bbe0da5da618c700ed5d1a53f01",
       "d89d7aa43c9652d18fbcc6060ca7008760392793",
       "fa01b71d50bd758f1ecaf89154be13fff2814a40",
@@ -611,7 +611,8 @@
       "9c82d8b8aaddaa60138513ef70e363bf9bca95ce",
       "afbddfbc2c03369e13c51a5999b0c9ca77f9c7db",
       "309318243d8f0ceca0965d783c9b05ce93e9a8d1",
-      "3dc0c9e39997d87ededf2fae24759db056c228b6"
+      "3dc0c9e39997d87ededf2fae24759db056c228b6",
+      "f42d9b91046c88094da89cf738b39fd44ccace4d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
