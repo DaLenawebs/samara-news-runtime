@@ -22,14 +22,14 @@
     "b52625b1fe61ca8be082c0cf45e2d37e": "AYCDlWa5ndxnd-fLLZ4ZEUuIscCnaSFfvgBqhApIsPsp1zmDRoCwX9S4r4_MjRBKXinPBolgBui5E6QVH2yUk3dIvXLNR-kFxeiVrXRP95CbPRbxt67EzvJ1vKXT0HBdSzNM7pPR6YCEXXxUAgPcGRZp0jrdp3hYdHDTXw0S8mMgHnG6Bg",
     "d58b343532157cfb8ff0a5521ac38723": "AYCBlWa5ndxnd-fLLZ4ZaiDS5eC-XP0Awkn5MPEpK-pFfMrBiagZzEsJSb7BA4JZrwQRPg_kJwN6zhpCFDguRe56iLXWujcwVvONOcoQJMxrrX4rCII6tosUZM8Abh0w1Ad5rs2JxaZNM5fcPXB7l6DtJjDcHDLOOfVDHf-deACewoQ",
     "72059d87988ee1affd4492a3c5d9dd73": "AX2VZrmd3Gd358stnhnDCT__7R8AgkXHv-JQgI2xiyj2TicEAtEqVfjF6BJf7W8TYKOOtcAUOWbKGzB7KVr2JZgxiIHuIBo5AVVi2c0SyvnTxSRwyhiOlKbMpia8Lb_cckW_VTkJaVLq4Oolqj3vZ9GX5t-2DaHNlZcajBya",
-    "27b6c3225a58555c0e06ed592a2d097e": "AXSVZrmd3Gd358stnhl7Omf6IrmDLUjVzAy9ZCZOXjAqYnaQUy1ja6s_v45e4kY9Aj34uuNE5n0c7AuGp8Tzvyia4Wg0bqSm_fIbNCdd5NaaJzOj1EuEto6qcwW6ym08bPaFl6GBYlgXAmctRQdulnZ2Jlin"
+    "27b6c3225a58555c0e06ed592a2d097e": "AXSVZrmd3Gd358stnhl7Omf6IrmDLUjVzAy9ZCZOXjAqYnaQUy1ja6s_v45e4kY9Aj34uuNE5n0c7AuGp8Tzvyia4Wg0bqSm_fIbNCdd5NaaJzOj1EuEto6qcwW6ym08bPaFl6GBYlgXAmctRQdulnZ2Jlin",
+    "792a04164352d75d957c9718b66cb8e9": "AYCBlWa5ndxnd-fLLZ4ZKjE5XTFKljKvuPkLGcCZDdF5F7Y5J6g2KiNx2DIcBEdmfYzD22FAMcP5l085Xg9Cn8xmt5xS_3IbjO7wCQq3IQVvcwDxxKfZPsPxfTj2oD_3ju5Zl2eWvZBxHVIks2AWrDtwF8tkH3AbHWkpB8Limz24JGU"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://safe-str.ru/upload/iblock/285/285ce3615cd7cc5d835481b7fb2c1e4d.jpg",
       "https://krshoria.ru/wp-content/uploads/2023/11/4b89a6047435b8952b0b2677cb7eb918.jpg",
       "https://sun9-70.vkuserphoto.ru/q9jSmgE3RF2Z81f5h62E2OUwhfEfx1BPnh3yFQ/Zowub3RoCvw.jpg",
       "https://cdn-main.infourok.ru/is06/098b/00086dfa-c9ab9e9b.jpg",
@@ -328,10 +328,10 @@
       "https://sun1-89.vkuserphoto.ru/s/v1/ig2/mqQTG7y_YCqjlf9lTNo2FSE2HrTeaNAfGXjmEnZdNwINmoH5oixVviAT0lYz8Mkilms3_3gEXN_n1e6VJ2bStv76.jpg?quality=95&crop=0,0,656,590&as=32x29,48x43,72x65,108x97,160x144,240x216,360x324,480x432,540x486,640x576,656x590&from=bu&cs=640x0",
       "https://aif-s3.aif.ru/images/044/789/6e6e1625521f5d8b6dd06095bf5f94c1.webp",
       "https://tempovn.ru/sites/default/files/styles/portfolio_view/public/razrabotka_proekta_likvidacii_paroprovoda.jpg?itok=lGVk_SbE",
-      "https://st.volga.news/image/w1300/h900/max/6a944d51-f1c6-4e76-8849-01673b512588.jpg"
+      "https://st.volga.news/image/w1300/h900/max/6a944d51-f1c6-4e76-8849-01673b512588.jpg",
+      "https://regions.kp.ru/samara/Itogi-goda-v-samare-2021/images/tild6436-6363-4366-b265-343737306230___2020___.jpg"
     ],
     "hashes": [
-      "1adbd424f6af61c581d8a43828c5386b602e27ce",
       "bd1bb7bf40211f4bf03b2b1325b79b3934541fd7",
       "63956e562ca459b4ebbbecc38b32da4066cb1d01",
       "e6317e773f1951ff4c6fe9c91f8f89d60b8f2087",
@@ -630,7 +630,8 @@
       "105530f1773f9e624dbe852d5c2dcd3fb56bef81",
       "5fe59e0a430cb1b2555e9c75838b413681abe623",
       "c21a695138d5b88806750fb8771a4056701330d8",
-      "937f8f2201137d654d50798ee90be5ae81ba31c5"
+      "937f8f2201137d654d50798ee90be5ae81ba31c5",
+      "c38bc29b4a7d43d667f2a3a62a45a9ae9d8874d4"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
