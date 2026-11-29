@@ -1,42 +1,13 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "images": {
-    "0217f68540d49e612755f6bc9dec1132": "AYCBlWa5ndxnd-fLLZ4ZkMnkwAp6uQPISlONDD_dhIKdtkY_nNQyAOBBa03ihkAFYgMIOTQAAIuSRY6uAvqOZ0jaV2aTy0r3qkvaK2uJ4gf90IL3aH89zBADR5EQ6lHsuFTtFp_6qJrJM4e3makgRI6sfg3PuBR-wEG56lCnzRZyp68",
-    "614d4c02f59afc2a9e308d101eacf3e7": "AYCElWa5ndxnd-fLLZ4ZaQZ-ISf67I3uh-lr5UTs3hU60ftPjqy601LyZd_VeYDUJZTacyDkqZQfp3klQcrrM0JhivRjCzSGx35RgTcsKY0jC7-3svy4uk3vyh11Rfsq27IsVJCt52kBHb2ldFRd3-_s3ibaubjXSjEtQ1aZG4E7AYYVQus",
-    "0c37809a75206c765dbb6076b4489002": "AYCDlWa5ndxnd-fLLZ4ZyNStJiYAx2BddMQvN_OkfHsVMCJ8kMcOUh6L6pokVGQJ2iHeeDFElN6F2aJvKRceRbIMFgcnS3YuVRw_f79v-0VgSny2eWsVlRFpXmlGxo2wd48fhHkHC27LAKrHpOl4E-mZgO_QoF1K70D7uQMb3l3HTn0ORg",
-    "ecfd0d2c9976630a35965c190f97a101": "AYCDlWa5ndxnd-fLLZ4Z0QJSK7sUtaDazx6fhfx6VWstwTVgOiFNoonXiXLOTKDfZcWKxgQ_zUgti2dlWi-gVvp-iJWbth-RtKnCuKtu3ec7PMKE5MfGqB545ylUy8eVv3JEzrFrVEuHaUaJoSyrQwHrkrSkCA1we-iyYFSbnsrUsEEh-Q",
-    "44b5de5552783bdb7977d88ed4a66d93": "AYCBlWa5ndxnd-fLLZ4ZqmH8w6gaJ3Escb_XvCLMrLPxVjHe5qzUhKurT-nLazfUBval3utYlxwVji-_gGLGqpmXGbQ4B3ONxvKefS2vcMbHkeG-5Df8EbUSvdHtu47wPQH1iPCXk4QNaSOLFfue8oKdvOzmdpNsgcpN0lqSdqFrrqA",
-    "ed107347791df2c8f97604f9fd8a06b8": "AX-VZrmd3Gd358stnhmmxbVASWT2HXX432ZGeAbHPsndOaWvJGjMAlbINT3JAHwlu5rOQEyW5MFK0sGKxZNJSNQdiAnu3L8GCWqsw_V9g3HmECD4A9f0922wWjb-U9opXUkigl1Z9RA76Ok7eWeaNHG2EVdl8QTHmcPtmlMxLFI",
-    "ab1767eec1464cf8f84b9c945947efd4": "AYCBlWa5ndxnd-fLLZ4ZBz4bBsHPYsWsg4GTLSA4ubb_7-PgCB9bPFJ9N69b3TCMBvNmeSXThPHI3A5MlNxAJmwPDG10RGB34okQcRx2-bc3MX-YK-y9JuD5tMHVaRFqdoJQ3oxUnGBn9Vv4OfsuGQijBg16A1yrX5T9NJGICT1iUiI",
-    "78caffc1cc55ba8c1323573f4fd8abe6": "AXSVZrmd3Gd358stnhknCAZ1Hlbp3NS2jquqcMXpMFiMHr3xZSSRAVykjevQqPFI7mi3-SXX709qjZ-FORTl7W3ocNzJjnCK2V93XPCE93s5ZLI0rDVAEDFD771onreXSiy7rdAxXdaT6i8BwIfgTkCOPfWV",
-    "49762c5e572266cb3d98e60bbe4e2b4c": "AXSVZrmd3Gd358stnhljLNaV3ERrG7OHLKZQREzK1Py-U19JkGBKitbNJOBGTlC7HnOZq4yIxrP839iXrk4uKpVP04rk2JZ6kO1rQejJut09-fgvNn1RF_ohkWqGI7Wpz0Ez8FeY21drTRvBgUBUulRUR947",
-    "3b90b5ec39d9031694d699fb6ec7120c": "AYCBlWa5ndxnd-fLLZ4ZY_eitBJM805hyoPtzmNoNM_9mhoh1VNq5scaK8NuIQVfqUQcW0rlTqhnHqxgnqi9QqMjs2TaFQ4cFvAjdTmSw9KZorCN4uRHeuBEl4Ht36qfR2DL6seFZG6tAzNryzUPRwhMNpQa15ePPbFigQgDsfwOkSk",
-    "67556a8c51d366156f253bda89759540": "AYCElWa5ndxnd-fLLZ4ZMT2QowuFA07DbND7oi5flVNMYpX9zN95CqXMNHdZi-mU2iQyi8iHG6p6XNG5gPLVEZmVzSBXODjLyBtW3B3feFN2VlDM5IOUPInCRXA76CwsZe7z9I9Msz3JgS0CsZXfxNq3zE330MT9sNsnEITXBVX2d5JvOVU",
-    "bf8e178a35ade2f01da871f6f4bb43cf": "AX-VZrmd3Gd358stnhmuBPqT-AshSpy5NARNmrIJsE1JPmltOwtZXxVBH_P3l4wGGLaX5n5VYkGrqb1Ag7lFrWNxZl51QFwkhg_k73aLv60NluvDzGpVVRWw8t6bcpBhHgK3MfWhdQy0pqZWyg2EH0-z2f0WvlX0KcNwWYLR9xw",
-    "47c126bf8a2ff43f270d893a44f25783": "AXSVZrmd3Gd358stnhmUjOu_xSiX-YWo_j5SeCK-wTjLxCW3fL0YCT5rND8yoegzC9Sa3Ue5FDYTLWS91gUD5C80VPbcmiR3XQk1hoPfLYj6cPr8sDwFuEtVyNeAwutIQY1V2vc2AM5IexE9GlnD_6gchxOj",
-    "bad61c8133ade66822d25f392942a28a": "AYCBlWa5ndxnd-fLLZ4ZvORFiE77-OWkoG-ZtZBQ0HXToL51JUvxx1flX6dAjpYFnrMrCgLcpojNiUqrwXuGg0dnIFbkCsJXpoVkoO57yPPXE3CWcMFEkMrvgIyfWs2-6vGNh5s6IOlCFS8F8KiWN0PUETVPr_d9BXTA9_XhrDbgWRc",
-    "774ca88d727d7f74856c1e082d91c2db": "AYCBlWa5ndxnd-fLLZ4ZIrzJypPX_M7-4durYzcMawPCp9xAEicnfTNQJ7RJhc_35nvX660hPaLQHxG--Dzr5x2NEU8A6UxAmPyECj1R9J94qE57AkO_aTKvzJMZ--IN-KDkafoY9MVfsprkwYZReGEowcf4U-L5JeeO_WlgSLO8oWU",
-    "cbc44dcb2fb5d6ac9ff7f143eec9d9eb": "AYCBlWa5ndxnd-fLLZ4Za79MsCB46LR4YsqnfXnnq2nq7QM7qzxnGo90_qyL0VNTC0lIjKZtAxp_8N-pJNzyQO4aR2_7eVDA381yesZVNyOUWIb2lSDtGFsexF1QQR3FeipXo6aD7YZwLj4hHXd7z7VdW29-PCUVpg602hoc_L4yYlQ",
-    "ed48382fffac93feec67969b05f7106c": "AX-VZrmd3Gd358stnhnAkkQV2q_lnv6P3N2PzcwDZutHT453D01FmQ1wBpip_SMky13Nc3wC_K_jm11yTUksA_hmCTA-jAIr_DDBrw3hh8_NQO9BWjjMfuLMEi7ppJLl2QCLiQu0gZKjJ11JlrxFoufYr_TFQ2sgJz04GVgjd8U",
-    "db652d8cc1ff7c20371b1b2cf22e05b0": "AYCBlWa5ndxnd-fLLZ4ZMQ4ObGSYSPxPFJiQp_ptNNU2vPObyPX-ln1jP3FvLbbRfwDfU0yaMcodnIDqqgXLZy_EAtgZP9puwYGAYcU8K4zNDhHWhXTOUBQFWLjWFWKmoq6lZv4mrY76ZtCobYXa_STGIwii2J9HHE2pKGWU3HWmJSg",
-    "9ab1b4d0170b2c96c94e58645f9dbc26": "AYCBlWa5ndxnd-fLLZ4Zv16YlpBMy5YoUiS9is_ixKJelHysRZOZlGwEHgSoX54er7EL8GXZR7Fu7CoRZ7WAP8R3HrlIiH5PKLzgt2pvKT6EP6ziqwJ7hwKXuwTJuvJMLsRm4nFf04iY0DuaCcYXafoDNRKo9glZ14xhzVV-Hkd2kc8",
-    "077b788dfac883ab93cddc9d12614eba": "AX-VZrmd3Gd358stnhkOvTrHThApNx9-4DfK5loFnurERRl4zorh6UjFnz3oSNmkqP-7wZvBsC1mRuY2Y9vZA4PRIMXIfF9oaIIbll7nYgWsGJSZN1eFuc-QJOMnK6utcMmN4wzd6mhcJb-nOLmsuleDye_5DEhzORivFHe25u0",
-    "b23fc7fb09b5b7a8a1f818e7b8f4d176": "AYCElWa5ndxnd-fLLZ4ZiWfSU9Pe5_Gm66WFqmlzT847mbBOaGNRZm0OzzqFlV2kFxOSxdy1V68O8cjLr4g7_f8j2MO7C88X7iW4eG6BxF85UJFkSs0vdt9EEw--uYCgtxyqxtTndp7HT20jvU0vxOtZBxzFpe89OkC7aaZKbdWwVLKWf6U",
-    "8c3128a078a3c49e44aa6ba22fea6421": "AX-VZrmd3Gd358stnhmpn1X0HN6t7utaQxE1UUoGAowD05b7wZmBhcRn2D2pb9RrunhfXu5JwnF6l5K5_mCHXHG0IIsQFJaaAv0gSx1eyqdDyzmb_jMNkzHs5Kr51B1gcD5nheCsqEMMVgEpgLnFjVDQBkV0_1LVze5riVB9Oco",
-    "7a54e6b7fab5013e5ceed0d1566ece66": "AX-VZrmd3Gd358stnhkhD8met5BUYS45gLFp2yIjNcaLyW4iAfwbihvICOmudLhSI3xJq6Ktq6ACcxqcye0UfFnsQW284xpSv5oxIT73vAeXpOGrlu8elIx4qGHNvWsgHCbs7CIoeMUo2TuCIwpA704FP5DzQLptefUcC0gqVr8",
-    "af12e15a4ca51d0c655584a6580e2f83": "AXSVZrmd3Gd358stnhmlqZCc-jFMiXGfmdyqqR7x2QWYMu2_LdgN6OOkv8usKfI0na2BZvnJjAfHkI0IoWodNXlYNrhZOx_D4w140od1VZizkmIxdX7NbPXmfkdK8N2Dh-hTxIi9joLJOQ3tzbB6Rf1Xab_5",
-    "a91b0a3fd3979b05befedc937bb824a1": "AX2VZrmd3Gd358stnhlOuaqQzwrSSTQZBBe8T-VKtcFvS84akLKPxxF1By5K2_bnYzi9h6qJkE2qyqNAiK9stVWwTNVXtBPZb7dTSZsW8mbJZlIVJjD84vzMp3zylVXKKDE8hoQgq0L85ocAuJqLs_hcWx6bu-miUrCxoB0R",
-    "ee765241eeaea66d269abf0ca583c5d2": "AX-VZrmd3Gd358stnhnVNb9_R4qb1H-5_Jw-vbD6jK1APIZHlWmgu3U2zcFsIXBIr0Fn17iY00VUAyrwUXir6_5FPuzmpxfemufE2ek5hZ18gpW79ZDCpQEjBiQNOLpj8FSiR5wA-ayikPOz5WQmGIgkB3LSQOfj_62czy8GDpw",
-    "6ab2e8d74311069b64588ea1a68b0faf": "AYCBlWa5ndxnd-fLLZ4ZcV9I8Kpk8pDmhO4lteD1f7FzX1HQmv8z7YsVrmjnQNZBWHWMeoYscHmkRE0dftTBHDolyFGvs9Aa7zafmB_x_DipqCV5ubNXFazkJ0D25hjDN4t-4TByD5ZOuM6YTLgwTRTnEMnyBQzKCD0751GQJRnGlDc",
-    "1e0aaa958170f36aaa7569d856addbb7": "AX-VZrmd3Gd358stnhmPbOlPKaR-vWwZFX0k7ZQJEdfhuOK3f86N0N7g5ErgR0sXzp6TpYP3yk-OD-ppbdLbAEx6zufS8f_jZdP5qUz_7F8gISzhb-IIW-A9ZUsmBSMal-UlJ6O0GQeG0tAb8rNKqPNbgA9S1uhTCWqxy4xZ9B8",
-    "5fbc99554a698807e15068397f3b0f5e": "AXSVZrmd3Gd358stnhkDrAnB2CyGYsSaDtyaKFUHQHfp1gXgT5qAb2uSthU8qc77XGIPI73G3sXKFhLxnkNxEffQn58a0KKSpVxP8NL73y-iNoBRYS30he5Qmbki5BlSpkjAf_-dEbsm9QaujmnBhq-qhiu9"
+    "5b6bf9db8c6a02a2d263f4fa2194e990": "AX-VZrmd3Gd358stnhnihUIcqBND1DodVDimVbjAVEWbgshKs1knHmGBQOSqWX92-7ygOBLnb6NYwpUS7IUW0a7Lr4GiJ9xGCYDJBCqJc4y0GEdyrYFz69yMjVYaS5lc92_c-qbPD1pb75d-3KydsA2EDHrSffsPOf968dE6hqQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://moscowstateballet.ru/wp-content/uploads/2019/10/bodynews_DSC06853.jpg",
       "https://andcvet.narod.ru/Samara/max/30.jpg",
       "https://kolyshley.pnzreg.ru/authority/upravlenie-finansov/novyy-razdelob-ispolnenii-byudzheta-kolyshleyskogo-rayona-penzenskoy-oblasti-za-2017-god/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%20%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%BD%D1%8B%D1%85%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D1%85.jpg",
       "https://progorod43.ru/userfiles/picfullsize/img-67888-15734629771195.jpg",
@@ -335,10 +306,10 @@
       "https://vedomostiural.ru/uploadedFiles/newsimages/big/photo_2023-03-09_20-31-17.jpg",
       "https://www.scat-tv.ru/wp-content/uploads/2024/12/Oktyabr-7_Samara-novokujbyshevsk-1.jpeg",
       "https://sun9-49.vkuserphoto.ru/WXA38jD8aRQaFnEPbY1NWAII9sQI3RaAKuyjNw/3wCuRSl5kw0.jpg",
-      "https://novvedomosti.ru/images/news/110874-news-image.jpg?1767976761"
+      "https://novvedomosti.ru/images/news/110874-news-image.jpg?1767976761",
+      "https://sun9-73.vkuserphoto.ru/vlT8sKZ_C2e8tWD5JmH5NB5BUmZIAfvprvH_xg/bQBx0nw9aAY.jpg"
     ],
     "hashes": [
-      "d8a227e9661d00ed866981efd5158d6fc17adc66",
       "fa53bca90584d7a42c858fb026cc973fc92b0e87",
       "69984d4e933b289b98a373e78fa1988e6ba7d84e",
       "a0185ae49406f955e02bb31548af5a9959b4eaf7",
@@ -637,7 +608,8 @@
       "9d9db7555d95b03d39faba4fe2074741969b97fd",
       "1a37287628542ae73a830ff0678278070800030e",
       "6eed84a082c1c1229ec64b9e71ee1c4748bf6d8e",
-      "9c82d8b8aaddaa60138513ef70e363bf9bca95ce"
+      "9c82d8b8aaddaa60138513ef70e363bf9bca95ce",
+      "afbddfbc2c03369e13c51a5999b0c9ca77f9c7db"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
