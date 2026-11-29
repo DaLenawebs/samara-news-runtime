@@ -29,14 +29,14 @@
     "886765d99203645a24e9027248e34bbd": "AYCBlWa5ndxnd-fLLZ4Z4ZMQsAmTi_fDsdTrOQYRSmM8I-FER5T5INfOO4ZtWgeY_p4aJhCMny2CYSLxedv8MuzXWwByWCH6nv7q9JPPEC9Jwu0rcCX62UI1gQ5O6FxMgQRItXCfhsWnwxgjcOsjXxGE9S_uF2PYdeJK-RbIy747-uM",
     "adb80a2157a80b11a574c3982ed5275a": "AXSVZrmd3Gd358stnhnVItuL-AZoxKg4b84RmZZ5gtvsVCH4knxHPbU7yRn1sS0Yvq_h_5TaOVP_j-cbHCFoY60Ef-jK9eKSZq1xqIpGrfnpagtp9-W5EYLybRWHHf8vg9izY7hBvYRuwHCRffzP3nCC2OM4",
     "f12abb20cffa56da932e574dbe1a1666": "AX-VZrmd3Gd358stnhlCh3AxAhtO2Ha6NA2JmjcDhDWE5FZJrObBVBCIsyC6wDE_gjgBAUe2c4tphjISeV8_wcLRdWQNaWOE9wtVnNo5qZktm3CsudYFgHGpDA1r0WAQ2bV8E4lJLVGAsqOOeXywmS5mzCX25kvYiQbVipNtwbg",
-    "66cabc095473e00ae9885c5b41346124": "AYCMlWa5ndxnd-fLLZ4Zmkb20TC7kat6ArAFwTlJytG0PlFTkytt7DceucLGnb5XN0GF8Y2kknKX89hcHKduQlKbslfHiKMbkoZcW5KdNh_SscqwB2-18x0Ebu7TJD-5Iy564S95CD4du0T4Ppi-CxDMd5SQzXznWQwsOPYEV2Kn_3ZXheQelXUNh4tGwA"
+    "66cabc095473e00ae9885c5b41346124": "AYCMlWa5ndxnd-fLLZ4Zmkb20TC7kat6ArAFwTlJytG0PlFTkytt7DceucLGnb5XN0GF8Y2kknKX89hcHKduQlKbslfHiKMbkoZcW5KdNh_SscqwB2-18x0Ebu7TJD-5Iy564S95CD4du0T4Ppi-CxDMd5SQzXznWQwsOPYEV2Kn_3ZXheQelXUNh4tGwA",
+    "05ba6b348839936bf06c9b34b9aaa117": "AYCBlWa5ndxnd-fLLZ4Zv_g7RQLvuYBvDeKel-Th8XfLlJyNhM4EjWqBZTQ8xdRzFddnEe2kU0U5CBZ5_gEKhfKXLSk2MtPz0-98kabC9lrI46EH6wipobmkTBGm55S90SWKtmpfvVuAQCuQPdNJRLHWPsX0xsOi5Seih3XblfhLaLs"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://proforientir42.ru/wp-content/uploads/2021/06/ne-sdal-oge.jpg",
       "https://astravolga.ru/upload/iblock/570/c1zn40oppvll93j1b82lfiufwbbesv1m.jpg",
       "https://aif.ru/pictures/201211/DSC_3400.JPG",
       "https://volgaopera.ru/wp-content/uploads/2026/06/35c2098bf425d503eaa4fd713bc3c5b3.jpg",
@@ -335,10 +335,10 @@
       "https://demotivation.ru/wp-content/uploads/2020/02/48722.jpg",
       "https://spb.ritual.ru/upload/iblock/7ac/Propal-chelovek-v-Sankt_Peterburge.jpg",
       "https://lahta-olgino.ru/wp-content/uploads/2026/02/hacker-doing-account-phishing-using-fishing-rod-vector-1170x725.jpg",
-      "https://s3.ibta.ru/goods/702503/f8cbea430381c700c9596053c6137663_xl.jpg"
+      "https://s3.ibta.ru/goods/702503/f8cbea430381c700c9596053c6137663_xl.jpg",
+      "https://www.oknamedia.ru/uploads/ckeditor/pictures/5170/content_Stadion-_Samara-Arena__-inoplanetnoe-chudo-1_no_index_.jpg"
     ],
     "hashes": [
-      "601daa6afe29c47f48608f485ab7facae44fc8ad",
       "b43e3fe7c287223216393a10d80e9c90de7f2ecd",
       "74b9b811cdf9436ab7955bd0285ab64944b54137",
       "61c7ddd82280ede70343315d8d9475f2d7c5b906",
@@ -637,7 +637,8 @@
       "e49d19483aa3fa0f53307b0372764ba7bd2a2cf1",
       "fa9c7cb4972826eb8ecc3e3285b535f1c9fc7c4e",
       "cd3b94b34297382ae702992f3f65bc0b0ed67422",
-      "49906d2c3fa4986df13f9332e8736273f2ad7083"
+      "49906d2c3fa4986df13f9332e8736273f2ad7083",
+      "0cf092717d088c8cb4637dfa40e0ec59ed0d6eaa"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
