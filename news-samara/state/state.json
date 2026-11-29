@@ -11,14 +11,14 @@
     "94c9f19766a45f575f0cbaca13a32adf": "AXSVZrmd3Gd358stnhnUh7cP1r-tGgEFw-C9hB00V5CEWa2e7lfbKg8epK3JkMeWRhu7P-kFGMf6TdeqLfiC0MHxAGA_ODFGxBWvAZoDZ3OWnfbQuSnH-L3JcUMpM_4Lp76zT76tWGMx__1mKZmDjulovIZt",
     "fac24fd3d19b26b34f68d788cc80a283": "AYCElWa5ndxnd-fLLZ4Zmv76RTLXAMl60ixK2umRaLqqkyqpeC6A0PnfZAJbVslTroFQLMrGNLrZ2GwX83CYIvgDFR_tqjmowcUZBVjxbjCY_j-f-6JVDxBicbeNmpNkprikYlvGa7W4NF6VyifZpNAjmc3SU6unMTjrlu9ON65KFpRRc_k",
     "8e55613cd49088fe31905def343f4b5a": "AYCBlWa5ndxnd-fLLZ4ZmFZ8KCPi21V_WRccw7ApzbcOC9EU5moULjE_AmCgSLhBN59sEimf_i_kFNYVTsjzNFKzkxSwGuIVk9qHiSjrBEn6zYS2eibsAZjjaxc2YlKGAPcaPHbg9ZvTHHy2ev1BOT20OM1zmf992bLP1ig7Dtu0_MA",
-    "dc7cac8153a8616e72cc2234f762e482": "AYCBlWa5ndxnd-fLLZ4Z-dYxidZODA8TaCm7S8-OvBDYAdXwwAKaIYckdF6mxVoCtk1m7kMLpExNoF4c4HcNV7Ag7o4sasqIdycijizBTXu9etcTGrU-ejONH0A8UlAf_7m2Rl5xMio7CxxQ_eaNAT4rymD8cdBRn2iXp3X4vP0Z7eQ"
+    "dc7cac8153a8616e72cc2234f762e482": "AYCBlWa5ndxnd-fLLZ4Z-dYxidZODA8TaCm7S8-OvBDYAdXwwAKaIYckdF6mxVoCtk1m7kMLpExNoF4c4HcNV7Ag7o4sasqIdycijizBTXu9etcTGrU-ejONH0A8UlAf_7m2Rl5xMio7CxxQ_eaNAT4rymD8cdBRn2iXp3X4vP0Z7eQ",
+    "0da054604d44dface2a65f5e6869e06b": "AYCBlWa5ndxnd-fLLZ4ZGAstdNZ9uRwNJ9ur9cabiuYvvGALlBpYuROJ3pCruhRWwEfw12g32fm2cvi-reZTqlqpRqeklHqk2b1DghUCEv19R0C3SRFoAE730ovItIkSs-NW_RB8rfmc4F49QBQQc0oiWRhFY2eL0bczcgmddnhGHzc"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn.radiosputnik.ru/images/07ea/03/05/1984334934_0:106:2095:1284_1920x0_80_0_0_83abb7748d9b8bdc81013e70f1898815.jpg",
       "https://appleinsider.ru/wp-content/uploads/2024/07/iphone_relax_settings_rouming.jpg",
       "https://110km.ru/attachment/d6bc4efe95f641cba957682c32dbcbfa9ce0350e/vsm1.jpg",
       "https://aif-s3.aif.ru/images/028/067/a5c226aaf87097d955f5f9dbfc9d9b0c.jpg",
@@ -317,10 +317,10 @@
       "https://63.ru/html-to-img/og/p8Y4T2Xrt6-VYfcFXQBtDA/article-id6997917-16x9.jpg?1777478401",
       "https://hotel-rossia63.ru/wp-content/uploads/2024/11/249a12c69ca611eeb4bfb61765e8ab70-upscaled-768x768.jpeg",
       "https://aif-s3.aif.ru/images/021/931/ea2d047ca53f5db3fed2cfad5f598771.jpg",
-      "https://www.samru.ru/content/Image/News/samara_news/news2022/hirurgi_(1).jpg"
+      "https://www.samru.ru/content/Image/News/samara_news/news2022/hirurgi_(1).jpg",
+      "https://aif-s3.aif.ru/images/034/800/bdf9b1fe82418e6f2d6313b049d64f92.jpg"
     ],
     "hashes": [
-      "13581959cb7865b9b6975c4818a09740f6bcdf4f",
       "2fb69a3515b7739b1b8d703dfd3baff7ee1301ce",
       "aff6cfb8eb30eab85ed8a9dedb61830360b0d110",
       "62e69f14ed323b809a970ada9a26d7d002bca671",
@@ -619,7 +619,8 @@
       "02a76262122d02b9f0573db028a3483d02b54877",
       "07bb4710278067a262fddf3485a79f7ba368e78e",
       "84806841b07819224eb6430de2e7a91dc5da91a1",
-      "6ff6d98339c8bb6c134ce2ea2967cf075b23205e"
+      "6ff6d98339c8bb6c134ce2ea2967cf075b23205e",
+      "3bc777cc5e3f3fc799cb24de77746750e7ccff86"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
