@@ -13,14 +13,14 @@
     "8e55613cd49088fe31905def343f4b5a": "AYCBlWa5ndxnd-fLLZ4ZmFZ8KCPi21V_WRccw7ApzbcOC9EU5moULjE_AmCgSLhBN59sEimf_i_kFNYVTsjzNFKzkxSwGuIVk9qHiSjrBEn6zYS2eibsAZjjaxc2YlKGAPcaPHbg9ZvTHHy2ev1BOT20OM1zmf992bLP1ig7Dtu0_MA",
     "dc7cac8153a8616e72cc2234f762e482": "AYCBlWa5ndxnd-fLLZ4Z-dYxidZODA8TaCm7S8-OvBDYAdXwwAKaIYckdF6mxVoCtk1m7kMLpExNoF4c4HcNV7Ag7o4sasqIdycijizBTXu9etcTGrU-ejONH0A8UlAf_7m2Rl5xMio7CxxQ_eaNAT4rymD8cdBRn2iXp3X4vP0Z7eQ",
     "0da054604d44dface2a65f5e6869e06b": "AYCBlWa5ndxnd-fLLZ4ZGAstdNZ9uRwNJ9ur9cabiuYvvGALlBpYuROJ3pCruhRWwEfw12g32fm2cvi-reZTqlqpRqeklHqk2b1DghUCEv19R0C3SRFoAE730ovItIkSs-NW_RB8rfmc4F49QBQQc0oiWRhFY2eL0bczcgmddnhGHzc",
-    "d08af71ec53ad1cfc8cb4a71a4056c9a": "AYCBlWa5ndxnd-fLLZ4Zt-Pls27WwQ6q_YNUjDqOyZ6qqxEMzTPSxF0KZnp05CL7a6zVonOYFaqU1fTHw5uhJvEWrGubQow_LJMvsFJcrRBMJSEtbiKILH97fpvZqMzkz5n0M8OcPVRi7dssRXH2RmpZznYaMitYCUp38_Ba_eSv44g"
+    "d08af71ec53ad1cfc8cb4a71a4056c9a": "AYCBlWa5ndxnd-fLLZ4Zt-Pls27WwQ6q_YNUjDqOyZ6qqxEMzTPSxF0KZnp05CL7a6zVonOYFaqU1fTHw5uhJvEWrGubQow_LJMvsFJcrRBMJSEtbiKILH97fpvZqMzkz5n0M8OcPVRi7dssRXH2RmpZznYaMitYCUp38_Ba_eSv44g",
+    "c4b0bfd221b79ce7a561a3af76da7d9d": "AYCDlWa5ndxnd-fLLZ4ZD9s8d73fk3RYyRRcAwvupiqsNHhS_mGxYeVgroBG-3FWOGpH7hJ3rQPocTqtE4Isw9SW14ipOs9OTGEDu1f8YEZ6DBIxxtFMwsnbYM454L1MK9sfbEWdfq9QPFoR346_OFC9aRuHf6fCMnDfUOQJFb5_KOFuCg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://110km.ru/attachment/d6bc4efe95f641cba957682c32dbcbfa9ce0350e/vsm1.jpg",
       "https://aif-s3.aif.ru/images/028/067/a5c226aaf87097d955f5f9dbfc9d9b0c.jpg",
       "https://tvsamara.ru/i/8a/8a962dd0ad8a44dfdb4381eb4b9ab639.jpg",
       "https://pic.rtbcdn.ru/user/2026-06-23/c5/c4/c5c4791e254dd1e81c405f19863308e6.jpg",
@@ -319,10 +319,10 @@
       "https://aif-s3.aif.ru/images/021/931/ea2d047ca53f5db3fed2cfad5f598771.jpg",
       "https://www.samru.ru/content/Image/News/samara_news/news2022/hirurgi_(1).jpg",
       "https://aif-s3.aif.ru/images/034/800/bdf9b1fe82418e6f2d6313b049d64f92.jpg",
-      "https://cdn.iportal.ru/news/longreads/72877025/images/tild3235-6434-4463-b362-303230613433__img_2861_1.jpg?t=1701335725"
+      "https://cdn.iportal.ru/news/longreads/72877025/images/tild3235-6434-4463-b362-303230613433__img_2861_1.jpg?t=1701335725",
+      "https://www.imi-samara.ru/wp-content/uploads/2024/02/ekskursiya1.jpg"
     ],
     "hashes": [
-      "aff6cfb8eb30eab85ed8a9dedb61830360b0d110",
       "62e69f14ed323b809a970ada9a26d7d002bca671",
       "1b74f54cabc74c352cae78fb6f0141f5c41e5ed0",
       "29d993b1b4f4af4c9c60ca9eeb946b9665dca78a",
@@ -621,7 +621,8 @@
       "84806841b07819224eb6430de2e7a91dc5da91a1",
       "6ff6d98339c8bb6c134ce2ea2967cf075b23205e",
       "3bc777cc5e3f3fc799cb24de77746750e7ccff86",
-      "4516df3a72f2c73de8c23e95a3a34fb12d9e620c"
+      "4516df3a72f2c73de8c23e95a3a34fb12d9e620c",
+      "9442e4f5705c7f50d2215c78da143885ddb464e9"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
