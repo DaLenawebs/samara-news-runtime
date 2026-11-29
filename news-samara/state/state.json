@@ -25,14 +25,14 @@
     "27b6c3225a58555c0e06ed592a2d097e": "AXSVZrmd3Gd358stnhl7Omf6IrmDLUjVzAy9ZCZOXjAqYnaQUy1ja6s_v45e4kY9Aj34uuNE5n0c7AuGp8Tzvyia4Wg0bqSm_fIbNCdd5NaaJzOj1EuEto6qcwW6ym08bPaFl6GBYlgXAmctRQdulnZ2Jlin",
     "792a04164352d75d957c9718b66cb8e9": "AYCBlWa5ndxnd-fLLZ4ZKjE5XTFKljKvuPkLGcCZDdF5F7Y5J6g2KiNx2DIcBEdmfYzD22FAMcP5l085Xg9Cn8xmt5xS_3IbjO7wCQq3IQVvcwDxxKfZPsPxfTj2oD_3ju5Zl2eWvZBxHVIks2AWrDtwF8tkH3AbHWkpB8Limz24JGU",
     "7ced94b472eafc377fa7829fe761deb4": "AYCBlWa5ndxnd-fLLZ4ZLV1QFydF_IYmf3ZsEQrBWaLo5CNf6xwLwzAWSXnPNmKQoyLwn0uioZ3AYW7pE2JbkSVM0aVhYhTB5a_sk8trohPyJyoAnRfkPYOoCKsgjsWVkbaRpMG1zQjnize7V2GCFv0BtA_Z7Z_ZNnZLcoFktKoSRdo",
-    "6a9574fb6c486a34a031cf98ba63e237": "AYCBlWa5ndxnd-fLLZ4ZKij8pqZ01Z6o90ha5BCn7nudY4lZRLTpcJWyGoBG4KOTNF4I40MKhIHvcX7P2QOCoh3GmENbBJpx_E93WKdvWBwIs48K6gDJXreScrofcs-Dy6EL5OEF3SJ4U4-Yxe9UVXC7tOaE5F7br4qsvZGUuUjGEJI"
+    "6a9574fb6c486a34a031cf98ba63e237": "AYCBlWa5ndxnd-fLLZ4ZKij8pqZ01Z6o90ha5BCn7nudY4lZRLTpcJWyGoBG4KOTNF4I40MKhIHvcX7P2QOCoh3GmENbBJpx_E93WKdvWBwIs48K6gDJXreScrofcs-Dy6EL5OEF3SJ4U4-Yxe9UVXC7tOaE5F7br4qsvZGUuUjGEJI",
+    "886765d99203645a24e9027248e34bbd": "AYCBlWa5ndxnd-fLLZ4Z4ZMQsAmTi_fDsdTrOQYRSmM8I-FER5T5INfOO4ZtWgeY_p4aJhCMny2CYSLxedv8MuzXWwByWCH6nv7q9JPPEC9Jwu0rcCX62UI1gQ5O6FxMgQRItXCfhsWnwxgjcOsjXxGE9S_uF2PYdeJK-RbIy747-uM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn-main.infourok.ru/is06/098b/00086dfa-c9ab9e9b.jpg",
       "https://thumbs.dreamstime.com/b/samara-moscow-highway-night-us-moscow-highway-samara-against-background-trading-house-rus-103242040.jpg",
       "https://a1.drive-data.ru/FH6ZmEfZY4_PCj5d-N8mJPonBaA-1920.jpg",
       "https://pinkov.ru/upload/iblock/ab4/9hwv4mlg508nxe0lus7xd12crflvlyil.jpeg",
@@ -331,10 +331,10 @@
       "https://st.volga.news/image/w1300/h900/max/6a944d51-f1c6-4e76-8849-01673b512588.jpg",
       "https://regions.kp.ru/samara/Itogi-goda-v-samare-2021/images/tild6436-6363-4366-b265-343737306230___2020___.jpg",
       "https://molniya.ru/attachments/4465e2f4de5c4c5e6a98490858e1579d369e4192/store/crop/0/0/986/658/800/0/0/0/6d0046cd63b3b463a8f0cf715c77b4543365ac5529e0367bae915feca2db/6d0046cd63b3b463a8f0cf715c77b4543365ac5529e0367bae915feca2db.jpeg.jpg",
-      "http://aaaooo.ru/img/gorshochek_kashi_101.jpg"
+      "http://aaaooo.ru/img/gorshochek_kashi_101.jpg",
+      "https://demotivation.ru/wp-content/uploads/2020/02/48722.jpg"
     ],
     "hashes": [
-      "e6317e773f1951ff4c6fe9c91f8f89d60b8f2087",
       "090b8d60d89769103552727d060278840ebb7718",
       "1ff7a695c8d29d5c0b31b687e0d8f514f335f159",
       "5bed330c7afb094ee2247e779b9590e1eff99a34",
@@ -633,7 +633,8 @@
       "937f8f2201137d654d50798ee90be5ae81ba31c5",
       "c38bc29b4a7d43d667f2a3a62a45a9ae9d8874d4",
       "e73f4ba6d173206ea9a4d6a33da8850f1954177b",
-      "8af59920503058e6d87e5fad6c8b08a37bd81363"
+      "8af59920503058e6d87e5fad6c8b08a37bd81363",
+      "e49d19483aa3fa0f53307b0372764ba7bd2a2cf1"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
