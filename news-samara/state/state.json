@@ -7,14 +7,14 @@
     "5a2590e215a269e0f1f3a3d769254399": "AXSVZrmd3Gd358stnhnSUtKPjjmDVtNAyn1FqDccdbioPygMZHkuZf2JFAhDchrrvzdz7c3AREwKh4F6VDPrvooCKWUT5-tF2pqp583tWPAtgm-WcODONUFh2VsHqWSxpx_yT5JEAtnsclX1AXG2OqPBqG-e",
     "aab4a343cedfd8d284527f580dbce0e6": "AYCBlWa5ndxnd-fLLZ4ZyfFTwi-y1twdgFebBi-eco-LVELiRdDgDDjOTMMilpZlrg06Rp_kxNDolRDWZbwK_RCHhsnxsk26X4uaa2_Jh5hT5lh_qkOUOTQIGeILFzFUn9pCQorZi6aFCiT8DRFGJVD3vC14wCi_XjnIBRcPTm78j6o",
     "ae46882399005f4700d4debe53f1e292": "AYCElWa5ndxnd-fLLZ4Z6uUUkE-bdUSYepJRC9zzir64l2GDt6EbUroNWdNzSbwtY3BkIVJOwHIAnJn4wGX0dj3d2GtbjFnDIUuLJkFshCtnRWKYqwcEJicwdm5IXIJVr_PGO1lRtJVGXBsc9ghpxTiWUhQig7XmypZTqFDlEmlGV4n21tA",
-    "a79f2523369effc879962a38852595bc": "AYCBlWa5ndxnd-fLLZ4ZYh-VUboJC5iB9D11MBabSDhogwzM_voiFnTBVm2YUzgHly-nSn2w9K7zOVc2SfAzI_JsHtPrJy_k8YH-Q2SG4_nxEUeMcuQe3m_RPqfjpXgmwg_2J7s7OKNrvtGbHJW2PBcWqAnZd0crNYEkHJwVJfcSuNo"
+    "a79f2523369effc879962a38852595bc": "AYCBlWa5ndxnd-fLLZ4ZYh-VUboJC5iB9D11MBabSDhogwzM_voiFnTBVm2YUzgHly-nSn2w9K7zOVc2SfAzI_JsHtPrJy_k8YH-Q2SG4_nxEUeMcuQe3m_RPqfjpXgmwg_2J7s7OKNrvtGbHJW2PBcWqAnZd0crNYEkHJwVJfcSuNo",
+    "94c9f19766a45f575f0cbaca13a32adf": "AXSVZrmd3Gd358stnhnUh7cP1r-tGgEFw-C9hB00V5CEWa2e7lfbKg8epK3JkMeWRhu7P-kFGMf6TdeqLfiC0MHxAGA_ODFGxBWvAZoDZ3OWnfbQuSnH-L3JcUMpM_4Lp76zT76tWGMx__1mKZmDjulovIZt"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn.radiosputnik.ru/images/156033/46/1560334690_313:0:2361:2048_1920x0_80_0_0_d558aa54441c24ea86a556c0884f1e4e.jpg",
       "https://smosamara.ru/upload/iblock/4af/4af15f59197ef1c404fe3b4ea2632d52.jpg",
       "https://sun9-32.vkuserphoto.ru/c856124/v856124831/d31b8/7l-7Vwi4ax8.jpg",
       "https://cdnq1.img.sputniknewslv.com/img/703/45/7034599_0:0:1392:788_2072x0_60_0_0_77a28e656968709876df53deeb4d080c.jpg",
@@ -313,10 +313,10 @@
       "https://metrosamara.ru/images/cms/data/metropoliten/kirovskaya.jpg",
       "https://piterets.ru/uploads/posts/2015-10/1445521464_6_t.jpg",
       "https://sun9-77.vkuserphoto.ru/s/v1/ig2/RA1g2vwwpyIiN0Hkk6ahwgd9SVCce1sHsgD3S7QAkQeMshvDk5OkaIUOkA5NVk97iHgX1lDNoYedS4uz8cnRMC98g-KeHQ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,1920x1920&from=bu&cs=1280x0",
-      "https://almetievsk-ru.ru/images/uploads/ckeditor/jpg/69204f7eefe04_komnata-v-stile-anime-v-ogne%20(1).jpg"
+      "https://almetievsk-ru.ru/images/uploads/ckeditor/jpg/69204f7eefe04_komnata-v-stile-anime-v-ogne%20(1).jpg",
+      "https://63.ru/html-to-img/og/p8Y4T2Xrt6-VYfcFXQBtDA/article-id6997917-16x9.jpg?1777478401"
     ],
     "hashes": [
-      "b2b03053127521833d77cc01f1566e748c675b2e",
       "22dfedbe9364d069ff78954fd3c62a290172c030",
       "50858ff2b304923665fc99dd35a8174cd61ae4c9",
       "442bdd79ab01511b7ae8f5fbdbbcec9d26578891",
@@ -615,7 +615,8 @@
       "f42d9b91046c88094da89cf738b39fd44ccace4d",
       "9afd13507acab9bd8521e87392a9d47137ac3565",
       "eb46265847c2d52b72a2f0b96eca46ae2a7acb1d",
-      "3cba2db57487c7ea14325ea232f8ca4bd6f8c721"
+      "3cba2db57487c7ea14325ea232f8ca4bd6f8c721",
+      "02a76262122d02b9f0573db028a3483d02b54877"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
