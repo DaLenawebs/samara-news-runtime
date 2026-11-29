@@ -15,14 +15,14 @@
     "0da054604d44dface2a65f5e6869e06b": "AYCBlWa5ndxnd-fLLZ4ZGAstdNZ9uRwNJ9ur9cabiuYvvGALlBpYuROJ3pCruhRWwEfw12g32fm2cvi-reZTqlqpRqeklHqk2b1DghUCEv19R0C3SRFoAE730ovItIkSs-NW_RB8rfmc4F49QBQQc0oiWRhFY2eL0bczcgmddnhGHzc",
     "d08af71ec53ad1cfc8cb4a71a4056c9a": "AYCBlWa5ndxnd-fLLZ4Zt-Pls27WwQ6q_YNUjDqOyZ6qqxEMzTPSxF0KZnp05CL7a6zVonOYFaqU1fTHw5uhJvEWrGubQow_LJMvsFJcrRBMJSEtbiKILH97fpvZqMzkz5n0M8OcPVRi7dssRXH2RmpZznYaMitYCUp38_Ba_eSv44g",
     "c4b0bfd221b79ce7a561a3af76da7d9d": "AYCDlWa5ndxnd-fLLZ4ZD9s8d73fk3RYyRRcAwvupiqsNHhS_mGxYeVgroBG-3FWOGpH7hJ3rQPocTqtE4Isw9SW14ipOs9OTGEDu1f8YEZ6DBIxxtFMwsnbYM454L1MK9sfbEWdfq9QPFoR346_OFC9aRuHf6fCMnDfUOQJFb5_KOFuCg",
-    "090102871ad9ab29f23011122be7aafe": "AYCHlWa5ndxnd-fLLZ4Z0eEZE8QGEfiJFCHff5jyNEhtnGCBhT0OcKg1Vwghx_Yere51r747mguqvUyzYqGbSkGzeGpvCF-o1VFKjfXt8dhCDfcdszbf7AyH4hffVmQXANPnhpcgdHPrTQrznubSJCdKZE3zGvQu1FAXcX3VHyNEsQ1M4DeSqvA"
+    "090102871ad9ab29f23011122be7aafe": "AYCHlWa5ndxnd-fLLZ4Z0eEZE8QGEfiJFCHff5jyNEhtnGCBhT0OcKg1Vwghx_Yere51r747mguqvUyzYqGbSkGzeGpvCF-o1VFKjfXt8dhCDfcdszbf7AyH4hffVmQXANPnhpcgdHPrTQrznubSJCdKZE3zGvQu1FAXcX3VHyNEsQ1M4DeSqvA",
+    "8865d72544ff48d38bdeae2382db74bf": "AYCDlWa5ndxnd-fLLZ4Zf_yJ4zDioTbZohept3ZKfcIsWUgYF3DMlaKFHxujXxTbxMcCCHCriGT4R-zEoLI8wC2VOQ4WoTaof84YfrSuJO_zsg8WU7lPkg4hk9VQydfcN5PiIvS_eJbDaW2zKnJUZ_myxGl6eGx8x96HAwnMnicMhocuZw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://tvsamara.ru/i/8a/8a962dd0ad8a44dfdb4381eb4b9ab639.jpg",
       "https://pic.rtbcdn.ru/user/2026-06-23/c5/c4/c5c4791e254dd1e81c405f19863308e6.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/5/55/Samara_trolleybus_3210_%2815156761079%29.jpg",
       "https://aif-s3.aif.ru/images/028/502/ceaf4dfd4fcdce681a0c864da74c0f97.jpg",
@@ -321,10 +321,10 @@
       "https://aif-s3.aif.ru/images/034/800/bdf9b1fe82418e6f2d6313b049d64f92.jpg",
       "https://cdn.iportal.ru/news/longreads/72877025/images/tild3235-6434-4463-b362-303230613433__img_2861_1.jpg?t=1701335725",
       "https://www.imi-samara.ru/wp-content/uploads/2024/02/ekskursiya1.jpg",
-      "https://63.ru/html-to-img/og/5vgyUePxNDEFdXSYiB_RrA/article-id5953368-16x9.jpg?1758397259"
+      "https://63.ru/html-to-img/og/5vgyUePxNDEFdXSYiB_RrA/article-id5953368-16x9.jpg?1758397259",
+      "https://static1-repo.aif.ru/1/a1/3226705/3ff0192f003f501eec8367487bbe0051.webp"
     ],
     "hashes": [
-      "1b74f54cabc74c352cae78fb6f0141f5c41e5ed0",
       "29d993b1b4f4af4c9c60ca9eeb946b9665dca78a",
       "e5e6261a2185f0bc89578472d2f7db40c4afa2ef",
       "c9d9178d870063079703a229da254bcd921a3453",
@@ -623,7 +623,8 @@
       "3bc777cc5e3f3fc799cb24de77746750e7ccff86",
       "4516df3a72f2c73de8c23e95a3a34fb12d9e620c",
       "9442e4f5705c7f50d2215c78da143885ddb464e9",
-      "cf708ebb880944436dd0e71ef6016ad0b15be8f3"
+      "cf708ebb880944436dd0e71ef6016ad0b15be8f3",
+      "ed51edb87e3c00f2237558bf5e1f5d5706236176"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
