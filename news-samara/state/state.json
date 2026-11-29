@@ -12,14 +12,14 @@
     "fac24fd3d19b26b34f68d788cc80a283": "AYCElWa5ndxnd-fLLZ4Zmv76RTLXAMl60ixK2umRaLqqkyqpeC6A0PnfZAJbVslTroFQLMrGNLrZ2GwX83CYIvgDFR_tqjmowcUZBVjxbjCY_j-f-6JVDxBicbeNmpNkprikYlvGa7W4NF6VyifZpNAjmc3SU6unMTjrlu9ON65KFpRRc_k",
     "8e55613cd49088fe31905def343f4b5a": "AYCBlWa5ndxnd-fLLZ4ZmFZ8KCPi21V_WRccw7ApzbcOC9EU5moULjE_AmCgSLhBN59sEimf_i_kFNYVTsjzNFKzkxSwGuIVk9qHiSjrBEn6zYS2eibsAZjjaxc2YlKGAPcaPHbg9ZvTHHy2ev1BOT20OM1zmf992bLP1ig7Dtu0_MA",
     "dc7cac8153a8616e72cc2234f762e482": "AYCBlWa5ndxnd-fLLZ4Z-dYxidZODA8TaCm7S8-OvBDYAdXwwAKaIYckdF6mxVoCtk1m7kMLpExNoF4c4HcNV7Ag7o4sasqIdycijizBTXu9etcTGrU-ejONH0A8UlAf_7m2Rl5xMio7CxxQ_eaNAT4rymD8cdBRn2iXp3X4vP0Z7eQ",
-    "0da054604d44dface2a65f5e6869e06b": "AYCBlWa5ndxnd-fLLZ4ZGAstdNZ9uRwNJ9ur9cabiuYvvGALlBpYuROJ3pCruhRWwEfw12g32fm2cvi-reZTqlqpRqeklHqk2b1DghUCEv19R0C3SRFoAE730ovItIkSs-NW_RB8rfmc4F49QBQQc0oiWRhFY2eL0bczcgmddnhGHzc"
+    "0da054604d44dface2a65f5e6869e06b": "AYCBlWa5ndxnd-fLLZ4ZGAstdNZ9uRwNJ9ur9cabiuYvvGALlBpYuROJ3pCruhRWwEfw12g32fm2cvi-reZTqlqpRqeklHqk2b1DghUCEv19R0C3SRFoAE730ovItIkSs-NW_RB8rfmc4F49QBQQc0oiWRhFY2eL0bczcgmddnhGHzc",
+    "d08af71ec53ad1cfc8cb4a71a4056c9a": "AYCBlWa5ndxnd-fLLZ4Zt-Pls27WwQ6q_YNUjDqOyZ6qqxEMzTPSxF0KZnp05CL7a6zVonOYFaqU1fTHw5uhJvEWrGubQow_LJMvsFJcrRBMJSEtbiKILH97fpvZqMzkz5n0M8OcPVRi7dssRXH2RmpZznYaMitYCUp38_Ba_eSv44g"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://appleinsider.ru/wp-content/uploads/2024/07/iphone_relax_settings_rouming.jpg",
       "https://110km.ru/attachment/d6bc4efe95f641cba957682c32dbcbfa9ce0350e/vsm1.jpg",
       "https://aif-s3.aif.ru/images/028/067/a5c226aaf87097d955f5f9dbfc9d9b0c.jpg",
       "https://tvsamara.ru/i/8a/8a962dd0ad8a44dfdb4381eb4b9ab639.jpg",
@@ -318,10 +318,10 @@
       "https://hotel-rossia63.ru/wp-content/uploads/2024/11/249a12c69ca611eeb4bfb61765e8ab70-upscaled-768x768.jpeg",
       "https://aif-s3.aif.ru/images/021/931/ea2d047ca53f5db3fed2cfad5f598771.jpg",
       "https://www.samru.ru/content/Image/News/samara_news/news2022/hirurgi_(1).jpg",
-      "https://aif-s3.aif.ru/images/034/800/bdf9b1fe82418e6f2d6313b049d64f92.jpg"
+      "https://aif-s3.aif.ru/images/034/800/bdf9b1fe82418e6f2d6313b049d64f92.jpg",
+      "https://cdn.iportal.ru/news/longreads/72877025/images/tild3235-6434-4463-b362-303230613433__img_2861_1.jpg?t=1701335725"
     ],
     "hashes": [
-      "2fb69a3515b7739b1b8d703dfd3baff7ee1301ce",
       "aff6cfb8eb30eab85ed8a9dedb61830360b0d110",
       "62e69f14ed323b809a970ada9a26d7d002bca671",
       "1b74f54cabc74c352cae78fb6f0141f5c41e5ed0",
@@ -620,7 +620,8 @@
       "07bb4710278067a262fddf3485a79f7ba368e78e",
       "84806841b07819224eb6430de2e7a91dc5da91a1",
       "6ff6d98339c8bb6c134ce2ea2967cf075b23205e",
-      "3bc777cc5e3f3fc799cb24de77746750e7ccff86"
+      "3bc777cc5e3f3fc799cb24de77746750e7ccff86",
+      "4516df3a72f2c73de8c23e95a3a34fb12d9e620c"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
