@@ -5,14 +5,14 @@
     "ea4895c9d939b2ce2895f74d1c470b4c": "AYCBlWa5ndxnd-fLLZ4ZpKMyD6IALeB1q-p4Z-cqX6BQA-GoCCRBQrfuUQdZYi9wa9Wm40-9BShzJ3FNM7AY3lLArkcNOAsZzJs9zp4tVDwhCIv_2antzopm1ZS51wjAdugaMOQ56Ojbf-rBce_1slJdIFOI-ptocy97Qwu-t9T3QVg",
     "25e97c6532496094ab7e5620f3af8596": "AYCElWa5ndxnd-fLLZ4Z9zfmUQTtkulod0piRADQQux8wioSmWaHHu4c8-ZeeQ-MIs0qH_j3V7eh4_nh0xoV8Yu3PkHCPS6aA7MoaCu56oF0a9IPYAqHiH0H4jIGmMgCIunxFZ3AJCBhVU00CNX0dTw_rPnb1XqKi6N_-vS_qc7OKJjDzkE",
     "5a2590e215a269e0f1f3a3d769254399": "AXSVZrmd3Gd358stnhnSUtKPjjmDVtNAyn1FqDccdbioPygMZHkuZf2JFAhDchrrvzdz7c3AREwKh4F6VDPrvooCKWUT5-tF2pqp583tWPAtgm-WcODONUFh2VsHqWSxpx_yT5JEAtnsclX1AXG2OqPBqG-e",
-    "aab4a343cedfd8d284527f580dbce0e6": "AYCBlWa5ndxnd-fLLZ4ZyfFTwi-y1twdgFebBi-eco-LVELiRdDgDDjOTMMilpZlrg06Rp_kxNDolRDWZbwK_RCHhsnxsk26X4uaa2_Jh5hT5lh_qkOUOTQIGeILFzFUn9pCQorZi6aFCiT8DRFGJVD3vC14wCi_XjnIBRcPTm78j6o"
+    "aab4a343cedfd8d284527f580dbce0e6": "AYCBlWa5ndxnd-fLLZ4ZyfFTwi-y1twdgFebBi-eco-LVELiRdDgDDjOTMMilpZlrg06Rp_kxNDolRDWZbwK_RCHhsnxsk26X4uaa2_Jh5hT5lh_qkOUOTQIGeILFzFUn9pCQorZi6aFCiT8DRFGJVD3vC14wCi_XjnIBRcPTm78j6o",
+    "ae46882399005f4700d4debe53f1e292": "AYCElWa5ndxnd-fLLZ4Z6uUUkE-bdUSYepJRC9zzir64l2GDt6EbUroNWdNzSbwtY3BkIVJOwHIAnJn4wGX0dj3d2GtbjFnDIUuLJkFshCtnRWKYqwcEJicwdm5IXIJVr_PGO1lRtJVGXBsc9ghpxTiWUhQig7XmypZTqFDlEmlGV4n21tA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://gtrk-kostroma.ru/upload/iblock/d2c/d2c5a76337047780c0274ae92701f5e1.jpg",
       "https://cdn.radiosputnik.ru/images/07e8/02/0f/1927539544_145:147:3266:1902_1920x1080_80_0_0_d301e8ef8d8dc37cce9c95eb5b353abb.jpg",
       "https://cdn.radiosputnik.ru/images/156033/46/1560334690_313:0:2361:2048_1920x0_80_0_0_d558aa54441c24ea86a556c0884f1e4e.jpg",
       "https://smosamara.ru/upload/iblock/4af/4af15f59197ef1c404fe3b4ea2632d52.jpg",
@@ -311,10 +311,10 @@
       "https://samarafirst.ru/sites/default/files/styles/wide/public/2024-03/5be434f27c62a035711732.jpg?itok=HxNYZ9F4",
       "https://cdn.iportal.ru/news/99/preview/8308d4730b022470930146f64ccd53dc04bb26ee_709.jpg",
       "https://metrosamara.ru/images/cms/data/metropoliten/kirovskaya.jpg",
-      "https://piterets.ru/uploads/posts/2015-10/1445521464_6_t.jpg"
+      "https://piterets.ru/uploads/posts/2015-10/1445521464_6_t.jpg",
+      "https://sun9-77.vkuserphoto.ru/s/v1/ig2/RA1g2vwwpyIiN0Hkk6ahwgd9SVCce1sHsgD3S7QAkQeMshvDk5OkaIUOkA5NVk97iHgX1lDNoYedS4uz8cnRMC98g-KeHQ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,1920x1920&from=bu&cs=1280x0"
     ],
     "hashes": [
-      "d89d7aa43c9652d18fbcc6060ca7008760392793",
       "fa01b71d50bd758f1ecaf89154be13fff2814a40",
       "b2b03053127521833d77cc01f1566e748c675b2e",
       "22dfedbe9364d069ff78954fd3c62a290172c030",
@@ -613,7 +613,8 @@
       "309318243d8f0ceca0965d783c9b05ce93e9a8d1",
       "3dc0c9e39997d87ededf2fae24759db056c228b6",
       "f42d9b91046c88094da89cf738b39fd44ccace4d",
-      "9afd13507acab9bd8521e87392a9d47137ac3565"
+      "9afd13507acab9bd8521e87392a9d47137ac3565",
+      "eb46265847c2d52b72a2f0b96eca46ae2a7acb1d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
