@@ -31,14 +31,14 @@
     "723405b2f77496fd69402abba76b3c7c": "AYCJlWa5ndxnd-fLLZ4Zmrh9KrFviPOOsejN5M2VCw6i_CCqjVLe4s4K9Wae9YDGzsiiI742H9XFQLpaUnOJ1MuNWrA90XoJKUrDruOYjfD3zkwbivn4Mhd-j856a-K3opGGiQ4yaLhuXmdfaI1M_lb3yVAD0ux3I92EFJXYpxBWOIRX05q3sUDpZw",
     "ba0107d7ae7246c12ed73da7fddda133": "AXSVZrmd3Gd358stnhl3PQpCvi0JUANUX0Ss3U_AVr6UlWRBkvFwzULbujz7wBT_fkwPZTA7zVYW5VQMvSl7xz98wYjAlhceHmSg5MYF1ozr1beNuVRzMTFK3rifFT2zAlcR9LH3BXzCW4PJljFBI9AL-mFu",
     "c57fc8df4f1a271647f726b7b906f7d1": "AYCBlWa5ndxnd-fLLZ4ZH1MX5Y9WkGBn7OqHFCCMRv2QSTOlNV7wP0ujMoWSDzVNkIWIDS2ZtAzlMVetXOhAISrtf2B4VxAmrMSI3uucLZoWMOXJ3O-PFB_zih-c6xiJHVrs5HebsmIrSWmhh_mRmwC_IN28jFtS0cwrMMCky-F1LKA",
-    "4b08cac0d686704d702db646a3b61e29": "AYCElWa5ndxnd-fLLZ4Z9ocPwBaAqhapd7A-EwzkL3sBUcUH8X7FYG1BZ_yIZ7PPTAHId8fb3YxN_hb5Vnz8AsXfmf_nQ7370gsOPIE-H0VA_lltrZq5GT39QyWYXTjssByCuBABlmrcg3bOZJ5HzMqwHRWoYyZS9kK9_bmJSVKC_xlJOCI"
+    "4b08cac0d686704d702db646a3b61e29": "AYCElWa5ndxnd-fLLZ4Z9ocPwBaAqhapd7A-EwzkL3sBUcUH8X7FYG1BZ_yIZ7PPTAHId8fb3YxN_hb5Vnz8AsXfmf_nQ7370gsOPIE-H0VA_lltrZq5GT39QyWYXTjssByCuBABlmrcg3bOZJ5HzMqwHRWoYyZS9kK9_bmJSVKC_xlJOCI",
+    "d3cc7091d540475021ea362520b0782e": "AYCBlWa5ndxnd-fLLZ4Z82thtjGePrBM_tZn4Zy5BQRF5_yYBCmi9DraeaPKjIDcVTm_9AJm9Aw-PrNp0ZXKH5-TYW5AXRsSIiHE3wH8hNgCAtiZXLcn5p-NSzREvPeclF8nR6MsFuLAvqIPaUtffvBHOXIX2HFQQhE4aSyb_CKIlBo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sdelai-lestnicu.ru/wp-content/uploads/8/9/6/8965548e52ea6690943d6f7033a7033f.jpg",
       "https://radiokp.ru/sites/default/files/2019-09/2419406xuuq-1_0.jpg",
       "https://aif-s3.aif.ru/images/033/754/d704f721d0c5d8675bbbed8b609bd5c2.jpg",
       "https://sun9-56.vkuserphoto.ru/4hHxBbYi4EP5YSc_yiY5rFHmo4l6Y15f7iAong/K4ymUTmV86A.jpg",
@@ -337,10 +337,10 @@
       "https://drugoigorod.ru/wp-content/uploads/2017/06/DSC03776.jpg",
       "https://sport-63.ru/upload/iblock/af0/jtr11mf982yp8yomds05vd2ptuv32bbp/%D0%94%D0%B5%D0%B3%D1%82%D1%8F%D1%80%D0%B5%D0%B2%20%D0%9C%D0%92.jpg",
       "https://profbiomaster.ru/wp-content/uploads/2024/10/%D0%91%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8.jpg",
-      "https://rodnayaladoga.ru/images/slider/new/549.jpg"
+      "https://rodnayaladoga.ru/images/slider/new/549.jpg",
+      "https://progorodsamara.ru/userfiles/images/file-12-2023/files/IMG_6486%20%281%29.JPG"
     ],
     "hashes": [
-      "c1cc5761c2e4e207127009677411cbc10eb8964c",
       "33ffa80dc8d97a028504cc322cb2bcef41b7aa5a",
       "5b2412ec1e9abba69446a2a8a0827a7300a8ba18",
       "bf4c27ff73a3e10b835bf274c752de0046751a36",
@@ -639,7 +639,8 @@
       "461c84d94bb5559add6aab182de25ea9d18e47bc",
       "9470ae80739fbeb8d6328c9d9974944939e9f2c1",
       "ff408617e98d375fa2c3d7cd4c4e8016b0b04ec3",
-      "9913396334933baa4adc28c45751adff68e71d4a"
+      "9913396334933baa4adc28c45751adff68e71d4a",
+      "ded80601ee56bf234c325fbc451af64f6e34c39e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
