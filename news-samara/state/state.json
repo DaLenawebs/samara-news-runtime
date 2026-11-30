@@ -5,14 +5,14 @@
     "2525eaa75ff7c801f1671bd6bae619d7": "AYCBlWa5ndxnd-fLLZ4ZndcuD40i-9g884Xg49Ivo9ikSYUyQ1Wg03B8w4nAg1z63yUdBShb6cDVO1U8FP6QJyJ5ss8gxyZXwYt5Dy5Q4J3j0605yTH3JTLZfJNvnfHhlnJ_etuHHKyuKjUcfZXq2Ws8yq1r7buOl-Z4wzKepUPswq4",
     "640ed440107677610f21305c9c7e1b6b": "AX-VZrmd3Gd358stnhnomtnk1XQaGs8TWWmNPJTZu2K6ePEZ8tmlVkdneEGNTG6rLqBLyuPl9kiHq-PzhHxt6uILkHoryo5fNGRS2AtiHxVtJW7a2-WANys7cOAkT0FK_4tRL-1zHTJ6eM387VVCFfWw8IL1ilg8fHUTyBo2ZnQ",
     "bae91588a53dea99b32b9849e86b2523": "AX-VZrmd3Gd358stnhnAnvISUnknyBBqJqhdQTZwYQCFA0fJoUGJqpnu_v4o8Ht209LvpDa9v8R0kLwgBRMzbkYAC3PT_FJj7MbWXgI_Y6cmaBNPS2-QjDX87xguKEPpCYSHu1rpDJbEkI3wqYxI3co2h3lJG3jO-DaSLFxBMkw",
-    "15645012f753f0eda0f33fca0f5e4782": "AYCBlWa5ndxnd-fLLZ4ZQWI3wo1AhKCG7gRzKzol1FAWgNYv8RkaXSgWCoLum_ddR3Sf6Oxj6S0pI0lfQ_-re-wWZ4qJIRnPWfLkD9Tx0isilHZQVlCnWOm_s1yaoUJVTwfvSzRboHatFbKl2xav0yp6hxAso-uep2eFu0KbxcFHHMA"
+    "15645012f753f0eda0f33fca0f5e4782": "AYCBlWa5ndxnd-fLLZ4ZQWI3wo1AhKCG7gRzKzol1FAWgNYv8RkaXSgWCoLum_ddR3Sf6Oxj6S0pI0lfQ_-re-wWZ4qJIRnPWfLkD9Tx0isilHZQVlCnWOm_s1yaoUJVTwfvSzRboHatFbKl2xav0yp6hxAso-uep2eFu0KbxcFHHMA",
+    "78d6f23e467a68e0dce092ee557a762b": "AYCBlWa5ndxnd-fLLZ4ZfJEByYWFIbF43mN9qn-EbHn6f1ncu_JmeP7dLdesSxfP9ReHgx6tpXXdX2tA66yQTqk8tJGBQU-48gw_1Si72URwa1WWViTR9cmdIXln1DfgZps-M5e6hRZ3w0vVUncvQi1b_FSCyfNBFqKhTmDbKyW0rYk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://content-8.foto.my.mail.ru/community/samara_news/_groupsphoto/h-108144.jpg",
       "https://samara.dixinews.ru/upload/iblock/67d/fhauslvo16i7n8r02d4082qb29jcgxgf.jpg",
       "http://archvestnik.ru/wp-content/uploads/2020/02/samara-da_.jpg",
       "https://sama-samara.ru/wp-content/uploads/2020/01/8130-21012020.jpeg",
@@ -311,10 +311,10 @@
       "https://sgpress.ru/wp-content/uploads/2022/07/72104D4E-7882-4C28-8B6B-3E2C4DB9521E.jpeg",
       "https://tvsamara.ru/media/news/2000869-181322052025.jpg",
       "https://mcdn2.tvzvezda.ru/storage/news_other_images/2025/06/17/0d71124967de4e04a7b626e53bbbd7af.jpg",
-      "https://drugoigorod.ru/wp-content/uploads/2024/11/28-%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F-1966-%D0%B3%D0%BE%D0%B4%D0%B0-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BB%D1%81%D1%8F-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%BF%D1%83%D1%81%D0%BA-%D0%BB%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D0%B9-%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D1%8B-%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D0%A0%D0%9D-%D0%A1%D0%BE%D1%8E%D0%B7-1558x2048.jpg"
+      "https://drugoigorod.ru/wp-content/uploads/2024/11/28-%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F-1966-%D0%B3%D0%BE%D0%B4%D0%B0-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BB%D1%81%D1%8F-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%BF%D1%83%D1%81%D0%BA-%D0%BB%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D0%B9-%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D1%8B-%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D0%B5%D0%BB%D1%8F-%D0%A0%D0%9D-%D0%A1%D0%BE%D1%8E%D0%B7-1558x2048.jpg",
+      "https://img.razrisyika.ru/img/72/1200/287130-granta-5.jpg"
     ],
     "hashes": [
-      "e57a49d1ff686693ea1ae833d3e0d35e57f3d34e",
       "af6af507a5c0e11dd03d66e397ee6f8f05e662a6",
       "e36b7498c6b281e468e6b0ddc8d958989bda3818",
       "ec48baabca8e443361bdb8e3fb2d37ba1302c638",
@@ -613,7 +613,8 @@
       "a7325012dd27100ffd1237d63d771cfeac2e6cdd",
       "481ef6f6a197fe8a7a618cdc2c49ffd1c8a5e1c8",
       "609759445934862bb7001d97d50fb94362bbf807",
-      "63adebdabc483c962edb93731a524aa51dbdb063"
+      "63adebdabc483c962edb93731a524aa51dbdb063",
+      "07b3adbacfeeb4d6f56776264585842978587564"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
