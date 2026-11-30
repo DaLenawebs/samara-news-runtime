@@ -16,14 +16,14 @@
     "4fb3bab46d68eb5224e4166de83e81ec": "AX-VZrmd3Gd358stnhmJqApwAmITIoLtKUASvQQ0xhYP0KtinyfoFUDjRD-wFBSNUc0NjppXyYGLV175rHfVpW6CTvy0e70RNyKHPOJw0C3LZYz8u1-dVfjvySq0jE5zxA42IVqnSoJmDT6VZm6FiTFzcYi-3zd9nk_LiqDN_sM",
     "df0045b4b5d4e0fec14728f220b7abeb": "AYCElWa5ndxnd-fLLZ4Zx9FxhZvDdGaehJpJRHK7BvpK4MCHMC6EitQnPstn8cZE3U8ZXb0X1WUWItjwy64jfN_2IZZuXQ_OxW70aVL4bXkRrWqM6YUjqWDyv0JoKUj6rbHzAcut920IQp6yNGRgY685EW05m-yqbvv8y40XRh6InLFGJ3s",
     "ee140348fea109e066a0945c70315ac2": "AYCElWa5ndxnd-fLLZ4ZLKMR1H9_RTow5aty3aC54biyUipu6kcpaxVGM7tg4u2lhdcsBiuqqdZLG9beqsIxC5jWab9l9FTxy8zPvya0y02OSChXq_4WhEs_6W8NltuinFXcIF_WoIfRkRBTC0AD7YK-iRVC2rP0CwtT1rgrslD5HRMS72U",
-    "09209b019ce3e5c55acde87a86a6b9be": "AXSVZrmd3Gd358stnhkHfNFDWuhypU7_dsUsItByS0jEpaBfB4HXF9V0vsiOQUkD1Sw4FJCweZ69nA_NkKjpjJlSYREBRNupim-AtWQ98hA7iTkqyJgwEmi55zZ5fm6LjSCIjzgLmSi-sTjIHg_x0HyLPaAT"
+    "09209b019ce3e5c55acde87a86a6b9be": "AXSVZrmd3Gd358stnhkHfNFDWuhypU7_dsUsItByS0jEpaBfB4HXF9V0vsiOQUkD1Sw4FJCweZ69nA_NkKjpjJlSYREBRNupim-AtWQ98hA7iTkqyJgwEmi55zZ5fm6LjSCIjzgLmSi-sTjIHg_x0HyLPaAT",
+    "258931b3bed15af6a59d66cacee51ea5": "AYCElWa5ndxnd-fLLZ4ZGWx0Tm5H51kxBfYv3FhG_58Dhldj79vCP3UmshJSGRWyX1CLidKCB_eXQOHe55wybImkYJ30YemO_WDKDnramKRncs3Q31rSHzEF29ZsUJXTt18uYtZeACP-VrBinbzuIdAWfdi6qaRCVkc3slfvct9TlgN4YM0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://kbrria.ru/upload/iblock/192/1922b6bc99398a080a017456953f8b76.jpg",
       "https://aif-s3.aif.ru/images/032/356/63cc40169bd28d0226c0cf18f9c4fdc4.jpg",
       "https://diabet-live.ru/wp-content/uploads/2023/07/accu_chek_performa_6.jpg",
       "https://smosamara.ru/upload/medialibrary/c3a/c3a3c1c7ad410eed4a5ed652cc0682b7.jpg",
@@ -322,10 +322,10 @@
       "https://zags-region63.ru/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%8C%D0%B5%D1%80/2.jpg",
       "https://www.stu.edu.iq/wp-content/uploads/2023/06/%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A2-scaled.jpg",
       "https://suzory.ru/attachments/6f0a3154c11c3c6609f751c72572916a7b31b79c/store/crop/0/0/1024/1024/1600/0/0/5044403c09b3b83acead666edeadf4c5673f582a8b1d5aec98f68a46a565/8fcb143ee6c7e82c31b66da7b1c5e283.jpg",
-      "https://orel-ds42.obr57.ru/media/ckeditor/orel-ds42-adm/2024/09/26/vakcinacija-2.jpg"
+      "https://orel-ds42.obr57.ru/media/ckeditor/orel-ds42-adm/2024/09/26/vakcinacija-2.jpg",
+      "https://gubkinsk-r31.gosweb.gosuslugi.ru/netcat_files/32/115/d9fa0eb20b384b47608eb4a28d5f2d3a.jpg"
     ],
     "hashes": [
-      "4306b5367cd7ec254121afc4611d604ba69f0288",
       "f16ccf4423025b03f2c844383a99eae8ffaae706",
       "2a91ca23d1d304ae6ed43f3f81a2ea7486a04346",
       "b133df6db20ad0e883b0244460852262e6712292",
@@ -624,7 +624,8 @@
       "1f6ec30a5fa5a22cde9a0269005417946916a270",
       "1498995f44491b0700d422cd09369d11f805dcd9",
       "9ff85c2aa484798f57f11ba8638cb9384aac35f5",
-      "d0fb7f336294e673f5ad6ec1f4a9f50a472072fc"
+      "d0fb7f336294e673f5ad6ec1f4a9f50a472072fc",
+      "c81a40cd3775c759497d12ab4045c09ee297f078"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
