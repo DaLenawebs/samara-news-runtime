@@ -13,14 +13,14 @@
     "760117b9855b414faf945fced0b0c8a3": "AX-VZrmd3Gd358stnhmwtIKWtok6QD62eftuRQ9InLtq6GZCYNivenH6YM4kjPBpc0ybNjJrl6SxJMmyAopHDnSIbVwJdDX2TXMyZgLu4nLY5XAVK9ilZDa_XQhDbZOpqs4RFWfJJ7byIWvIWYGVU12Hbv5oyj5XByOiI6fLk3s",
     "ddb33d5e7c57700b585b3f534e736946": "AYCBlWa5ndxnd-fLLZ4ZgIUOp9WUAUmPRXftWkAn8NnzVOBiQfcKzmOJ3db8ess8cdh2WP9PtPr6xrybnzQ0QOM7xXAyy3Wcu4fX8TEDRKuzWts6oy2E5m8pr5oBkx2FTD7PkHBfDCwi_GR9hTW6NYZ6GchcvE-RjHMENIDoG4TEf7o",
     "82f2622838b22f2a7e9f288797f75b03": "AX-VZrmd3Gd358stnhlu-1fHWOTD1q0W_JgQEknhUeJ-eoF3JFW6Yf5ZwiPTkSpOcSk0U9DqH1yvFHheqLrZQ2VYRgHBVtnAunv9gvEVLuH6Cs02vD_KLdbjfhRVxDZRqI2NjYeW24gmBSLsM86U58PHAYO290_jQ-L0sftvKg4",
-    "4fb3bab46d68eb5224e4166de83e81ec": "AX-VZrmd3Gd358stnhmJqApwAmITIoLtKUASvQQ0xhYP0KtinyfoFUDjRD-wFBSNUc0NjppXyYGLV175rHfVpW6CTvy0e70RNyKHPOJw0C3LZYz8u1-dVfjvySq0jE5zxA42IVqnSoJmDT6VZm6FiTFzcYi-3zd9nk_LiqDN_sM"
+    "4fb3bab46d68eb5224e4166de83e81ec": "AX-VZrmd3Gd358stnhmJqApwAmITIoLtKUASvQQ0xhYP0KtinyfoFUDjRD-wFBSNUc0NjppXyYGLV175rHfVpW6CTvy0e70RNyKHPOJw0C3LZYz8u1-dVfjvySq0jE5zxA42IVqnSoJmDT6VZm6FiTFzcYi-3zd9nk_LiqDN_sM",
+    "df0045b4b5d4e0fec14728f220b7abeb": "AYCElWa5ndxnd-fLLZ4Zx9FxhZvDdGaehJpJRHK7BvpK4MCHMC6EitQnPstn8cZE3U8ZXb0X1WUWItjwy64jfN_2IZZuXQ_OxW70aVL4bXkRrWqM6YUjqWDyv0JoKUj6rbHzAcut920IQp6yNGRgY685EW05m-yqbvv8y40XRh6InLFGJ3s"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://iv.kommersant.ru/ISSUES.PHOTO/REGIONS/SAMARA_NEWS/2023/09/05/d511a7c8-e350-4563-90cf-7c995e5927ac.jpg",
       "https://110km.ru/attachment/0b1f57e205ded8edd8720e7d3e6d3b4e6e06bc88/lada-vesta-assembly1.jpg",
       "https://szaopressa.ru/wp-content/uploads/2025/07/697257.jpg",
       "https://kbrria.ru/upload/iblock/192/1922b6bc99398a080a017456953f8b76.jpg",
@@ -319,10 +319,10 @@
       "https://cdn.progorod62.ru/articles/images/compressed/147981ded27b27876102de4855f3dace95f65d3d64e61118e10625ae5d64b6d7-1920x1080.webp",
       "https://img.goodfon.ru/original/5760x3840/c/2b/semia-roditeli-deti-priroda-progulka.jpg",
       "https://tvsamara.ru/i/0b/0b1e4d4d7f7d11e59cb0a8a61cd1b734.jpeg",
-      "https://zags-region63.ru/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%8C%D0%B5%D1%80/2.jpg"
+      "https://zags-region63.ru/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%8C%D0%B5%D1%80/2.jpg",
+      "https://www.stu.edu.iq/wp-content/uploads/2023/06/%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A2-scaled.jpg"
     ],
     "hashes": [
-      "8fa3a6c9cf9afaf2279b7aeaa4e681795d11e412",
       "9864d4faedfea80dbf5056673471a91ab18632f9",
       "a97620682389273a292d5c17bda680c5ff8aabfc",
       "4306b5367cd7ec254121afc4611d604ba69f0288",
@@ -621,7 +621,8 @@
       "2da938392c0a6c2df488ee6b72f6f7e4c204a4f1",
       "dfc2ed63c06992c583ac1e5c23d4370390f0bfcc",
       "fbd63533eae99c37d824c8e6061fe98608f1557c",
-      "1f6ec30a5fa5a22cde9a0269005417946916a270"
+      "1f6ec30a5fa5a22cde9a0269005417946916a270",
+      "1498995f44491b0700d422cd09369d11f805dcd9"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
