@@ -20,14 +20,14 @@
     "258931b3bed15af6a59d66cacee51ea5": "AYCElWa5ndxnd-fLLZ4ZGWx0Tm5H51kxBfYv3FhG_58Dhldj79vCP3UmshJSGRWyX1CLidKCB_eXQOHe55wybImkYJ30YemO_WDKDnramKRncs3Q31rSHzEF29ZsUJXTt18uYtZeACP-VrBinbzuIdAWfdi6qaRCVkc3slfvct9TlgN4YM0",
     "5ee7c6ac5c74b86670b46f5cfe24676f": "AX-VZrmd3Gd358stnhlrM_JgZS79aMd03KSdKYvb634cK2xesLfS5WnPctna9jHXNYiNKOO_l2ohp8xdOgqZ7d0SLRZ7F6gVjFi3K3eI9WrnsK5sfjePyepS8lAVEkp_ZrQ7jFFWjFX2LscDoe4XNL0R9YqAJocIE1t0mRgfkyI",
     "a824e09896512ba1a21f850e79f5adf6": "AX-VZrmd3Gd358stnhk1pSJvoPBC2sSwX0FYBcr6YTD3P17BXz8r7NquZtbNkgs1DR5dXrPk7vHAsmyPdkIjSOnjae1tBydn_7JyGWvbrm5LZyadRM_L7K8xR3bSYuHnPDI15PvaZQKvFzDWvC6vWBWkrXsYiLAI2KxAShqyHqk",
-    "f8f811d359b3e9eee91ddc344e3e2c8b": "AXSVZrmd3Gd358stnhkqds2zfLJJAhqReXpGGrhycTXCQkEqNEHk8ssU6V09Eo4XkQawg8M1zGv5Mmj65mOB7Ta9gta-9CynCsjJK_wu5scrBHXVY3bMUveTjdpufGkKhHsqrYUzgJRBEwl0Y7esKbrnlJ2q"
+    "f8f811d359b3e9eee91ddc344e3e2c8b": "AXSVZrmd3Gd358stnhkqds2zfLJJAhqReXpGGrhycTXCQkEqNEHk8ssU6V09Eo4XkQawg8M1zGv5Mmj65mOB7Ta9gta-9CynCsjJK_wu5scrBHXVY3bMUveTjdpufGkKhHsqrYUzgJRBEwl0Y7esKbrnlJ2q",
+    "22800150e46b5359c05c2769d48865d2": "AYCBlWa5ndxnd-fLLZ4Zr9j5-R4gx_g70GhsGpcDBwPxJ9HAATlHpQx5s2TjV8lV0TFcJk7gT4GNZ2idSc2ULAjZs6ZGsAI1noSCy3-duoHVZGdBHnixPW4_egAdqTbHWs-Kx5jpnYVBMVUpj7a2CtBYL0EGykTLQkaPS40QyQTt5z8"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://fsd.multiurok.ru/html/2017/01/27/s_588b7e70cfc75/540625_4.jpeg",
       "https://cdnn11.img.sputnik.by/img/102765/29/1027652932_58:0:966:681_1920x0_80_0_0_3c12ba60e729d5734920a35af3c1c54a.jpg",
       "http://rodino-info.ru/wp-content/uploads/2019/02/%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80.jpg",
       "https://priozerskvedomosti.ru/wp-content/uploads/2024/11/14U7tfSMrKk.jpg",
@@ -326,10 +326,10 @@
       "https://gubkinsk-r31.gosweb.gosuslugi.ru/netcat_files/32/115/d9fa0eb20b384b47608eb4a28d5f2d3a.jpg",
       "https://illustrators.ru/uploads/illustration/image/1978016/%D0%98%D0%BB%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B1%D0%B5%D0%B7_%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_47a.jpg",
       "https://rusdtp.ru/wp-content/uploads/2023/01/coche-quemado.jpg",
-      "https://static1-repo.aif.ru/1/db/1356560/c/948a82c9cacbfdec48e1ffb695602611.jpg"
+      "https://static1-repo.aif.ru/1/db/1356560/c/948a82c9cacbfdec48e1ffb695602611.jpg",
+      "https://astravolga.ru/upload/iblock/630/790s05nmktv0kilqrh2u0k0dfbilyv84.jpg"
     ],
     "hashes": [
-      "6f5f5d06831a18bb47b481b53afb84c260125ed3",
       "dee5de8fe7887a326622b3013b64d0252854cc1e",
       "85a234bb75f45cd564cc385ab8a79473bde22350",
       "3889ae9f73d8427eb58eac6f9f0d549ec03a0ae7",
@@ -628,7 +628,8 @@
       "c81a40cd3775c759497d12ab4045c09ee297f078",
       "1101ff9e230bf97043a06e4e5e0ef53f18ba56e3",
       "6ad105bb9c92a8475b4a545facd37c1ee3058a0a",
-      "cbb867eef524f8f69339f44d076718d52ebb5b7e"
+      "cbb867eef524f8f69339f44d076718d52ebb5b7e",
+      "db108d377fea904b11502448aded4d4fee4c6a93"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
