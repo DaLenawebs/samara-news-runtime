@@ -2,14 +2,14 @@
   "date": "2026-11-30",
   "images": {
     "00b68a4aa61bf832326c66a4f52cbcc4": "AYCBlWa5ndxnd-fLLZ4Z4Lq3UhgMtmxUmoGWCIXdk12CL7qPjcToxX1UfmZM7jzmL0Dh3_CU5HWwZpQIY-hrmDPccO6PhnsRFk_OA9V-l0hXm_hhrm-HaacCSdW-QlmP6ky6-D8UJgxJuYPYHHmNeIr1iOMP3fevCKdqQ21GXIj0ptA",
-    "2525eaa75ff7c801f1671bd6bae619d7": "AYCBlWa5ndxnd-fLLZ4ZndcuD40i-9g884Xg49Ivo9ikSYUyQ1Wg03B8w4nAg1z63yUdBShb6cDVO1U8FP6QJyJ5ss8gxyZXwYt5Dy5Q4J3j0605yTH3JTLZfJNvnfHhlnJ_etuHHKyuKjUcfZXq2Ws8yq1r7buOl-Z4wzKepUPswq4"
+    "2525eaa75ff7c801f1671bd6bae619d7": "AYCBlWa5ndxnd-fLLZ4ZndcuD40i-9g884Xg49Ivo9ikSYUyQ1Wg03B8w4nAg1z63yUdBShb6cDVO1U8FP6QJyJ5ss8gxyZXwYt5Dy5Q4J3j0605yTH3JTLZfJNvnfHhlnJ_etuHHKyuKjUcfZXq2Ws8yq1r7buOl-Z4wzKepUPswq4",
+    "640ed440107677610f21305c9c7e1b6b": "AX-VZrmd3Gd358stnhnomtnk1XQaGs8TWWmNPJTZu2K6ePEZ8tmlVkdneEGNTG6rLqBLyuPl9kiHq-PzhHxt6uILkHoryo5fNGRS2AtiHxVtJW7a2-WANys7cOAkT0FK_4tRL-1zHTJ6eM387VVCFfWw8IL1ilg8fHUTyBo2ZnQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.pvsm.ru/images/2021/01/08/shemotehnika-100-let-nazad-obzor-dovoennogo-radiopriemnika-echs-3.jpg",
       "https://s.afisha.ru/mediastorage/01/93/9e43979188c84a338ae42d509301.jpg",
       "https://drugoigorod.ru/wp-content/uploads/2024/05/Samara_RGB-05-10-%D0%A1%D1%86%D0%B5%D0%BD%D0%B0-%E2%84%961.jpg",
       "https://content-8.foto.my.mail.ru/community/samara_news/_groupsphoto/h-108144.jpg",
@@ -308,10 +308,10 @@
       "https://sun9-62.vkuserphoto.ru/s/v1/ig2/CNFnyrIuwW_APDc3z7dGHFolDBSuK8vJd2tMFSGcaFzA0Znx0Qq49NJgczdPMuDlILKGscTiLl4hdxh4wjMcJ4IK.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=640x0",
       "https://hotel-rossia63.ru/wp-content/uploads/2025/04/2048px-Samara_cosmos-1393x2048.jpg",
       "https://img.meddoclab.ru/img/a6/a8/600/a6a894094ee5abc2a02541ae08f2477d.jpg",
-      "https://sgpress.ru/wp-content/uploads/2022/07/72104D4E-7882-4C28-8B6B-3E2C4DB9521E.jpeg"
+      "https://sgpress.ru/wp-content/uploads/2022/07/72104D4E-7882-4C28-8B6B-3E2C4DB9521E.jpeg",
+      "https://tvsamara.ru/media/news/2000869-181322052025.jpg"
     ],
     "hashes": [
-      "c4f11ea2d3417a0a64d5c70adafb4836cbcbc989",
       "1a03c04faefa5d2bfe054e4517a05011a06dea2f",
       "4490732d4ef30bc4822e925488fa2911b30a85ab",
       "e57a49d1ff686693ea1ae833d3e0d35e57f3d34e",
@@ -610,7 +610,8 @@
       "346f0f94c9ccc3f4b58460fcbfedc809d6aa9379",
       "72fd1b9d3566b3f05f6fc94b554e021d5e22dc7b",
       "2876aa8aa5e6b48f7e6114ebcbc40770ac012e90",
-      "a7325012dd27100ffd1237d63d771cfeac2e6cdd"
+      "a7325012dd27100ffd1237d63d771cfeac2e6cdd",
+      "481ef6f6a197fe8a7a618cdc2c49ffd1c8a5e1c8"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
