@@ -33,14 +33,14 @@
     "c57fc8df4f1a271647f726b7b906f7d1": "AYCBlWa5ndxnd-fLLZ4ZH1MX5Y9WkGBn7OqHFCCMRv2QSTOlNV7wP0ujMoWSDzVNkIWIDS2ZtAzlMVetXOhAISrtf2B4VxAmrMSI3uucLZoWMOXJ3O-PFB_zih-c6xiJHVrs5HebsmIrSWmhh_mRmwC_IN28jFtS0cwrMMCky-F1LKA",
     "4b08cac0d686704d702db646a3b61e29": "AYCElWa5ndxnd-fLLZ4Z9ocPwBaAqhapd7A-EwzkL3sBUcUH8X7FYG1BZ_yIZ7PPTAHId8fb3YxN_hb5Vnz8AsXfmf_nQ7370gsOPIE-H0VA_lltrZq5GT39QyWYXTjssByCuBABlmrcg3bOZJ5HzMqwHRWoYyZS9kK9_bmJSVKC_xlJOCI",
     "d3cc7091d540475021ea362520b0782e": "AYCBlWa5ndxnd-fLLZ4Z82thtjGePrBM_tZn4Zy5BQRF5_yYBCmi9DraeaPKjIDcVTm_9AJm9Aw-PrNp0ZXKH5-TYW5AXRsSIiHE3wH8hNgCAtiZXLcn5p-NSzREvPeclF8nR6MsFuLAvqIPaUtffvBHOXIX2HFQQhE4aSyb_CKIlBo",
-    "777eab2c26e0f581474be5d254fd59e6": "AYCBlWa5ndxnd-fLLZ4Z-5h0g_j9H_ZG13w0FACOrxtNm-LoF-QKQmVKuP5aHLv4ytO-7apf5AOIPTR98AJH0gu7QlEY4s7u5Dwx8TBRla9TtZnr_HFfXaNVSVHQHIMzFoGYRw-QpYnIL1QiYrDou1ZKz5j6WK-KsKMgSQu9GVoC3LA"
+    "777eab2c26e0f581474be5d254fd59e6": "AYCBlWa5ndxnd-fLLZ4Z-5h0g_j9H_ZG13w0FACOrxtNm-LoF-QKQmVKuP5aHLv4ytO-7apf5AOIPTR98AJH0gu7QlEY4s7u5Dwx8TBRla9TtZnr_HFfXaNVSVHQHIMzFoGYRw-QpYnIL1QiYrDou1ZKz5j6WK-KsKMgSQu9GVoC3LA",
+    "d69d36756123f7264401a0ec691b4066": "AX-VZrmd3Gd358stnhlyoaufOsjLdVUr3SF1KCs7LQxXHjhxn0z7CereV9Tc9pEQEeNTTJxxM1pUe9XHq8Ya9nu0QdeUHIfSulO9D88dLq0fD2o8oWhM7jEkPnq8jlpelS9N_rq0_02VMFGJRVhrwSP-9FLuMwBY1Rg_Nlscrqc"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/033/754/d704f721d0c5d8675bbbed8b609bd5c2.jpg",
       "https://sun9-56.vkuserphoto.ru/4hHxBbYi4EP5YSc_yiY5rFHmo4l6Y15f7iAong/K4ymUTmV86A.jpg",
       "https://www.sailing-academy.ru/2019/0D2A2669.jpg",
       "https://img.taburent.ru/images/2018/08/29/3-FOT-FF-141.jpg",
@@ -339,10 +339,10 @@
       "https://profbiomaster.ru/wp-content/uploads/2024/10/%D0%91%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8.jpg",
       "https://rodnayaladoga.ru/images/slider/new/549.jpg",
       "https://progorodsamara.ru/userfiles/images/file-12-2023/files/IMG_6486%20%281%29.JPG",
-      "https://www.ssk63.ru/upload/DSC07560.JPG"
+      "https://www.ssk63.ru/upload/DSC07560.JPG",
+      "https://news-samara.ru/img/20261127/5761c1dbf2c363d64a77d775489861e1_o.jpg"
     ],
     "hashes": [
-      "5b2412ec1e9abba69446a2a8a0827a7300a8ba18",
       "bf4c27ff73a3e10b835bf274c752de0046751a36",
       "52b784e45c4a19494dd36565c900908076aaed28",
       "b29ff00d68527aec185962d5866b0904e9f7342b",
@@ -641,7 +641,8 @@
       "ff408617e98d375fa2c3d7cd4c4e8016b0b04ec3",
       "9913396334933baa4adc28c45751adff68e71d4a",
       "ded80601ee56bf234c325fbc451af64f6e34c39e",
-      "100448ec824e29c2435350b4e96a39d4261a7b37"
+      "100448ec824e29c2435350b4e96a39d4261a7b37",
+      "067f226a2c912e606ae79560def7dc371fe77d10"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
