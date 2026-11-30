@@ -24,14 +24,14 @@
     "22800150e46b5359c05c2769d48865d2": "AYCBlWa5ndxnd-fLLZ4Zr9j5-R4gx_g70GhsGpcDBwPxJ9HAATlHpQx5s2TjV8lV0TFcJk7gT4GNZ2idSc2ULAjZs6ZGsAI1noSCy3-duoHVZGdBHnixPW4_egAdqTbHWs-Kx5jpnYVBMVUpj7a2CtBYL0EGykTLQkaPS40QyQTt5z8",
     "4e92e3d40424df5c95c19b5a9a6cac77": "AYCBlWa5ndxnd-fLLZ4ZQJ-7aPLqDDQo3gZV6Ze8lIurkCXpmR0Xq_J2XlOl6TqJXLp5bWajuScVDIsbVNNQSvVqoR0AqkMu1pNAHVuPl5gYnWzIy98ntWHm2KRB3cMzVBjU46MA-P3xmUaQivokY5d-JYDIpnytmMsD25OaaOYwuAs",
     "7b5d2ad325adda81bb95e1a0e54b57bd": "AYCDlWa5ndxnd-fLLZ4Zbzy45sjWlwDGftImOFqr_qmuahnwkahuMcmCFHn3FL0zDAdbldnRdQdECNyTRoBBiyMI2muAiiC4NONE1mlOPYqmiuMW-XkoauhuG8y9FvMRL-yOnp6XHrz5kvR6osSBNBtVZpyKs2oecheQHXnYG2qL8sXLjw",
-    "932b4a304dc0570c76b964b3c6bbf19b": "AXSVZrmd3Gd358stnhlytcLYp_C9MPzsczP0TcMYp_SMEU5_ZcSGbXoxNG60pVymVaSvXbPtuJB_3mk18HoxxZ9l7jKjdfIp5h_FUzJF-pISU9Shkx2U2ruwa2_YvId8oISyXuwcurdzc6CCVMtKINWcLHi6"
+    "932b4a304dc0570c76b964b3c6bbf19b": "AXSVZrmd3Gd358stnhlytcLYp_C9MPzsczP0TcMYp_SMEU5_ZcSGbXoxNG60pVymVaSvXbPtuJB_3mk18HoxxZ9l7jKjdfIp5h_FUzJF-pISU9Shkx2U2ruwa2_YvId8oISyXuwcurdzc6CCVMtKINWcLHi6",
+    "09a7970285d3a1ce0020290f65c4d77c": "AYCJlWa5ndxnd-fLLZ4Z1exMp-SlYT0wgW3hv1B6QtYap-xd7qd_edAG2ZOKUjh5lfC9Zjoo4ooQzTQwGBmJyI3uBFEiPHJpS4U6bGGqtmFF5BxEtMMSIbapzmbwZMj4-VoDjfdD-HlOFBXUdZWga8wet-dMoXt-WG0GNnVuCk7TCfo5X_HLSZl33g"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/026/210/f3fe3fd64afc66de8df83779d2dbee5d.jpeg",
       "https://spark.ru/upload/other/b_65635abd9ec9f.jpg",
       "https://mintrans.samregion.ru/wp-content/uploads/sites/15/2026/05/puteprovoda-cherez-zhd-puti-na-km-17597-avtomobilnoj-dorogi-samara-%E2%80%93-bolshaya-chernigovka-do-avtomobilnoj-dorogi-samara-%E2%80%93-volgograd-1-scaled.jpg",
       "https://cdn.radiosputnik.ru/images/07e5/01/13/1593665651_314:0:2194:1410_1920x0_80_0_0_2d703d3cbf02529d93453ab90e4ffe38.jpg",
@@ -330,10 +330,10 @@
       "https://astravolga.ru/upload/iblock/630/790s05nmktv0kilqrh2u0k0dfbilyv84.jpg",
       "https://www.dobrovet69.ru/upload/iblock/d0b/sd9zqhv1efdivhvnnvy1php3c78piis8.jpg",
       "https://news-samara.ru/img/20261129/922d3cfd9a2856a0784e5b5e67a8dc77_o.jpg",
-      "https://regionsamara.ru/wp-content/uploads/2026/06/a5f2730c82693efd626d259b9c1f3088.jpg"
+      "https://regionsamara.ru/wp-content/uploads/2026/06/a5f2730c82693efd626d259b9c1f3088.jpg",
+      "https://portal.edufire37.ru/uploads/articles/QK5Y4TX0.jpg"
     ],
     "hashes": [
-      "bf8c52c068d12cc5d9f14aa64a1af9158efc8d62",
       "4e122d3c38286e263c99955e8695570cb7e72fdf",
       "ff86c86be1f353162fb0241f38c5c74c3883aee8",
       "8e5e74142ceb2f75dfe7e7f652afa82834af9dc3",
@@ -632,7 +632,8 @@
       "db108d377fea904b11502448aded4d4fee4c6a93",
       "ccb1085a03aec58f5fafc53d2c265c3f524b73de",
       "c6756a406c1a16286d840b009c088de980efd369",
-      "8f87a6870a09acc0f65c9b15cd59ad458ea00a54"
+      "8f87a6870a09acc0f65c9b15cd59ad458ea00a54",
+      "0822236505676f649189d582c34feca3d325d35a"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
