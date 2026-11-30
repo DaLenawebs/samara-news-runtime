@@ -28,14 +28,14 @@
     "09a7970285d3a1ce0020290f65c4d77c": "AYCJlWa5ndxnd-fLLZ4Z1exMp-SlYT0wgW3hv1B6QtYap-xd7qd_edAG2ZOKUjh5lfC9Zjoo4ooQzTQwGBmJyI3uBFEiPHJpS4U6bGGqtmFF5BxEtMMSIbapzmbwZMj4-VoDjfdD-HlOFBXUdZWga8wet-dMoXt-WG0GNnVuCk7TCfo5X_HLSZl33g",
     "973b56f59a13d777786fbbc90302ebad": "AYCElWa5ndxnd-fLLZ4ZNpWeopprlUM76_r6MEmAHUDzSkdXK53YMvgd9SqLaJ_gm26PWPzdpC6GWyw4JZpp61ag5p3FkIj0buhMzF3UA4_N_DOAOiOeNpzGOdqo4q9A5Y3q7jx0BcJBe6VdO4CEXSL5bB4KuKukndXDVb1ppj78Q0TyF_4",
     "77eda6bae6e25f86904e48aaf1aa7e9f": "AYCBlWa5ndxnd-fLLZ4Z3cSc_rYoMJ2LZMks4b2kVASpw-lcoTjLri23JL66ZVqJA_7QdRcQdUxJ7wwJRSpVELbyy9rRRV4fVRheCf9MbJD5WDqyI9M-DoqVs6qp7fyZhDnfqv2Qs3pxBgb5YkHbvB18shqnU8EvX-UFjk2YUckYKz0",
-    "723405b2f77496fd69402abba76b3c7c": "AYCJlWa5ndxnd-fLLZ4Zmrh9KrFviPOOsejN5M2VCw6i_CCqjVLe4s4K9Wae9YDGzsiiI742H9XFQLpaUnOJ1MuNWrA90XoJKUrDruOYjfD3zkwbivn4Mhd-j856a-K3opGGiQ4yaLhuXmdfaI1M_lb3yVAD0ux3I92EFJXYpxBWOIRX05q3sUDpZw"
+    "723405b2f77496fd69402abba76b3c7c": "AYCJlWa5ndxnd-fLLZ4Zmrh9KrFviPOOsejN5M2VCw6i_CCqjVLe4s4K9Wae9YDGzsiiI742H9XFQLpaUnOJ1MuNWrA90XoJKUrDruOYjfD3zkwbivn4Mhd-j856a-K3opGGiQ4yaLhuXmdfaI1M_lb3yVAD0ux3I92EFJXYpxBWOIRX05q3sUDpZw",
+    "ba0107d7ae7246c12ed73da7fddda133": "AXSVZrmd3Gd358stnhl3PQpCvi0JUANUX0Ss3U_AVr6UlWRBkvFwzULbujz7wBT_fkwPZTA7zVYW5VQMvSl7xz98wYjAlhceHmSg5MYF1ozr1beNuVRzMTFK3rifFT2zAlcR9LH3BXzCW4PJljFBI9AL-mFu"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://senatinform.ru/upload/sprint.editor/5e0/938rmclfchj2hr86higgctmwsruxk72e.jpg",
       "https://kolesa-uploads.ru/-/7bb097fb-1ad8-4f37-ba52-e6fe6f877b70/depositphotos-40248311-xl.jpg",
       "https://aartyk.ru/wp-content/uploads/2017/10/cinema.jpg",
       "https://sdelai-lestnicu.ru/wp-content/uploads/8/9/6/8965548e52ea6690943d6f7033a7033f.jpg",
@@ -334,10 +334,10 @@
       "https://portal.edufire37.ru/uploads/articles/QK5Y4TX0.jpg",
       "https://cdnn1.img.sputnik-ossetia.ru/img/07e4/07/1b/10923300_102:0:1817:1715_1920x0_80_0_0_bf03dd4c4308e7695ea4ee07db11b79b.jpg",
       "https://oskolregion.gosuslugi.ru/netcat_files/32/115/Elderly_man_and_woman_on_huge_hands_flat_vector_illustration.jpg",
-      "https://drugoigorod.ru/wp-content/uploads/2017/06/DSC03776.jpg"
+      "https://drugoigorod.ru/wp-content/uploads/2017/06/DSC03776.jpg",
+      "https://sport-63.ru/upload/iblock/af0/jtr11mf982yp8yomds05vd2ptuv32bbp/%D0%94%D0%B5%D0%B3%D1%82%D1%8F%D1%80%D0%B5%D0%B2%20%D0%9C%D0%92.jpg"
     ],
     "hashes": [
-      "49f98083ebd189ad0acbbeb630d712d12c96c940",
       "61e7cfc90f3f4b9fb863cacb2ef7d04c03f0fc99",
       "9734d68fd65f695d992e7351fd09cefb8345923a",
       "c1cc5761c2e4e207127009677411cbc10eb8964c",
@@ -636,7 +636,8 @@
       "0822236505676f649189d582c34feca3d325d35a",
       "15a79c12311c65125bfa10b338c8c84d08db48cf",
       "4cf35d0e5bc6cad97f198320828871b342753a87",
-      "461c84d94bb5559add6aab182de25ea9d18e47bc"
+      "461c84d94bb5559add6aab182de25ea9d18e47bc",
+      "9470ae80739fbeb8d6328c9d9974944939e9f2c1"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
