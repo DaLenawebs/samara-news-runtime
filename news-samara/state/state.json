@@ -20,14 +20,14 @@
     "4d0e9472b3e20de2c135c6fac0038537": "AYCBlWa5ndxnd-fLLZ4ZkEoZFBUWYNIWYkhlxZ6-4myKdF0SAXrUiMj2d2-Tt4wp9RrNfxbwE0Bs17S9HikNcvD51r6kDDtC2KsJVn-g9aD9jcsp9498-OhYr3KTfqc34ilmr3EuZIcBkpIwro7yd7bwUIOtXRKmHe6eNTNee8OALx8",
     "cc6e520e3aabf5ec642eba85e18f048d": "AYCBlWa5ndxnd-fLLZ4Zr7A3lJa03qF3FziWJPUqRk5siH8XW5Jeig7nMPSaZLCitw4X4zwr2yPyV3_abJn8elb_VYzUSuuKtLd_WkBKvzDHK3A3UK3u5tvh-kRdGwngl6bhvF4h_OxXSkJDS3CbwTHyb3dZU4ZwxVWu5Cbnxkev2OM",
     "fe61603c2fdb7a7ad352018835756f12": "AYCBlWa5ndxnd-fLLZ4ZJpy2gtZ4CPB8bq92Z0Y-dBSIWLK_X0riI93ECDnSU6DkPcYuf9DQyP1K6eO7oE1ApNU7-OKiVkMVn3ms6aUxLA2jTj9xLpZ22hHqwpzuZxd-YmUpR8v8gBh5W-cPAqyZregagZReWe8tXTjV7YCpo3OVpWg",
-    "7161a599fea1a809c04d660b3e458500": "AX-VZrmd3Gd358stnhmDatXoivG1Ta7abVxFDjCpBwAQ6U1ziEnMqrro8KiOmQt45ouudHt4b1chpUBSXrRsyw6SJCzEI68Oe1kPWoSX28kL9lDqNjZ_9992NVdhgvlEZsT4HLBk9JymhD92oGCrtGv75BzCyfgAtufi6w_PtMw"
+    "7161a599fea1a809c04d660b3e458500": "AX-VZrmd3Gd358stnhmDatXoivG1Ta7abVxFDjCpBwAQ6U1ziEnMqrro8KiOmQt45ouudHt4b1chpUBSXrRsyw6SJCzEI68Oe1kPWoSX28kL9lDqNjZ_9992NVdhgvlEZsT4HLBk9JymhD92oGCrtGv75BzCyfgAtufi6w_PtMw",
+    "6a60fe6b6fd63dda5b8d0220895e1c22": "AYCBlWa5ndxnd-fLLZ4ZRlb6ddak6IVbpb5ad4PAQJjwxsNyhTKhPaKaoz7N2Oi17sOG3p9w2q8rxaP0FddhFDrGXvL17zD0oPATcBOt856DiAlzEVJhzLctb3oLpW3ZWb5TcnF04nYOjAUdBGhJGjkLb8h-CJaVdpWC8QMlZvJeAJA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-17.vkuserphoto.ru/s/v1/ig2/TF-_vyM6htgWo8xnAyCtOL9W8j-kChXYPgPlv_A5AFU3sZvgY18dzX5FeAUEL-WipkbBSQljXYycvOcsRqm4P9Mt.jpg?quality=95&crop=1,0,732,915&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,732x915&from=bu&cs=640x0",
       "https://rock63.ru/sites/default/files/user_upload/1/2017/05/pressa.jpg",
       "https://malyegorodarossii.ru/samara/avtobusy-gorod-samara/img/avtobus-22-samara-marshrut-obrat.jpg",
       "https://oboz.info/wp-content/uploads/2024/09/Titov-Foto-samara-pirogova.ru-AI-1140x1089.jpg",
@@ -326,10 +326,10 @@
       "https://astravolga.ru/upload/iblock/0d7/9a9tjw2u41idpr9o7re1aj8jv4thmpcv.jpg",
       "https://st.volga.news/image/w1400/92e731eb-3dcc-4f04-898a-016d823bf5df.jpg",
       "https://www.osnmedia.ru/wp-content/uploads/2021/03/12LXBldGVyYnVyZ2UtemFkZXJ6aGFuLXphLXZ6eWF0a3UvIiwiUHJvdG9jb2wiOiJodHRwczoiLCJIb3N0IjoibmV3cy5yYW1ibGVyLnJ1IiwiTGlua1R5cGUiOiJpbWFnZS8qIn0sImxpbmsiOiJodHRwczovL2lt-48.jpg?x20509",
-      "https://medcollege.ru/wp-content/uploads/2022/10/nedelya-otvetstvennogo-otnosheniya-k-reproduktivnomu-zdorovyu-i-zdorovoj-beremennosti-scaled.jpg"
+      "https://medcollege.ru/wp-content/uploads/2022/10/nedelya-otvetstvennogo-otnosheniya-k-reproduktivnomu-zdorovyu-i-zdorovoj-beremennosti-scaled.jpg",
+      "https://ekskursii-samara.ru/image/data/samara%20(31).jpg"
     ],
     "hashes": [
-      "7c0340523f8dcd678e34f28b4a0786ad6869ec30",
       "cf12c6a2f4b986f27ddbc0370cac74b7c1df69ef",
       "243ede96e9b9e8d7ff5b58b9b27071d868310166",
       "43f9139067c927f1c59b3343f715c58b91d6dac2",
@@ -628,7 +628,8 @@
       "2aad8cba7dc307142bb94edb1ab588c0fe53c517",
       "e9aee8348acc77f32bfdb72c2b2dd2ae57dd0a0e",
       "eb979db47a6998ef147ce24bd54f849d74f9eda0",
-      "08ca6ce08787ddec455077054c5394a0ade09b6c"
+      "08ca6ce08787ddec455077054c5394a0ade09b6c",
+      "399178eab69739c5c4164202223d2253fc16f62e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
