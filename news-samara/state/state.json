@@ -17,14 +17,14 @@
     "1afc64efc244eb0b70ba0781cd39497d": "AYCElWa5ndxnd-fLLZ4Z6nvTvRpRTH8GMxK-iGsYvHlBO85TD6L1Defdr3oDX6CYHrHioLLw-QkzmFtqUS3qERHxSFHa5MXq7NngFoa9Uij2wMdi3BoQdTG9IuU7Y_cmFlm8XCh5ayi33DBNICwT4n2K-6bh4INXsAYhaoHlLXz5QtXfmww",
     "ba7a2feb122609098b0020ae8c69a580": "AXSVZrmd3Gd358stnhmB7_Jz41ESCNtf9WsIlqhNBhDnPqMjBjl0xJU5qki48wSOCGY_nMqLk07qUvOipFlnr5xFWX4u95KHhIDkRLkpPZ4hS10-y92GUK5o3dQd8JFCS3psRHGpaiUqp2Iojfhul-irarjf",
     "490e417a32b68d0b24ba9b004f6e2f3e": "AYCHlWa5ndxnd-fLLZ4Zrv-j0YtFg3Pk_c79VwCBIXYDCIGaTzGYhJ2Oc9erbhLjwgXJGrf4GFfg7MmzZ-hQ5pf6y-FdlAZ-ABPbBdQsMplGy5jLnS04r8hB5KzeF3KEXA3k9engf0kToveB2lVT1AyIxRRE8FVeTrHfSh5grVAbCxo7BxLrqgM",
-    "4d0e9472b3e20de2c135c6fac0038537": "AYCBlWa5ndxnd-fLLZ4ZkEoZFBUWYNIWYkhlxZ6-4myKdF0SAXrUiMj2d2-Tt4wp9RrNfxbwE0Bs17S9HikNcvD51r6kDDtC2KsJVn-g9aD9jcsp9498-OhYr3KTfqc34ilmr3EuZIcBkpIwro7yd7bwUIOtXRKmHe6eNTNee8OALx8"
+    "4d0e9472b3e20de2c135c6fac0038537": "AYCBlWa5ndxnd-fLLZ4ZkEoZFBUWYNIWYkhlxZ6-4myKdF0SAXrUiMj2d2-Tt4wp9RrNfxbwE0Bs17S9HikNcvD51r6kDDtC2KsJVn-g9aD9jcsp9498-OhYr3KTfqc34ilmr3EuZIcBkpIwro7yd7bwUIOtXRKmHe6eNTNee8OALx8",
+    "cc6e520e3aabf5ec642eba85e18f048d": "AYCBlWa5ndxnd-fLLZ4Zr7A3lJa03qF3FziWJPUqRk5siH8XW5Jeig7nMPSaZLCitw4X4zwr2yPyV3_abJn8elb_VYzUSuuKtLd_WkBKvzDHK3A3UK3u5tvh-kRdGwngl6bhvF4h_OxXSkJDS3CbwTHyb3dZU4ZwxVWu5Cbnxkev2OM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn33.region29.ru/6564637bee9f25210970dd82/656465e628676.jpg",
       "https://aif-s3.aif.ru/images/048/725/319862e2140732a43466896faaacc35d.webp",
       "https://sun9-41.vkuserphoto.ru/s/v1/ig2/HNWV5bk70k_Ig2CDJq3Nxxs9Qw8IqrpzFJ5yMYTXi1MbWsbULzSHu10KOUhP9jYVE0txz-yOr_Kqek2p6OpQt_5j.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x106,240x159,360x239,480x319,540x359,640x425,720x478,1080x718,1280x850,1440x957,2560x1701&from=bu&u=9-ms9gPvjEbM9BuDlDm9vqi9Qz8r9BfYLYUBUbc6v-8",
       "https://sun9-17.vkuserphoto.ru/s/v1/ig2/TF-_vyM6htgWo8xnAyCtOL9W8j-kChXYPgPlv_A5AFU3sZvgY18dzX5FeAUEL-WipkbBSQljXYycvOcsRqm4P9Mt.jpg?quality=95&crop=1,0,732,915&as=32x40,48x60,72x90,108x135,160x200,240x300,360x450,480x600,540x675,640x800,720x900,732x915&from=bu&cs=640x0",
@@ -323,10 +323,10 @@
       "https://atlas-soft.ru/wp-content/uploads/Wavy-C_Bus-14_Single-01-2048x2048.jpg",
       "https://aif-s3.aif.ru/images/027/174/c41d2c98a2ecc1fec0cf2be2af8d83de.JPG",
       "https://cdnn21.imgria.ru/images/07ea/0b/1d/2134693291_0:0:1281:720_1920x0_80_0_0_f16415b15912c594e81a82660517a59e.jpg",
-      "https://astravolga.ru/upload/iblock/0d7/9a9tjw2u41idpr9o7re1aj8jv4thmpcv.jpg"
+      "https://astravolga.ru/upload/iblock/0d7/9a9tjw2u41idpr9o7re1aj8jv4thmpcv.jpg",
+      "https://st.volga.news/image/w1400/92e731eb-3dcc-4f04-898a-016d823bf5df.jpg"
     ],
     "hashes": [
-      "808f73bb35655ca45a351a7ea319b995d901ebe8",
       "834e046affcacc63bfa2d4abd9eb33b1efe3f7be",
       "12c07b95d0e1ead957481ea10e506ed8bfa6f71c",
       "7c0340523f8dcd678e34f28b4a0786ad6869ec30",
@@ -625,7 +625,8 @@
       "228ff48b9a8639b962aaba700cd40a29722a2822",
       "96c9c6867bdcbb422ea343fc234933c7eeac2c86",
       "17c4693f11da63bfe0dd9d6d94aa5e3c99aa5db1",
-      "2aad8cba7dc307142bb94edb1ab588c0fe53c517"
+      "2aad8cba7dc307142bb94edb1ab588c0fe53c517",
+      "e9aee8348acc77f32bfdb72c2b2dd2ae57dd0a0e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
