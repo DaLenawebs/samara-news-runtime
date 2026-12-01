@@ -14,14 +14,14 @@
     "258636e8d8e5fc8039fc8f0e39d5f73b": "AYCBlWa5ndxnd-fLLZ4ZoiYJRE_p4MIHxrmjNMddLyYxIKPLq3Db2dGTvEh_6ispL4agIGNokNawFU_iY4D5JlNoFnNrZbODiwADfvN5mTIdIogOx5KfhHL_wyqm70_QyG6XwGGxzMoNjFGo4eHib5221mm1GHCS8e-BihHd28c-10U",
     "1a7b0fa3022efc65eaec0930e14481c4": "AYCBlWa5ndxnd-fLLZ4ZXoeOX2hwt3b9s8TGZz6yz9iEJfxAz--OpfEguoCCAu5TkfyXC4YKJU3jw4NAdicAmVp1niX6OyKeaN-BZj6atZUvxB-TgMufA3a3jNyffzE3WD1LOYjCJTVvYUFPJUlxH96h9fgbM771hBU5_Cha2IUS7E0",
     "97d5dcf9a4784cd286b8341b0de6f12c": "AYCBlWa5ndxnd-fLLZ4ZyCcl2fV-IU95ZCUTr4ePVChwNZwmGcZh17YNppDHkYXNBronTAbsyDlLsDbZWvdyN77qEOrkUFCJ5-hzCTDL2nENUxNmP3mFrioGaVfz0IHGTl5ZNzaq-8d0hcthrrItPpnGodW8eMNpRn1B-iCrthlnOX4",
-    "1afc64efc244eb0b70ba0781cd39497d": "AYCElWa5ndxnd-fLLZ4Z6nvTvRpRTH8GMxK-iGsYvHlBO85TD6L1Defdr3oDX6CYHrHioLLw-QkzmFtqUS3qERHxSFHa5MXq7NngFoa9Uij2wMdi3BoQdTG9IuU7Y_cmFlm8XCh5ayi33DBNICwT4n2K-6bh4INXsAYhaoHlLXz5QtXfmww"
+    "1afc64efc244eb0b70ba0781cd39497d": "AYCElWa5ndxnd-fLLZ4Z6nvTvRpRTH8GMxK-iGsYvHlBO85TD6L1Defdr3oDX6CYHrHioLLw-QkzmFtqUS3qERHxSFHa5MXq7NngFoa9Uij2wMdi3BoQdTG9IuU7Y_cmFlm8XCh5ayi33DBNICwT4n2K-6bh4INXsAYhaoHlLXz5QtXfmww",
+    "ba7a2feb122609098b0020ae8c69a580": "AXSVZrmd3Gd358stnhmB7_Jz41ESCNtf9WsIlqhNBhDnPqMjBjl0xJU5qki48wSOCGY_nMqLk07qUvOipFlnr5xFWX4u95KHhIDkRLkpPZ4hS10-y92GUK5o3dQd8JFCS3psRHGpaiUqp2Iojfhul-irarjf"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://pic.rtbcdn.ru/video/2024-12-13/21/db/21dbc1719458e4e18938aa1f303c14fc.jpg",
       "https://st.volga.news/image/w1280/h960/fixed/59025a12-5bce-419f-81ae-016dff044289.jpg",
       "https://cdn.radiosputnik.ru/images/07e8/06/0b/1952240035_0:0:3066:1725_1920x0_80_0_0_17d6551e3fac99070c147abe2c3b6378.jpg",
       "https://cdn33.region29.ru/6564637bee9f25210970dd82/656465e628676.jpg",
@@ -320,10 +320,10 @@
       "https://aif-s3.aif.ru/images/030/733/ced9b9bda5b7185f9f4ab7a351d8b08f.jpg",
       "https://aif-s3.aif.ru/images/045/401/e771a8f8b6c0f8124f9d25ede45c1a3d.webp",
       "https://aif-s3.aif.ru/images/025/236/eddcb9e9564a87b21ce7ea789886b997.JPG",
-      "https://atlas-soft.ru/wp-content/uploads/Wavy-C_Bus-14_Single-01-2048x2048.jpg"
+      "https://atlas-soft.ru/wp-content/uploads/Wavy-C_Bus-14_Single-01-2048x2048.jpg",
+      "https://aif-s3.aif.ru/images/027/174/c41d2c98a2ecc1fec0cf2be2af8d83de.JPG"
     ],
     "hashes": [
-      "7cf8ce1597e6a9c5ba36ff80b9b352f4a67a9de5",
       "2baab3fc774d2eeaeeb17b94fec3e2d5a5bc2a7b",
       "df6f0705eedefaf2e44f2b563cd91fec5626f882",
       "808f73bb35655ca45a351a7ea319b995d901ebe8",
@@ -622,7 +622,8 @@
       "6f86fb4eff20be8d13d0d93372855200112a44ef",
       "4f02aeb030ed530b9ddf3f079b6c1cf0239d6609",
       "2d46e3f5e7cde6efb10e4098d54134189eb2713e",
-      "228ff48b9a8639b962aaba700cd40a29722a2822"
+      "228ff48b9a8639b962aaba700cd40a29722a2822",
+      "96c9c6867bdcbb422ea343fc234933c7eeac2c86"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
