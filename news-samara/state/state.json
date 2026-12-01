@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
   "images": {
-    "0b1fc12c13f1c72eb0fa87140356bbc6": "AX-VZrmd3Gd358stnhmtjXAfcJlQ50a7uaaOrvuDFvMzwhRI9b5AFQLA_-ygrPConpeL0Ymw797a7fLRgIgpNvP6_vvM8HI6QJDrycN_-rgMr7w5k-CEi0rDHw7VzMX_9BR7LO4HV_iyW93BsankWj8p29J72-9QgBVpnQZ5lTY"
+    "0b1fc12c13f1c72eb0fa87140356bbc6": "AX-VZrmd3Gd358stnhmtjXAfcJlQ50a7uaaOrvuDFvMzwhRI9b5AFQLA_-ygrPConpeL0Ymw797a7fLRgIgpNvP6_vvM8HI6QJDrycN_-rgMr7w5k-CEi0rDHw7VzMX_9BR7LO4HV_iyW93BsankWj8p29J72-9QgBVpnQZ5lTY",
+    "df2b0799b377cfc33e506882b16986d0": "AYCJlWa5ndxnd-fLLZ4Zhhvw5P46kuB0jKGwjP5FPeLPudhOtb9A8twwqWC5xRPSr_Cr1qKaYso2HPV8q3KG7DTOmXpqq1UqQafBoRFL3F0UehMeCWUYzZNAROmwv2nn2bqM0gO9m3CoseqSEuiKQBYhTSDj8zAajZOFuR0VLUH-noEn8sDv7TKdAA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://tvsamara.ru/media/news/8875932-070102072025.jpg",
       "https://gordumasamara.ru/upload/dev2fun.imagecompress/webp/iblock/1ba/0kavl2ppkyggne99xa2cv20unvn8d6sh.webp",
       "https://regionsamara.ru/wp-content/uploads/2026/08/5ceef2ec28e8967bfdccdb8d28d6abee.webp",
       "https://regionsamara.ru/wp-content/uploads/2026/08/b5da4b0fbecfb123b559f04c2162e242.webp",
@@ -307,10 +307,10 @@
       "https://news-samara.ru/img/20261128/ddf44a070cc23a31c0f6faf81164fe96_o.jpg",
       "https://www.samara.kp.ru/share/i/4/1920649/inx960x1280.jpg",
       "https://content-8.foto.my.mail.ru/community/samara_news/_groupsphoto/h-108144.jpg",
-      "https://tvsamara.ru/i/02/02ce23fa724cdc700b559286b0a2a19d.jpg"
+      "https://tvsamara.ru/i/02/02ce23fa724cdc700b559286b0a2a19d.jpg",
+      "https://news-samara.ru/img/20261130/5d24131d854704d44f06d658fa3edbf7_o.jpg"
     ],
     "hashes": [
-      "e5604f22202a0ccf8a57a2bb9777dadfe58ab5ec",
       "82e9fffa4645d47d474ba8c16b864fee4bc06377",
       "199e7a5667d3db204d16a69d5759f3fcd20ad50b",
       "4d435f54cea6b08263038541f00a3e94cdda19f6",
@@ -609,7 +609,8 @@
       "23c49a8d58e3e03004d2e3b210fa3923eaf6d605",
       "b30866cf6c1e511d0aad7cff142d7b91d2281907",
       "e57a49d1ff686693ea1ae833d3e0d35e57f3d34e",
-      "2576fcd3ab18168fe1650b59e7ba4e3bcf0269a8"
+      "2576fcd3ab18168fe1650b59e7ba4e3bcf0269a8",
+      "f489365d06eac8296932c24b44ef90a6bbd1c08f"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
