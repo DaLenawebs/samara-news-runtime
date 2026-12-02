@@ -12,14 +12,14 @@
     "50e374651fedeb8e30cd18d04eb3113f": "AX-VZrmd3Gd358stnhnKJ_-8zIYGDtpeZ8_kzlzzlhyCZ2hZj3WXag5KTPQqOVjI0V5vB1CHdRQo-6qUnZdzqZFuIQE23ehVp8ACYAYcK99JYd79eEjRJ3GT6eQSek-behl4a8iAQ9q8_pyZ02Ijh6xgI5n2K33jd5RBAD4BBe0",
     "e4ddede3548fad955604d84f583d5d25": "AXSVZrmd3Gd358stnhlbP0yrOsmKZ-mcSR1i5kFcWf-pHE0He8lhSG0uRv-ylRZjS77jdcosN0LwppcDHsyiQRPhr4KXJxKzNYkLvHOwG1JOVyXOArv40r4bYSDp5f4unxP4aupAcwbjqHFNMw_v-8aQuRlN",
     "6acaff3dea2bd97dc3e45a05998e1391": "AYCBlWa5ndxnd-fLLZ4ZuEnGvmjZrq3btQW5ksxm43mnAWP_QXH6hXunRSa9BVZY0i8iBddoWDpniRBhet6UVhWtxn_86Sw_TLDrTtBUTM0uP4iH6XhOoO7wukYsNjzj9BEoc8QvsMquO3UmpT99WcU0TQUc4nuCjEspI8Nbwzyl3nQ",
-    "6ca133415e8f8310a718e2bd75535c3a": "AYCElWa5ndxnd-fLLZ4ZsW5zdHl_oZ7hsvuJgG6dymjFehtvmi4oZt6I0Kw5IGXm1w7l9y0XiybRSnfDaj3FJYxmagvHEAWJ3k7M3SXXYsCVy8BLF23vOhYvHIRMu20xtypD2gbCpWB4VRyPHJkLoSaV52NLAVL8_3ByXjzw938pK1OM5_A"
+    "6ca133415e8f8310a718e2bd75535c3a": "AYCElWa5ndxnd-fLLZ4ZsW5zdHl_oZ7hsvuJgG6dymjFehtvmi4oZt6I0Kw5IGXm1w7l9y0XiybRSnfDaj3FJYxmagvHEAWJ3k7M3SXXYsCVy8BLF23vOhYvHIRMu20xtypD2gbCpWB4VRyPHJkLoSaV52NLAVL8_3ByXjzw938pK1OM5_A",
+    "e62eea413c546443295d3db163083ac3": "AYCBlWa5ndxnd-fLLZ4Z6YyNsjWUKPhvpL2stLhwr08SBeus1MR0u_derNHRtPSXjbRAbMdyGvpSZZZCiHAGAz8Nv8ZrLAjnxl6_gIOyRCAUh8zkSRi3980dhAWNfZJMYzbhXfYl5MOzNOD7LEp_9eF8M8BN1krVqce46fz2CTzncCE"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://soc.volganet.ru/upload/iblock/cb5/myqw4dh2esnys60f4tzlmexw10uiq25o/vnut-kartinka.jpg",
       "https://progorodsamara.ru/userfiles/images/file-09-2023/files/blag.jpg",
       "https://aif-s3.aif.ru/images/034/527/9df09e48a2376931d8a6b09207c79160.jpg",
       "https://tvsamara.ru/i/c8/c8f023d928a116e01329e63195e9a84c.jpg",
@@ -318,10 +318,10 @@
       "https://dvteplo.ru/templates/land3/img/portfolio/app1.jpg",
       "https://www.bragazeta.ru/wp-content/uploads/2025/10/eshe-crop-1024x640.webp",
       "https://cdn.iportal.ru/news/2015/99/preview/e53223abc3a009fa75eda319f432dbe3045a4fb6_3000.jpeg",
-      "https://sun9-13.vkuserphoto.ru/s/v1/ig2/CUQlo0DzqBgmWvYkQDs9cJM5Fk3Wf1gAlXsTg_NwwOtp7hsc3s4ltcrxb1vwCYrrY5FsUn0rLfKwAwmdTRsbgt6h.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&cs=640x0"
+      "https://sun9-13.vkuserphoto.ru/s/v1/ig2/CUQlo0DzqBgmWvYkQDs9cJM5Fk3Wf1gAlXsTg_NwwOtp7hsc3s4ltcrxb1vwCYrrY5FsUn0rLfKwAwmdTRsbgt6h.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&cs=640x0",
+      "https://ricynok.ru/foto/6465/narisovat_ozero_karandashom_8.webp"
     ],
     "hashes": [
-      "5025295c05ff07ab46c1beb4adeee1687a638409",
       "72e65ed72b16913b09517ad010d7880f65727a65",
       "f71afdd9107129ce4d30526a8ed2fd409faca1d7",
       "dead51510220fa73d899927d1f112b41a9bea2c1",
@@ -620,7 +620,8 @@
       "d0ac0f1e595937c9080a10fb4a5790f34286b67c",
       "d23680fb6c8a3a19ca4bc0619eb37caa5890db49",
       "1ea257c65fd6c4c3bf847f37156277e73976dd34",
-      "120bf5e0208a305816107770e9ff8bd5b5fe753e"
+      "120bf5e0208a305816107770e9ff8bd5b5fe753e",
+      "9481ac1c252c379267bbf7037d3d9bc3fc3f858a"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
