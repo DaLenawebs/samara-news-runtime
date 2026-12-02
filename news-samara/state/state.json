@@ -28,14 +28,14 @@
     "b282390df4104a903455ba2adf5d5bec": "AYCBlWa5ndxnd-fLLZ4ZUVkZpk8t2-Ym-OYdd1eZ6qprC7c_vq3u6izGFv_eniMEBoi6aexvdHJCDBnWd0d9RkXTHfD95QM2fgP1O8lBj_JIPzKID2oUpIJquuf7a6Vh7Qu9UUR6uaRH4vLtwKEd9ptTcf8qWJ7927OqE9jt-b_22s8",
     "c2d218959afa72c5aef72ff12ca8d999": "AYCBlWa5ndxnd-fLLZ4Z1N6LF5auj8eC32Xu8CUrfzKklT1a37760VGjsGpS9sy5vOgM3VEaLR3715zLoDioZJOyQbDPGCa03X8rC41PW0SSeYS2PkdCL3pZjdj3GnvxVfqxTZxY30AIihcPQnBCfzqSB4rt7aywNoHXF_EUwfbwySA",
     "4ee8e8afe966828c7c2ed112253440ee": "AYCBlWa5ndxnd-fLLZ4ZFXSgyldvSY4z3Iewk60VVISOIElmDPIaw3himZnRrEWXHvW16OhzsY2-g4XwH54acGeCTuE-6zms3aOsdeLTOS7oQpgJCBwvmtcZnCwOzmi2PkMTnxvOR855q0I7WSCEDhXhP-EDh1Fng1L8QKkRsc8qJB0",
-    "606d28e5c7d7ccc061d973253cf20307": "AYCBlWa5ndxnd-fLLZ4ZZZPA1PymRLXSnQzzdrV5-3PysNsQjSnciVKQRRrVLv_OydHTgV9ND2UhvZKN4Mxw1DGHf6kL2qyADt_y8Fpx7Lbz_3o9SKOrGREd2J9MEUjKKy2sXybhXcqD8iyBPt1xyCSgCHZw9B2rVc18ZG3uj951Vqs"
+    "606d28e5c7d7ccc061d973253cf20307": "AYCBlWa5ndxnd-fLLZ4ZZZPA1PymRLXSnQzzdrV5-3PysNsQjSnciVKQRRrVLv_OydHTgV9ND2UhvZKN4Mxw1DGHf6kL2qyADt_y8Fpx7Lbz_3o9SKOrGREd2J9MEUjKKy2sXybhXcqD8iyBPt1xyCSgCHZw9B2rVc18ZG3uj951Vqs",
+    "6a7660e5bd129e9e40409973c2ac7670": "AYCBlWa5ndxnd-fLLZ4ZsgeKznvcNtGWeq1VAjR78BtXjUuGoTu6d1rh-ErYcCN0dKI2i9LLpUoxbbScuf02h3GWST84Kanv2f3ZL8oCC4S205lX1n_Rw0GxUHKi2f5qxbzrF1Gy6VnHUg2nfs6xKj24BSXT4V2gGLs4qYOm0qYMc6w"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://st.volga.news/image/w1300/h900/max/a714198c-b918-4eb5-8234-016901c912c6.jpg",
       "https://aif-s3.aif.ru/images/048/741/b9b19bcfd84519184d1c14a4cece898c.webp",
       "https://regionsamara.ru/wp-content/uploads/2026/08/002319f7f4cebea7e5d465d294691360.jpg",
       "https://api.riamo.multiadminka.ru/get_resized/sUI9sussJFHni0WO3_UJMQuKPYo=/1920x1080/filters:rs(fill-down):format(webp)/YXJ0aWNsZXMvaW1hZ2UvMjAxOS8xL2QyL2JjL3Rvcy5qcGc.webp",
@@ -334,10 +334,10 @@
       "https://docstyle.ru/upload/iblock/f36/bqbqt529g58n3rdtns0pfh1tef3y1pno.jpg",
       "https://sun9-69.vkuserphoto.ru/s/v1/ig2/wgWQScTeR40ZWuMJ4o_c7fimL8tDBxLkEHUNcWzLXL5NFK2KRdQxaXmA0BrTMFKcqRNLWDY9skv1ff-ifSIOnkEo.jpg?quality=95&crop=1,0,637,478&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,637x478&from=bu&cs=637x0",
       "https://gatchina-news.ru/images/2022/9_September/les/image-09-09-22-01-59-2.jpeg",
-      "https://ideaway.ru/wp-content/uploads/2023/01/%D0%9D%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BD%D0%B5-%D0%BE%D1%82%D0%B4%D0%B0%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%8D%D1%82%D0%B8-%D0%B2%D0%B5%D1%89%D0%B8-%D0%B2-%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D1%8B-1920x1280.jpg"
+      "https://ideaway.ru/wp-content/uploads/2023/01/%D0%9D%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BD%D0%B5-%D0%BE%D1%82%D0%B4%D0%B0%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%8D%D1%82%D0%B8-%D0%B2%D0%B5%D1%89%D0%B8-%D0%B2-%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D1%8B-1920x1280.jpg",
+      "https://img.meddoclab.ru/img/9e/47/900/9e47422b728afd435c06b686b646cfba.jpg"
     ],
     "hashes": [
-      "669a51df14ade6878272ae5f9b349fb51c01863f",
       "f53eaefd2c12d511ccfb44c5a36bbd354f488447",
       "11b80b82436f0eff3afcea49cbd14b48287c23b2",
       "0f42fb50efa7acd274b54a9f43e32ceb67765124",
@@ -636,7 +636,8 @@
       "ee6c3a5486a86cf48f2153ba3a7cb9da44b7dc4d",
       "2b56711719df1e55e8b63a465c6d0bbfe0b2f83d",
       "3b13cd5125eb222e93bb7d4494c1793ffdfed088",
-      "31a678aaae20890dae007182e71b4638e92d072a"
+      "31a678aaae20890dae007182e71b4638e92d072a",
+      "0eda448aa4e986a8dd6706051898c0552eeeeee6"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
