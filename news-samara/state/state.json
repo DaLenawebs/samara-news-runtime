@@ -21,14 +21,14 @@
     "aaeb418085f3864d6379cd5e297e8f97": "AYCBlWa5ndxnd-fLLZ4ZeerzJrONceTW3zguVc4LNv0tRg4Q2VH4e6othH5TI_tyuTYOWS5PHX3KRHvOGNhMS9JMpaaFGxSQOY1YwbK3he0tPWh9YCzkmQnonGotpnCeWMS9wwhahACS4Pxj5-9BXAubYKDb6BKTeR_9EIXhM4PMKYw",
     "75737a273a2e98f3ae68491014556439": "AYCBlWa5ndxnd-fLLZ4ZgiIqonxRdEnJ4DifURW3n5h4Wnu2wFQzVt57mKlAhjizP4WX7G1OgDAMRXnc0TshVpaHJ27hICiTLtSsu4mlRfysXqoLb75ZtouEPSpx66YJOQaFG8pRoNnNiG5k1qC6TQ3HgbL9qT50fFgb1B-CfSsaL8w",
     "135bdc14d16429e199e949b61806fdc0": "AYCBlWa5ndxnd-fLLZ4ZYv3QFNgNI7etrLJJsdPaPf-h2_CSTMOLpEOY4VUNTyq-eGxmNaxsOvvbp4OA3al9BWacvLr7XLnqEonc9OOuMh6pcAnPjZ1czKuXl4zGtQ9iwOgoOUADfB236kYh2uAWmoH3K4qqoEXRZcOMfSnckKzg4tc",
-    "7bb951d7e1afd856e7c0a06253995fe8": "AXSVZrmd3Gd358stnhlI6TU4r5f9KYnbwzrxKYfqtRKHlnxwdwrpRnCJDHjmSCIU0T0Pj8673Cq53ekiPFt9VL8dZSYLVqJrRDfOyTtcfNaWt2Dq-2YcrXJj418VidWOUzgx3eXwzuoHBS76QdVLv4hFlhzc"
+    "7bb951d7e1afd856e7c0a06253995fe8": "AXSVZrmd3Gd358stnhlI6TU4r5f9KYnbwzrxKYfqtRKHlnxwdwrpRnCJDHjmSCIU0T0Pj8673Cq53ekiPFt9VL8dZSYLVqJrRDfOyTtcfNaWt2Dq-2YcrXJj418VidWOUzgx3eXwzuoHBS76QdVLv4hFlhzc",
+    "1ca693234cd10f12f90c8d242db03ff3": "AYCBlWa5ndxnd-fLLZ4Zn2HHRlaGPcLmL5AKKvw4eiRTucSa6Jjxydzy-gNJkW-zAEedTpzhN-iJhEhxrfe9OsZtg7oBK9RnV7_nK-DrBZJsgqwZeYbJLNNcUi3MO_VFhyGWfG9KvtLnBcNZ36UMjksy95Gv4VS0u_Qb6yx8WJve0eo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://i4.imageban.ru/out/2022/09/03/85d23896d6d0ff4548e72275243cb2a9.jpg",
       "https://aif-s3.aif.ru/images/024/035/deeeef029d31627779529088b671e4f9.jpg",
       "https://63.ru/html-to-img/og/E6sFJ9Aib9HKOMnpodAYqg/article-id2588031-16x9.jpg?1773400794",
       "https://aif-s3.aif.ru/images/048/739/52666b220958b394640b389dddd5963e.webp",
@@ -327,10 +327,10 @@
       "https://samara-news.ru/img/20261201/e948d98636df0d8a12390ad5a6ec9f5c_o.jpg",
       "https://samara-news.ru/img/20261201/8acda6ac739da34f60a1deadf94b100a_o.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Samara_city_administration.JPG/960px-Samara_city_administration.JPG",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samara_Arena.jpg/960px-Samara_Arena.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samara_Arena.jpg/960px-Samara_Arena.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "https://1sn.ru/storage/posts/tzEs3jDPj3yBswU2g2cN18MQveYsiNAAHvoZjVCh.webp"
     ],
     "hashes": [
-      "5cb5e47026e95bd0bfdc35e0343f6879a01cb417",
       "72ce9eab7e217bf7dab4f88cd8312a4c9d8b053e",
       "2103afbd2b8de621ee414f632cd1e5e29e1bb411",
       "48efdb4402fb4d10c8864076451c4a208a2bfdbe",
@@ -629,7 +629,8 @@
       "b9fef091ad18b9be6d478844a3cc3d4804e7cf89",
       "786a989ee992c0d81fb9506ea2123481489aec23",
       "10f8190ba3484b6a4737a546af0c1fdab3dd28a9",
-      "9efccbd8a365613b7a8d02507d62a305e6efb1f8"
+      "9efccbd8a365613b7a8d02507d62a305e6efb1f8",
+      "490f89e5d3d476e337c3454842b181a7338bb507"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
