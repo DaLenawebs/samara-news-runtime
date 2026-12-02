@@ -4,14 +4,14 @@
     "7dad05425a9ab900759d2168255b2226": "AYCBlWa5ndxnd-fLLZ4ZMPBCE3Y4ViH06oXrspVLwxA1qKQtqKrZsSVlCjmF0qo50MVj2sIkZEd4dw9j-QlqdH56ofFINIU3YpazfMQaUty_dA2sfC1en4UDV7QM74T_R7gdz8nkXc00u5UrwPRa4lnok1ULBE5bBqvHYan9tPA-0aY",
     "5978bb061a909a3528a0125a54343820": "AYCFlWa5ndxnd-fLLZ4ZcZbn5u0E0EwPrcpv2r_rDTfUGrG4TxrLaxn3YdvWSC6yyUySlwdnUkAvxsD-9VgcU9pQrVdGpPZw0aC3hqxXdZLvJZVG3e8uWlVmPi5tbqosBe35I-zgPqcTrUbziw5D9xEzcGXHOF6zq7HQ9LKunLW5nOzVQOoO",
     "ac06fe4dd3f6483c8402042b9a0869af": "AYCElWa5ndxnd-fLLZ4ZyC1gzLxYvluVf-BSriK_hTjNSqRmsIrx-kqLTOC2RKJ3qVKSjd7Q30-VUOOxeSJA_46RfNOES9OBvEeFRuSNUFpiyWNpIwWnSFceTDmCKgzlcV1MV-_Wedtag-5i9bDFw6W4FE8yaid4yAyNk1h0_O9qltExDL4",
-    "0b11a308dae7ea37f70875de269f681e": "AYCBlWa5ndxnd-fLLZ4ZK6wAMwxwFomPBWyh9rQjxN0JN6_SmoDKFCbDyMJWu3acHeQ4_q09hektCnPC4NVtTTqQNZGbyat_mU3mU8dG0_NLT0o23kCntS8dSe04aNHbAJVyH1PFvcdFOMbrtLjVe3yft5die1hpoeLeI-vIqyhL564"
+    "0b11a308dae7ea37f70875de269f681e": "AYCBlWa5ndxnd-fLLZ4ZK6wAMwxwFomPBWyh9rQjxN0JN6_SmoDKFCbDyMJWu3acHeQ4_q09hektCnPC4NVtTTqQNZGbyat_mU3mU8dG0_NLT0o23kCntS8dSe04aNHbAJVyH1PFvcdFOMbrtLjVe3yft5die1hpoeLeI-vIqyhL564",
+    "886e06ac1242eabc0939701f1fdaf31e": "AXSVZrmd3Gd358stnhnm2OA8savIHy7AWDB13sg7Beu9f77zok8sWrZDsi4EfjI7MBbm4xIOYMT394nYW-5muJCilghkkexfQ7vtujqWVorJ1i1QGwkhiLX9uxm9PS8MCE4asme_SNnS-sfhEXOi3e_PZoom"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://zmk63.ru/assets/images/article/%D0%B8%D1%8E%D0%BD%D1%8C24/vetoshkina.jpg",
       "https://www.calend.ru/calendar/wp-content/uploads/hack-fraud-card-code-computer-credit-crime-1449185-pxhere.com_.jpg",
       "https://cdnn1.img.sputnik-georgia.com/img/22968/25/229682506_0:0:1860:2048_1920x0_80_0_0_0a97d1c9b13442e6b2bac4f9748e13aa.jpg",
       "https://sun9-16.vkuserphoto.ru/s/v1/ig2/0j-Vf4-WQ8hPESqj6sPr5AjIeG8rMyFXKW2fzkUHJ2lJmJGzuOuoLCp7Wdk0otZeiP7Zob60Lqm6HKciS4uw5vI0.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&u=BO0YlqiLvAnDtaglAix_dwiCMnGIKqSobLCL9k_K8j0",
@@ -310,10 +310,10 @@
       "https://aif-s3.aif.ru/images/022/138/73b5ddbb94775dc9f3f446f8678213c7.jpg",
       "https://news-samara.ru/img/20261130/27203e67a75a4ec12a9c9ca9837294b9_o.jpg",
       "https://belgorodskij-r31.gosweb.gosuslugi.ru/netcat_files/32/115/2_47.jpg",
-      "https://topdialog.ru/wp-content/uploads/2017/04/IMG_4501-1.jpg"
+      "https://topdialog.ru/wp-content/uploads/2017/04/IMG_4501-1.jpg",
+      "https://static1-repo.aif.ru/1/1a/1410856/463b7084aa0516b4287b89a4806e3f76.jpg"
     ],
     "hashes": [
-      "84c33b12d59b59cd3464fc0daac361a7b7e8dfc2",
       "26a6172b7540ae1f8bfb40efee39bc59629a1296",
       "0a6436e70233a690d2d0ac8d11c8ae9776948f86",
       "6b8d5a6b022377729db6aafd5675c1c9927f983b",
@@ -612,7 +612,8 @@
       "9aef75ad24edcef550920a3e2ad23c370cc6a709",
       "3586a00614e6f4dd3387f7707f44eb9eda0fb133",
       "4f660b09cebf5eed7a5948b72f553638b1947cae",
-      "efea9068ac0955fa4b6087c7f9ee33707f66e571"
+      "efea9068ac0955fa4b6087c7f9ee33707f66e571",
+      "bb2881e565f56411a050173ff9803b3bacda6a5f"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
