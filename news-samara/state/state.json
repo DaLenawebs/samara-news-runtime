@@ -13,14 +13,14 @@
     "e4ddede3548fad955604d84f583d5d25": "AXSVZrmd3Gd358stnhlbP0yrOsmKZ-mcSR1i5kFcWf-pHE0He8lhSG0uRv-ylRZjS77jdcosN0LwppcDHsyiQRPhr4KXJxKzNYkLvHOwG1JOVyXOArv40r4bYSDp5f4unxP4aupAcwbjqHFNMw_v-8aQuRlN",
     "6acaff3dea2bd97dc3e45a05998e1391": "AYCBlWa5ndxnd-fLLZ4ZuEnGvmjZrq3btQW5ksxm43mnAWP_QXH6hXunRSa9BVZY0i8iBddoWDpniRBhet6UVhWtxn_86Sw_TLDrTtBUTM0uP4iH6XhOoO7wukYsNjzj9BEoc8QvsMquO3UmpT99WcU0TQUc4nuCjEspI8Nbwzyl3nQ",
     "6ca133415e8f8310a718e2bd75535c3a": "AYCElWa5ndxnd-fLLZ4ZsW5zdHl_oZ7hsvuJgG6dymjFehtvmi4oZt6I0Kw5IGXm1w7l9y0XiybRSnfDaj3FJYxmagvHEAWJ3k7M3SXXYsCVy8BLF23vOhYvHIRMu20xtypD2gbCpWB4VRyPHJkLoSaV52NLAVL8_3ByXjzw938pK1OM5_A",
-    "e62eea413c546443295d3db163083ac3": "AYCBlWa5ndxnd-fLLZ4Z6YyNsjWUKPhvpL2stLhwr08SBeus1MR0u_derNHRtPSXjbRAbMdyGvpSZZZCiHAGAz8Nv8ZrLAjnxl6_gIOyRCAUh8zkSRi3980dhAWNfZJMYzbhXfYl5MOzNOD7LEp_9eF8M8BN1krVqce46fz2CTzncCE"
+    "e62eea413c546443295d3db163083ac3": "AYCBlWa5ndxnd-fLLZ4Z6YyNsjWUKPhvpL2stLhwr08SBeus1MR0u_derNHRtPSXjbRAbMdyGvpSZZZCiHAGAz8Nv8ZrLAjnxl6_gIOyRCAUh8zkSRi3980dhAWNfZJMYzbhXfYl5MOzNOD7LEp_9eF8M8BN1krVqce46fz2CTzncCE",
+    "df517c1f3032eeb291d12055dcafd198": "AXSVZrmd3Gd358stnhlVk1qk1yaels4Z5vIlnrzLdAeR9_1P_lx9n8UB9mYMj14DUE-vz3S7nltkvm-wQCLPdjJWIk9pc-ac15JsshqBXvYLs5IAPV_fGDLDp8dDibAtLEdoua2IDu0uUju18RUmfuWgnADg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://progorodsamara.ru/userfiles/images/file-09-2023/files/blag.jpg",
       "https://aif-s3.aif.ru/images/034/527/9df09e48a2376931d8a6b09207c79160.jpg",
       "https://tvsamara.ru/i/c8/c8f023d928a116e01329e63195e9a84c.jpg",
       "https://udateam.ru/wp-content/uploads/2022/08/Kak-najti-propavshego-cheloveka.jpg",
@@ -319,10 +319,10 @@
       "https://www.bragazeta.ru/wp-content/uploads/2025/10/eshe-crop-1024x640.webp",
       "https://cdn.iportal.ru/news/2015/99/preview/e53223abc3a009fa75eda319f432dbe3045a4fb6_3000.jpeg",
       "https://sun9-13.vkuserphoto.ru/s/v1/ig2/CUQlo0DzqBgmWvYkQDs9cJM5Fk3Wf1gAlXsTg_NwwOtp7hsc3s4ltcrxb1vwCYrrY5FsUn0rLfKwAwmdTRsbgt6h.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&cs=640x0",
-      "https://ricynok.ru/foto/6465/narisovat_ozero_karandashom_8.webp"
+      "https://ricynok.ru/foto/6465/narisovat_ozero_karandashom_8.webp",
+      "https://nashslovo.ru/wp-content/uploads/2023/07/%D0%94%D0%A2%D0%9F-%D1%81-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5%D0%BC-%D0%BF%D0%B5%D1%88%D0%B5%D1%85%D0%BE%D0%B4%D0%B0.jpg"
     ],
     "hashes": [
-      "72e65ed72b16913b09517ad010d7880f65727a65",
       "f71afdd9107129ce4d30526a8ed2fd409faca1d7",
       "dead51510220fa73d899927d1f112b41a9bea2c1",
       "86422bbd25e1bcc8731cadd224c3992bfcc9b9c0",
@@ -621,7 +621,8 @@
       "d23680fb6c8a3a19ca4bc0619eb37caa5890db49",
       "1ea257c65fd6c4c3bf847f37156277e73976dd34",
       "120bf5e0208a305816107770e9ff8bd5b5fe753e",
-      "9481ac1c252c379267bbf7037d3d9bc3fc3f858a"
+      "9481ac1c252c379267bbf7037d3d9bc3fc3f858a",
+      "e3de7c0665375bf1c12da60d9bc162ce49ac21bd"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
