@@ -24,14 +24,14 @@
     "7bb951d7e1afd856e7c0a06253995fe8": "AXSVZrmd3Gd358stnhlI6TU4r5f9KYnbwzrxKYfqtRKHlnxwdwrpRnCJDHjmSCIU0T0Pj8673Cq53ekiPFt9VL8dZSYLVqJrRDfOyTtcfNaWt2Dq-2YcrXJj418VidWOUzgx3eXwzuoHBS76QdVLv4hFlhzc",
     "1ca693234cd10f12f90c8d242db03ff3": "AYCBlWa5ndxnd-fLLZ4Zn2HHRlaGPcLmL5AKKvw4eiRTucSa6Jjxydzy-gNJkW-zAEedTpzhN-iJhEhxrfe9OsZtg7oBK9RnV7_nK-DrBZJsgqwZeYbJLNNcUi3MO_VFhyGWfG9KvtLnBcNZ36UMjksy95Gv4VS0u_Qb6yx8WJve0eo",
     "8155c24c4b6acabe9b225b7e6095d377": "AX-VZrmd3Gd358stnhlvDCUrkD8tWe3J2fu273-qZbfuoQt38veG16WvZu3m-6zGSseAhB_CEGxk0Uuelc-CNIJfFJi_cgCFnjddrLyU0jZ1a_k_aIr5aTGmVGvWMXAS1GCym_j7F4R-g7HFI_60nvr4R_OshUkCCIfAUtnMItc",
-    "15275d5f6b9c51fceff7d125e864b5ab": "AYCBlWa5ndxnd-fLLZ4Z9XPm6vUfcY40vf7HK-54ibPoLU9vDuYHo3x9WwnyXyRIXMZ9ThL25K5kebFRU_Wuje-JlR667kguNpKPWMlbHYFHKk-GxPusMt-czuhdqeLtKbX4UWp1Deiwtr2ruvDdr7q6Xi_JE28WaMaY0AfkkXn0lTg"
+    "15275d5f6b9c51fceff7d125e864b5ab": "AYCBlWa5ndxnd-fLLZ4Z9XPm6vUfcY40vf7HK-54ibPoLU9vDuYHo3x9WwnyXyRIXMZ9ThL25K5kebFRU_Wuje-JlR667kguNpKPWMlbHYFHKk-GxPusMt-czuhdqeLtKbX4UWp1Deiwtr2ruvDdr7q6Xi_JE28WaMaY0AfkkXn0lTg",
+    "b282390df4104a903455ba2adf5d5bec": "AYCBlWa5ndxnd-fLLZ4ZUVkZpk8t2-Ym-OYdd1eZ6qprC7c_vq3u6izGFv_eniMEBoi6aexvdHJCDBnWd0d9RkXTHfD95QM2fgP1O8lBj_JIPzKID2oUpIJquuf7a6Vh7Qu9UUR6uaRH4vLtwKEd9ptTcf8qWJ7927OqE9jt-b_22s8"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/048/739/52666b220958b394640b389dddd5963e.webp",
       "https://63.ru/html-to-img/og/_sjyAY5UgWqwBRtxKwvznA/article-id6393456-16x9.jpg?1749560060",
       "https://sun9-44.userapi.com/impg/bDBxEmNWbmaeih-9OnMGu0feCaW-4wgBp5hrJw/-fUE9dGxXjA.jpg?size=700x640&quality=95&sign=2901997cc099550e7d649b55cff16336&c_uniq_tag=cMa5UMD4_kKhuvY3V8bbeP7WUUs5aCd0X_8EbQqhvHc&type=album",
       "https://aif-s3.aif.ru/images/046/043/27d78259d7432eb0c202d9dd73b3f966.webp",
@@ -330,10 +330,10 @@
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samara_Arena.jpg/960px-Samara_Arena.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "https://1sn.ru/storage/posts/tzEs3jDPj3yBswU2g2cN18MQveYsiNAAHvoZjVCh.webp",
       "https://static.life.ru/publications/2025/6/21/101014232971.24977.webp",
-      "https://images.wallpaperscraft.ru/image/single/fejerverk_iskry_noch_351854_6144x4608.jpg"
+      "https://images.wallpaperscraft.ru/image/single/fejerverk_iskry_noch_351854_6144x4608.jpg",
+      "https://docstyle.ru/upload/iblock/f36/bqbqt529g58n3rdtns0pfh1tef3y1pno.jpg"
     ],
     "hashes": [
-      "48efdb4402fb4d10c8864076451c4a208a2bfdbe",
       "421b1744b33f30d8137748c3c99199905e4ade6c",
       "80698691202c50b83955335c656e6d8e3cb6fbf4",
       "de97366e4ea4085dea136055a8d751aebad3d065",
@@ -632,7 +632,8 @@
       "9efccbd8a365613b7a8d02507d62a305e6efb1f8",
       "490f89e5d3d476e337c3454842b181a7338bb507",
       "ed235c5ffdd6083229f99e73fd443dbd1c775460",
-      "2c8194b2d4372ca06261b5495a75abeff6496a83"
+      "2c8194b2d4372ca06261b5495a75abeff6496a83",
+      "ee6c3a5486a86cf48f2153ba3a7cb9da44b7dc4d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
