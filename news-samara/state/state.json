@@ -19,14 +19,14 @@
     "7ac613a8a19999b19b228c59200b5740": "AX-VZrmd3Gd358stnhmgcIfNqWTs4gxOlpkfLNq-GvD9kXLJpSNoQh4jXgmSosGmsuivZrcejYzkzgvv6Ofr276qMyMfzGCt_pl7cQlpVrhQpVWdYrhpQdp5Ri0MSCSUt8TI2B-lS90MM-G4ebvYdpNSc0prUKHyF0T73uXU880",
     "12bc1f3ac79da3b6303b26e72fca5764": "AX-VZrmd3Gd358stnhnckKJppNy8uJ9tQ6Yx-elpFoCnnBgpqYxOomUGdQAMFW5r1kN_W2USuOXMbPz9LQxpQLClQJ_CQ3DL-ReGoLbqHK5jjiqUvEbsYfEzATMQX9516fygRm8LFMNibp9dPfdrzb1olAsptbPnsc96Uu5u3Lg",
     "aaeb418085f3864d6379cd5e297e8f97": "AYCBlWa5ndxnd-fLLZ4ZeerzJrONceTW3zguVc4LNv0tRg4Q2VH4e6othH5TI_tyuTYOWS5PHX3KRHvOGNhMS9JMpaaFGxSQOY1YwbK3he0tPWh9YCzkmQnonGotpnCeWMS9wwhahACS4Pxj5-9BXAubYKDb6BKTeR_9EIXhM4PMKYw",
-    "75737a273a2e98f3ae68491014556439": "AYCBlWa5ndxnd-fLLZ4ZgiIqonxRdEnJ4DifURW3n5h4Wnu2wFQzVt57mKlAhjizP4WX7G1OgDAMRXnc0TshVpaHJ27hICiTLtSsu4mlRfysXqoLb75ZtouEPSpx66YJOQaFG8pRoNnNiG5k1qC6TQ3HgbL9qT50fFgb1B-CfSsaL8w"
+    "75737a273a2e98f3ae68491014556439": "AYCBlWa5ndxnd-fLLZ4ZgiIqonxRdEnJ4DifURW3n5h4Wnu2wFQzVt57mKlAhjizP4WX7G1OgDAMRXnc0TshVpaHJ27hICiTLtSsu4mlRfysXqoLb75ZtouEPSpx66YJOQaFG8pRoNnNiG5k1qC6TQ3HgbL9qT50fFgb1B-CfSsaL8w",
+    "135bdc14d16429e199e949b61806fdc0": "AYCBlWa5ndxnd-fLLZ4ZYv3QFNgNI7etrLJJsdPaPf-h2_CSTMOLpEOY4VUNTyq-eGxmNaxsOvvbp4OA3al9BWacvLr7XLnqEonc9OOuMh6pcAnPjZ1czKuXl4zGtQ9iwOgoOUADfB236kYh2uAWmoH3K4qqoEXRZcOMfSnckKzg4tc"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/048/744/225e9ac7f9689bd0f0812c4c14242936.webp",
       "https://rop63.ru/wp-content/uploads/2023/06/145e6203-7cd0-4350-961a-015eca5a64a3-2048x1152.jpg",
       "https://i4.imageban.ru/out/2022/09/03/85d23896d6d0ff4548e72275243cb2a9.jpg",
       "https://aif-s3.aif.ru/images/024/035/deeeef029d31627779529088b671e4f9.jpg",
@@ -325,10 +325,10 @@
       "http://gym2.citycheb.ru/images/Novosti/2025/12_23/zapret_salyut-1536x864.jpg",
       "https://cdn1.img.sputniknews.uz/img/570/96/5709602_0:165:3071:1902_2072x0_60_0_0_917a5328d70a96a05edb940ef7cb4e6b.jpg",
       "https://samara-news.ru/img/20261201/e948d98636df0d8a12390ad5a6ec9f5c_o.jpg",
-      "https://samara-news.ru/img/20261201/8acda6ac739da34f60a1deadf94b100a_o.jpg"
+      "https://samara-news.ru/img/20261201/8acda6ac739da34f60a1deadf94b100a_o.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Samara_city_administration.JPG/960px-Samara_city_administration.JPG"
     ],
     "hashes": [
-      "3b9a55fa0fe6fb17c92e8eab001974be7bb89a34",
       "e101acde15f525762d7a00eaab52ba70dc2e70e3",
       "5cb5e47026e95bd0bfdc35e0343f6879a01cb417",
       "72ce9eab7e217bf7dab4f88cd8312a4c9d8b053e",
@@ -627,7 +627,8 @@
       "8905d19afbd8ddfdf2e85c77dc2e75f69b4b9f23",
       "1fc87b0dcdf793fdedf73e4ec07ec909f55d77a9",
       "b9fef091ad18b9be6d478844a3cc3d4804e7cf89",
-      "786a989ee992c0d81fb9506ea2123481489aec23"
+      "786a989ee992c0d81fb9506ea2123481489aec23",
+      "10f8190ba3484b6a4737a546af0c1fdab3dd28a9"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
