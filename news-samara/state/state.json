@@ -2,14 +2,14 @@
   "date": "2026-12-02",
   "images": {
     "7dad05425a9ab900759d2168255b2226": "AYCBlWa5ndxnd-fLLZ4ZMPBCE3Y4ViH06oXrspVLwxA1qKQtqKrZsSVlCjmF0qo50MVj2sIkZEd4dw9j-QlqdH56ofFINIU3YpazfMQaUty_dA2sfC1en4UDV7QM74T_R7gdz8nkXc00u5UrwPRa4lnok1ULBE5bBqvHYan9tPA-0aY",
-    "5978bb061a909a3528a0125a54343820": "AYCFlWa5ndxnd-fLLZ4ZcZbn5u0E0EwPrcpv2r_rDTfUGrG4TxrLaxn3YdvWSC6yyUySlwdnUkAvxsD-9VgcU9pQrVdGpPZw0aC3hqxXdZLvJZVG3e8uWlVmPi5tbqosBe35I-zgPqcTrUbziw5D9xEzcGXHOF6zq7HQ9LKunLW5nOzVQOoO"
+    "5978bb061a909a3528a0125a54343820": "AYCFlWa5ndxnd-fLLZ4ZcZbn5u0E0EwPrcpv2r_rDTfUGrG4TxrLaxn3YdvWSC6yyUySlwdnUkAvxsD-9VgcU9pQrVdGpPZw0aC3hqxXdZLvJZVG3e8uWlVmPi5tbqosBe35I-zgPqcTrUbziw5D9xEzcGXHOF6zq7HQ9LKunLW5nOzVQOoO",
+    "ac06fe4dd3f6483c8402042b9a0869af": "AYCElWa5ndxnd-fLLZ4ZyC1gzLxYvluVf-BSriK_hTjNSqRmsIrx-kqLTOC2RKJ3qVKSjd7Q30-VUOOxeSJA_46RfNOES9OBvEeFRuSNUFpiyWNpIwWnSFceTDmCKgzlcV1MV-_Wedtag-5i9bDFw6W4FE8yaid4yAyNk1h0_O9qltExDL4"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://st.volga.news/image/w1024/2c01190f-6d4d-4d1b-aedc-014edd722e1b.jpg",
       "https://aif-s3.aif.ru/images/048/730/a2d97214c38c2a30f4791ec4bc25beef.webp",
       "https://zmk63.ru/assets/images/article/%D0%B8%D1%8E%D0%BD%D1%8C24/vetoshkina.jpg",
       "https://www.calend.ru/calendar/wp-content/uploads/hack-fraud-card-code-computer-credit-crime-1449185-pxhere.com_.jpg",
@@ -308,10 +308,10 @@
       "https://sibnovosti.ru/media/gallery/picture/6b/70/fa/6b70fa2367ff8df657c10c4f84136f05308c4e22.webp",
       "https://sun6-20.userapi.com/impg/vDJZBg8Bn9mmiyrQxh01gGqtfDxPbVosgDfJxw/iEXjJh9BGas.jpg?size=766x1077&quality=96&sign=6479c71765128294f590d1b4852b6c25&c_uniq_tag=qFO8U675o2DLG4FmoL6sm8v6TkgJZJH4u4xZ2I0a3J0&type=album",
       "https://aif-s3.aif.ru/images/022/138/73b5ddbb94775dc9f3f446f8678213c7.jpg",
-      "https://news-samara.ru/img/20261130/27203e67a75a4ec12a9c9ca9837294b9_o.jpg"
+      "https://news-samara.ru/img/20261130/27203e67a75a4ec12a9c9ca9837294b9_o.jpg",
+      "https://belgorodskij-r31.gosweb.gosuslugi.ru/netcat_files/32/115/2_47.jpg"
     ],
     "hashes": [
-      "ac80652b4a3ccfbce3f271095efd5e1f62ab2b07",
       "702f8fd1f5324dea0c025351e074b68214b6bddb",
       "84c33b12d59b59cd3464fc0daac361a7b7e8dfc2",
       "26a6172b7540ae1f8bfb40efee39bc59629a1296",
@@ -610,7 +610,8 @@
       "04091f836f6c1368ebcacc92ab56886740ff9ce6",
       "6e9fb1f3a4ab7b40c72a2a1639c341d8d9e0258c",
       "9aef75ad24edcef550920a3e2ad23c370cc6a709",
-      "3586a00614e6f4dd3387f7707f44eb9eda0fb133"
+      "3586a00614e6f4dd3387f7707f44eb9eda0fb133",
+      "4f660b09cebf5eed7a5948b72f553638b1947cae"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
