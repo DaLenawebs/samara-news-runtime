@@ -209,8 +209,7 @@
       "imageType": "illustration",
       "imageQuery": "иллюстрация пиротехника фейерверк",
       "imageSite": "",
-      "imageUrl": "http://gym2.citycheb.ru/images/Novosti/2025/12_23/zapret_salyut-1536x864.jpg",
-      "imageFile": "news-samara/output/2026-12-02/img/2026-12-02-1330.jpg"
+      "skipImage": true
     },
     {
       "time": "14:00",
