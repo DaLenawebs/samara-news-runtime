@@ -25,14 +25,14 @@
     "1ca693234cd10f12f90c8d242db03ff3": "AYCBlWa5ndxnd-fLLZ4Zn2HHRlaGPcLmL5AKKvw4eiRTucSa6Jjxydzy-gNJkW-zAEedTpzhN-iJhEhxrfe9OsZtg7oBK9RnV7_nK-DrBZJsgqwZeYbJLNNcUi3MO_VFhyGWfG9KvtLnBcNZ36UMjksy95Gv4VS0u_Qb6yx8WJve0eo",
     "8155c24c4b6acabe9b225b7e6095d377": "AX-VZrmd3Gd358stnhlvDCUrkD8tWe3J2fu273-qZbfuoQt38veG16WvZu3m-6zGSseAhB_CEGxk0Uuelc-CNIJfFJi_cgCFnjddrLyU0jZ1a_k_aIr5aTGmVGvWMXAS1GCym_j7F4R-g7HFI_60nvr4R_OshUkCCIfAUtnMItc",
     "15275d5f6b9c51fceff7d125e864b5ab": "AYCBlWa5ndxnd-fLLZ4Z9XPm6vUfcY40vf7HK-54ibPoLU9vDuYHo3x9WwnyXyRIXMZ9ThL25K5kebFRU_Wuje-JlR667kguNpKPWMlbHYFHKk-GxPusMt-czuhdqeLtKbX4UWp1Deiwtr2ruvDdr7q6Xi_JE28WaMaY0AfkkXn0lTg",
-    "b282390df4104a903455ba2adf5d5bec": "AYCBlWa5ndxnd-fLLZ4ZUVkZpk8t2-Ym-OYdd1eZ6qprC7c_vq3u6izGFv_eniMEBoi6aexvdHJCDBnWd0d9RkXTHfD95QM2fgP1O8lBj_JIPzKID2oUpIJquuf7a6Vh7Qu9UUR6uaRH4vLtwKEd9ptTcf8qWJ7927OqE9jt-b_22s8"
+    "b282390df4104a903455ba2adf5d5bec": "AYCBlWa5ndxnd-fLLZ4ZUVkZpk8t2-Ym-OYdd1eZ6qprC7c_vq3u6izGFv_eniMEBoi6aexvdHJCDBnWd0d9RkXTHfD95QM2fgP1O8lBj_JIPzKID2oUpIJquuf7a6Vh7Qu9UUR6uaRH4vLtwKEd9ptTcf8qWJ7927OqE9jt-b_22s8",
+    "c2d218959afa72c5aef72ff12ca8d999": "AYCBlWa5ndxnd-fLLZ4Z1N6LF5auj8eC32Xu8CUrfzKklT1a37760VGjsGpS9sy5vOgM3VEaLR3715zLoDioZJOyQbDPGCa03X8rC41PW0SSeYS2PkdCL3pZjdj3GnvxVfqxTZxY30AIihcPQnBCfzqSB4rt7aywNoHXF_EUwfbwySA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://63.ru/html-to-img/og/_sjyAY5UgWqwBRtxKwvznA/article-id6393456-16x9.jpg?1749560060",
       "https://sun9-44.userapi.com/impg/bDBxEmNWbmaeih-9OnMGu0feCaW-4wgBp5hrJw/-fUE9dGxXjA.jpg?size=700x640&quality=95&sign=2901997cc099550e7d649b55cff16336&c_uniq_tag=cMa5UMD4_kKhuvY3V8bbeP7WUUs5aCd0X_8EbQqhvHc&type=album",
       "https://aif-s3.aif.ru/images/046/043/27d78259d7432eb0c202d9dd73b3f966.webp",
       "https://st.volga.news/image/w1300/h900/max/a714198c-b918-4eb5-8234-016901c912c6.jpg",
@@ -331,10 +331,10 @@
       "https://1sn.ru/storage/posts/tzEs3jDPj3yBswU2g2cN18MQveYsiNAAHvoZjVCh.webp",
       "https://static.life.ru/publications/2025/6/21/101014232971.24977.webp",
       "https://images.wallpaperscraft.ru/image/single/fejerverk_iskry_noch_351854_6144x4608.jpg",
-      "https://docstyle.ru/upload/iblock/f36/bqbqt529g58n3rdtns0pfh1tef3y1pno.jpg"
+      "https://docstyle.ru/upload/iblock/f36/bqbqt529g58n3rdtns0pfh1tef3y1pno.jpg",
+      "https://sun9-69.vkuserphoto.ru/s/v1/ig2/wgWQScTeR40ZWuMJ4o_c7fimL8tDBxLkEHUNcWzLXL5NFK2KRdQxaXmA0BrTMFKcqRNLWDY9skv1ff-ifSIOnkEo.jpg?quality=95&crop=1,0,637,478&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,637x478&from=bu&cs=637x0"
     ],
     "hashes": [
-      "421b1744b33f30d8137748c3c99199905e4ade6c",
       "80698691202c50b83955335c656e6d8e3cb6fbf4",
       "de97366e4ea4085dea136055a8d751aebad3d065",
       "669a51df14ade6878272ae5f9b349fb51c01863f",
@@ -633,7 +633,8 @@
       "490f89e5d3d476e337c3454842b181a7338bb507",
       "ed235c5ffdd6083229f99e73fd443dbd1c775460",
       "2c8194b2d4372ca06261b5495a75abeff6496a83",
-      "ee6c3a5486a86cf48f2153ba3a7cb9da44b7dc4d"
+      "ee6c3a5486a86cf48f2153ba3a7cb9da44b7dc4d",
+      "2b56711719df1e55e8b63a465c6d0bbfe0b2f83d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
