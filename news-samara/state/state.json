@@ -16,14 +16,14 @@
     "e62eea413c546443295d3db163083ac3": "AYCBlWa5ndxnd-fLLZ4Z6YyNsjWUKPhvpL2stLhwr08SBeus1MR0u_derNHRtPSXjbRAbMdyGvpSZZZCiHAGAz8Nv8ZrLAjnxl6_gIOyRCAUh8zkSRi3980dhAWNfZJMYzbhXfYl5MOzNOD7LEp_9eF8M8BN1krVqce46fz2CTzncCE",
     "df517c1f3032eeb291d12055dcafd198": "AXSVZrmd3Gd358stnhlVk1qk1yaels4Z5vIlnrzLdAeR9_1P_lx9n8UB9mYMj14DUE-vz3S7nltkvm-wQCLPdjJWIk9pc-ac15JsshqBXvYLs5IAPV_fGDLDp8dDibAtLEdoua2IDu0uUju18RUmfuWgnADg",
     "5a61366170c849dbc8212d87ff48c1b8": "AYCBlWa5ndxnd-fLLZ4ZFx-GYZeN8cwA0xfc1q6JcANXSZM73zgdTfNN8myPTD-fMbijGULlVTysP1Xtkw4-Lo6BL7o4CgCJp8ItV-T-QXffMpdSHazXFbdALhBy5o0416exokrHglMVdrx3WNWyiPGC362QwYkXmOgMhza3qXEmQPM",
-    "7ac613a8a19999b19b228c59200b5740": "AX-VZrmd3Gd358stnhmgcIfNqWTs4gxOlpkfLNq-GvD9kXLJpSNoQh4jXgmSosGmsuivZrcejYzkzgvv6Ofr276qMyMfzGCt_pl7cQlpVrhQpVWdYrhpQdp5Ri0MSCSUt8TI2B-lS90MM-G4ebvYdpNSc0prUKHyF0T73uXU880"
+    "7ac613a8a19999b19b228c59200b5740": "AX-VZrmd3Gd358stnhmgcIfNqWTs4gxOlpkfLNq-GvD9kXLJpSNoQh4jXgmSosGmsuivZrcejYzkzgvv6Ofr276qMyMfzGCt_pl7cQlpVrhQpVWdYrhpQdp5Ri0MSCSUt8TI2B-lS90MM-G4ebvYdpNSc0prUKHyF0T73uXU880",
+    "12bc1f3ac79da3b6303b26e72fca5764": "AX-VZrmd3Gd358stnhnckKJppNy8uJ9tQ6Yx-elpFoCnnBgpqYxOomUGdQAMFW5r1kN_W2USuOXMbPz9LQxpQLClQJ_CQ3DL-ReGoLbqHK5jjiqUvEbsYfEzATMQX9516fygRm8LFMNibp9dPfdrzb1olAsptbPnsc96Uu5u3Lg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://udateam.ru/wp-content/uploads/2022/08/Kak-najti-propavshego-cheloveka.jpg",
       "https://demosite.mz63.ru/upload/tg_bot/1729770002_AQADn90xG9rO2Eh-.jpg",
       "https://aif-s3.aif.ru/images/036/456/05afe36b6de1f6a3ad9d906630c4aea6.jpg",
       "https://aif-s3.aif.ru/images/048/744/225e9ac7f9689bd0f0812c4c14242936.webp",
@@ -322,10 +322,10 @@
       "https://ricynok.ru/foto/6465/narisovat_ozero_karandashom_8.webp",
       "https://nashslovo.ru/wp-content/uploads/2023/07/%D0%94%D0%A2%D0%9F-%D1%81-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5%D0%BC-%D0%BF%D0%B5%D1%88%D0%B5%D1%85%D0%BE%D0%B4%D0%B0.jpg",
       "https://www.4vsar.ru/i/gallery/18578/big/170607.jpg",
-      "http://gym2.citycheb.ru/images/Novosti/2025/12_23/zapret_salyut-1536x864.jpg"
+      "http://gym2.citycheb.ru/images/Novosti/2025/12_23/zapret_salyut-1536x864.jpg",
+      "https://cdn1.img.sputniknews.uz/img/570/96/5709602_0:165:3071:1902_2072x0_60_0_0_917a5328d70a96a05edb940ef7cb4e6b.jpg"
     ],
     "hashes": [
-      "86422bbd25e1bcc8731cadd224c3992bfcc9b9c0",
       "955721bb6f80d17e8290552ee5018ccb6edffc23",
       "272f6c65432947a102eaea844fa89c0c4c0dc8d9",
       "3b9a55fa0fe6fb17c92e8eab001974be7bb89a34",
@@ -624,7 +624,8 @@
       "9481ac1c252c379267bbf7037d3d9bc3fc3f858a",
       "e3de7c0665375bf1c12da60d9bc162ce49ac21bd",
       "7d33135b2c5e16ba64753465ad9f35947ee0d1cc",
-      "8905d19afbd8ddfdf2e85c77dc2e75f69b4b9f23"
+      "8905d19afbd8ddfdf2e85c77dc2e75f69b4b9f23",
+      "1fc87b0dcdf793fdedf73e4ec07ec909f55d77a9"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
