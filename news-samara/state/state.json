@@ -4,14 +4,14 @@
     "f1ca777213cbb649322aa5c07dc4640b": "AYCJlWa5ndxnd-fLLZ4Z7BdC4e9esjADZKCI2FTMW5Ua4Nsh5IHEnW7PmJVwe4cc_1zID_qoA9kZLgmtiJBSypbiEiubHrjEMZ37ENrAxDd19_rt9sg3o9KmAVnY2dEgHAgvf7XPSK-yZBJNIefiE4RqBvB_R1yRqbMUQZNtGTkLCDRJLmnh93Ggcw",
     "5937c9f38b7be9f1c0e96bfb2a6472d1": "AYCHlWa5ndxnd-fLLZ4Z0Wi3cqobcEyCDLQuaSHSiFxJtMoERJPAiswHcNKuG_DFAZFQD3zkkZif2QjfzUTiHOUA_G17XtrkofOqKHNKs-1N2Mb-t6WVlXgT-h5dYeAX8v8KkxqVL7_tY5gZMyD3PAI7wrjXZ-tsBRxCh9S4Lc6wJRuiyj4Rz30",
     "b692ed4a417dbe16700285d3553e2091": "AYCHlWa5ndxnd-fLLZ4ZZjr2zaXEO7dQFcPlPuyodktTd0e5RkjLlzPVGvfbjAxVR3cItcFGtzvHfegi28n5RBJ6OQQh9V7Z_PiQAyJnvryyM46oVLcdUtbQ_xxZmAdkypzDIhHjti07R-HKofx5wx76ew0Cwd8IALlJH4aS3KCignH11HkWPwg",
-    "3bf2afb681db5902e661ca098fc90ee4": "AYCBlWa5ndxnd-fLLZ4Z_v9QWLSnnEp7rgFHtZwyVO8VTnPqCjTVuUvAlHk-qsrT40xJ-MFBf4smYu_ugk1yBGTaA5WVWkN8cax049KrBIlaNeiPBUdZ-PDZPPKo2PHu_t7k7a9gK6D1Gh1w6XntEJYXM0Ghiya7TcbhyrQcjVWM-Bo"
+    "3bf2afb681db5902e661ca098fc90ee4": "AYCBlWa5ndxnd-fLLZ4Z_v9QWLSnnEp7rgFHtZwyVO8VTnPqCjTVuUvAlHk-qsrT40xJ-MFBf4smYu_ugk1yBGTaA5WVWkN8cax049KrBIlaNeiPBUdZ-PDZPPKo2PHu_t7k7a9gK6D1Gh1w6XntEJYXM0Ghiya7TcbhyrQcjVWM-Bo",
+    "78f970f3a18522667c8c8867047802d8": "AX-VZrmd3Gd358stnhnDU9QcTej1xd58BEfGJIcEmnY4ArAwGKpN4tlFLq9cxtu3C3QDicjdiZD4F31wFUe_-dCkzAVRFAiCWlraZo8WIdbfgh4XbxNd0fTo-EMgvnOFPSOrijmEqo3rpCrUP5XcjleiIvEeHdQxMbHljiyOGww"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://dermatologia.ru/wp-content/uploads/2018/02/prichiny-simptomy-i-metody-lecheniya-neyrodermita.jpg",
       "https://tvsamara.ru/i/8a/8ad202e46e8d3d62e117a5f62e851a28.jpg",
       "https://aif-s3.aif.ru/images/048/748/32bce60783a0e740e775b8b56224be19.webp",
       "https://southklad.ru/wp-content/gallery/vidy-samary/1_samara.-sobornaja-ulica.jpg",
@@ -310,10 +310,10 @@
       "http://www.uezdny-gorod.ru/upload/iblock/d1b/pistolet-dlya-zapravki-.jpg",
       "https://ruzaria.ru/wp-content/uploads/2022/11/1-127.jpg",
       "https://belem.ru/files/education_news/insha_3.jpg",
-      "https://aif-s3.aif.ru/images/031/118/2bb2d1c04fb46321c6408b4b9f337d6c.jpg"
+      "https://aif-s3.aif.ru/images/031/118/2bb2d1c04fb46321c6408b4b9f337d6c.jpg",
+      "https://www.promenergoavtomatika.ru/proizvodstvo/modernization/nasosnaya/images/bigstock-Pumping-Station-44487046.jpg"
     ],
     "hashes": [
-      "bcda35c998f16045392ed1490a8232b261da8f39",
       "c841e18543d32f6cfdfe04d835870617690bc243",
       "9199f85b92ad170d311375ad647485368e070150",
       "bb33671213c14770c64024cc3b8ebb01ca5591bd",
@@ -612,7 +612,8 @@
       "92a22c12d2dbe24785f02f100c5f12d188a0440e",
       "8094f195fe1894ce14369f99181f3caf54b113b2",
       "3314b4fd3ebebdbd784dd62282f1adb8e7c17f32",
-      "4060698e16f2ca08c770bb34207576319da305e1"
+      "4060698e16f2ca08c770bb34207576319da305e1",
+      "4396a9c26c0fa3d4895dd91d7d926d4bf62e1c9b"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
