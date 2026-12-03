@@ -14,14 +14,14 @@
     "77c1df017e1780e39e619c95e5260099": "AX-VZrmd3Gd358stnhlvjZHVTtXxYpmmd-lwWOQgd7n5z6mfuZZs5E4-xdrhNLmOs0DALxWgLlBnbJ3DLQcQd2MJdR7A7bISLgvOPTeonR5-_6et5ekHCs_pK1GBqXsm4FDkcspEMG7O-FIWSbEu2P9-i9JDbmMpEwGvH-jy4G0",
     "9714526a33faf0d5eb9574e0420dc9a8": "AXSVZrmd3Gd358stnhlwjNu8fZXNuTEpTmkh2exms1pwjI7DBOJPUQQb_unZuE_cO6feqTg5YB-Er2BxIBnULtlCAMEN_46djjXOp3hSwDAaZkBgydUmaoDwR2ATf3em74iuQhhEMjd15sMq_1TD7gQ85PZE",
     "19b14274ab378688f2dc5aca016e6b69": "AYCBlWa5ndxnd-fLLZ4Z2miYV4kQaH5gUoWjBQfMt9yMw75-M-HmGETvilO4U8DOOMu7-Yi2sh7ysSlXnQyjcMHzAHzJSJGiV3OVwfW8ElZpMwYRzGwNLXyeIB7zligKouR_j95LTNutgSAPpHui92FjbGBhZIJWC0ftcy2aXFAy3UA",
-    "c922d2fa182941902cc58a53ffca5ee4": "AYCBlWa5ndxnd-fLLZ4ZqgW9dsutRVOn2KzbRnNUv3gC-gHp4t1vmIDNAfNJjAi8mStwyzjeH3h8Fh8BVAYJTGL-H4vWgi8P6WQmbPSC9RwbJ19huUY2XaWYHMWjLt8k_1RT1rDY992wiNRDZuFtusW9sQ-rDDMSrmTyadcoFPGYVsw"
+    "c922d2fa182941902cc58a53ffca5ee4": "AYCBlWa5ndxnd-fLLZ4ZqgW9dsutRVOn2KzbRnNUv3gC-gHp4t1vmIDNAfNJjAi8mStwyzjeH3h8Fh8BVAYJTGL-H4vWgi8P6WQmbPSC9RwbJ19huUY2XaWYHMWjLt8k_1RT1rDY992wiNRDZuFtusW9sQ-rDDMSrmTyadcoFPGYVsw",
+    "eaa3d1740b1653b363f56cc696a15be9": "AX-VZrmd3Gd358stnhk6V5wnAC9Jtqfb-86809IBPyERA1s1xyNhr51kPy0JIqsUo1zKln0JrBqAzNNEFgLchhSk8Kas5S-qFdMLEKgADPad8Cex2hfvT6dmVsMSP4muswt5kCVwRmsta29MM3Y6taRh1sjyrbKbCLOlX9BtEW0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://gorkovsovet22.gosuslugi.ru/netcat_files/37/49/p_yanyy_voditel_.jpg",
       "https://sun9-45.vkuserphoto.ru/s/v1/ig2/ugh7QF9Xpx9WDuKsIKqtvEfhjRe71iHRiYDSvMx81FFunl056pOBc16VqNz70fWm1LinJJ-vOXRrWMJq1ODoDhy4.jpg?quality=96&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,683x1024&from=bu&cs=640x0",
       "https://img.meddoclab.ru/img/bf/4a/600/bf4aa7e62c4d2093ce8ce7b88988fae7.jpg",
       "https://biznes-63.ru/wp-content/uploads/2025/04/mikrozajm-1.jpg",
@@ -320,10 +320,10 @@
       "https://nov-okruga.ru/wp-content/uploads/sites/13/2020/10/13-PARKOVKA_MIHAIL-POCHUEV_TASS.jpg",
       "https://stroi.mos.ru/uploads/cache/gallery_media_full/gallery_media/0002/49/86d73ab7dc1cff89612d8d1d0f27a56b5e9b29af.jpeg",
       "https://news-samara.ru/img/20261202/5dbabfe2295bd155b4443e4b2990775d_o.jpg",
-      "https://www.ivd.ru/images/cache/2025/12/29/fit_130_105_false_q90_4186202_f5d5b133c262faa90a37bc793.jpeg"
+      "https://www.ivd.ru/images/cache/2025/12/29/fit_130_105_false_q90_4186202_f5d5b133c262faa90a37bc793.jpeg",
+      "https://rkmolniya.fox-web.ru/images/ciencia.jpg"
     ],
     "hashes": [
-      "c032aadbee3d4ef37c159cbf4f207a560d377dd9",
       "8398904a0d4078d93aaea56162a72bc6e7c2006b",
       "5dccacb769fd21f5fb26c57ea4dc97709a8f5270",
       "2f1b28544e7265936329b5667bac3575a58e3ec9",
@@ -622,7 +622,8 @@
       "e8c3443d9035d022c8735429044467a9f4693fc4",
       "c969aee3e26df2649afe7cd1d4abba5a0a603810",
       "a8dd3657704bc30ce7f89155bf94cff1a668d89a",
-      "c589af1a6105eba44822800abdc9c415aa12b7d2"
+      "c589af1a6105eba44822800abdc9c415aa12b7d2",
+      "59bca1a4b6dd5dcb63c13aeee4130fb66dda0b59"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
