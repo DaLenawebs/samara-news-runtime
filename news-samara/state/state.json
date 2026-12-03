@@ -34,14 +34,14 @@
     "85f2ae0ace0caf5c18fe39d62261c743": "AYCBlWa5ndxnd-fLLZ4ZuWttHPhbi1xvzHCk0EuglWm2TjkaEwFQuu8IIxUoDN1VdALDyicNPCLVM84xfudlll98Q3sLC9UZ7SOSEPdLNfzcJgysRJypREI9J8FdTgOjYy4iUZP1fCRfp2UCC5ca2dnXFvqSvKZxqn5m7rJJz3Qe3bs",
     "3bfae2546aad330f6890c3d302f50461": "AYCBlWa5ndxnd-fLLZ4ZfbDRi4P5osWojx8ou-CWRrWJZ1xhFpQP23TZTWiJupXYh-aLhmxaaeXwMBndV66Ui4TivP85wkSSbEyJk8EgS8M2M-49YTiYLcyNhMQ6-jvrNpOYhnRRNjqb2Vepgw4ENhVatDCH3ZGdF4cdW27_fIDrwqI",
     "29562654ca0db8a4a9a8692b98b2a06a": "AXSVZrmd3Gd358stnhkZqfHyPS24oGUWY4zxkjytLNBHQh6XScuueu2qigQJcW0YInm2U4WsbxQ350q0KdkQjITjtbepYcAqdmP7mXGgQnfD8m-U9BOT0GGI-LIkfqj_jjBZeuVir4fU8gWbfMvFg_xzFZU9",
-    "888cdf3b1115839989ffe5787c0e319d": "AYCHlWa5ndxnd-fLLZ4ZECg37DQAaPG2p21yHJXBj56K3L07IIzFwMbEUBC7yRmWLyX7JXAFDi0Ggbyc1kecrR3B60WhhZkkj-og9ifUDZv5BUnWrdlQqOshCjofs8yBJ1W0LxyfolZ_LrYOaIuUGW8vy-vKDg6R2Zn-4D4iij69N_uKi2jQJTE"
+    "888cdf3b1115839989ffe5787c0e319d": "AYCHlWa5ndxnd-fLLZ4ZECg37DQAaPG2p21yHJXBj56K3L07IIzFwMbEUBC7yRmWLyX7JXAFDi0Ggbyc1kecrR3B60WhhZkkj-og9ifUDZv5BUnWrdlQqOshCjofs8yBJ1W0LxyfolZ_LrYOaIuUGW8vy-vKDg6R2Zn-4D4iij69N_uKi2jQJTE",
+    "fef59fa76d5b77e0718ab2053da59961": "AYCBlWa5ndxnd-fLLZ4ZNKRzLTCAbmwpAfpVS4G9OH1K8277UPldjUzRafHPfSVkSBBZF_gPc99Zq_lRr__me1A3R9sAYcOZC_IqT-o5auz-CP5oYNgq0B_3wR4kMi9FzkLSy39THTzr1TDthWbhtnUKQWWPFNfB_iUExofOezIAFz8"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn35.region29.ru/6a16c963a159317dbd0f02b3/6a16c98dc1d65.jpg",
       "https://sun9-10.vkuserphoto.ru/s/v1/ig2/ynlUu6HaZR120xfxbuUigcS01-HCWDlsPqF_dBHoVlGUm2T1K4PJ4EBvA_-7eio_4puIJnvwEP-dQQZeL9IBayfn.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&cs=1080x0",
       "https://samaraobs.ru/upload/iblock/e40/13l9ubef9dq7fsjztxxnlxy0v2zirpkn/XXXL.webp",
       "https://st.volga.news/image/w1024/af81cfea-ce4d-4cfd-be6b-015df08dd8bc.jpg",
@@ -340,10 +340,10 @@
       "https://mfhc.ru/med-uslugi/online4.jpg",
       "https://sun9-29.vkuserphoto.ru/s/v1/ig2/JELwy8RjlDgj02tXxQ1LT_LaU89bAv8AiVpvHaZ0YolAXFp-LjOEMSrfGYhxM7EUOtwdmBKRwsIUpdniee_6k6Ix.jpg?quality=95&as=32x21,48x31,72x47,108x70,160x104,240x156,360x233,480x311,540x350,640x415&from=bu",
       "https://progorod43.ru/userfiles/images/image-06-2015/vorovskogo_2.jpg",
-      "https://sun9-70.vkuserphoto.ru/q9jSmgE3RF2Z81f5h62E2OUwhfEfx1BPnh3yFQ/Zowub3RoCvw.jpg"
+      "https://sun9-70.vkuserphoto.ru/q9jSmgE3RF2Z81f5h62E2OUwhfEfx1BPnh3yFQ/Zowub3RoCvw.jpg",
+      "https://aif-s3.aif.ru/images/027/333/8eddf98b9f6ec095a27ad2d95cf6ecc4.jpg"
     ],
     "hashes": [
-      "0f0b201b6128596230915bfde6d8a980971c2cb2",
       "d7f702514f7a26b7be1c8f79b7c2a2b93fcc2ac6",
       "7a611beccee7e07a7417882f03ed1ba2bcf606aa",
       "8d6a14de545b979bd5a8087a716a2e694c1d9064",
@@ -642,7 +642,8 @@
       "16d2daffba87fa033650fff92b64069aef54a5ab",
       "7fe45916588fff20ca41a9d8c751cb8edc050cad",
       "133d0ccd612c19a3cb40419289b5cbcc31a56400",
-      "63956e562ca459b4ebbbecc38b32da4066cb1d01"
+      "63956e562ca459b4ebbbecc38b32da4066cb1d01",
+      "558e449f3cca9029d0a5115bb115f7f41b0dfa5e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
