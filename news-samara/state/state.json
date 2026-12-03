@@ -10,14 +10,14 @@
     "94d5762390fc7498bd0f27e51b8777e0": "AYCBlWa5ndxnd-fLLZ4ZuiT8Qj4Wd65EYzOcgkIcLV7p8zx7qEijCQ7iCe3TimIbajD3sj9vDzjspydXDj0mPmztVM8yuMEwVv_z19EFPUCbvu29IJOV4cid3MZvm-Ck8PUKRr35fE8XDUjZ0NggtSH7L2o0nrj9c6lAx7j1a0t2aps",
     "2f784a3f95cde11ac8892296fb63591b": "AYCJlWa5ndxnd-fLLZ4ZRs1azMfUVFgkYd-JJCJd4BZfMV75WrpkCCJYZdM_1pO-oE5tABEd52JPDrMQCywS28o034WYFVtV5koDcGqMAPnYWHEpRo-OyU1Xv7ki9Kn29iYu9j3jAM2hu4zT-VZMGIUV4s1162e_MVffNyAvIWchJlgyJYcdfTITDw",
     "b787255c7a4e118c8fc1aca093c27867": "AYCBlWa5ndxnd-fLLZ4ZiVXAQ1PyDEKQ_THgC42NCVYJytWbtaqCJA-t5AH0tD6GyuW0a4Q3BGj8Oen041CKu1oEtPOrQz4kMmdW08aaqSr1NprHdKWYjXR0QYVugnrqziMLJS_lTdOPa7eiKqIlXmPZLhDwnWzvQSnTi22dkBg-QpQ",
-    "22a2d3cc8c9abd3ac19962048e9e657c": "AYCBlWa5ndxnd-fLLZ4ZbrcvlwubD5PN2SxOnV7r_qUmuU8M1MVbzt-1CCkxTrbNMs_ABYdx6eylBCPDjMW5Xgr4pe75ou1q0RZYlXxeZjNAt8csxq2CVVH0RN4A0jU07HrxAeV_-3vFU1DfzK4Ivutd6oHnxxAfokCErAzRM7g0o8Y"
+    "22a2d3cc8c9abd3ac19962048e9e657c": "AYCBlWa5ndxnd-fLLZ4ZbrcvlwubD5PN2SxOnV7r_qUmuU8M1MVbzt-1CCkxTrbNMs_ABYdx6eylBCPDjMW5Xgr4pe75ou1q0RZYlXxeZjNAt8csxq2CVVH0RN4A0jU07HrxAeV_-3vFU1DfzK4Ivutd6oHnxxAfokCErAzRM7g0o8Y",
+    "77c1df017e1780e39e619c95e5260099": "AX-VZrmd3Gd358stnhlvjZHVTtXxYpmmd-lwWOQgd7n5z6mfuZZs5E4-xdrhNLmOs0DALxWgLlBnbJ3DLQcQd2MJdR7A7bISLgvOPTeonR5-_6et5ekHCs_pK1GBqXsm4FDkcspEMG7O-FIWSbEu2P9-i9JDbmMpEwGvH-jy4G0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://img2.fedpress.ru/thumbs/800/2020/10/2354/4a2933fc5a37b1353724d2851cefd730.jpg",
       "https://photobooth.cdn.sports.ru/preset/post/6/e5/a986a7e4d4b55aaa71a81e29ed11c.jpeg?f=webp&q=90&s=2x&w=730",
       "https://sun9-3.userapi.com/s/v1/ig2/uMUIb_AcS2McydzLdlbUyywXU3BxHoZdzrtwbxcUrJyIEAqCH-pS1RddDWV-uhRcn8UNYDWKPEkay9rhSHj41YHo.jpg?quality=95&as=32x30,48x45,72x67,108x100,160x149,240x223,360x334,480x446,540x501,640x594,720x669,1080x1003,1280x1188,1440x1337,2560x2377&from=bu&cs=2560x0",
       "https://i.novgorod.ru/news/images/64/86/958664/big_958664.jpg",
@@ -316,10 +316,10 @@
       "https://ivanor.ru/upload/iblock/031/er1vzs4g7vvmm9bu8rcfb3d2xfct6bm8.jpg",
       "https://soldiersmothers.ru/wp-content/uploads/2017/03/zal_sudebnogo_zasedaniya.jpg",
       "https://aif-s3.aif.ru/images/028/330/dd8b43fc4745a9c945b0f70f969967c1.jpeg",
-      "https://progorodsamara.ru/userfiles/picoriginal/img-20221129135305-415.jpg"
+      "https://progorodsamara.ru/userfiles/picoriginal/img-20221129135305-415.jpg",
+      "https://nov-okruga.ru/wp-content/uploads/sites/13/2020/10/13-PARKOVKA_MIHAIL-POCHUEV_TASS.jpg"
     ],
     "hashes": [
-      "dd037bf14e72d3311455d664502cc2cb779b9876",
       "7bf3483222582831342246e1255f51b6f7597c0c",
       "ff029e60c5640c093989f4194e2f741e322ec1f8",
       "0933044f3ba4bb48ab42292b0c907ce121106cb2",
@@ -618,7 +618,8 @@
       "92528c51550e73ba50f551b4ea8ca3f7c0e0f370",
       "21f2e0ce17aea90199aaf8a50d0f09d4778e5bdf",
       "f9ee254969979e378a5abc90e902a0fc07d8a0e0",
-      "6cccccd70520675b07d8875e543ef0eb173cd17e"
+      "6cccccd70520675b07d8875e543ef0eb173cd17e",
+      "e8c3443d9035d022c8735429044467a9f4693fc4"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
