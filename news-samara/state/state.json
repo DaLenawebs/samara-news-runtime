@@ -25,14 +25,14 @@
     "99677b41e55ced4414270320b0aca769": "AYCBlWa5ndxnd-fLLZ4ZkiLjFvd1EiVOnf_oTJaNzs6846ePSi5r6MgnledgB9octyinusYANDx5cwAr8ejuwXgBj4oi3MKZWrjNgmrejEclCMyIv-Dgc-dP024w3moWcxqRlPsKUkRMD8nNnIAPVahUd8wmCZSPSb9A44AYwZgYnBU",
     "a993db4eec9d96887ddab9ea023f93d9": "AYCHlWa5ndxnd-fLLZ4Z5bdjE1KHcMpwvGrozb9RE0VLskx646-r7qa50_QqAnh-2ezUyWfbfASk2UP8ohZ_o1QhmctQmxaxUQh5CxwhA8cC-KHPIvfCDhk8ylMjn0XfsoDO-vHOXtoA-EQz0scRyE1U1XgCVPhK-qNY7iI-tY3jBUYf2wXbo1w",
     "2be74e5e376d4a47441000e68762427d": "AYCBlWa5ndxnd-fLLZ4ZBdL2Oh0eQuJHr8E0K0hO22Vlkc5_OR-BEN-kP0nn2lPWCqwlxE2uaW4mM1S9hZpaYQjnHZwjXTN_rGVHy3atAzGz6yt6soIBj4e5bxGEn1xsgT_nLnyhf20odI58QQUG_R0MPZhq6VzWd6gj5GzVahzuVko",
-    "ed94506a5b5358592ab9c00eeefb4b72": "AYCBlWa5ndxnd-fLLZ4ZGT0_tzOLcRwwLxI6bv8liInse_EHwRZc8sAx-EqGQFUgqn1IaoL104dVa7WHRaM1i9eRNPDkIVGMDXWzOfaaQCDXbybCEf4Z9scC76G9Aow_9Aa-XAW5J8S_YfTBr9qm-G3IVh7bXydmmtIhwtDW7L2izGg"
+    "ed94506a5b5358592ab9c00eeefb4b72": "AYCBlWa5ndxnd-fLLZ4ZGT0_tzOLcRwwLxI6bv8liInse_EHwRZc8sAx-EqGQFUgqn1IaoL104dVa7WHRaM1i9eRNPDkIVGMDXWzOfaaQCDXbybCEf4Z9scC76G9Aow_9Aa-XAW5J8S_YfTBr9qm-G3IVh7bXydmmtIhwtDW7L2izGg",
+    "b8fcdfb1fe79ee1a3bff6ee900c1567a": "AX-VZrmd3Gd358stnhkfAugb5U52RO1gGdyv1KGD7SVqCzEZvAjRAN89X1hILuq6_-SrYxlXNm-bKZvNN--b2VXas5qxeHSckfCrr1CBR_kS7XjoAz-sy4eCk3um7vt16FEMi9iXUOUk_lSJhd1vIbCBhHPAz5UkRW1yfyZI3BE"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://kolomnagrad.ru/uploads/posts/2026-04/1775201111_1770037732_gbd_2238.jpg",
       "https://images.cdn-cian.ru/images/2/390/154/ekograd-volgar-samara-jk-451093284-6.jpg",
       "https://yaroslavl.skidkom.ru/static/catalog/2020/1021/16032836874084.jpg",
       "https://tvsamara.ru/i/b5/b549125d4474fa3d58c2410e17bb29ee.jpg",
@@ -331,10 +331,10 @@
       "https://nacexpert.ru/wp-content/uploads/2016/10/%D0%B3%D0%BE%D1%81%D0%B4%D1%83%D0%BC%D0%B0.jpg",
       "https://cdn.radiosputnik.ru/images/07e8/06/03/1950139155_0:160:3070:1887_1920x0_80_0_0_6bfb05259b0d561e59dea38bc10f7a97.jpg",
       "https://cdn.ananasposter.ru/image/cache/catalog/poster/pos23/38/73342-1000x830.jpg",
-      "https://mairhof.ru/wp-content/uploads/2020/03/IMG_0145.jpg"
+      "https://mairhof.ru/wp-content/uploads/2020/03/IMG_0145.jpg",
+      "https://api.cdn.sgpress.ru/sgpress/2026/05/20260515_115723_1-kopiya-scaled.jpg"
     ],
     "hashes": [
-      "2ef936ce60991e7c55574d28ec53ac2cf1e835fe",
       "dd0971cdf4d30ec7205405cd4dc7dba28798c8ef",
       "900fdd803d9d8586f68633147d3ab3b9854dd3c3",
       "e012ed95ac60a163f5dd8e497b3f1534d97d4876",
@@ -633,7 +633,8 @@
       "83702173b952ed10427e8e3e31d7269c515c34ce",
       "dd4421938faa30370d680b6064f5abf48bca87e5",
       "f5d8ab2c3e779de30ab4ac77369a97524e33ed6a",
-      "37349ea9715ec54376c92e8344a0f126501199dc"
+      "37349ea9715ec54376c92e8344a0f126501199dc",
+      "447941e51a8abc981f51780cc142d8a3eee08b3c"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
