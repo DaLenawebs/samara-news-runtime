@@ -31,14 +31,14 @@
     "5df43ae023f404e53c5b73d72e2fe8d2": "AYCHlWa5ndxnd-fLLZ4Z18j1QaxWXhQuUJlafFI13oj0bSILT2ZebWhv3DfIJ2cbi3BIrAKXOcpZum_vb91SC4-4VI6e6lgOiXIA4UBY-XKrFrERr6MEbIz1IcYZOU1aYtdU5JVc9JC-VY_1NwYl2UyGmzqEMPvTCS-NpSUX_KeHQUzasp79ZN8",
     "466ce8b1b2714a0eb256f0c72844b199": "AYCBlWa5ndxnd-fLLZ4Z92iAn6SJafK6v1Jm6IsC453KPXYHDT0X6FqQBatus7fzzF7kna-9jIhk_NUwGbTR2DQKEsT27_Vxn2KgGAeSppm_wZUpVXxCsHI993g048HaytK2CiqZWlHe_91u0HLYEY0MSlTTAZTse81hd7kIyvy2RB8",
     "395bda014eca93f72fc192f87766239b": "AYCBlWa5ndxnd-fLLZ4ZAA1cuwTX0Re1_SwM1lkRJroQlyF6gZimuRTX2zJcgvgydNPTEqIM_y2HT0-I7zfl7hjJhQU9U0IGFsNruA6mfcfCNk_fverXmDLw5AYIxWYEHln1oqD81FajiM96_m-bvGE75-PqIo9YeVegM9y7zt6W51s",
-    "85f2ae0ace0caf5c18fe39d62261c743": "AYCBlWa5ndxnd-fLLZ4ZuWttHPhbi1xvzHCk0EuglWm2TjkaEwFQuu8IIxUoDN1VdALDyicNPCLVM84xfudlll98Q3sLC9UZ7SOSEPdLNfzcJgysRJypREI9J8FdTgOjYy4iUZP1fCRfp2UCC5ca2dnXFvqSvKZxqn5m7rJJz3Qe3bs"
+    "85f2ae0ace0caf5c18fe39d62261c743": "AYCBlWa5ndxnd-fLLZ4ZuWttHPhbi1xvzHCk0EuglWm2TjkaEwFQuu8IIxUoDN1VdALDyicNPCLVM84xfudlll98Q3sLC9UZ7SOSEPdLNfzcJgysRJypREI9J8FdTgOjYy4iUZP1fCRfp2UCC5ca2dnXFvqSvKZxqn5m7rJJz3Qe3bs",
+    "3bfae2546aad330f6890c3d302f50461": "AYCBlWa5ndxnd-fLLZ4ZfbDRi4P5osWojx8ou-CWRrWJZ1xhFpQP23TZTWiJupXYh-aLhmxaaeXwMBndV66Ui4TivP85wkSSbEyJk8EgS8M2M-49YTiYLcyNhMQ6-jvrNpOYhnRRNjqb2Vepgw4ENhVatDCH3ZGdF4cdW27_fIDrwqI"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://mizinfo.ru/wp-content/uploads/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0.jpg",
       "https://aif-s3.aif.ru/images/024/122/a3de29c4dbc1df1e0d4d2e9ef58116cb.jpeg",
       "https://cdn5.vedomosti.ru/image/2025/9t/10t7wk/original-1bpj.jpg",
       "https://cdn35.region29.ru/6a16c963a159317dbd0f02b3/6a16c98dc1d65.jpg",
@@ -337,10 +337,10 @@
       "https://cdn-storage-media.tass.ru/resize/1312x868/tass_media/2022/03/04/a/1646422850492762_aOs6becU.jpg",
       "https://aif-s3.aif.ru/images/028/815/a0dec1f3ea2ce435489d71bf2d1d42c9.jpg",
       "https://cpb-runo.ru/upload/iblock/6e1/8-osnovnykh-zadach_-kotorye-neobkhodimo-sdelat-kazhdomu-rabotniku-otdela-kadrov-v-noyabre_dekabre-2019-goda.jpg",
-      "https://mfhc.ru/med-uslugi/online4.jpg"
+      "https://mfhc.ru/med-uslugi/online4.jpg",
+      "https://sun9-29.vkuserphoto.ru/s/v1/ig2/JELwy8RjlDgj02tXxQ1LT_LaU89bAv8AiVpvHaZ0YolAXFp-LjOEMSrfGYhxM7EUOtwdmBKRwsIUpdniee_6k6Ix.jpg?quality=95&as=32x21,48x31,72x47,108x70,160x104,240x156,360x233,480x311,540x350,640x415&from=bu"
     ],
     "hashes": [
-      "ab66ed9b03dd5daa2681f84f4600e7ec946eeddc",
       "8c35e0ae02ec870e3f53d18e0263699d146fe03b",
       "44648fa57e7a23388194b833986731400aa448f2",
       "0f0b201b6128596230915bfde6d8a980971c2cb2",
@@ -639,7 +639,8 @@
       "3baf5754c1b42304f017aba39a09a5c766fad3d8",
       "ffac96f393a8e44cb4a98972c92356b2fd165960",
       "853fa208c7f5ccf44e2189da0893bf2df1ac22be",
-      "16d2daffba87fa033650fff92b64069aef54a5ab"
+      "16d2daffba87fa033650fff92b64069aef54a5ab",
+      "7fe45916588fff20ca41a9d8c751cb8edc050cad"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
