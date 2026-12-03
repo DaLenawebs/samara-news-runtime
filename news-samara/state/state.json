@@ -27,14 +27,14 @@
     "2be74e5e376d4a47441000e68762427d": "AYCBlWa5ndxnd-fLLZ4ZBdL2Oh0eQuJHr8E0K0hO22Vlkc5_OR-BEN-kP0nn2lPWCqwlxE2uaW4mM1S9hZpaYQjnHZwjXTN_rGVHy3atAzGz6yt6soIBj4e5bxGEn1xsgT_nLnyhf20odI58QQUG_R0MPZhq6VzWd6gj5GzVahzuVko",
     "ed94506a5b5358592ab9c00eeefb4b72": "AYCBlWa5ndxnd-fLLZ4ZGT0_tzOLcRwwLxI6bv8liInse_EHwRZc8sAx-EqGQFUgqn1IaoL104dVa7WHRaM1i9eRNPDkIVGMDXWzOfaaQCDXbybCEf4Z9scC76G9Aow_9Aa-XAW5J8S_YfTBr9qm-G3IVh7bXydmmtIhwtDW7L2izGg",
     "b8fcdfb1fe79ee1a3bff6ee900c1567a": "AX-VZrmd3Gd358stnhkfAugb5U52RO1gGdyv1KGD7SVqCzEZvAjRAN89X1hILuq6_-SrYxlXNm-bKZvNN--b2VXas5qxeHSckfCrr1CBR_kS7XjoAz-sy4eCk3um7vt16FEMi9iXUOUk_lSJhd1vIbCBhHPAz5UkRW1yfyZI3BE",
-    "ef53270743c566676d4a94449c037cad": "AXSVZrmd3Gd358stnhmkZ0sqEBQCm9w1Iwwe-PBbF2hgdGGR2e7g3j6kaky9PtCEMMspiQZ3pcsKF4rfEQEok7y5NrEZjMLnICDJRGb_hqFwTaLuQGg49LswKu_Zl_Z1VNbpXWKN1tgWvK2xWfHumb1o6sIJ"
+    "ef53270743c566676d4a94449c037cad": "AXSVZrmd3Gd358stnhmkZ0sqEBQCm9w1Iwwe-PBbF2hgdGGR2e7g3j6kaky9PtCEMMspiQZ3pcsKF4rfEQEok7y5NrEZjMLnICDJRGb_hqFwTaLuQGg49LswKu_Zl_Z1VNbpXWKN1tgWvK2xWfHumb1o6sIJ",
+    "5df43ae023f404e53c5b73d72e2fe8d2": "AYCHlWa5ndxnd-fLLZ4Z18j1QaxWXhQuUJlafFI13oj0bSILT2ZebWhv3DfIJ2cbi3BIrAKXOcpZum_vb91SC4-4VI6e6lgOiXIA4UBY-XKrFrERr6MEbIz1IcYZOU1aYtdU5JVc9JC-VY_1NwYl2UyGmzqEMPvTCS-NpSUX_KeHQUzasp79ZN8"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://yaroslavl.skidkom.ru/static/catalog/2020/1021/16032836874084.jpg",
       "https://tvsamara.ru/i/b5/b549125d4474fa3d58c2410e17bb29ee.jpg",
       "https://avaho.ru/upload/new_articles/2020/12/07/shetchik.jpg",
       "https://moscaterin.ru/upload/iblock/48e/oo0yg6u5bqkqfx64aa1mdkqs0xoikjjv.jpg",
@@ -333,10 +333,10 @@
       "https://cdn.ananasposter.ru/image/cache/catalog/poster/pos23/38/73342-1000x830.jpg",
       "https://mairhof.ru/wp-content/uploads/2020/03/IMG_0145.jpg",
       "https://api.cdn.sgpress.ru/sgpress/2026/05/20260515_115723_1-kopiya-scaled.jpg",
-      "https://samaraonko.ru/c/source/3571.jpg"
+      "https://samaraonko.ru/c/source/3571.jpg",
+      "https://cdn-storage-media.tass.ru/resize/1312x868/tass_media/2022/03/04/a/1646422850492762_aOs6becU.jpg"
     ],
     "hashes": [
-      "900fdd803d9d8586f68633147d3ab3b9854dd3c3",
       "e012ed95ac60a163f5dd8e497b3f1534d97d4876",
       "1fbab1c88e182aefcf0e674608e35a73e834f64f",
       "122c8af2f1b47b4db36777eda820130439aaa4eb",
@@ -635,7 +635,8 @@
       "f5d8ab2c3e779de30ab4ac77369a97524e33ed6a",
       "37349ea9715ec54376c92e8344a0f126501199dc",
       "447941e51a8abc981f51780cc142d8a3eee08b3c",
-      "19079c4d1b0d486da02b263c99d3bfb4e3d416e4"
+      "19079c4d1b0d486da02b263c99d3bfb4e3d416e4",
+      "3baf5754c1b42304f017aba39a09a5c766fad3d8"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
