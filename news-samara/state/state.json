@@ -7,14 +7,14 @@
     "3bf2afb681db5902e661ca098fc90ee4": "AYCBlWa5ndxnd-fLLZ4Z_v9QWLSnnEp7rgFHtZwyVO8VTnPqCjTVuUvAlHk-qsrT40xJ-MFBf4smYu_ugk1yBGTaA5WVWkN8cax049KrBIlaNeiPBUdZ-PDZPPKo2PHu_t7k7a9gK6D1Gh1w6XntEJYXM0Ghiya7TcbhyrQcjVWM-Bo",
     "78f970f3a18522667c8c8867047802d8": "AX-VZrmd3Gd358stnhnDU9QcTej1xd58BEfGJIcEmnY4ArAwGKpN4tlFLq9cxtu3C3QDicjdiZD4F31wFUe_-dCkzAVRFAiCWlraZo8WIdbfgh4XbxNd0fTo-EMgvnOFPSOrijmEqo3rpCrUP5XcjleiIvEeHdQxMbHljiyOGww",
     "30a8ee9e4e4dba2713eb192efe937f2e": "AX-VZrmd3Gd358stnhnwGATWtice1WCX4-Xzh-QJyHrcj_c76ZMZezNND2wUMTMeBsfM6iV-7f_T4flizJXLF6qpKCmy6XlHvEPmqdywZuqaH2t_5sEs2ZDdFmnTAvFZnegIWDPXxPqGJIzzdkiBe4o1WwJLlO-6O490drhkyK4",
-    "94d5762390fc7498bd0f27e51b8777e0": "AYCBlWa5ndxnd-fLLZ4ZuiT8Qj4Wd65EYzOcgkIcLV7p8zx7qEijCQ7iCe3TimIbajD3sj9vDzjspydXDj0mPmztVM8yuMEwVv_z19EFPUCbvu29IJOV4cid3MZvm-Ck8PUKRr35fE8XDUjZ0NggtSH7L2o0nrj9c6lAx7j1a0t2aps"
+    "94d5762390fc7498bd0f27e51b8777e0": "AYCBlWa5ndxnd-fLLZ4ZuiT8Qj4Wd65EYzOcgkIcLV7p8zx7qEijCQ7iCe3TimIbajD3sj9vDzjspydXDj0mPmztVM8yuMEwVv_z19EFPUCbvu29IJOV4cid3MZvm-Ck8PUKRr35fE8XDUjZ0NggtSH7L2o0nrj9c6lAx7j1a0t2aps",
+    "2f784a3f95cde11ac8892296fb63591b": "AYCJlWa5ndxnd-fLLZ4ZRs1azMfUVFgkYd-JJCJd4BZfMV75WrpkCCJYZdM_1pO-oE5tABEd52JPDrMQCywS28o034WYFVtV5koDcGqMAPnYWHEpRo-OyU1Xv7ki9Kn29iYu9j3jAM2hu4zT-VZMGIUV4s1162e_MVffNyAvIWchJlgyJYcdfTITDw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://southklad.ru/wp-content/gallery/vidy-samary/1_samara.-sobornaja-ulica.jpg",
       "https://cdn.am.imgsputniknews.ru/img/07ea/0b/17/109682870_538:0:2586:2048_1920x0_80_0_0_b49446e17068e5c52903cb76efdc4a2c.jpg",
       "https://fototerra.ru/photo/Russia/Samara/large-113256.jpg",
       "https://img2.fedpress.ru/thumbs/800/2020/10/2354/4a2933fc5a37b1353724d2851cefd730.jpg",
@@ -313,10 +313,10 @@
       "https://aif-s3.aif.ru/images/031/118/2bb2d1c04fb46321c6408b4b9f337d6c.jpg",
       "https://www.promenergoavtomatika.ru/proizvodstvo/modernization/nasosnaya/images/bigstock-Pumping-Station-44487046.jpg",
       "https://im2.kommersant.ru/Issues.photo/REGIONS/SAMARA_News/2020/09/29/KSA_004555_00004_1_t218_113128.jpg",
-      "https://ivanor.ru/upload/iblock/031/er1vzs4g7vvmm9bu8rcfb3d2xfct6bm8.jpg"
+      "https://ivanor.ru/upload/iblock/031/er1vzs4g7vvmm9bu8rcfb3d2xfct6bm8.jpg",
+      "https://soldiersmothers.ru/wp-content/uploads/2017/03/zal_sudebnogo_zasedaniya.jpg"
     ],
     "hashes": [
-      "bb33671213c14770c64024cc3b8ebb01ca5591bd",
       "defa9c2ce796aa80725c8d227e9b66a707263835",
       "098cf8aed2ab532f0277053cf51eecd9c2e9f320",
       "dd037bf14e72d3311455d664502cc2cb779b9876",
@@ -615,7 +615,8 @@
       "4060698e16f2ca08c770bb34207576319da305e1",
       "4396a9c26c0fa3d4895dd91d7d926d4bf62e1c9b",
       "897aea1a270c441af9255013fc1238a0f35fe5e2",
-      "92528c51550e73ba50f551b4ea8ca3f7c0e0f370"
+      "92528c51550e73ba50f551b4ea8ca3f7c0e0f370",
+      "21f2e0ce17aea90199aaf8a50d0f09d4778e5bdf"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
