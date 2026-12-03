@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
   "images": {
-    "f1ca777213cbb649322aa5c07dc4640b": "AYCJlWa5ndxnd-fLLZ4Z7BdC4e9esjADZKCI2FTMW5Ua4Nsh5IHEnW7PmJVwe4cc_1zID_qoA9kZLgmtiJBSypbiEiubHrjEMZ37ENrAxDd19_rt9sg3o9KmAVnY2dEgHAgvf7XPSK-yZBJNIefiE4RqBvB_R1yRqbMUQZNtGTkLCDRJLmnh93Ggcw"
+    "f1ca777213cbb649322aa5c07dc4640b": "AYCJlWa5ndxnd-fLLZ4Z7BdC4e9esjADZKCI2FTMW5Ua4Nsh5IHEnW7PmJVwe4cc_1zID_qoA9kZLgmtiJBSypbiEiubHrjEMZ37ENrAxDd19_rt9sg3o9KmAVnY2dEgHAgvf7XPSK-yZBJNIefiE4RqBvB_R1yRqbMUQZNtGTkLCDRJLmnh93Ggcw",
+    "5937c9f38b7be9f1c0e96bfb2a6472d1": "AYCHlWa5ndxnd-fLLZ4Z0Wi3cqobcEyCDLQuaSHSiFxJtMoERJPAiswHcNKuG_DFAZFQD3zkkZif2QjfzUTiHOUA_G17XtrkofOqKHNKs-1N2Mb-t6WVlXgT-h5dYeAX8v8KkxqVL7_tY5gZMyD3PAI7wrjXZ-tsBRxCh9S4Lc6wJRuiyj4Rz30"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://investinsamara.ru/upload/iblock/cc6/r312kgvodcwcywhmqpgjiwwi3qrosdcb.jpg",
       "https://admkir63.ru/allimages/202203/Kirovskiy-1647947084-7N2Kl.jpg",
       "https://mosyurconsult.ru/upload/iblock/408/40875cfda672d976ac91377071817dc9.jpg",
       "https://dermatologia.ru/wp-content/uploads/2018/02/prichiny-simptomy-i-metody-lecheniya-neyrodermita.jpg",
@@ -307,10 +307,10 @@
       "https://vladimir.spm-33.ru/assets/media/%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D1%82%D1%80%D0%B8%D0%B1%D1%83%D0%BD.jpg",
       "https://img.earthol.net/dt/samara.png",
       "https://img.goodfon.ru/original/2880x1800/a/d9/samara-povolzhe-ploshchad-kuibysheva-zima-sneg-iolka.jpg",
-      "http://www.uezdny-gorod.ru/upload/iblock/d1b/pistolet-dlya-zapravki-.jpg"
+      "http://www.uezdny-gorod.ru/upload/iblock/d1b/pistolet-dlya-zapravki-.jpg",
+      "https://ruzaria.ru/wp-content/uploads/2022/11/1-127.jpg"
     ],
     "hashes": [
-      "a5df9090bc38fcea8be7b0eab7c7d2037e91e8c0",
       "784267d99da0409e46a1cf4543655bdcbe397bd0",
       "af1e5569d8fd34d71f746588695916579fffaf20",
       "bcda35c998f16045392ed1490a8232b261da8f39",
@@ -609,7 +609,8 @@
       "7d98843136e45d9794cadde6911f582cd9a36622",
       "926d27dd105a780b93def331856b2109ba1b2e70",
       "fa6654937eaa345a14f273c9cd42f158858c5a78",
-      "92a22c12d2dbe24785f02f100c5f12d188a0440e"
+      "92a22c12d2dbe24785f02f100c5f12d188a0440e",
+      "8094f195fe1894ce14369f99181f3caf54b113b2"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
