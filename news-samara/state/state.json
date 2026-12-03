@@ -9,14 +9,14 @@
     "30a8ee9e4e4dba2713eb192efe937f2e": "AX-VZrmd3Gd358stnhnwGATWtice1WCX4-Xzh-QJyHrcj_c76ZMZezNND2wUMTMeBsfM6iV-7f_T4flizJXLF6qpKCmy6XlHvEPmqdywZuqaH2t_5sEs2ZDdFmnTAvFZnegIWDPXxPqGJIzzdkiBe4o1WwJLlO-6O490drhkyK4",
     "94d5762390fc7498bd0f27e51b8777e0": "AYCBlWa5ndxnd-fLLZ4ZuiT8Qj4Wd65EYzOcgkIcLV7p8zx7qEijCQ7iCe3TimIbajD3sj9vDzjspydXDj0mPmztVM8yuMEwVv_z19EFPUCbvu29IJOV4cid3MZvm-Ck8PUKRr35fE8XDUjZ0NggtSH7L2o0nrj9c6lAx7j1a0t2aps",
     "2f784a3f95cde11ac8892296fb63591b": "AYCJlWa5ndxnd-fLLZ4ZRs1azMfUVFgkYd-JJCJd4BZfMV75WrpkCCJYZdM_1pO-oE5tABEd52JPDrMQCywS28o034WYFVtV5koDcGqMAPnYWHEpRo-OyU1Xv7ki9Kn29iYu9j3jAM2hu4zT-VZMGIUV4s1162e_MVffNyAvIWchJlgyJYcdfTITDw",
-    "b787255c7a4e118c8fc1aca093c27867": "AYCBlWa5ndxnd-fLLZ4ZiVXAQ1PyDEKQ_THgC42NCVYJytWbtaqCJA-t5AH0tD6GyuW0a4Q3BGj8Oen041CKu1oEtPOrQz4kMmdW08aaqSr1NprHdKWYjXR0QYVugnrqziMLJS_lTdOPa7eiKqIlXmPZLhDwnWzvQSnTi22dkBg-QpQ"
+    "b787255c7a4e118c8fc1aca093c27867": "AYCBlWa5ndxnd-fLLZ4ZiVXAQ1PyDEKQ_THgC42NCVYJytWbtaqCJA-t5AH0tD6GyuW0a4Q3BGj8Oen041CKu1oEtPOrQz4kMmdW08aaqSr1NprHdKWYjXR0QYVugnrqziMLJS_lTdOPa7eiKqIlXmPZLhDwnWzvQSnTi22dkBg-QpQ",
+    "22a2d3cc8c9abd3ac19962048e9e657c": "AYCBlWa5ndxnd-fLLZ4ZbrcvlwubD5PN2SxOnV7r_qUmuU8M1MVbzt-1CCkxTrbNMs_ABYdx6eylBCPDjMW5Xgr4pe75ou1q0RZYlXxeZjNAt8csxq2CVVH0RN4A0jU07HrxAeV_-3vFU1DfzK4Ivutd6oHnxxAfokCErAzRM7g0o8Y"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://fototerra.ru/photo/Russia/Samara/large-113256.jpg",
       "https://img2.fedpress.ru/thumbs/800/2020/10/2354/4a2933fc5a37b1353724d2851cefd730.jpg",
       "https://photobooth.cdn.sports.ru/preset/post/6/e5/a986a7e4d4b55aaa71a81e29ed11c.jpeg?f=webp&q=90&s=2x&w=730",
       "https://sun9-3.userapi.com/s/v1/ig2/uMUIb_AcS2McydzLdlbUyywXU3BxHoZdzrtwbxcUrJyIEAqCH-pS1RddDWV-uhRcn8UNYDWKPEkay9rhSHj41YHo.jpg?quality=95&as=32x30,48x45,72x67,108x100,160x149,240x223,360x334,480x446,540x501,640x594,720x669,1080x1003,1280x1188,1440x1337,2560x2377&from=bu&cs=2560x0",
@@ -315,10 +315,10 @@
       "https://im2.kommersant.ru/Issues.photo/REGIONS/SAMARA_News/2020/09/29/KSA_004555_00004_1_t218_113128.jpg",
       "https://ivanor.ru/upload/iblock/031/er1vzs4g7vvmm9bu8rcfb3d2xfct6bm8.jpg",
       "https://soldiersmothers.ru/wp-content/uploads/2017/03/zal_sudebnogo_zasedaniya.jpg",
-      "https://aif-s3.aif.ru/images/028/330/dd8b43fc4745a9c945b0f70f969967c1.jpeg"
+      "https://aif-s3.aif.ru/images/028/330/dd8b43fc4745a9c945b0f70f969967c1.jpeg",
+      "https://progorodsamara.ru/userfiles/picoriginal/img-20221129135305-415.jpg"
     ],
     "hashes": [
-      "098cf8aed2ab532f0277053cf51eecd9c2e9f320",
       "dd037bf14e72d3311455d664502cc2cb779b9876",
       "7bf3483222582831342246e1255f51b6f7597c0c",
       "ff029e60c5640c093989f4194e2f741e322ec1f8",
@@ -617,7 +617,8 @@
       "897aea1a270c441af9255013fc1238a0f35fe5e2",
       "92528c51550e73ba50f551b4ea8ca3f7c0e0f370",
       "21f2e0ce17aea90199aaf8a50d0f09d4778e5bdf",
-      "f9ee254969979e378a5abc90e902a0fc07d8a0e0"
+      "f9ee254969979e378a5abc90e902a0fc07d8a0e0",
+      "6cccccd70520675b07d8875e543ef0eb173cd17e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
