@@ -17,14 +17,14 @@
     "f06764300d42f6713ac6a4abb6fbd2ad": "AYCHlWa5ndxnd-fLLZ4Za3HVReQ7MOxivJj3nA3s-omoQCFPkNGBadGHLiiNlF50bSP01Iw_Xk6MhaEb8_ngjV-CXJug-kB95sOxtD1kPhxvZN3th44iHNJ3OixYQTW1acN3HFuEJqxtIBDLaHWYzXaZnI2wGGJrcwhiAf_VGur_dbVG2D8WZoI",
     "f6bbec55e7017e5a3a314b3fd669455a": "AYCBlWa5ndxnd-fLLZ4ZRdQInHRCoxBz8A4U-ySM8N7afsSGKruIdW-wrHnfDvcmp3E_Fl_-DaeYR-Jczl3pnjEUz92A-SZNyFivJqoDu5nCkHHlZbXaonJwxsOl9Z1Eej1EI5ZMY1b6IPBkNoY_TG_x0V01jX6OoBj30PD682yenrc",
     "f8325d66871791b1a3164ffef1657bfa": "AX-VZrmd3Gd358stnhlcI2Y2w-QBIan4MEmY_bvwdAqdzEhxTjmZXBRJQip2it7OhmqejiOeJHKANPejIO1ffUw3Ux-jn5-XDFerySxNnG2LnhXheXLojXzaBmQeGe1KnMbyfKhbClvsyh-QLpJVWT3MSywb1O-GUfD6ywh-T0U",
-    "535eeb097f2bf916f93249f4e8037ac9": "AYCBlWa5ndxnd-fLLZ4ZT3-L1qV4ZB6-UnBuELdH5lGcwqUgwaPapcGVNeNVYcJRAOcCoc8rfcTQFPVQ0Jrk-F21mTid4HTSt4K9EunP73dXj0iAtAT001dr6R_6CsmgKuY_9_SXpHAPpMHT5Xx0hHcO30L92jvLjQTMshJxI-eUFVs"
+    "535eeb097f2bf916f93249f4e8037ac9": "AYCBlWa5ndxnd-fLLZ4ZT3-L1qV4ZB6-UnBuELdH5lGcwqUgwaPapcGVNeNVYcJRAOcCoc8rfcTQFPVQ0Jrk-F21mTid4HTSt4K9EunP73dXj0iAtAT001dr6R_6CsmgKuY_9_SXpHAPpMHT5Xx0hHcO30L92jvLjQTMshJxI-eUFVs",
+    "4dc99801093763d5d81f0da56da2ae4f": "AYCBlWa5ndxnd-fLLZ4Z43obcgexgcZvqzRkOJkyPD7bUQDTpuRUMrGy2OOoKWwq2qQNGDNHd5b20sUs7BA9lLQnNOJjPOECYUgt8G2kNeVbce5YS1M8OBvRula11u8y8__dxHu1e_5gqNqRkQltF8JofcKVv5muNdUwK3_JnRAZAgk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/033/563/610e24cf2e38864146a46eba200bc86a.jpg",
       "https://static.life.ru/publications/2025/5/4/161676630443.83084.webp",
       "https://gazetazaria.ru/media/cache/2024/03/21/c90423976b70c5f483d9e6dfd2ad6ab0-2ae5ce5b66.jpg",
       "https://belgorodskij-r31.gosuslugi.ru/netcat_files/32/115/015.jpg",
@@ -323,10 +323,10 @@
       "https://evro-market.ru/userfls/photo/gal_main_big/13/121223_naldu1.jpg",
       "https://sun9-78.vkuserphoto.ru/s/v1/if2/c8lUAytJd-K8L4V19UktgWgg6BUNZiHlrGvvrJ8s3rFIds9kOcXxUOhc-WMbX8nR8rWSNE6NEwvGrrVRg1pW3xVV.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1259x839&from=bu&cs=1259x0",
       "https://obozvrn.ru/wp-content/uploads/2024/09/girl-talking-with-boy-lesson_23-2147848704.jpg",
-      "https://cdn5.vedomosti.ru/image/2016/6k/12u5yx/original-1ec0.jpg"
+      "https://cdn5.vedomosti.ru/image/2016/6k/12u5yx/original-1ec0.jpg",
+      "https://dai-zharu.ru/samara/sites/default/files/dopphoto/xxxl_2_2.jpg"
     ],
     "hashes": [
-      "c936f07b914685d561432fd5449bbc9ffc32ad83",
       "5961652f43d7ab339957d2e173a900474c0bff02",
       "3bf2591b3945d72cdfa16f9c3a4e3a83179173f1",
       "4705c495cdb651808db849876e48437e31dc9832",
@@ -625,7 +625,8 @@
       "9fa540726a42bb2fbdfbf4952b4c3f31dc2b3ab5",
       "645c0dcde24270c5eeef74a6f6c6c84c5018972b",
       "c564a5bfeee298c04484ede970cb83be5f86a52e",
-      "b4754a611d2f93124b61647f092150c113b68ea4"
+      "b4754a611d2f93124b61647f092150c113b68ea4",
+      "c6363a471e39d51286f329c8652f96edbef2805d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
