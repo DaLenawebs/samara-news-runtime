@@ -23,14 +23,14 @@
     "380858f6b45da7fe4971f5e93d5f5468": "AYCBlWa5ndxnd-fLLZ4ZnNSK4gSpXHdDWizZR2GJO12C6rSc9eupMnLN-tRnp5KuJRYVzTB57pnoto8KqZYgniyo03maboRdA6IkZCynNojF7Yu8JoA6gI5dVTrICUcCPT6CjWOb7HPVxZYO4WJPbO41BPEs_NLfXocbQ0QRpin8Wc0",
     "97c59d5c145aa2510511c7668984dbbd": "AYCBlWa5ndxnd-fLLZ4Zh4p0yREs1zGBRoN-2BSXggJBebAzD12WaagF2SFdnref1fW1czAhstH0y-tgpNkU-4FGqn9bcMJ9f1FgHeLTzpQ82vK5RRCogMCX0c33GwvfNwEIq2FBmf9oqGQnicEOpNBF5JgkCqKtPi-Bx4vBfNz9dnE",
     "7291cbdb5e96f03a55fe2cd43efa0524": "AYCJlWa5ndxnd-fLLZ4Zpk72u3t-nnV4fRsF8_kXGaC4Hp09d3c7Vfp39YkQRHOALtFBvJ6k41EKs4yl2sRyrzEmvqQipEPIjgVy497nERkgDXZ1UoC7t_x2hmU663KQp4DoS6xrBgb_yqFaQcgFW0lMTsY1tcPonq2TCHsIfGY9mWRA0bM0xCcXhQ",
-    "58e19a6d379db56b9f28d09db29057f6": "AYCBlWa5ndxnd-fLLZ4Zpy7VKJ1cLEQa9gClrtM3DgTFtdAoWa4cY5RyyWxAGFttZrPXDnwbqNfRK7K48x62pJPvlnnKeF1Er6YYXrp-tvVYTqxl-1OvwUPtact5nic-8cz0VgwOUOsItmZBDO0lstMt2BNEtZxp9xE5qVDNYTNA-T4"
+    "58e19a6d379db56b9f28d09db29057f6": "AYCBlWa5ndxnd-fLLZ4Zpy7VKJ1cLEQa9gClrtM3DgTFtdAoWa4cY5RyyWxAGFttZrPXDnwbqNfRK7K48x62pJPvlnnKeF1Er6YYXrp-tvVYTqxl-1OvwUPtact5nic-8cz0VgwOUOsItmZBDO0lstMt2BNEtZxp9xE5qVDNYTNA-T4",
+    "c976f275b77921a767e83757072c27d5": "AYCBlWa5ndxnd-fLLZ4ZY_XqR-UuQ9owLaH_5wIdjSmIWzPYZog9Brf3qVQBYEqlA0inTLGKOEcFGzRz8eFPwoT8nSDkD4h4bKGRrKvKxn_iYXTgQwnFenSQS08rf96_YDYFt0kLBI6hQ49Z67d-l6CzF7_5QNXT79UHCYvwbp_t__E"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sportkp.ru/sites/default/files/text-images/2023-09/20230811_gaf_rs74_041_1694526797_1694527009.jpg",
       "https://f78e1a6a-ca4c-458a-b3f0-9f53a2bad2a5.selstorage.ru/2026-06-07/QKARjbajgUpEo3o7.jpeg",
       "https://regionsamara.ru/wp-content/uploads/2026/06/7627194a466c9ecde8420cb1a7712e7e.webp",
       "https://hozotdel.ru/wa-data/public/photos/18/03/318/318.970.jpg",
@@ -329,10 +329,10 @@
       "https://aif-s3.aif.ru/images/030/911/5ce7a83c9543ec45e6d666ff8d118d5b.jpg",
       "https://aif-s3.aif.ru/images/048/889/4ce9aea50fa37da50cd802431bcf4bc5.webp",
       "https://hi-news.ru/wp-content/uploads/2025/12/steps_number_1.jpg",
-      "https://specavto.ru/static/uploads/publications/168827/92g4w5nbwcez7613gxhflot3myphw59g_medium.webp"
+      "https://specavto.ru/static/uploads/publications/168827/92g4w5nbwcez7613gxhflot3myphw59g_medium.webp",
+      "https://lgz.ru/upload/dairy-cow-looks-camera-while-other-cows-are-eating-hay-straw-cattle-farm-1.jpg"
     ],
     "hashes": [
-      "2a9e91144a5bd08b598d237f1926ce30a6a38544",
       "4db0e625e753eed80e6670e2654131c8a5692500",
       "fa16900841ca0b43130b8db867d08e3eb6510771",
       "63a0bebb90738e71dfdfa6f8767988bb2ad510ae",
@@ -631,7 +631,8 @@
       "843c142072244c789ca42de336334f0638fc752a",
       "833bf9cc928d44a51940a99a31bc26d2bc6497c8",
       "59c3e21a9671227bbd6ba5fb8114c8825c0c76db",
-      "71b6dd8899a5f0ceafebb3ef149c627117a9b811"
+      "71b6dd8899a5f0ceafebb3ef149c627117a9b811",
+      "6c245c57051a8ce7e0811f056ec133cc14afc828"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
