@@ -3,14 +3,14 @@
   "images": {
     "571a399cf45bd98dbf22cce011d72b09": "AYCJlWa5ndxnd-fLLZ4Z5rYcTITOAJ6_95MEqF_1jNzzXlRcnJ4JDehNKvCahoijHVwGDzRoI1kAuQo7WSV8ZLPOyW2SMztQLC3asultvLpQpf9wSFJaUPCv6oCyqsmyV_1NuleqcjiAwzltnNW97uS153-FhN2LWflh1lvw8B1H-g1iLQ_YSXowVw",
     "1ecccda7851262a1318461e796b95202": "AXSVZrmd3Gd358stnhlMQceY4BiXH3feTRBecAFWF0PiJD2qy3sfCEinZfPdE9dLAhAEZ2CK6eDHamLDcjN7cC2RINqSiUb9mT6tQI4R1jV0RU_X7Sy_ibuGg8LJA4lsFYyxuroBD5Ao2ijjh69lEdD5scUv",
-    "c7fafde8c32f91185f9bdc2e8e667188": "AX-VZrmd3Gd358stnhmUO0r6S3J4weuI3ly3cIhFNbuGZJpdj0kiABIyBG8ugFawRjadlH_AmDAqC5HX4OzKKzM9T61Zkm4gHD5o_CYcTkHg77DIgkcqyd0p2z97ibHcEKl8EPLYReFj0GAr6n-cZ7mPjnj-2qaJfzcxw3fC5W0"
+    "c7fafde8c32f91185f9bdc2e8e667188": "AX-VZrmd3Gd358stnhmUO0r6S3J4weuI3ly3cIhFNbuGZJpdj0kiABIyBG8ugFawRjadlH_AmDAqC5HX4OzKKzM9T61Zkm4gHD5o_CYcTkHg77DIgkcqyd0p2z97ibHcEKl8EPLYReFj0GAr6n-cZ7mPjnj-2qaJfzcxw3fC5W0",
+    "df4de31de33c9f5acf3b6dff1ebbfdba": "AXSVZrmd3Gd358stnhkI3BdcO_FIQ_mFSTpa2QB2D-FPtfDiHeDouV5DuMAKX3mS76n6M0Lom6ucoU5LFO034tRnJg9POi2z1qspQmwgSB82cO1akQ1ObvhaNy8lfGSgGTizUbHTI0Jtu4ZBjgTj_PcJHaWK"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://ye102.ru/attachments/e6d38f90051875e206eff059513514b1fbe05db6/store/crop/0/0/2560/1702/2560/1702/0/e80115ad155bf16f7bc65747194d568d1719320a60d557f799f496ff8d82/c7d650ba05a094eabf1044624a2f200b.jpg",
       "https://pro-tech-school.ru/upload/iblock/e3b/gbbrj6urh19nx0ni28f9f6rejkquy4hf.jpg",
       "https://a1.drive-data.ru/588b508s-960.jpg",
       "https://cdnn21.imgria.ru/images/07ea/0b/16/2133221267_0:1:864:487_1920x0_80_0_0_2071dc7f5c3ca73476556f06efcd2169.jpg",
@@ -309,10 +309,10 @@
       "https://przrf.ru/upload/iblock/abf/le3qo260ww7hxkeuw7vylraf7kc75gdv/Samara-Profsoyuz-dobilsya-pensii-dlya-zamestitelya-glavvracha.jpg",
       "https://news-samara.ru/img/20261203/f85cba6250a3692ec1899ce5a307e074_o.jpg",
       "https://sun9-12.vkuserphoto.ru/s/v1/ig2/u5pYbTjcdNRioFOn8WQDxZ7WwsKG-EYChLkV1ilYmrAKw_Ej61LYGUs839TImpcOV8bVW6qcGKmXdjN0_nnTklUU.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&u=FUt-mMYeF6IS7O6Gq6OUAiha7vDLHrgeU5Vbxox-Pdo",
-      "https://ssmpchita.gosuslugi.ru/netcat_files/multifile/154/1/photo_2025_05_12_15_46_02.jpg"
+      "https://ssmpchita.gosuslugi.ru/netcat_files/multifile/154/1/photo_2025_05_12_15_46_02.jpg",
+      "https://adminsalym.gosuslugi.ru/netcat_files/36/42/pozhar_v_pomeshenii_800.jpg"
     ],
     "hashes": [
-      "4fc55db25bb98fccdd4ed2296b26b1b090045270",
       "265bdea70002276d42ad9f30f4e8dfdbe138e4a0",
       "27b2062617e5ec362810f6a62cd8fc47b3019172",
       "211d581c27395ead05d734e6c028db676a0fc5cc",
@@ -611,7 +611,8 @@
       "4a270a2ff590e6e19fadec9dafcd5a846e0d902e",
       "e7c364972e6640ce29393835b2a27481a5d7d639",
       "abaf7bdb96a505448bc8985cac6c37654589c845",
-      "1100741f53cca5c4451ca0fab38019bdb8ab46b6"
+      "1100741f53cca5c4451ca0fab38019bdb8ab46b6",
+      "87b0eebe707aea53f3c6006333abbe2cbdc18392"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
