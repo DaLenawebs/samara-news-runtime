@@ -29,14 +29,14 @@
     "0c901a1590006a229a76a52cd04c5c06": "AYCBlWa5ndxnd-fLLZ4ZGMhrwxAQ68DeVD8dGE4rk-t_5h5ocrlKj5R0_ceX6oKvsqDwNxWFGRTZ_HkhBbiabnjBmbi98Y1S1hJLEIMWgsSl_MoIdzGl28cS4XS2ZPUAdZdgBjOy-sWVes_XcE7cAu-2w0CTWrutR4RVG0qqbkUOz54",
     "600f436989524a0c22d550448c6f0611": "AYCBlWa5ndxnd-fLLZ4Zu4qvgVM0bQbRQx-op4o5_Oiw9py5Ue4S0bufmkCvkuiXOwmCgRidVsBX3bMIB6E6SQWX9tUYV-olhr8WDO2urrecOIQWsdixdx51sZNTcCc0Uj5sgp3FAnexLxnrMoBr3taL94FqL2lE7yYsc2Hav8uv2yo",
     "1108e1b6c880c191597e9fbc846b94ce": "AXSVZrmd3Gd358stnhnm0zmnCrdmcJWrGINYe34UsV797rQccAGb4OQIZEMn9N3dGFtRDByDFeyeBC3FYd_WTQpnN83tPnDUDYJGQSQc6VxTGU8inNeX2VfzGIWCWXyhHmhV8QwoPNkoERA4y_EhUT_ldCol",
-    "0f27b3c16421e91c0c455b0c034ee6e6": "AYCBlWa5ndxnd-fLLZ4ZCV5B4wVWceY3t57QGashH6gUe4LPI5TCsVXNhZKGwN368DdBOXs2xD2-w57vIX-t_u5ALVKbsfLpQO8jWXFUvmE9dM355veKVpr0I6DKN8KBqIQszh5jXVKRmW5CBNnFp5nKRIWegsnBia9pJCoD3IwkJ08"
+    "0f27b3c16421e91c0c455b0c034ee6e6": "AYCBlWa5ndxnd-fLLZ4ZCV5B4wVWceY3t57QGashH6gUe4LPI5TCsVXNhZKGwN368DdBOXs2xD2-w57vIX-t_u5ALVKbsfLpQO8jWXFUvmE9dM355veKVpr0I6DKN8KBqIQszh5jXVKRmW5CBNnFp5nKRIWegsnBia9pJCoD3IwkJ08",
+    "4a0dd8fd740af21eb1e028b97db27fd5": "AYCBlWa5ndxnd-fLLZ4ZZpQcGPKU-aTFAcpLBdosa5KSMJyeSv4lhWTfs46mGJBrwDNQHX4Pu101MgpylUnwux5xClbxanxoPH6co9jDi5AfFqsm753xkXon9kyAL9SZESyvjJk5YX9xMcREQ7BYccwQOQ_lNMEl1i2oQK9k9ZcLUy4"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-46.vkuserphoto.ru/NJO5az9RrLFsWPLhGN3v7fEIdf20S59wj-YYkA/q4MX9bVdMB8.jpg",
       "https://n1s2.hsmedia.ru/2a/f1/1c/2af11cef7df076a3e671185e331b9ffa/1753x2500_0xc0a839a2_9023618251510054408.jpeg",
       "https://sun9-59.vkuserphoto.ru/wyMyUi0GuCr9cLV2x8cDWPKxY2VZarAMMPisCA/EdDlg11PHrY.jpg",
       "https://s2.stc.all.kpcdn.net/best/samara/test-reaviz-o-medicine/images/tild6636-6132-4362-b566-653766316431__5665.jpg",
@@ -335,10 +335,10 @@
       "https://aif-s3.aif.ru/images/028/190/36ca554105773b9ccd3c04877605e2f4.jpg",
       "https://grizha-pozvonochnika.ru/wp-content/uploads/2017/12/3-2.jpg",
       "https://visit-samara.ru/assets/templates/mainTemplate/images/main-page/fill-image.jpg",
-      "https://img.goodfon.com/original/4608x3072/a/d9/samara-povolzhe-ploshchad-kuibysheva-zima-sneg-iolka.jpg"
+      "https://img.goodfon.com/original/4608x3072/a/d9/samara-povolzhe-ploshchad-kuibysheva-zima-sneg-iolka.jpg",
+      "https://aif-s3.aif.ru/images/029/968/108cb464584bbc14f2363e867164c303.jpg"
     ],
     "hashes": [
-      "6a2bfabb72de880d664f5632176a860571bccc6f",
       "2789373e8a4061601d45e2b8f42648c1b983ca20",
       "497148d8302866017a1b2376020333138491a0ef",
       "4faf5591078e6f41014fc720ba2f5006f6943fcb",
@@ -637,7 +637,8 @@
       "aa7cfeac19219da07ea22e125a98ea1b2f1dc8f7",
       "92fb2301c6453b00f4569a8d8d76fdf362c4f1c0",
       "26d086c1ec7ed32d07e0bd661388ec592fbe2993",
-      "12674f9285bb4c71f5536c99cc0db2ef410594b9"
+      "12674f9285bb4c71f5536c99cc0db2ef410594b9",
+      "5f58988cb1437a1f36cd94997cb8e696375189af"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
