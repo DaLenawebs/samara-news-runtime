@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
   "images": {
-    "571a399cf45bd98dbf22cce011d72b09": "AYCJlWa5ndxnd-fLLZ4Z5rYcTITOAJ6_95MEqF_1jNzzXlRcnJ4JDehNKvCahoijHVwGDzRoI1kAuQo7WSV8ZLPOyW2SMztQLC3asultvLpQpf9wSFJaUPCv6oCyqsmyV_1NuleqcjiAwzltnNW97uS153-FhN2LWflh1lvw8B1H-g1iLQ_YSXowVw"
+    "571a399cf45bd98dbf22cce011d72b09": "AYCJlWa5ndxnd-fLLZ4Z5rYcTITOAJ6_95MEqF_1jNzzXlRcnJ4JDehNKvCahoijHVwGDzRoI1kAuQo7WSV8ZLPOyW2SMztQLC3asultvLpQpf9wSFJaUPCv6oCyqsmyV_1NuleqcjiAwzltnNW97uS153-FhN2LWflh1lvw8B1H-g1iLQ_YSXowVw",
+    "1ecccda7851262a1318461e796b95202": "AXSVZrmd3Gd358stnhlMQceY4BiXH3feTRBecAFWF0PiJD2qy3sfCEinZfPdE9dLAhAEZ2CK6eDHamLDcjN7cC2RINqSiUb9mT6tQI4R1jV0RU_X7Sy_ibuGg8LJA4lsFYyxuroBD5Ao2ijjh69lEdD5scUv"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://st.volga.news/image/w1024/af81cfea-ce4d-4cfd-be6b-015df08dd8bc.jpg",
       "https://tvsamara.ru/i/a3/a3e69c834314bfe649defff64e278960.jpg",
       "https://ye102.ru/attachments/e6d38f90051875e206eff059513514b1fbe05db6/store/crop/0/0/2560/1702/2560/1702/0/e80115ad155bf16f7bc65747194d568d1719320a60d557f799f496ff8d82/c7d650ba05a094eabf1044624a2f200b.jpg",
       "https://pro-tech-school.ru/upload/iblock/e3b/gbbrj6urh19nx0ni28f9f6rejkquy4hf.jpg",
@@ -307,10 +307,10 @@
       "https://sun9-70.vkuserphoto.ru/q9jSmgE3RF2Z81f5h62E2OUwhfEfx1BPnh3yFQ/Zowub3RoCvw.jpg",
       "https://aif-s3.aif.ru/images/027/333/8eddf98b9f6ec095a27ad2d95cf6ecc4.jpg",
       "https://przrf.ru/upload/iblock/abf/le3qo260ww7hxkeuw7vylraf7kc75gdv/Samara-Profsoyuz-dobilsya-pensii-dlya-zamestitelya-glavvracha.jpg",
-      "https://news-samara.ru/img/20261203/f85cba6250a3692ec1899ce5a307e074_o.jpg"
+      "https://news-samara.ru/img/20261203/f85cba6250a3692ec1899ce5a307e074_o.jpg",
+      "https://sun9-12.vkuserphoto.ru/s/v1/ig2/u5pYbTjcdNRioFOn8WQDxZ7WwsKG-EYChLkV1ilYmrAKw_Ej61LYGUs839TImpcOV8bVW6qcGKmXdjN0_nnTklUU.jpg?quality=95&crop=0,0,1080,1080&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&from=bu&u=FUt-mMYeF6IS7O6Gq6OUAiha7vDLHrgeU5Vbxox-Pdo"
     ],
     "hashes": [
-      "8d6a14de545b979bd5a8087a716a2e694c1d9064",
       "fd6f17d7974e741de18b449b64a5d4f63759b6c2",
       "4fc55db25bb98fccdd4ed2296b26b1b090045270",
       "265bdea70002276d42ad9f30f4e8dfdbe138e4a0",
@@ -609,7 +609,8 @@
       "63956e562ca459b4ebbbecc38b32da4066cb1d01",
       "558e449f3cca9029d0a5115bb115f7f41b0dfa5e",
       "4a270a2ff590e6e19fadec9dafcd5a846e0d902e",
-      "e7c364972e6640ce29393835b2a27481a5d7d639"
+      "e7c364972e6640ce29393835b2a27481a5d7d639",
+      "abaf7bdb96a505448bc8985cac6c37654589c845"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
