@@ -32,14 +32,14 @@
     "0f27b3c16421e91c0c455b0c034ee6e6": "AYCBlWa5ndxnd-fLLZ4ZCV5B4wVWceY3t57QGashH6gUe4LPI5TCsVXNhZKGwN368DdBOXs2xD2-w57vIX-t_u5ALVKbsfLpQO8jWXFUvmE9dM355veKVpr0I6DKN8KBqIQszh5jXVKRmW5CBNnFp5nKRIWegsnBia9pJCoD3IwkJ08",
     "4a0dd8fd740af21eb1e028b97db27fd5": "AYCBlWa5ndxnd-fLLZ4ZZpQcGPKU-aTFAcpLBdosa5KSMJyeSv4lhWTfs46mGJBrwDNQHX4Pu101MgpylUnwux5xClbxanxoPH6co9jDi5AfFqsm753xkXon9kyAL9SZESyvjJk5YX9xMcREQ7BYccwQOQ_lNMEl1i2oQK9k9ZcLUy4",
     "6c6755f4ed4b75da94939b722cabe086": "AX-VZrmd3Gd358stnhlpUvjolXGdxRuqFOp8SHWS3H3hngmLkaGf1AsopjqayGHED4Phv3UVWXH6vA2Ewtfa2g5HVRCNH-QAsk2X47pPeMuaW5ZxMWRBZP4gWONVk92wjNRnDUvMHhsCAgze3fqGo4gTL9M5vvJ6lOClCtsc3Do",
-    "e25c805397d5741b1f9edf7e9bc9b130": "AYCBlWa5ndxnd-fLLZ4Z9jMcY9pZeISbV2YKNasaD-hhPjAk8SMW4kFo7O29QT1N_xEti2-JBgy_v5pXyiPVO5i6dUnb44Xk-1dpRrbUMhAU2nx2OoVFUoZoSYP8sORiO-vyINAHOuMUo3cQsQx6JxafiHjNnUArmu0LT5GThw_PIms"
+    "e25c805397d5741b1f9edf7e9bc9b130": "AYCBlWa5ndxnd-fLLZ4Z9jMcY9pZeISbV2YKNasaD-hhPjAk8SMW4kFo7O29QT1N_xEti2-JBgy_v5pXyiPVO5i6dUnb44Xk-1dpRrbUMhAU2nx2OoVFUoZoSYP8sORiO-vyINAHOuMUo3cQsQx6JxafiHjNnUArmu0LT5GThw_PIms",
+    "a868a35614f34807a88b64401bca6c29": "AYCBlWa5ndxnd-fLLZ4ZQ2y07U4IgNoqH0JkC9MVq4_Za2BFkKs3rNZDkZzoCqJHyJjCt4t5uYpJkVI3bm5qcv4ZrCqT3PBn-mC2_cla_CAKwG3uWqH_kqdx2ga6UzpbzwFOhqd2JSVujWwv-t_JUOhNv0L1AHg3bsOY0VIwhcPIPt4"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://s2.stc.all.kpcdn.net/best/samara/test-reaviz-o-medicine/images/tild6636-6132-4362-b566-653766316431__5665.jpg",
       "https://s.101hotelscdn.ru/uploads/image/hotel_image/651236/1300058.jpg",
       "https://st16.stpulscen.ru/images/product/443/169/243_original.jpg",
       "https://kizelovskij-r57.gosweb.gosuslugi.ru/netcat_files/37/45/Pozhar_1__28.jpg",
@@ -338,10 +338,10 @@
       "https://img.goodfon.com/original/4608x3072/a/d9/samara-povolzhe-ploshchad-kuibysheva-zima-sneg-iolka.jpg",
       "https://aif-s3.aif.ru/images/029/968/108cb464584bbc14f2363e867164c303.jpg",
       "https://primcult.ru/uploads/07abeeef44686493b9fc3f5d4762f529.jpg",
-      "https://aif-s3.aif.ru/images/048/898/1d02855bd8d8b8ef6efd31aa4f69d959.webp"
+      "https://aif-s3.aif.ru/images/048/898/1d02855bd8d8b8ef6efd31aa4f69d959.webp",
+      "https://n1s1.hsmedia.ru/f7/bf/2a/f7bf2aa5c65524d54966e7dc7be14e0c/2998x1999_0xDQVQG4vS_3592153760950218883.jpg"
     ],
     "hashes": [
-      "4faf5591078e6f41014fc720ba2f5006f6943fcb",
       "608031f4a5c7279163cbff0bac40d78ed57e97fc",
       "378bf6b2329494296f01e8e0e8aba3391298e13d",
       "ba8ffa0cc19ff86ccedd9260937b8906eb231243",
@@ -640,7 +640,8 @@
       "12674f9285bb4c71f5536c99cc0db2ef410594b9",
       "5f58988cb1437a1f36cd94997cb8e696375189af",
       "4d14650ebcd41a10324fae509d2785c0ce4510d6",
-      "4a7cc19b82f63bceab405cb12791d5eb3a1656e3"
+      "4a7cc19b82f63bceab405cb12791d5eb3a1656e3",
+      "78bcf5e6efa5dd10abf00177fccdf0087d9d9a9d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
