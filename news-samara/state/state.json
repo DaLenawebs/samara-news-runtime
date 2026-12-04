@@ -9,14 +9,14 @@
     "dc063a674f89cf9dcc813bbad0ebe059": "AX-VZrmd3Gd358stnhlH6Bd5DoKAnTCHazUJTGs2tcb3CiYJXl0DL9JfSvIBsebnN581K7SlEqyHqhw5aHzg1yFZLAOg6d-gDk84rThKEmvcgpcrtx4yUKcFMDU6dQl7zM4rYb9JLVTzg6WPyi9UeN2eG3JcdmPfChukLKSCz9Y",
     "b83799d2a2cab1e8d970545e16664818": "AX-VZrmd3Gd358stnhkoPROOXibse4WS9P_iivgCkcq_25C5rN2OH37mfmfwb9uEK0ddUmZ8kUv05EXZ32SqOcqyvwHMifoqQsczBxykskU5iD7xNcVNDXldUNMGkwsBTttXSv4nPVlSMo1Wan4yDjUahZlyLDRPKkJw0G8NfY4",
     "6c3735c4a5d0c2a11afdba3d0456f205": "AYCBlWa5ndxnd-fLLZ4Z__vcG3_aoVmaLPakgAZqCIJU-qZFsWBt-1Z9xLxEM2EiC9Ys9mn4cU7AQo6cjFHNqI5c11ve2NiC0SwhXyDW9elDWUbpnFz8xkUJTGU7q8Kk9ilFFEf_o0thRtyYbx0h9J9EwAogsXP7jc2YSVQwkW7HYCI",
-    "f2b02e510929695c373fa98c3e3c678a": "AYCBlWa5ndxnd-fLLZ4Zd6lM3c8Xmch5icfE4TqaOti0zmURbDmpLMbolWt4e173VM-i5-q5HW_qf449uKGP-f02SaJMrowOlcZUT1-oS-b1NhDaVInCpWyZjnPQOApqkgJwYjD-7PeM5CwmvV17XfeSaszf9zZDH5O86QK6DX4s8kM"
+    "f2b02e510929695c373fa98c3e3c678a": "AYCBlWa5ndxnd-fLLZ4Zd6lM3c8Xmch5icfE4TqaOti0zmURbDmpLMbolWt4e173VM-i5-q5HW_qf449uKGP-f02SaJMrowOlcZUT1-oS-b1NhDaVInCpWyZjnPQOApqkgJwYjD-7PeM5CwmvV17XfeSaszf9zZDH5O86QK6DX4s8kM",
+    "efcde6b667c611896a326db0b922decf": "AYCMlWa5ndxnd-fLLZ4ZxM2sQl3LXKErGJ99Cy81oyUbTYzdiy_kYivhdYTHLERvp58dbyb4vnLmVI0z62mHrW9r_jGjOnxkRlCu0Y_JEKr1_25MuCDqcB760z3zabW-TIgELtaAiI7VBphGjBt-udpgFxXzMb8q490meYunxxonIFv58cuFinfocGEXtg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cbr.ru/common/images/share-1.jpg",
       "https://cdn.radiosputnik.ru/images/07e8/05/07/1944364569_0:152:3194:1948_1920x1080_80_0_0_c9f08b7de4ce8c7a6d77889f89fa50e0.jpg",
       "https://vts-samara.ru/assets/gallery/90/932.jpg",
       "https://vrachnadomu.ru/upload/iblock/8e2/sdtpx01591rv7xaxc6psn3p0p0mai4mq.jpeg",
@@ -315,10 +315,10 @@
       "https://tvsamara.ru/i/de/dea7115492259ac848277851acf4ee3c.jpg",
       "https://63.ru/html-to-img/og/oLaNuceBYuBJtxRFnPLsvg/article-id76807892-16x9.jpg?1796294311",
       "https://sun9-67.userapi.com/impg/889HT3Pf3wM7QKjCCiXisGQT6q8wqyXDLJUobg/9404vdiq_4o.jpg?size=800x600&quality=95&sign=c440b5bb8867ca1465dc824b68e7e019&c_uniq_tag=mgyFHnOk2DD5Iqh-LcYr_OwbLTjUoglqrtaF1N1-vac&type=album",
-      "https://quto.ru/service-imgs/64/cb/96/c5/64cb96c559024.jpeg"
+      "https://quto.ru/service-imgs/64/cb/96/c5/64cb96c559024.jpeg",
+      "https://cdn.radiosputnik.ru/images/156033/46/1560334690_313:0:2361:2048_1920x0_80_0_0_d558aa54441c24ea86a556c0884f1e4e.jpg"
     ],
     "hashes": [
-      "87fb2b40e36e3eab56d1d4682321d2b62bfa7643",
       "f5a013675d6eb3e8de80de9c27e8996631e603f6",
       "ad67f0f9ec8d38f0c9ffa2e73ad51321012782e3",
       "e8a452a1229fb90bc419bb6deafcf0133f84bf60",
@@ -617,7 +617,8 @@
       "a8bc22ef5df1cc09f650ac5d4e9a840c01de3f80",
       "d081179a9328854f669629ef70ee02ae4c9236d2",
       "812d2ecb772f1d26d353ff1fffd05202eb93dfca",
-      "79dac27cacaff091d2b06385820bbe2d3eb8dda3"
+      "79dac27cacaff091d2b06385820bbe2d3eb8dda3",
+      "b2b03053127521833d77cc01f1566e748c675b2e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
