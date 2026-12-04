@@ -15,14 +15,14 @@
     "f254989a9a1b8a39714ac69c642c38f6": "AYCBlWa5ndxnd-fLLZ4ZqxB_c1A7tnvQTBSGJ1Y9LWMxYcZjdnO0_x-Li-3ohG1bMHWTNOiGJftmXOFMmOCG8YalNgXqU2OpCYSS9DzGJEc6LLDlUpHF5k0YdzYwEIpwbnLzXkxISi9YwW70k_XbOfAq-f_meX0EuRZAiuCXhnwTMCU",
     "15b8f29eebcdd10d23f96d189a31072b": "AXSVZrmd3Gd358stnhn_9DriYpjDz1oJIUHRzWqvXAkt40Q0SauczRu00a8AZsbgtvYZtsBPKiG1r8N3zFaJpokdZ4nFpZdfDC7FbXWvnHOXMcUtuUXA3Tk0PVunORXI9tJBDOV50Vdi0Hw4lt-KGXwoQhp-",
     "f06764300d42f6713ac6a4abb6fbd2ad": "AYCHlWa5ndxnd-fLLZ4Za3HVReQ7MOxivJj3nA3s-omoQCFPkNGBadGHLiiNlF50bSP01Iw_Xk6MhaEb8_ngjV-CXJug-kB95sOxtD1kPhxvZN3th44iHNJ3OixYQTW1acN3HFuEJqxtIBDLaHWYzXaZnI2wGGJrcwhiAf_VGur_dbVG2D8WZoI",
-    "f6bbec55e7017e5a3a314b3fd669455a": "AYCBlWa5ndxnd-fLLZ4ZRdQInHRCoxBz8A4U-ySM8N7afsSGKruIdW-wrHnfDvcmp3E_Fl_-DaeYR-Jczl3pnjEUz92A-SZNyFivJqoDu5nCkHHlZbXaonJwxsOl9Z1Eej1EI5ZMY1b6IPBkNoY_TG_x0V01jX6OoBj30PD682yenrc"
+    "f6bbec55e7017e5a3a314b3fd669455a": "AYCBlWa5ndxnd-fLLZ4ZRdQInHRCoxBz8A4U-ySM8N7afsSGKruIdW-wrHnfDvcmp3E_Fl_-DaeYR-Jczl3pnjEUz92A-SZNyFivJqoDu5nCkHHlZbXaonJwxsOl9Z1Eej1EI5ZMY1b6IPBkNoY_TG_x0V01jX6OoBj30PD682yenrc",
+    "f8325d66871791b1a3164ffef1657bfa": "AX-VZrmd3Gd358stnhlcI2Y2w-QBIan4MEmY_bvwdAqdzEhxTjmZXBRJQip2it7OhmqejiOeJHKANPejIO1ffUw3Ux-jn5-XDFerySxNnG2LnhXheXLojXzaBmQeGe1KnMbyfKhbClvsyh-QLpJVWT3MSywb1O-GUfD6ywh-T0U"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://komunavolge.ru/assets/uploads/gide/2022/april/nochsamaraunaberezhnoy/SVA03203.jpg",
       "https://tvsamara.ru/i/00/0022c8e01c4de92000834d22ec6ce640.jpg",
       "https://aif-s3.aif.ru/images/033/563/610e24cf2e38864146a46eba200bc86a.jpg",
       "https://static.life.ru/publications/2025/5/4/161676630443.83084.webp",
@@ -321,10 +321,10 @@
       "https://russkayapechat.ru/wp-content/uploads/2024/02/99a9fee034485260a2a95c129b81a22b-scaled.jpg",
       "https://cdn.forbes.ru/forbes-static/c/1824x864/new/2024/09/0-TASS-73868703-66dfea0172357.jpg",
       "https://evro-market.ru/userfls/photo/gal_main_big/13/121223_naldu1.jpg",
-      "https://sun9-78.vkuserphoto.ru/s/v1/if2/c8lUAytJd-K8L4V19UktgWgg6BUNZiHlrGvvrJ8s3rFIds9kOcXxUOhc-WMbX8nR8rWSNE6NEwvGrrVRg1pW3xVV.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1259x839&from=bu&cs=1259x0"
+      "https://sun9-78.vkuserphoto.ru/s/v1/if2/c8lUAytJd-K8L4V19UktgWgg6BUNZiHlrGvvrJ8s3rFIds9kOcXxUOhc-WMbX8nR8rWSNE6NEwvGrrVRg1pW3xVV.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1259x839&from=bu&cs=1259x0",
+      "https://obozvrn.ru/wp-content/uploads/2024/09/girl-talking-with-boy-lesson_23-2147848704.jpg"
     ],
     "hashes": [
-      "5b9c66d6e3eb7eb09f09cb957dd6f3ca262fe0f5",
       "195ac596a7d38955f70d5072eee4257230de453a",
       "c936f07b914685d561432fd5449bbc9ffc32ad83",
       "5961652f43d7ab339957d2e173a900474c0bff02",
@@ -623,7 +623,8 @@
       "cc0f020760f1b13cbb928550416ec92b69ea82a6",
       "0c6807032fe1209ea547af392a1470406754500e",
       "9fa540726a42bb2fbdfbf4952b4c3f31dc2b3ab5",
-      "645c0dcde24270c5eeef74a6f6c6c84c5018972b"
+      "645c0dcde24270c5eeef74a6f6c6c84c5018972b",
+      "c564a5bfeee298c04484ede970cb83be5f86a52e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
