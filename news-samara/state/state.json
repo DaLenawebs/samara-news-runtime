@@ -13,14 +13,14 @@
     "efcde6b667c611896a326db0b922decf": "AYCMlWa5ndxnd-fLLZ4ZxM2sQl3LXKErGJ99Cy81oyUbTYzdiy_kYivhdYTHLERvp58dbyb4vnLmVI0z62mHrW9r_jGjOnxkRlCu0Y_JEKr1_25MuCDqcB760z3zabW-TIgELtaAiI7VBphGjBt-udpgFxXzMb8q490meYunxxonIFv58cuFinfocGEXtg",
     "cf70eef133e7fa8c71dc5cfe46bdcf47": "AYCBlWa5ndxnd-fLLZ4ZXQAVjVEJdApVznnCEpatYUj4LYfey4NAw13DbiVHG9Y3EibejEJOiD4kkKIRRKNy3uK-v26Z-1F7huxOGdegtyHEFtVmSmaQ_NVMHKLUMJi5IJs5GkIhHUB1KI1dnRcX5DHu1sl_1iYTPvI60NAiW5RO9zM",
     "f254989a9a1b8a39714ac69c642c38f6": "AYCBlWa5ndxnd-fLLZ4ZqxB_c1A7tnvQTBSGJ1Y9LWMxYcZjdnO0_x-Li-3ohG1bMHWTNOiGJftmXOFMmOCG8YalNgXqU2OpCYSS9DzGJEc6LLDlUpHF5k0YdzYwEIpwbnLzXkxISi9YwW70k_XbOfAq-f_meX0EuRZAiuCXhnwTMCU",
-    "15b8f29eebcdd10d23f96d189a31072b": "AXSVZrmd3Gd358stnhn_9DriYpjDz1oJIUHRzWqvXAkt40Q0SauczRu00a8AZsbgtvYZtsBPKiG1r8N3zFaJpokdZ4nFpZdfDC7FbXWvnHOXMcUtuUXA3Tk0PVunORXI9tJBDOV50Vdi0Hw4lt-KGXwoQhp-"
+    "15b8f29eebcdd10d23f96d189a31072b": "AXSVZrmd3Gd358stnhn_9DriYpjDz1oJIUHRzWqvXAkt40Q0SauczRu00a8AZsbgtvYZtsBPKiG1r8N3zFaJpokdZ4nFpZdfDC7FbXWvnHOXMcUtuUXA3Tk0PVunORXI9tJBDOV50Vdi0Hw4lt-KGXwoQhp-",
+    "f06764300d42f6713ac6a4abb6fbd2ad": "AYCHlWa5ndxnd-fLLZ4Za3HVReQ7MOxivJj3nA3s-omoQCFPkNGBadGHLiiNlF50bSP01Iw_Xk6MhaEb8_ngjV-CXJug-kB95sOxtD1kPhxvZN3th44iHNJ3OixYQTW1acN3HFuEJqxtIBDLaHWYzXaZnI2wGGJrcwhiAf_VGur_dbVG2D8WZoI"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://news-samara.ru/img/20261124/16268a17f756f8e2be57aece50162750_o.jpg",
       "https://samarasuper.ru/wp-content/uploads/2017/05/18-Dom-spetsialistov-skver.jpg",
       "https://komunavolge.ru/assets/uploads/gide/2022/april/nochsamaraunaberezhnoy/SVA03203.jpg",
       "https://tvsamara.ru/i/00/0022c8e01c4de92000834d22ec6ce640.jpg",
@@ -319,10 +319,10 @@
       "https://cdn.radiosputnik.ru/images/156033/46/1560334690_313:0:2361:2048_1920x0_80_0_0_d558aa54441c24ea86a556c0884f1e4e.jpg",
       "https://sunway.su/wp-content/uploads/2024/04/ebca1a196f3092746a7d739038bd67b9-scaled.jpg",
       "https://russkayapechat.ru/wp-content/uploads/2024/02/99a9fee034485260a2a95c129b81a22b-scaled.jpg",
-      "https://cdn.forbes.ru/forbes-static/c/1824x864/new/2024/09/0-TASS-73868703-66dfea0172357.jpg"
+      "https://cdn.forbes.ru/forbes-static/c/1824x864/new/2024/09/0-TASS-73868703-66dfea0172357.jpg",
+      "https://evro-market.ru/userfls/photo/gal_main_big/13/121223_naldu1.jpg"
     ],
     "hashes": [
-      "192be1125d9a74d0f59d087b3f8bd5a4db09b948",
       "c8982cec1517d6195cf28e34b8cc0b78d75e90e3",
       "5b9c66d6e3eb7eb09f09cb957dd6f3ca262fe0f5",
       "195ac596a7d38955f70d5072eee4257230de453a",
@@ -621,7 +621,8 @@
       "b2b03053127521833d77cc01f1566e748c675b2e",
       "c716e1c354738eed9b374f919461e6d48d6f1fb0",
       "cc0f020760f1b13cbb928550416ec92b69ea82a6",
-      "0c6807032fe1209ea547af392a1470406754500e"
+      "0c6807032fe1209ea547af392a1470406754500e",
+      "9fa540726a42bb2fbdfbf4952b4c3f31dc2b3ab5"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
