@@ -12,14 +12,14 @@
     "8768176b4a885cb7f745fc7768471908": "AYCBlWa5ndxnd-fLLZ4Zk9s1GHvbkaE3Z7c9MXfvvVgz6aFBsilbdOVTq7qqeZDOBxjvlTCFcNzWJS5D0wo8NMWxUQYym21ff9b5eAsTmQSOm5hrq2zO0qsgZQ2okFoAovUAVK_LOZTSF5AulihTChJIVZepJp3AtqtQDzOHmq94bTw",
     "72edc93db63603b8ea9c224c066fbab9": "AYCBlWa5ndxnd-fLLZ4ZwkwrjqKO6qbmtT8CHpH0f_pxDIYfpKGJIvH27gyYKe60HA5Bvn9OJqJnsAvGDRdSRIidVg4sQcuNGAOAKeovcFsqs0Ffh5DneRJ3mNz6UqlcYpBgCeq4rFs6bzpNxA3XD1T4AiGgb91Mh6v1lDE5ACTu290",
     "15ab6fd0503ff53e58367fb9667b9cf0": "AX-VZrmd3Gd358stnhnesquoXSgJjatBtfbb5iOJ_TMsXE2k0pApXFVx-_7aZ4WNm533Eh0HRQEquoPpXxyfBKUbB10wmPPPdETfm2fuStqpxb3drrSp73irniVA_-VlH9zgm3pbE9CmIETfeurtnQu6gYtrLooGjqmc_I3g9u4",
-    "08cabb2075966cbdbcb9b09b89ee9da7": "AXSVZrmd3Gd358stnhna_dn7DJ72SaWoz4_k71wqWzGieCYYBYCVkjs6OqrXfrIkw_DM8IhkRPT0XjOKFjJGb6xHNzs1rbwER_8Enbwt3JvYOm7XwDKiEtSMKf5WQ4xo5CVbGUNJlj5HjhLzmyfMACtUDQtA"
+    "08cabb2075966cbdbcb9b09b89ee9da7": "AXSVZrmd3Gd358stnhna_dn7DJ72SaWoz4_k71wqWzGieCYYBYCVkjs6OqrXfrIkw_DM8IhkRPT0XjOKFjJGb6xHNzs1rbwER_8Enbwt3JvYOm7XwDKiEtSMKf5WQ4xo5CVbGUNJlj5HjhLzmyfMACtUDQtA",
+    "47b725b16b7abd2499c332bfd8036cf5": "AX-VZrmd3Gd358stnhkNJY4sRWGmGVyqflOU5LaHW6zXA2YHwQO15FMLQvMMqDPwUUhQRuYZt1XIw4PmIGEQnWBrdZ9JgdeCK8IZZ4VSMBHMEjp7Thb2y1i1OQPVZcUu9_f4f2fmq43wvV--_IfTQUmTG9yaA9HvQHlhoon3stw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.netall.ru/upload/iblock/e9f/e9fa22b70a05ef5f7c0f2a0ab53a3f95.jpg",
       "https://vesti095.ru/wp-content/uploads/2017/07/IMG-20170704-WA0007.jpg",
       "https://www.sportsamara.ru/assets/images/companies/5132/3862.jpg",
       "https://imagecdn.ru/width?width=1200&tryconverttowebp=true&alias=i3vestno.ru/images/2023/11/29/100b1725e62049f5920326b3b77933f2.jpg",
@@ -318,10 +318,10 @@
       "https://aif-s3.aif.ru/images/044/560/97f927aaed6bb64a92d8b773cd87f32a.webp",
       "https://img-fotki.yandex.ru/get/9162/239440294.1/0_d766c_8a701e0a_XL.jpg",
       "https://static.life.ru/ip/unsafe/rs:fit:1200:/q:98/sh:0.5/czM6Ly9saWZlLXN0YXRpYy9wdWJsaWNhdGlvbnMvMjAyNC81LzE5LzgyNTEwOTQzNTAwNi43NjQud2VicA==.webp",
-      "https://www.sec-company.ru/upload/iblock/676/6mx7lwcws0n24f5jieggjf37af223ha6.jpg"
+      "https://www.sec-company.ru/upload/iblock/676/6mx7lwcws0n24f5jieggjf37af223ha6.jpg",
+      "https://progorod33.ru/userfiles/picmedia/image-1780615853_7826.jpeg.webp"
     ],
     "hashes": [
-      "44911a31ae151dd0346bf7df7deb45cac13d89e4",
       "393b5b93cbe5b5b29e3d8b779afb8f7bd822964d",
       "95f60ec4c953fabdf78943b81ee965cb6f7368cb",
       "9b4464ba221893592d65e0b48d1beeb445f99f02",
@@ -620,7 +620,8 @@
       "f9ad3ada2d21df30c2c31dcf928946251fdf4215",
       "7a28bbde64f1e71c69162d76bc30a461a9e55b84",
       "fa87de7929b8e0da71d7203357a69fa695d6d4d6",
-      "17b9c08994be7e0306b7fbd4e2b4bdeb14dd04de"
+      "17b9c08994be7e0306b7fbd4e2b4bdeb14dd04de",
+      "623ada163b238b27c2b460a77217302143eee5f3"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
