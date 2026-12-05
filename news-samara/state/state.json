@@ -27,14 +27,14 @@
     "ce3e411a0099a7fc0c9f2b7f0c91701d": "AYCHlWa5ndxnd-fLLZ4ZOZslLVJMg_jYGYO9gtxkWyPseDBtjrKKY19BmGV-HgVxlofUJ50qy8hgC8fCmktkYQ7_6ud7rw-uJdy3OS_DAT3unBVWrS4s9va9gI2WfXtLkju0s4xJbSGrOSPt64eMWDTHCR9dNKPWPSLTpqmzBdb911Pp8J4DO2Q",
     "c87c477d16c58bda48da91644b6dccce": "AYCBlWa5ndxnd-fLLZ4ZUsYCxQqhTUZtk1vMIseAHLxhFBsJXHt79rH-viKB1EEfcXG05D-VxZIsX2Pa12DeqI1qs5_2yi0fa0jnf6t0w7idBsp48yxbqpjP-QliQEPuNYPHLIj6WbMRuCYlMQwiKZRMXALY7vZ_FmYGtYXfKllKpro",
     "34bdbb06f0d3db101ae2a0eace6570e7": "AYCElWa5ndxnd-fLLZ4Zjdjwg_hy8Y0LDajRmx_n4Nns656FtQr6tVyAdfC_uE_vCzuT16XcmfpQKpPQUHyd69u_Yg8wq8shMJ42t1eYiZEJH5OOQDWBNbdNIy49Cwd_LoYAtJexN4jXfipvU5-DzX1DNQkuhIt1Oo7o2wkJ9_ORuBMIMAI",
-    "07910ac22e6906851f97dcd3c30da206": "AYCBlWa5ndxnd-fLLZ4ZgxNEw6zAb_4vJpfErzynuBHsxfD9D2z6yTM-ML8ww3MzMCE_5hXIjZzirdL1DpioqOrEf6p6Rzqd6YSeYauvTpeAS1kBSKta9_WF_qLTa4NCPUgAXFVNWZYMsAe4o3sSeBPt-RB6AlgiMHugU3GiFmBnccA"
+    "07910ac22e6906851f97dcd3c30da206": "AYCBlWa5ndxnd-fLLZ4ZgxNEw6zAb_4vJpfErzynuBHsxfD9D2z6yTM-ML8ww3MzMCE_5hXIjZzirdL1DpioqOrEf6p6Rzqd6YSeYauvTpeAS1kBSKta9_WF_qLTa4NCPUgAXFVNWZYMsAe4o3sSeBPt-RB6AlgiMHugU3GiFmBnccA",
+    "dbeec99323f68982246a76db5e92f318": "AYCBlWa5ndxnd-fLLZ4Z7t3dA2X9jL7E57syVLY_yGX9YNhaHqmqoAmpYHgc09fI5KFdKhX4yk6hlVrDbZ9R9SMwUbATHyWiAcwz0Y495e-InpiMmV2CMuoikflQ7NmQSIO6t94Cjn7I6JU6Saka_d536hyluZaciwiUnmOgfU4SInY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://opis-cdn.tinkoffjournal.ru/mercury/moya-hata-1.wvnpbi..png",
       "https://vestivrn.ru/images/news/6709-16032019.jpg",
       "https://sun9-40.vkuserphoto.ru/s/v1/ig2/iwolbC_dP4CPAhAQOhAv68qdH2CbQWZ7MsqingDimU-zpa5_eNAsomqVtIeyBdOuHTJgc7M9SEptdYEfQJdZHpHl.jpg?quality=95&crop=0,0,800,600&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,800x600&from=bu&cs=640x0",
       "https://academy-of-capital.ru/upload/medialibrary/0bc/qg6pq0hu2akuwxks7l7c72pk6hlwsklq.jpg",
@@ -333,10 +333,10 @@
       "https://budni-tv.ru/wp-content/uploads/2024/06/main.jpg",
       "https://media.75.ru/kyrinskiy/resources/416885/705f3bb80c2b8b2611475c8594fceba97453f890IMG-20230716-WA0000-800x600.jpg",
       "https://www.theexp.ru/storage/media/5802/conversions/import_img_327749nt47tv7Jddsna-main.webp",
-      "https://aif-s3.aif.ru/images/037/884/f13cd690deb174b6426e615b5365ca89.webp"
+      "https://aif-s3.aif.ru/images/037/884/f13cd690deb174b6426e615b5365ca89.webp",
+      "http://cdn.motorpage.ru/Photos/800/8D1F.jpg"
     ],
     "hashes": [
-      "3bc3fffd502b8f1f95918b7523880a8bc2756270",
       "2a14e5673ca80801db9cd12a8738f3a1d588ddf5",
       "1ae72c96d15b4f1e2eed42ac042de73228b19910",
       "d56837d8d2795ea6ea70c0388f9732879d18c561",
@@ -635,7 +635,8 @@
       "76198736d63b3a536d6b94aacd875666bc914ba4",
       "c40b999b1513444850432d5d55ff087ee0c1b462",
       "e82a54ecd5638cd1a9089595e8afc40e29602670",
-      "52f65657ec5770f886dd85eb50124a95cac5ac25"
+      "52f65657ec5770f886dd85eb50124a95cac5ac25",
+      "2c099a1ce21fcc5350eea990ed3ebde7ffff17a7"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
