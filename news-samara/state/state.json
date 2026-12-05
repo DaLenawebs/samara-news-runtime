@@ -23,14 +23,14 @@
     "bf167d50ccf16a261ecd812368a45715": "AXSVZrmd3Gd358stnhlUJjz_rjPzR4svrXLW567oid1AfGxMS50KsBoJu-p3599slh_M6OoIMEB3Ugea0Umd9koHGlyEZcCNHzTJne8GguxISizAvaZHEKxBhJ8CzRdUHrbyh6Fgy8X-Yw_GWHurGnhFYgxK",
     "2322209e101c88b193f487c1d3ec902d": "AX-VZrmd3Gd358stnhm6Rq0CyROxKUKdRm2t9AgJGi0ufnnoukD0tDqG26kK-uBCu_kxWL2e7O9mRdQftyjS_iTSDskqA9MdwRlE6o6dhk3xd6S8GmELxyhSp9UEFt_eWjU4ckdDZBa8YL90e5X57cV6z5JpITBWOy3B6k3FGiU",
     "5c20c903f0f8790c5f5ce6e4b577af9d": "AX-VZrmd3Gd358stnhnBvYr55tcVufmEKP6fWkZiEsw_CZ487c7IJ_VvC45OzQ0Ffo-Igc14A9hl62K3jXPw0aq_dE-sU25lD25O4dELRpapexbYFUg7y17oMCc0_ZJO-9IdnDrfb9xFuuWUjcTLtNVxHxJnsosyVqKyX3zFE58",
-    "7d051d14e5e454a69420a608e033af26": "AYCBlWa5ndxnd-fLLZ4ZPBAJe-3g05GcS1QmXnHm5W2l3tfVQ3AMT-UvjU5WGCPEV8Fmmz3KCTmLbMglkkmzueTOQBZAqjuYOvrAvtDe5PmxRS8YYy9x2M58d17-4w8khgMzkbDXgE5oVCFtvXO3e7B1Czha2hp5TjumGfsULybEJv8"
+    "7d051d14e5e454a69420a608e033af26": "AYCBlWa5ndxnd-fLLZ4ZPBAJe-3g05GcS1QmXnHm5W2l3tfVQ3AMT-UvjU5WGCPEV8Fmmz3KCTmLbMglkkmzueTOQBZAqjuYOvrAvtDe5PmxRS8YYy9x2M58d17-4w8khgMzkbDXgE5oVCFtvXO3e7B1Czha2hp5TjumGfsULybEJv8",
+    "ce3e411a0099a7fc0c9f2b7f0c91701d": "AYCHlWa5ndxnd-fLLZ4ZOZslLVJMg_jYGYO9gtxkWyPseDBtjrKKY19BmGV-HgVxlofUJ50qy8hgC8fCmktkYQ7_6ud7rw-uJdy3OS_DAT3unBVWrS4s9va9gI2WfXtLkju0s4xJbSGrOSPt64eMWDTHCR9dNKPWPSLTpqmzBdb911Pp8J4DO2Q"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://media.foma.ru/2018/07/30-copy-700x1019.jpg",
       "https://img.meddoclab.ru/img/48/bb/900/48bb8936dd38f7c657287bb38384c037.jpg",
       "https://aif-s3.aif.ru/images/048/769/a0197458500520fae9ad44504f2f91bc.webp",
       "https://energy-yug.ru/upload/iblock/3a5/3a5645ea248cac09a0b2377367fbffcb.jpg",
@@ -329,10 +329,10 @@
       "https://multiurok.ru/img/194918/image_5a5e7553b9089.jpg",
       "https://cdn.radiosputnik.ru/images/07ea/0c/04/1990731724_0:107:2048:1259_1920x0_80_0_0_670b13c4304072db7abfbf9aff57d725.jpg",
       "https://www.scat-tv.ru/wp-content/uploads/2019/08/medium.jpg",
-      "https://tverigrad.ru/wp-content/uploads/2021/09/Tele2_%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%BB%D0%B0%D0%B4%D1%88%D0%B5%D0%B3%D0%BE-%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B0.jpg"
+      "https://tverigrad.ru/wp-content/uploads/2021/09/Tele2_%D0%A1%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%BB%D0%B0%D0%B4%D1%88%D0%B5%D0%B3%D0%BE-%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B0.jpg",
+      "https://budni-tv.ru/wp-content/uploads/2024/06/main.jpg"
     ],
     "hashes": [
-      "347bf51b8ced5b5db9f2a2c0910bd69ed355a07d",
       "e1205ca2a72c9cfbeb7d7886913dc51e47ec81ed",
       "f7989722654456f07c9a9b11ca2b96e84be3e4b7",
       "875fee3525787b633188cdcc755541c58a37d3e3",
@@ -631,7 +631,8 @@
       "eb0c48b3feaa7099a7ed01410f040f7d6ce22cc1",
       "7f5d4ee80aa603ea2b19176a3abeb4219b95543a",
       "69f95717363797fb163390456d6706b9631ffa13",
-      "4a8655727d42b803ba01348ddd7c318934908dce"
+      "4a8655727d42b803ba01348ddd7c318934908dce",
+      "76198736d63b3a536d6b94aacd875666bc914ba4"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
