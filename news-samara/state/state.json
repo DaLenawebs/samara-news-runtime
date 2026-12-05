@@ -21,14 +21,14 @@
     "7114b688a22a9b4ad255b5bb419aa6b0": "AX-VZrmd3Gd358stnhlny9w_Ijf-QLRzZeZxJnB5wm-izYdM5juMhbwe_oRX6D18i3s1GVdE8wjD2smj9NsP5BWhgvOMw4bU_LPcfKyt2JstHgHPj1o0UDU2PPCgYaMTtz0cVz8paHs9e4KNEsgkb2Z_9NDyXi31Xp25QzytluU",
     "ff67720965783c8e6b9f1132701a5440": "AYCBlWa5ndxnd-fLLZ4ZK-yUjC1Utt2rpIV3JSbEif3sEBi1XN8MgbAyEer3GleRh3JiDzo-VY0-Wyrd7lR2Yb6Qx0jhUNcS6t8vVsitj0inqUJ-ZEuCjImAg1ttGmpage4-bLsv73LaxoFGir-W_sY0VYSOVNzB3MlCxBWh3Xugm5A",
     "bf167d50ccf16a261ecd812368a45715": "AXSVZrmd3Gd358stnhlUJjz_rjPzR4svrXLW567oid1AfGxMS50KsBoJu-p3599slh_M6OoIMEB3Ugea0Umd9koHGlyEZcCNHzTJne8GguxISizAvaZHEKxBhJ8CzRdUHrbyh6Fgy8X-Yw_GWHurGnhFYgxK",
-    "2322209e101c88b193f487c1d3ec902d": "AX-VZrmd3Gd358stnhm6Rq0CyROxKUKdRm2t9AgJGi0ufnnoukD0tDqG26kK-uBCu_kxWL2e7O9mRdQftyjS_iTSDskqA9MdwRlE6o6dhk3xd6S8GmELxyhSp9UEFt_eWjU4ckdDZBa8YL90e5X57cV6z5JpITBWOy3B6k3FGiU"
+    "2322209e101c88b193f487c1d3ec902d": "AX-VZrmd3Gd358stnhm6Rq0CyROxKUKdRm2t9AgJGi0ufnnoukD0tDqG26kK-uBCu_kxWL2e7O9mRdQftyjS_iTSDskqA9MdwRlE6o6dhk3xd6S8GmELxyhSp9UEFt_eWjU4ckdDZBa8YL90e5X57cV6z5JpITBWOy3B6k3FGiU",
+    "5c20c903f0f8790c5f5ce6e4b577af9d": "AX-VZrmd3Gd358stnhnBvYr55tcVufmEKP6fWkZiEsw_CZ487c7IJ_VvC45OzQ0Ffo-Igc14A9hl62K3jXPw0aq_dE-sU25lD25O4dELRpapexbYFUg7y17oMCc0_ZJO-9IdnDrfb9xFuuWUjcTLtNVxHxJnsosyVqKyX3zFE58"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.samru.ru/content/Image/News/samara_news/news2022/perekladka_teplotrassy.jpg",
       "https://tvsamara.ru/i/c1/c18012d3d71a6887a41e8a42b38512b3.jpg",
       "https://media.foma.ru/2018/07/30-copy-700x1019.jpg",
       "https://img.meddoclab.ru/img/48/bb/900/48bb8936dd38f7c657287bb38384c037.jpg",
@@ -327,10 +327,10 @@
       "https://tvsamara.ru/i/d3/d352d29d00177cf1b1d235dfff953f41.jpg",
       "https://sun9-84.vkuserphoto.ru/s/v1/ig2/rrj35AoL3aeHZ9DRkCwDeAXSroIpgIpa5twr275AVlSNu8TB6fjHGXeNS4Z2GXh7pyDbUlxFdOyn9loFZp0YHSTS.jpg?quality=95&crop=0,0,1393,980&as=32x23,48x34,72x51,108x76,160x113,240x169,360x253,480x338,540x380,640x450,720x507,1080x760,1280x900,1393x980&from=bu&cs=640x0",
       "https://multiurok.ru/img/194918/image_5a5e7553b9089.jpg",
-      "https://cdn.radiosputnik.ru/images/07ea/0c/04/1990731724_0:107:2048:1259_1920x0_80_0_0_670b13c4304072db7abfbf9aff57d725.jpg"
+      "https://cdn.radiosputnik.ru/images/07ea/0c/04/1990731724_0:107:2048:1259_1920x0_80_0_0_670b13c4304072db7abfbf9aff57d725.jpg",
+      "https://www.scat-tv.ru/wp-content/uploads/2019/08/medium.jpg"
     ],
     "hashes": [
-      "e95ee6ef838cdd495e45a05cf82a9f1ac26e12a0",
       "a2247a27ffbe1154c8408f8b97831a8debff45d3",
       "347bf51b8ced5b5db9f2a2c0910bd69ed355a07d",
       "e1205ca2a72c9cfbeb7d7886913dc51e47ec81ed",
@@ -629,7 +629,8 @@
       "08a311f7c98993f74bf948154c7585657dca07c4",
       "88a1e35ae65537c60ec4446f6d27465808b592ef",
       "eb0c48b3feaa7099a7ed01410f040f7d6ce22cc1",
-      "7f5d4ee80aa603ea2b19176a3abeb4219b95543a"
+      "7f5d4ee80aa603ea2b19176a3abeb4219b95543a",
+      "69f95717363797fb163390456d6706b9631ffa13"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
