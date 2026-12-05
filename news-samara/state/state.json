@@ -3,14 +3,14 @@
   "images": {
     "719286ad8da894b6ec068cf3e08ef09a": "AYCBlWa5ndxnd-fLLZ4Z1ohqvYWvyJGqmf7lLgvDWU_Ykj955l7bAQGuMmHWmzdYcfZFqxlucf8UpxZrBCx7JUo6sa9j5DF3sVdDwpwtBB_wYTt1lQ7ZXI80TqmaTfqik7YbZil6n0Wmb9KZBhkMtDlryzY3ceN0g4pVMwwrSIWvPdY",
     "2aec2e4842b685d677c2307fe251f62c": "AX-VZrmd3Gd358stnhkZ3NSMFe_UtaUjgmH2W5Y307BZgZKtltQnytGyzjwrdUIBTg5cZcGw6wOWvqOcHSeVxhl5RaCR_cZ4LoReWGZzDWc-A2VwN-1XC6ZONm-Q3wAt9ylul-1BZ3IfW5gTAJ8DP42jXrOrUYNIiZDJtW3ZRkM",
-    "aa4f4c1db016c839567b5f8d42bc6a78": "AYCBlWa5ndxnd-fLLZ4ZYqyh6oS4SpJv4EQp3_PoaQn15cAma2FyBmspviW-16jJj8MdD54J6YPi4NFWjF6wVzIsq4__z8hfUWd5tP6KsSsXH57gR0y1bNk_OuK-f7n9ozdTODOK3V6rD3SNA_TLGRZNfVq0THSlzzK-DfPXMqz2VZM"
+    "aa4f4c1db016c839567b5f8d42bc6a78": "AYCBlWa5ndxnd-fLLZ4ZYqyh6oS4SpJv4EQp3_PoaQn15cAma2FyBmspviW-16jJj8MdD54J6YPi4NFWjF6wVzIsq4__z8hfUWd5tP6KsSsXH57gR0y1bNk_OuK-f7n9ozdTODOK3V6rD3SNA_TLGRZNfVq0THSlzzK-DfPXMqz2VZM",
+    "84c02038156f6279b5c3ea013e56867c": "AYCElWa5ndxnd-fLLZ4ZFCDDY2FiwrHbDWtez8pmJpRBGrIdqc4JaGGegH_S8AAJHQgFftfJwbaAXC3PUkYgbyDe0Ghb2CQEQkcV-9RAxG4DWHimecW28nmJo0yLm6kt39yUsXl-vPoGHcbQy-O1wNZrF-FGgNKYg36-QYta8ryQQd2raTg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://prirodasamara.ru/wp-content/uploads/%D0%A1%D0%BE%D1%81%D0%BD%D0%B0-%D0%A1%D0%B5%D1%80%D0%B4%D0%BE%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9.jpg",
       "https://www.mos.ru/upload/newsfeed/newsfeed/m_BPSPO(27).jpeg",
       "https://sun9-69.vkuserphoto.ru/s/v1/ig2/8jV5unGCqNK9IcuqmLYl-W7J1xdC3mxXC5KZERLdLrOqi_dBSfOeJYBZ6bvbm4Ce2HvlodhQIsYNHE9P6APPTeeq.jpg?quality=95&crop=0,102,736,1104&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,736x1104&from=bu&u=Or_54bTDkaq0aFZ9v2Xn1FPVDH5_daLfN5VJywHdE5c&cs=736x0",
       "https://surdocenter63.ru/%D0%9F%D0%BE%D0%BB%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B2%D0%B0.JPG",
@@ -309,10 +309,10 @@
       "https://hotel-rossia63.ru/wp-content/uploads/2024/11/249a12c69ca611eeb4bfb61765e8ab70-upscaled.jpeg",
       "https://content-3.foto.my.mail.ru/community/samara_news/_groupsphoto/h-111203.jpg",
       "https://shuyatimes.ru/wp-content/uploads/2022/08/karantin_achs.jpg",
-      "https://sh-onguren-r138.gosweb.gosuslugi.ru/netcat_files/generated/110/178/760x570/77/8ef1b78ef551488a260b0753c523292c.jpg?crop=0%3A0%3A0%3A0&hash=732660880c2799c4b202b14a2521493a&resize_mode=0&wm_m=0"
+      "https://sh-onguren-r138.gosweb.gosuslugi.ru/netcat_files/generated/110/178/760x570/77/8ef1b78ef551488a260b0753c523292c.jpg?crop=0%3A0%3A0%3A0&hash=732660880c2799c4b202b14a2521493a&resize_mode=0&wm_m=0",
+      "https://sun9-88.vkuserphoto.ru/s/v1/ig2/QOZw1dn0s7u0zNfTvkKFEzB2uA3Qe9W7MjV5zo_nB9pu6ok9YjIYcZ9XbaL27ak1g7hmlKb0odFn1MTDAyt6aE6r.jpg?quality=95&crop=0,0,1024,1024&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&cs=640x0"
     ],
     "hashes": [
-      "d39b09c61d8887d1deccd14f55c8726ae784183b",
       "8b6eee172e58131708da742092bc738db35db71c",
       "a067acae6b2708587e95ce535b9190270f1bdd3d",
       "1098d92445da6b8dad17f23d3131ceec8c635f16",
@@ -611,7 +611,8 @@
       "00e7a1e0e09e9fa22b6cb644cdf7f051152b1394",
       "54937c0a55d1f4898168083669d69204f793a3b5",
       "3f1cbb2aaa319ebf67a4545507e6271560ce0232",
-      "6d4f8bd8ba4035850dfac547e732c14994ebac71"
+      "6d4f8bd8ba4035850dfac547e732c14994ebac71",
+      "e0ab6a96cc896a020e9f068f74f847ad9ec4e1a4"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
