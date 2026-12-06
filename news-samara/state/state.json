@@ -6,14 +6,14 @@
     "f883cad7b478edb7618b313fc61da740": "AYCBlWa5ndxnd-fLLZ4ZjRDeOUhLr_ToRvrCw3y731Q3VGRbu_bYp_9bhJNTZbAnwM1INnqCaGIA-2OuObyPiFvOP08qwqQUrfE9oKDtLUAubWWDIKWbLEgFY3Ppb45NLWlY1GmZF1wRw_wsdXDtjZKHSjEY6aY18YUQnrRHa9-cNyw",
     "641ff93738afa9afe39692040673d688": "AYCBlWa5ndxnd-fLLZ4Zt0vfZM0nKu7gmtjd16g0VJt0BuuPoqVLsAWvYl8FMuevooqjgKPMnYlsxJLoCZTXCpOG3kTIcYBi5kie3F-b0xQAkpHQFbfdt5oGu-iWKpwRh7puJ-xHaMifqKvrnrmuDdHkcKawT1ey103dpdSypOIQmi0",
     "5706eb750363aaa41cf0e426824b40dd": "AXSVZrmd3Gd358stnhn5aZ9PWDxJppKK6iS1rQ1NCC6KEJZsr3W9AOnmaZ6iTPg3gE44M4v5fvCmvv7C3aAB7aAok-R3NB4-RQ8sPtWb02toZnswbmw6dQ1_jct-55xxccIusSiJNHYK4dhVfMaJIcuS61_F",
-    "64be0e052e7e6b79ef58bc63e8c586ae": "AYCMlWa5ndxnd-fLLZ4Z2v7KFhSLy4L_gkXTvyWLT1m69sMBa7E_tII1eSQr4EOOnIw_6IREV3Gc8dT4OkQXGUGI4Yz1MYMcrb6IBQgbTLPsvzzp1MQLoYVkcA3gtvZT_OhwQspaLK3K1MCw_NFF3xsTpSc2mAJaJvpLM8qfEdiX7kezvBYv0ic4Tj6Fpw"
+    "64be0e052e7e6b79ef58bc63e8c586ae": "AYCMlWa5ndxnd-fLLZ4Z2v7KFhSLy4L_gkXTvyWLT1m69sMBa7E_tII1eSQr4EOOnIw_6IREV3Gc8dT4OkQXGUGI4Yz1MYMcrb6IBQgbTLPsvzzp1MQLoYVkcA3gtvZT_OhwQspaLK3K1MCw_NFF3xsTpSc2mAJaJvpLM8qfEdiX7kezvBYv0ic4Tj6Fpw",
+    "f596181969c2ecc3facd75132fa65455": "AYCBlWa5ndxnd-fLLZ4ZAaBYrcYxITz3XQ_DZKI0xRmbu5Ebo6aIx1q3OeUSrO9uMzHzu6sRA94TcnnJ2To1WZZq3MJsHPxnQF00wTpoDHR_gRdDLuTLNj-CDcfTerGkh18hRGysZ-lNJYYSJkFH8w7CHdODQh0TVdeWe92IbgVD_us"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://regionsamara.ru/wp-content/uploads/2025/03/collage-2-23.jpg",
       "https://n1s1.hsmedia.ru/90/32/78/90327871de5f26492cc8f44341eca27e/3536x2361_0xcb85HHID_6765958560689604323.jpg",
       "https://aif-s3.aif.ru/images/028/323/71122c42943f92e3955c01daae82ce21.jpg",
       "https://gps-forum.kz/wp-content/uploads/2024/03/sputnikovyy-gps-treker-1024x768.jpeg",
@@ -312,10 +312,10 @@
       "https://www.kmvl23.ru/wa-data/public/blog/pb/images/4226.jpg",
       "https://bryansku.ru/wp-content/uploads/2019/02/unnamed-file-777x437.jpg",
       "https://prigorkin.ru/preview/ae698269c24874fa73823bc4fb275180/r/2000x2000/files/sites/catalog/02-08-2025/image_0aa36c509c99a924473e0352be1986e8.jpeg",
-      "https://www.brauberg-rus.ru/image/catalog/goods/130210/c411564ad1e5a28ff2ec4933f8e0954f_xl.jpg"
+      "https://www.brauberg-rus.ru/image/catalog/goods/130210/c411564ad1e5a28ff2ec4933f8e0954f_xl.jpg",
+      "https://sun9-69.vkuserphoto.ru/s/v1/ig2/Erb0sfHa4LZF_5VTYNg_PSGSDSn57k5Vh7sfxiVQz-q96cyR-UJHsxGjpCW5Wg4ITRdB7rTVXl8I73v6zWZwVeOr.jpg?quality=96&as=32x23,48x34,72x51,108x76,160x113,240x169,360x254,480x338,540x380,640x451,720x507,1080x761,1100x775&from=bu&cs=640x0"
     ],
     "hashes": [
-      "5482670cec47d785cf47a666b55b658cf58ad42f",
       "0aa14d568d9a782ceb4b5f049a7394686e883a65",
       "f59a0714b073477ffc1561d90dd8bbbaa0a60526",
       "607b58fcecf361aab6f02c7e4239133be0678ac5",
@@ -614,7 +614,8 @@
       "4b70d5029282add7d0ad1574568d192db4827b1c",
       "92137b1e586ef54f6431a2c24dfd179672c41915",
       "3b6eb3a93dc302d1f8f71255caaad46a0d6cdeb8",
-      "a898e190c5086ebbe34d62223286584fe4ba3820"
+      "a898e190c5086ebbe34d62223286584fe4ba3820",
+      "67967971835cfaa2ff092cf902f9ab953615e721"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
