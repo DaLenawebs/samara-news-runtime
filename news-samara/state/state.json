@@ -3,14 +3,14 @@
   "images": {
     "bf2dcb0b61f9ea3da25d769577db9cee": "AYCBlWa5ndxnd-fLLZ4ZXnQFrQ7jHP4te5wO26qYua78OI9prFO7u7YUyoAqnsfGqKTMFFGPzpakTaXg6qkx6S8s-ELKo1G8devI4C4Xq72cYji3x8m-pyKfoRB_NlA6F3UPjDBFlTAwqMWAIAtJrjHL47LLD1mxWZqorZzABHzgJE0",
     "ab81e41d8e32d468baa822ca4321d701": "AYCHlWa5ndxnd-fLLZ4ZZRx6R0zB_uq1oW8OQ1aIVvLP_oDaGKmwklCO_c3NmPVYxouITPtP8CpM0qJeseducRbcXv3qbUe_QftwaJhdEJ814J7MciHLn72xzKYQ0hK7G2BNKNraIw3KsQOp4LWHUZxadp1P9f0KxmsmZz7VzkDyONyMqjre2ig",
-    "f883cad7b478edb7618b313fc61da740": "AYCBlWa5ndxnd-fLLZ4ZjRDeOUhLr_ToRvrCw3y731Q3VGRbu_bYp_9bhJNTZbAnwM1INnqCaGIA-2OuObyPiFvOP08qwqQUrfE9oKDtLUAubWWDIKWbLEgFY3Ppb45NLWlY1GmZF1wRw_wsdXDtjZKHSjEY6aY18YUQnrRHa9-cNyw"
+    "f883cad7b478edb7618b313fc61da740": "AYCBlWa5ndxnd-fLLZ4ZjRDeOUhLr_ToRvrCw3y731Q3VGRbu_bYp_9bhJNTZbAnwM1INnqCaGIA-2OuObyPiFvOP08qwqQUrfE9oKDtLUAubWWDIKWbLEgFY3Ppb45NLWlY1GmZF1wRw_wsdXDtjZKHSjEY6aY18YUQnrRHa9-cNyw",
+    "641ff93738afa9afe39692040673d688": "AYCBlWa5ndxnd-fLLZ4Zt0vfZM0nKu7gmtjd16g0VJt0BuuPoqVLsAWvYl8FMuevooqjgKPMnYlsxJLoCZTXCpOG3kTIcYBi5kie3F-b0xQAkpHQFbfdt5oGu-iWKpwRh7puJ-xHaMifqKvrnrmuDdHkcKawT1ey103dpdSypOIQmi0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://volga-mother.ru/wp-content/uploads/2019/12/DmvJ7pFX4AA88NB.jpg-large.jpg",
       "https://med-elektro.ru/wp-content/uploads/2017/12/%D1%81%D0%BB%D0%B0%D0%B9%D0%B4%D0%B5%D1%802.jpg",
       "https://vestnikip.ru/wp-content/uploads/2024/12/verhovnyj-sud-scaled.jpg",
       "https://regionsamara.ru/wp-content/uploads/2025/03/collage-2-23.jpg",
@@ -309,10 +309,10 @@
       "https://samara-news.ru/img/20261204/b69bf7984649e1eb9e24d786c04b8b4a_o.jpg",
       "https://samara-news.ru/img/20261205/e3fe0c23fd3467b7bbd38d2de857389c_o.jpg",
       "https://63.ru/html-to-img/og/FlBFoSoyo4AJYLRx2Cr_vA/article-id76813181-16x9.jpg?1796485043",
-      "https://www.kmvl23.ru/wa-data/public/blog/pb/images/4226.jpg"
+      "https://www.kmvl23.ru/wa-data/public/blog/pb/images/4226.jpg",
+      "https://bryansku.ru/wp-content/uploads/2019/02/unnamed-file-777x437.jpg"
     ],
     "hashes": [
-      "fb225b377136db0bc595ddc078d13b891906bd4e",
       "7538738664af4776a0801736341747671ea1d838",
       "3661ef1259f038306dc57cad8745abf732d51d70",
       "5482670cec47d785cf47a666b55b658cf58ad42f",
@@ -611,7 +611,8 @@
       "f9c2ab5205e24735791ccba7405c7874ca60d2dc",
       "dc5d88eda160314aff9ab41194bca2bb25852709",
       "2681e7361c7aed14f5cbbf1879e1d98145007d5c",
-      "4b70d5029282add7d0ad1574568d192db4827b1c"
+      "4b70d5029282add7d0ad1574568d192db4827b1c",
+      "92137b1e586ef54f6431a2c24dfd179672c41915"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
