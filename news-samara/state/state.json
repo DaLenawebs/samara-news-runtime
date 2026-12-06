@@ -25,14 +25,14 @@
     "80deb26696b527a8063cb5f4a8b039f0": "AYCBlWa5ndxnd-fLLZ4Z1idvmtpOKpPZ0QaUhavm4n3aWJucGU1IYAauDaaBSlsJHiQ-bBsi7iJiaGjIqukK96JgNNFkYqvi4sbmonbbSGk9tnlDRx1LjxMfhmCaNlW5A3UsT9FTh2pYL5J4ba6ayR4E4H_fwIyDx2dLqJ3K6hXRCHs",
     "539b810484cc7272a72ee5382cde0470": "AYCBlWa5ndxnd-fLLZ4Z3lmk5uPjOy4wFQq5o_26qmBBHSmWv1GyWmrg6QtWYqEa_wGegBrrm3ugkZXmW1mb8AGxYUYMOm8YzfOi_FFdkX1S40dkOyuBV2nad6hT3wre-xXT2UJ96oCIubkWIpyuIbDYiyygflYyXug_tp3RRgofSF8",
     "d95620067f0f20b341d5c9d588f64c93": "AX-VZrmd3Gd358stnhlTeROE2S2Jy5YT-cFmn8Bzge2ex884PWo2c5hYLWh_hCQggvW81uKsGv5oeORApV4SUoXHsQqdKhJ4vff1wUpGi366hv4C9MpsXyVGJN1EaCY2-OJABTzMWuF49hnPm7xsi75ZTRFgYZ9cMXvSe4iUBkY",
-    "52b425ac3b7c455a40df1746bcb87ccf": "AX-VZrmd3Gd358stnhlupeJTRJZ1_nfrm5tazGfWi80ZtkVzOgdPvAfGdmwO7YMYxvFdlwKLH73nTVsmg6MheXpuZ0Bld7KcePRRwVR3wpdpEC3VFuIa0rX6FntIsPWr9FekFSXpyIJ-JwVZZ8tI20mVWLvPlg2DVKp-DZH7q9I"
+    "52b425ac3b7c455a40df1746bcb87ccf": "AX-VZrmd3Gd358stnhlupeJTRJZ1_nfrm5tazGfWi80ZtkVzOgdPvAfGdmwO7YMYxvFdlwKLH73nTVsmg6MheXpuZ0Bld7KcePRRwVR3wpdpEC3VFuIa0rX6FntIsPWr9FekFSXpyIJ-JwVZZ8tI20mVWLvPlg2DVKp-DZH7q9I",
+    "84167fedb7cd584733bbd3585047849f": "AX-VZrmd3Gd358stnhnHBksMWqacK6pYkuuNksmgDZ22L0wSQWrroQo2UUp6Bku-hHE-mYAMf7UmMe9e47z4yql_MFkrfk7KFyR9SERQOiy0ah-ITfP0TyMGr9nReJBm5JDvf7lZE194QZrR1NC1iak_xpLJGOeLtTMjkOHcJJA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://pro.firpo.ru/netcat_files/312/481/cKkwmdMd24w.jpg",
       "https://aif-s3.aif.ru/images/045/553/21780a3672421153e7b5be3f3e6dd85d.webp",
       "https://tvsamara.ru/i/49/494a3986041c7ec3fbb6bc688c873f3d.jpg",
       "https://sun9-20.vkuserphoto.ru/s/v1/ig2/ayoLunkxBhffTUdKrxdhhxHdnu2zwBC4Ww5kIHnPrDDBwwFlzYBH9cij7BpQIJRDVgwJjVeDH5fnG1aErzMYOpG7.jpg?quality=96&crop=0,109,921,1381&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,921x1381&from=bu&cs=640x0",
@@ -331,10 +331,10 @@
       "https://aif-s3.aif.ru/images/026/058/c16e988e78fc5e05993c5614e21f494e.jpg",
       "https://rusbetonplus.ru/wp-content/uploads/2016/11/kak-opredelit-nuzhnyj-uklon-trub.jpg",
       "https://st.rolld.ru/i/thumbnails/igor-sarukhanov-mahachkala.jpeg",
-      "https://ichip.ru/images/cache/2021/1/19/q90_455412_3071dfd81e959e12554cf2641.jpeg"
+      "https://ichip.ru/images/cache/2021/1/19/q90_455412_3071dfd81e959e12554cf2641.jpeg",
+      "https://tvsamara.ru/i/03/032818582b22ec7892b9914461688454.jpg"
     ],
     "hashes": [
-      "2766f93975af5009e32afee0e215f4a905b1ef33",
       "e651739600987f156907fc89e309469028a05bbf",
       "4c089dd50dc1c4be90b6127b6a159d35a71ab421",
       "f1aef6b76c856e7a2b27154d124cd6126c699c75",
@@ -633,7 +633,8 @@
       "3e058b7693dd27dd67a1383ff2c0eb3e8d09d36b",
       "a8f246ce0febc54ac5cbd78fa34440180fef337f",
       "9bf5373583c436f15d1097daaad8b8df7817a748",
-      "4e5960c22129f9aa4f62c5a92ba7edabcff3bed5"
+      "4e5960c22129f9aa4f62c5a92ba7edabcff3bed5",
+      "8964160ca6e6a357828ccc544f9baa6fb9aa3536"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
