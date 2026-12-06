@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
   "images": {
-    "bf2dcb0b61f9ea3da25d769577db9cee": "AYCBlWa5ndxnd-fLLZ4ZXnQFrQ7jHP4te5wO26qYua78OI9prFO7u7YUyoAqnsfGqKTMFFGPzpakTaXg6qkx6S8s-ELKo1G8devI4C4Xq72cYji3x8m-pyKfoRB_NlA6F3UPjDBFlTAwqMWAIAtJrjHL47LLD1mxWZqorZzABHzgJE0"
+    "bf2dcb0b61f9ea3da25d769577db9cee": "AYCBlWa5ndxnd-fLLZ4ZXnQFrQ7jHP4te5wO26qYua78OI9prFO7u7YUyoAqnsfGqKTMFFGPzpakTaXg6qkx6S8s-ELKo1G8devI4C4Xq72cYji3x8m-pyKfoRB_NlA6F3UPjDBFlTAwqMWAIAtJrjHL47LLD1mxWZqorZzABHzgJE0",
+    "ab81e41d8e32d468baa822ca4321d701": "AYCHlWa5ndxnd-fLLZ4ZZRx6R0zB_uq1oW8OQ1aIVvLP_oDaGKmwklCO_c3NmPVYxouITPtP8CpM0qJeseducRbcXv3qbUe_QftwaJhdEJ814J7MciHLn72xzKYQ0hK7G2BNKNraIw3KsQOp4LWHUZxadp1P9f0KxmsmZz7VzkDyONyMqjre2ig"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://tprint.ru/wp-content/uploads/2023/06/upakovka-dlya-molochnoj-produkczii-8_result.jpg",
       "https://palex-r24.gosweb.gosuslugi.ru/netcat_files/generated/97/139/760x570/70/8ef1b78ef551488a260b0753c523292c.jpg?crop=0%3A0%3A0%3A0&hash=2d4e6c68499f742c7730aa605c32043c&resize_mode=0&wm_m=0",
       "https://volga-mother.ru/wp-content/uploads/2019/12/DmvJ7pFX4AA88NB.jpg-large.jpg",
       "https://med-elektro.ru/wp-content/uploads/2017/12/%D1%81%D0%BB%D0%B0%D0%B9%D0%B4%D0%B5%D1%802.jpg",
@@ -307,10 +307,10 @@
       "http://cdn.motorpage.ru/Photos/800/8D1F.jpg",
       "https://1kdmc.ru/upload/sprint.editor/602/y16a02q6k4hp2hzj0uqm5z80vq721rzm/8he0aekab5fux80f2tgdyq3ydbv06fyo.jpg",
       "https://samara-news.ru/img/20261204/b69bf7984649e1eb9e24d786c04b8b4a_o.jpg",
-      "https://samara-news.ru/img/20261205/e3fe0c23fd3467b7bbd38d2de857389c_o.jpg"
+      "https://samara-news.ru/img/20261205/e3fe0c23fd3467b7bbd38d2de857389c_o.jpg",
+      "https://63.ru/html-to-img/og/FlBFoSoyo4AJYLRx2Cr_vA/article-id76813181-16x9.jpg?1796485043"
     ],
     "hashes": [
-      "0eab9b7d03a52b896043f91d37f32e2596bd1679",
       "73348da211ecbfaa70397a46320c460510df9f44",
       "fb225b377136db0bc595ddc078d13b891906bd4e",
       "7538738664af4776a0801736341747671ea1d838",
@@ -609,7 +609,8 @@
       "2c099a1ce21fcc5350eea990ed3ebde7ffff17a7",
       "cc4b1a04a10e6717ad91ee5f8cbed81d7207e820",
       "f9c2ab5205e24735791ccba7405c7874ca60d2dc",
-      "dc5d88eda160314aff9ab41194bca2bb25852709"
+      "dc5d88eda160314aff9ab41194bca2bb25852709",
+      "2681e7361c7aed14f5cbbf1879e1d98145007d5c"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
