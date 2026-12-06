@@ -29,14 +29,14 @@
     "84167fedb7cd584733bbd3585047849f": "AX-VZrmd3Gd358stnhnHBksMWqacK6pYkuuNksmgDZ22L0wSQWrroQo2UUp6Bku-hHE-mYAMf7UmMe9e47z4yql_MFkrfk7KFyR9SERQOiy0ah-ITfP0TyMGr9nReJBm5JDvf7lZE194QZrR1NC1iak_xpLJGOeLtTMjkOHcJJA",
     "5f433870efd8a2e60708283399485d9e": "AX-VZrmd3Gd358stnhlP07aKlC_gdacyDoZRcU4RhjpeSdSlkmzWM4LBujMeJSJTHq3HbiIQEsoOtkPJ0_u8lS4N75gSFiAhn9ugpP0UrwdyXkZ32aI9Av7q_1wz6XEDXFevyPjIdlIkh3vGZ9_f6GWMuGi4KRC-vq2g_7GyHmg",
     "b797f2a17e2e9fa0d8369c3cdfcd9fce": "AYCElWa5ndxnd-fLLZ4ZsoVAiWAT8-ipqK8kfbFgdNNa5w1ZyeikUCa7ZZ8Xg-9dVEokUkEeXj_iYyEoqIM9MZu9nJE1_ALAa783TG3XNWXhPHaE-ETNPQxbAei66cuitiAFOpPzmiUgXYyurp-sVDsJBlXGZ8DJRZpRQda8ue7dd5NF0oE",
-    "55fe1ea542b404d27c4098d1f007c0f1": "AYCJlWa5ndxnd-fLLZ4ZRf0-4cQI4riykcD2o_W9Xs9w2xn5HN5vZaCkybz-Ay-b08NvQsm6Y1Vo9a9d3gFghvaaT7DgbZLVps3ADL8rQpNeuJAbgjeAtEGDbzUbwag1rNAl_UlexN40sJk7Nukjehh3NQw0fzJbvZiIJDwlKFIFKc0L-suFo0yQYQ"
+    "55fe1ea542b404d27c4098d1f007c0f1": "AYCJlWa5ndxnd-fLLZ4ZRf0-4cQI4riykcD2o_W9Xs9w2xn5HN5vZaCkybz-Ay-b08NvQsm6Y1Vo9a9d3gFghvaaT7DgbZLVps3ADL8rQpNeuJAbgjeAtEGDbzUbwag1rNAl_UlexN40sJk7Nukjehh3NQw0fzJbvZiIJDwlKFIFKc0L-suFo0yQYQ",
+    "caf0a4788d7dd344c819a679f3979ba0": "AYCDlWa5ndxnd-fLLZ4ZFHKxicKqavbpqSWCgLNAUF64u97UeFMNn7_R-u18dv_BXl-C6Hs2VPtxeH2fUYks8_aSJMbQKh2EFM-A8hA09bTNjkxPKojMCToEpzv0O9a-_wK809DtfLOOAjjN5i5haHlBRskzyI0bhIXw7GG-spCXEF-kKg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://samaratoday.ru/img/2016/12/kv1.jpg",
       "https://gubdaily.ru/wp-content/uploads/2024/07/0882a.jpg",
       "https://cdn.iportal.ru/news/99/preview/d7ac5e8fa4b4956c391102edec357dd703bdb7f4_1000.jpg",
       "https://vestirama.ru/assets/templates/images/photo/d3604f6a4dbf04df8b4d722b43a469af.jpg",
@@ -335,10 +335,10 @@
       "https://tvsamara.ru/i/03/032818582b22ec7892b9914461688454.jpg",
       "https://63.ru/html-to-img/og/QbT7F2e6XfnfVKvyyECC-w/article-id2579777-16x9.jpg?1758465439",
       "https://suzory.ru/attachments/6f0a3154c11c3c6609f751c72572916a7b31b79c/store/crop/0/0/1024/1024/1600/0/0/5044403c09b3b83acead666edeadf4c5673f582a8b1d5aec98f68a46a565/8fcb143ee6c7e82c31b66da7b1c5e283.jpg",
-      "https://ergoferon.ru/upload/iblock/097/0b5cgqs3b216j1ie2ozuctwcxnakstlo.jpg"
+      "https://ergoferon.ru/upload/iblock/097/0b5cgqs3b216j1ie2ozuctwcxnakstlo.jpg",
+      "https://www.newsko.ru/media/8996254/tonkiy-led.jpg"
     ],
     "hashes": [
-      "774c6616b6b56451e8b5f272e9a48e2779aeb922",
       "8b7e9f2ec27b9aa2762da2085f265a20d222df50",
       "63df31c06442f092d9457096110c9f8e4f641706",
       "26f56191d63a40977f3006aa8f05a2517fdc3b32",
@@ -637,7 +637,8 @@
       "8964160ca6e6a357828ccc544f9baa6fb9aa3536",
       "3d0131966c5a186fde278cde46c526d0af29a768",
       "4efec6c93930801a1c180829f6602438c22337ee",
-      "fddffe405cb3f9f255afcf11638a5557a1a2768b"
+      "fddffe405cb3f9f255afcf11638a5557a1a2768b",
+      "fad9648581c4999af2a9f7ad626319397ca3d18f"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
