@@ -12,14 +12,14 @@
     "b93ab03d7cbc032ef3ae899896c0f167": "AX-VZrmd3Gd358stnhnErqZjCCvtczxwzRV_8iazsliigZ8dpct3dgKMWaBAAH3bWZ3p8d_dKu8Pa-sWgGafhl_tEzSf3xxNSpr4HACJaTdKEbZhN2ZhW91MOb4axbwtRPYdeKS-zg5sLT-_zCBkpl2Tk7Yk4I6dYkiFK3XVx-Q",
     "868e654a39a672d63666e8c8c9ef5f1f": "AYCDlWa5ndxnd-fLLZ4ZC92LCnYjapxJuv7oVuEMsglrC37tkOfnuE1p7V9Q1pDjVbzwNlNneeD3HNAB4a0vJdHkEK3UgYOhlfJW7LRW4OTKjkH7fMOTKxwZliaeMd1a64yvdREHqCKOMIQ1Vq77cssr48rn7QjC68UO-be_tXXCWzpqwQ",
     "24fb04314612cc2c68dcdae8250a3782": "AXSVZrmd3Gd358stnhl4HgjITnLv55WmZZwj92EmUGkgLG_cyzNOLxzcAXKJD2cJe_PVKOsWHZALuEpv6iy1KVcWO1lV09DtkZyMAxVbiwqXeaNBiPZ0M7VNIZBhGDzEu8y6wVWt4AN6L4Ae0-rLYKoS3jaF",
-    "2bf73d8a42fb25d60e47700998568f35": "AYCBlWa5ndxnd-fLLZ4Z7CI-LnWNrkHUFH4BOkSXlXCejidxo5xtXOJ2qPAHBeju2CBOyz8bJYZC0eQcEecCy34DWWVxLFwfh7iLpVQmhZXzwojfUwg4z5HWA0zV-rdQrtLZSj1y9kBV29C51KOq_ooPH7iTIVGBATmw1uanE5BalGI"
+    "2bf73d8a42fb25d60e47700998568f35": "AYCBlWa5ndxnd-fLLZ4Z7CI-LnWNrkHUFH4BOkSXlXCejidxo5xtXOJ2qPAHBeju2CBOyz8bJYZC0eQcEecCy34DWWVxLFwfh7iLpVQmhZXzwojfUwg4z5HWA0zV-rdQrtLZSj1y9kBV29C51KOq_ooPH7iTIVGBATmw1uanE5BalGI",
+    "1f69db8d8fc1ae9111eae60eb1f76366": "AX-VZrmd3Gd358stnhmLdx8bUFZifBq21a32LBxyUXF1FwgEg1llJSTXGdOC_wXsZW3RK1oY_6I1AtbvgS2QqKYzNv055ScsK4d2mUQa5oc7_P1z1Y_UYqlI844uoSe56Oe8qol8yFH50r8Ea3hmXzUt-O5Zz15LfCbvthXpWUg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://kalmatron.ru/upload/medialibrary/9e4/icpfpqzqzeikvoypc7oor9hws9a0fh6f/vil_nyusskij_mezhdunarodnyj_aeroport_litva.jpg",
       "https://tvsamara.ru/i/86/86f310efc3b34b6f2923f0cb5bcfab94.jpg",
       "https://citytraffic.ru/Files/2026/08/20260806-1619-406776-02.jpg",
       "https://aif-s3.aif.ru/images/034/202/e88f691ca16f43446ff0b7fa52940600.jpg",
@@ -318,10 +318,10 @@
       "https://www.vzsar.ru/i/news/social/198957_1585721362.jpg",
       "https://sun9-4.vkuserphoto.ru/s/v1/ig2/Z8qeCuxXWpItvfab0O5qbTl5fOwlL4WwBVkjDowFX_SBDkxb2a2DS1aEhsqJiDM_8UwAIBVEuCw-crayiVSzbwvK.jpg?quality=96&as=32x26,48x38,72x58,108x86,160x128,240x192,360x288,480x384,540x432,640x512,720x576,1080x864,1280x1024,1400x1120&from=bu&cs=640x0",
       "https://sun9-11.vkuserphoto.ru/s/v1/ig2/efAoymoZ2Qb8ncJjZX-XXNEtQtLn0jFHo7d7ijPEjfZOvvSS9LEHzNU4sNW0rwXg9-BIGIvHt2vtWm2lJ0iCrOFV.jpg?quality=95&as=32x40,48x61,72x91,108x136,160x202,240x303,360x455,480x606,540x682,640x808,720x910,1080x1364,1170x1478&from=bu&cs=1170x0",
-      "https://riadagestan.ru/upload/iblock/d25/8zea6ap2obwkctqatnvkpnav530gv09p.jpg"
+      "https://riadagestan.ru/upload/iblock/d25/8zea6ap2obwkctqatnvkpnav530gv09p.jpg",
+      "https://prokazan.ru/userfiles/article/ds4Onuu5JHr8QMMqBX_jY0xkd626t-et.jpg"
     ],
     "hashes": [
-      "9f272a1fd0863401b65b75c76b16b2001abc3d25",
       "fcd694c75ba3b1bb6d04f0c9abbb87364ff2bc81",
       "95d87d3e737a6657e074cb6da9d9ded22c1ba8b3",
       "7ca2e2d7764836cc6bb5f62d22e313df63e5ee0c",
@@ -620,7 +620,8 @@
       "a294e7e4eba06da13e9a88a454dcf4d54c0db245",
       "75b64c3ee5a86aebbfe6409f52841dde2a9c65c4",
       "9000208858bead67fc1df96eba8ab332a2b62ea5",
-      "0f717f9deca62cfaf76eb9bf7a73f5296c72501c"
+      "0f717f9deca62cfaf76eb9bf7a73f5296c72501c",
+      "24c75e3b3d965e310093e01d85d6f3f7693479b5"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
