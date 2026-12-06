@@ -27,14 +27,14 @@
     "d95620067f0f20b341d5c9d588f64c93": "AX-VZrmd3Gd358stnhlTeROE2S2Jy5YT-cFmn8Bzge2ex884PWo2c5hYLWh_hCQggvW81uKsGv5oeORApV4SUoXHsQqdKhJ4vff1wUpGi366hv4C9MpsXyVGJN1EaCY2-OJABTzMWuF49hnPm7xsi75ZTRFgYZ9cMXvSe4iUBkY",
     "52b425ac3b7c455a40df1746bcb87ccf": "AX-VZrmd3Gd358stnhlupeJTRJZ1_nfrm5tazGfWi80ZtkVzOgdPvAfGdmwO7YMYxvFdlwKLH73nTVsmg6MheXpuZ0Bld7KcePRRwVR3wpdpEC3VFuIa0rX6FntIsPWr9FekFSXpyIJ-JwVZZ8tI20mVWLvPlg2DVKp-DZH7q9I",
     "84167fedb7cd584733bbd3585047849f": "AX-VZrmd3Gd358stnhnHBksMWqacK6pYkuuNksmgDZ22L0wSQWrroQo2UUp6Bku-hHE-mYAMf7UmMe9e47z4yql_MFkrfk7KFyR9SERQOiy0ah-ITfP0TyMGr9nReJBm5JDvf7lZE194QZrR1NC1iak_xpLJGOeLtTMjkOHcJJA",
-    "5f433870efd8a2e60708283399485d9e": "AX-VZrmd3Gd358stnhlP07aKlC_gdacyDoZRcU4RhjpeSdSlkmzWM4LBujMeJSJTHq3HbiIQEsoOtkPJ0_u8lS4N75gSFiAhn9ugpP0UrwdyXkZ32aI9Av7q_1wz6XEDXFevyPjIdlIkh3vGZ9_f6GWMuGi4KRC-vq2g_7GyHmg"
+    "5f433870efd8a2e60708283399485d9e": "AX-VZrmd3Gd358stnhlP07aKlC_gdacyDoZRcU4RhjpeSdSlkmzWM4LBujMeJSJTHq3HbiIQEsoOtkPJ0_u8lS4N75gSFiAhn9ugpP0UrwdyXkZ32aI9Av7q_1wz6XEDXFevyPjIdlIkh3vGZ9_f6GWMuGi4KRC-vq2g_7GyHmg",
+    "b797f2a17e2e9fa0d8369c3cdfcd9fce": "AYCElWa5ndxnd-fLLZ4ZsoVAiWAT8-ipqK8kfbFgdNNa5w1ZyeikUCa7ZZ8Xg-9dVEokUkEeXj_iYyEoqIM9MZu9nJE1_ALAa783TG3XNWXhPHaE-ETNPQxbAei66cuitiAFOpPzmiUgXYyurp-sVDsJBlXGZ8DJRZpRQda8ue7dd5NF0oE"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://tvsamara.ru/i/49/494a3986041c7ec3fbb6bc688c873f3d.jpg",
       "https://sun9-20.vkuserphoto.ru/s/v1/ig2/ayoLunkxBhffTUdKrxdhhxHdnu2zwBC4Ww5kIHnPrDDBwwFlzYBH9cij7BpQIJRDVgwJjVeDH5fnG1aErzMYOpG7.jpg?quality=96&crop=0,109,921,1381&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,921x1381&from=bu&cs=640x0",
       "https://samaratoday.ru/img/2016/12/kv1.jpg",
       "https://gubdaily.ru/wp-content/uploads/2024/07/0882a.jpg",
@@ -333,10 +333,10 @@
       "https://st.rolld.ru/i/thumbnails/igor-sarukhanov-mahachkala.jpeg",
       "https://ichip.ru/images/cache/2021/1/19/q90_455412_3071dfd81e959e12554cf2641.jpeg",
       "https://tvsamara.ru/i/03/032818582b22ec7892b9914461688454.jpg",
-      "https://63.ru/html-to-img/og/QbT7F2e6XfnfVKvyyECC-w/article-id2579777-16x9.jpg?1758465439"
+      "https://63.ru/html-to-img/og/QbT7F2e6XfnfVKvyyECC-w/article-id2579777-16x9.jpg?1758465439",
+      "https://suzory.ru/attachments/6f0a3154c11c3c6609f751c72572916a7b31b79c/store/crop/0/0/1024/1024/1600/0/0/5044403c09b3b83acead666edeadf4c5673f582a8b1d5aec98f68a46a565/8fcb143ee6c7e82c31b66da7b1c5e283.jpg"
     ],
     "hashes": [
-      "4c089dd50dc1c4be90b6127b6a159d35a71ab421",
       "f1aef6b76c856e7a2b27154d124cd6126c699c75",
       "774c6616b6b56451e8b5f272e9a48e2779aeb922",
       "8b7e9f2ec27b9aa2762da2085f265a20d222df50",
@@ -635,7 +635,8 @@
       "9bf5373583c436f15d1097daaad8b8df7817a748",
       "4e5960c22129f9aa4f62c5a92ba7edabcff3bed5",
       "8964160ca6e6a357828ccc544f9baa6fb9aa3536",
-      "3d0131966c5a186fde278cde46c526d0af29a768"
+      "3d0131966c5a186fde278cde46c526d0af29a768",
+      "4efec6c93930801a1c180829f6602438c22337ee"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
