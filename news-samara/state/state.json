@@ -16,14 +16,14 @@
     "1f69db8d8fc1ae9111eae60eb1f76366": "AX-VZrmd3Gd358stnhmLdx8bUFZifBq21a32LBxyUXF1FwgEg1llJSTXGdOC_wXsZW3RK1oY_6I1AtbvgS2QqKYzNv055ScsK4d2mUQa5oc7_P1z1Y_UYqlI844uoSe56Oe8qol8yFH50r8Ea3hmXzUt-O5Zz15LfCbvthXpWUg",
     "eb01a77881476a4239e6392b43d7bf4b": "AYCBlWa5ndxnd-fLLZ4Z62ErEY1NuV-SrHzNC61iqW7RHZmx20sf-xvvMDFpY6o9xBKXIG7Y9QFT_35vfCVMt4P2WYx_0RZRTMY5togHjS6g2LRSnqfBxeC-S6JcMiaGasvxEojkFHH_NHtlHxARniqmByHqq-ByHVbTwPkGu9AHJ90",
     "e07c94a915a46e448f8898e6a15f61d8": "AYCHlWa5ndxnd-fLLZ4ZjJfAeMMVGtms05g8tbRFiisFZxGPIXzKpZHogLpp5NctlkgJhHi_l0IryrlNCBdUkKheOeLd_IVdaYI6W2yB2dlYuDLA7DnmG9xJy8EmJak_WtqpiN3NwWK2XlcbKTYyDskDnHiUXafoSlbmOX8x03yUQ3Hxxg67iNo",
-    "45624a38444ac48451f0845043cb73b9": "AX-VZrmd3Gd358stnhksnAB0bID3Rv6XnLzILBNKUHYRkMH_T9E92ynx5_RPBVzxoFJPK2TtawqWt7_adRg5s6xwhhrpRfN-BhiqxBDW0ID46yqbyq3cikiIyYVG3XdyXqEWMKL6m8r7tjR5LJs0X3REwFewXnbRQ3vdzECgLoo"
+    "45624a38444ac48451f0845043cb73b9": "AX-VZrmd3Gd358stnhksnAB0bID3Rv6XnLzILBNKUHYRkMH_T9E92ynx5_RPBVzxoFJPK2TtawqWt7_adRg5s6xwhhrpRfN-BhiqxBDW0ID46yqbyq3cikiIyYVG3XdyXqEWMKL6m8r7tjR5LJs0X3REwFewXnbRQ3vdzECgLoo",
+    "40b5c64c12623c2c7e901d62cedf79b5": "AYCBlWa5ndxnd-fLLZ4ZT4tWrZFTizooG8esXBR5vXEPrD6IvQ33digfhCt4FscKdskvnDjHEZsdlvvqvo7z6h-W4Xc4UHTv4smn8O2cANmEe3hbK78hVAqah8K_wKo1BIwJbGmiLrdi4HKzbI2QOJhTh6adY8JIYlR7xU70KVd9jog"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://oboz.info/wp-content/uploads/2025/12/Noskov-na-TZ.-Press-sluzhba-glavy-g.o.-Samara.jpg",
       "https://skillbox.ru/upload/setka_images/08434214042023_c7c2d6650fe8dd3125b1541cb39af56649bd56fa.jpg",
       "https://tvsamara.ru/i/6e/6e3b90f0626bacde4a007948e7261b57.jpg",
       "https://sun9-16.vkuserphoto.ru/s/v1/ig2/ivl5MCC4vKzCZfXOqdnTvDqd6VMzvZ3CmR2t34T_nlgtMldYP5ofiOH8PQFHBpYIgVXdiQhp4uQWYtd9gIA_8RXB.jpg?quality=95&crop=0,0,900,600&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,900x600&from=bu&cs=640x0",
@@ -322,10 +322,10 @@
       "https://prokazan.ru/userfiles/article/ds4Onuu5JHr8QMMqBX_jY0xkd626t-et.jpg",
       "https://aif-s3.aif.ru/images/046/674/e1fc5ffad9d7a5dcbcdf83519074b579.webp",
       "https://tvsamara.ru/i/a3/a3e69c834314bfe649defff64e278960.jpg",
-      "https://tvsamara.ru/i/c1/c1a360bb9b03012125fb98f96e9dc35e.jpg"
+      "https://tvsamara.ru/i/c1/c1a360bb9b03012125fb98f96e9dc35e.jpg",
+      "https://bradyprinter.ru/images/008/963/315/8963315/original/Rainbow-draw-1.jpg"
     ],
     "hashes": [
-      "cc9a6601000045e895eac66fb5a8a38799f54af9",
       "08487021616abff0981fb019505b19b23aa308b9",
       "572ad24a06a2c4a0af20b94b1b715bd74dced452",
       "e62aab446addba228290083c78d5491971bdbe5e",
@@ -624,7 +624,8 @@
       "24c75e3b3d965e310093e01d85d6f3f7693479b5",
       "d2a6ffe8278b70c2be656165dedb68bf2fc149af",
       "fd6f17d7974e741de18b449b64a5d4f63759b6c2",
-      "72267fcf559ff691a835565f790b37bc574f3253"
+      "72267fcf559ff691a835565f790b37bc574f3253",
+      "5478ebe4f49101e126cf8759ac91e42f0b6a6eee"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
