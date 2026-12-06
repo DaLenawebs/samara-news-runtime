@@ -19,14 +19,14 @@
     "45624a38444ac48451f0845043cb73b9": "AX-VZrmd3Gd358stnhksnAB0bID3Rv6XnLzILBNKUHYRkMH_T9E92ynx5_RPBVzxoFJPK2TtawqWt7_adRg5s6xwhhrpRfN-BhiqxBDW0ID46yqbyq3cikiIyYVG3XdyXqEWMKL6m8r7tjR5LJs0X3REwFewXnbRQ3vdzECgLoo",
     "40b5c64c12623c2c7e901d62cedf79b5": "AYCBlWa5ndxnd-fLLZ4ZT4tWrZFTizooG8esXBR5vXEPrD6IvQ33digfhCt4FscKdskvnDjHEZsdlvvqvo7z6h-W4Xc4UHTv4smn8O2cANmEe3hbK78hVAqah8K_wKo1BIwJbGmiLrdi4HKzbI2QOJhTh6adY8JIYlR7xU70KVd9jog",
     "2486fda99872e518bee4a60174334385": "AYCBlWa5ndxnd-fLLZ4ZgTVSksQWqEB5AsAWn6WXtgYZ6GciWRcrHOD8rPFxINHSpZVSVDyhUCl2AOFU3ZeiuC1SeqUEsEnRtRQuu6jnvDhmXCNcQBhY79r-aiJmeWPCVVXHChw8Xq5r50dZoGWRcit5ycVo9dRcPMZqTbxclItn8BA",
-    "3c93319c6f46461d7104eecbe4497a04": "AYCBlWa5ndxnd-fLLZ4Z5hUgzaZvtgdXmeh0US6GAsQL4_ltGBHyUkjWRavepQ8ptrhXhonZVgtaSINKFodtrxY-jrXYxo1LGctL0tMeJe9Ub9h-gUxX4s31shZm5eOsMYlkQ3YY4rR0iS11b-Og_CpEydThm84u9KWxB684DGmEFfQ"
+    "3c93319c6f46461d7104eecbe4497a04": "AYCBlWa5ndxnd-fLLZ4Z5hUgzaZvtgdXmeh0US6GAsQL4_ltGBHyUkjWRavepQ8ptrhXhonZVgtaSINKFodtrxY-jrXYxo1LGctL0tMeJe9Ub9h-gUxX4s31shZm5eOsMYlkQ3YY4rR0iS11b-Og_CpEydThm84u9KWxB684DGmEFfQ",
+    "4eae404f3695ff8a116e627471ab6f49": "AYCBlWa5ndxnd-fLLZ4Zeylvn_49APsc-gfjq5ROalydmnoj7p5FUlBDODaVeaZmYxHVkntN8e0ffxg3T4S5-fDGnspfJ0euCHzA2wtF3DyHv-u8FrdBrqnQevU9mzflXKzo-OHNK8MGaU3-EGfG2ugPkZ3EdhrfvzSMKawSQXobQSo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-16.vkuserphoto.ru/s/v1/ig2/ivl5MCC4vKzCZfXOqdnTvDqd6VMzvZ3CmR2t34T_nlgtMldYP5ofiOH8PQFHBpYIgVXdiQhp4uQWYtd9gIA_8RXB.jpg?quality=95&crop=0,0,900,600&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,900x600&from=bu&cs=640x0",
       "https://cdnn21.imgria.ru/images/07ea/0b/1b/2134295359_0:227:1662:1162_1920x0_80_0_0_a6b3f94f308f8032172a294f8ce9fcf0.jpg",
       "https://putevodzvezda.ru/wp-content/uploads/2023/05/p300423-1.jpg",
       "https://drugros.ru/uploads/page/facf2648-e64e-11ea-aaf5-0242ac1a0007/main.jpg",
@@ -325,10 +325,10 @@
       "https://tvsamara.ru/i/c1/c1a360bb9b03012125fb98f96e9dc35e.jpg",
       "https://bradyprinter.ru/images/008/963/315/8963315/original/Rainbow-draw-1.jpg",
       "https://teploluxe63.ru/files/pages/11/image/67eab43bf36b8.webp",
-      "https://samara.spravedlivo.ru/depot/pict/382/38221029761984.jpg"
+      "https://samara.spravedlivo.ru/depot/pict/382/38221029761984.jpg",
+      "https://progorod43.ru/userfiles/picfullsize/img-78487-16166573151660.jpg"
     ],
     "hashes": [
-      "e62aab446addba228290083c78d5491971bdbe5e",
       "0241c05b0d0516967648508bcaf65b50b407a48d",
       "389b6eb75430dde002d158ada82d7b6b78d32e9e",
       "23f241b4cfbd7645f29d98069fd3819e50737ee4",
@@ -627,7 +627,8 @@
       "72267fcf559ff691a835565f790b37bc574f3253",
       "5478ebe4f49101e126cf8759ac91e42f0b6a6eee",
       "8774f8a9f24f75a1e21fbfdd518c4a57b0d7637e",
-      "535ef4210216fc3a5b02f6ef8a68ded1f8b4af0d"
+      "535ef4210216fc3a5b02f6ef8a68ded1f8b4af0d",
+      "b407335e1152acaf3537714ab3134a1abb0f0889"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
