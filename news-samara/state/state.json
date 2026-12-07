@@ -6,14 +6,14 @@
     "f8ec1393356708b2bc59b5e5919d9f0c": "AYCBlWa5ndxnd-fLLZ4ZPPAspb7lcjkXpBnorP5wxPNGUxDVGDKIfvEPyq4zJgeOhTPwwBZJXsWEZrIhue3seCkJWAEX5XJLLMRStPiFrAr5O_Gb-NJfv-g0ohDDi-nvvuFqqI396x8csNx9apvt13PJM2Vzofa4VDD6DlOAYmlr_8s",
     "05571f5d15f49681b9fbf7f0ad699f95": "AYCBlWa5ndxnd-fLLZ4Z37T3lhXrRH-h4IqPu6hnl3Bn8SwjkWLKqdUHpzHo84tMpy7gXeBhs1lirwk9fFXHco1EIlkCiAonpfpWE8-jFbMSTbJBl8jWX8mf2hCeYaEJYA5e9mBi2pa2r9bOtGPap4sROX5byBEbQsOyeGG9k7_dv24",
     "3960fad7d6fd57e793fa119b15a64f10": "AYCBlWa5ndxnd-fLLZ4Z29OslCsEqpeRgwfRRELywqO0_7dnl55cfPSqUPccIBdfju1uvUT2Mn8wFKN-nwEBI08NTl6RPZqpv521BxDL3ZiPk5OyqYkKcJmt1n_kZw0yFHaN9KI94jJGbtpX_MpfwzS8ISj2eBgAr_hv8Z0yOEkbtXQ",
-    "fe26960b2089d7d6ec17ce53879d31cd": "AYCBlWa5ndxnd-fLLZ4ZU-9mD1YbqpAVkC-ZjLYLMuRyzJ2tZ_Q0NbWEGsDAJgFq34R0XOUn6HXoHwkvNqLR9xR5jLMGzsXM7v_7Lh4gcQz19DHo203dcfNDcClnkuWTqBo9pbFPZ0eoTY4oNus3WD0wxpyzxJoA24VyMtmMYhcor1c"
+    "fe26960b2089d7d6ec17ce53879d31cd": "AYCBlWa5ndxnd-fLLZ4ZU-9mD1YbqpAVkC-ZjLYLMuRyzJ2tZ_Q0NbWEGsDAJgFq34R0XOUn6HXoHwkvNqLR9xR5jLMGzsXM7v_7Lh4gcQz19DHo203dcfNDcClnkuWTqBo9pbFPZ0eoTY4oNus3WD0wxpyzxJoA24VyMtmMYhcor1c",
+    "7c54ecc8d625fc0973b7585eaf819d1b": "AYCBlWa5ndxnd-fLLZ4Zhw0DpuM9XLObe6Y0QL2tqHoLMupP8BQIrsgkGwRrBnEpllvmLwABO3cy6bUFheVGkK5E_nsyw52dRsnTLgWzc0Z7I4J0jKUNBD-M8YJ5qkXRfu0huRoaN1d8HQAJCBfRdl4A43rK8xEtlcsjsDhtXEzBkiY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-74.vkuserphoto.ru/s/v1/ig2/VUjwm1yAWN6l4ykgkpF446ixwkZpREM8JY22Rs5ivyFFjFdf3B8St_KgXzpTO3zVD0bIeymVQ2_cMc84WoUnO_4Q.jpg?quality=95&as=32x34,48x51,72x76,108x115,160x170,240x255,360x383,480x510,540x574,640x680,720x765,735x781&from=bu&cs=640x0",
       "https://www.snta.ru/upload/iblock/56e/56e16757351d0ec38c394c78616727bf.jpg",
       "https://u-datha.ru/upload/iblock/338/338b1290b9a4d66b52e0eed9da39b71d.jpg",
       "https://i.sunhome.ru/poetry/212/kto-bolshe.orig.jpg",
@@ -312,10 +312,10 @@
       "https://sun9-56.vkuserphoto.ru/s/v1/ig2/xXCOAvx_YX2UhbkHC99BwxwKipjpsp92I2l_mziZigt9y6sfDUFiwKMeoBfAhZh84XX_HaCy2Id9JLCw2dswxvly.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,807x605&from=bu&cs=640x0",
       "https://sun9-39.vkuserphoto.ru/s/v1/ig2/5-xoDZT3Qq-qRrJcaWCGy3ixiUiAJpa9qmeiCLB3CcnLabUMTXCHAsMw4Xs0xGwL0coDbqgnukM7ctigCNyPO6o0.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x721,640x854&from=bu",
       "http://www.severinform.ru/media/img/17/044/800x600_45114_1570611327_28119.jpg",
-      "https://aif-s3.aif.ru/images/034/635/8b3cd7c6aa496658601f9ae01afed5eb.jpg"
+      "https://aif-s3.aif.ru/images/034/635/8b3cd7c6aa496658601f9ae01afed5eb.jpg",
+      "https://fintrends.ru/uploads/posts/2019-10/1570987726_alimenty.jpg"
     ],
     "hashes": [
-      "9d0cabb7baf85ae45f0b5da9d0121c0b0ad2fa5e",
       "055cf83379a470a44967e49070855cf74063df26",
       "44c4d373569acc3d2db95ac0d3e7e54e42e8ec45",
       "4025d7e39481562522f498db8e06179f6cc081b2",
@@ -614,7 +614,8 @@
       "e5d76a7c66e1b1128e8dac4a010a71082d5ee56d",
       "9c006340da3ca126cd028043298a708950c288ea",
       "d7debd8d2d05745dbe2af631496039b4d9d38164",
-      "f1e54c683b0d372fdd2be213931c687d3b69f5ba"
+      "f1e54c683b0d372fdd2be213931c687d3b69f5ba",
+      "079a8ee4bc9bc79cdcb2e7d0a5319257a570aa7b"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
