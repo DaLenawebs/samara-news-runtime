@@ -21,11 +21,10 @@
       "sources": [
         "https://t.me/s/minfin"
       ],
-      "imageType": "object",
-      "imageQuery": "табачный магазин витрина фото",
+      "imageType": "illustration",
+      "imageQuery": "иллюстрация магазин витрина товары",
       "imageSite": "",
-      "imageUrl": "https://torema.ru/upload/iblock/dbc/dbcdaa57987ed83c84df2d7248af099f.JPG",
-      "imageFile": "news-samara/output/2026-12-08/img/2026-12-08-0630.jpg"
+      "skipImage": true
     },
     {
       "time": "07:00",
@@ -38,7 +37,7 @@
       "imageType": "illustration",
       "imageQuery": "иллюстрация рубли зарплата деньги",
       "imageSite": "",
-      "imageUrl": "https://n1s1.hsmedia.ru/14/15/b1/1415b130f5c792d07693ba27d76500c9/5000x3462_0xac120004_12954608881679581849.jpeg",
+      "imageUrl": "https://god-krolika.ru/wp-content/uploads/2022/02/img-20211216102824-757-scaled.jpg",
       "imageFile": "news-samara/output/2026-12-08/img/2026-12-08-0700.jpg"
     },
     {
@@ -52,7 +51,7 @@
       "imageType": "object",
       "imageQuery": "квитанция ЖКХ зима фото",
       "imageSite": "",
-      "imageUrl": "https://cdn.progorod62.ru/articles/images/compressed/66ecc406711a6b648e4db4ea75402da0ad2467250ed2aaf63850ed124409d0c2-1920x1080.webp",
+      "imageUrl": "https://andrey-eltsov.ru/wp-content/uploads/2020/08/samara-h7d3-vg_fs-dt6f2b8f5c2-njr_g-jf_5-8_bgf_j-g62-ddd-a-volga-v-samare-zimoj3r.jpg",
       "imageFile": "news-samara/output/2026-12-08/img/2026-12-08-0730.jpg"
     },
     {
@@ -116,10 +115,9 @@
         "https://volga.news/article/812644.html"
       ],
       "imageType": "object",
-      "imageQuery": "паспорт миграционный учёт фото",
+      "imageQuery": "многоэтажный дом двор зимой",
       "imageSite": "",
-      "imageUrl": "https://bronirui-online.ru/wp-content/uploads/2025/11/3_kak-vesti-migraczionnyj-uchet-v-otele-chtoby-izbezhat-shtrafov-min-1920x1920.jpg",
-      "imageFile": "news-samara/output/2026-12-08/img/2026-12-08-1000.jpg"
+      "skipImage": true
     },
     {
       "time": "10:30",
@@ -159,7 +157,7 @@
       "imageType": "object",
       "imageQuery": "улица Самарская Самара зимой фото",
       "imageSite": "",
-      "imageUrl": "https://img.goodfon.ru/wallpaper/nbig/a/d9/samara-povolzhe-ploshchad-kuibysheva-zima-sneg-iolka.webp",
+      "imageUrl": "https://progorodsamara.ru/userfiles/picoriginal/img-20221025142005-954.jpg",
       "imageFile": "news-samara/output/2026-12-08/img/2026-12-08-1130.jpg"
     },
     {
@@ -186,7 +184,7 @@
       "imageType": "illustration",
       "imageQuery": "врач электронный рецепт компьютер",
       "imageSite": "",
-      "imageUrl": "https://opis-cdn.tinkoffjournal.ru/mercury/04-e-recept.8ugbzdu4vvup..png",
+      "imageUrl": "https://progorod76.ru/userfiles/picmedia/image-1773750084_0958.png.webp",
       "imageFile": "news-samara/output/2026-12-08/img/2026-12-08-1230.jpg"
     },
     {
