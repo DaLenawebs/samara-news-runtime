@@ -8,14 +8,14 @@
     "3960fad7d6fd57e793fa119b15a64f10": "AYCBlWa5ndxnd-fLLZ4Z29OslCsEqpeRgwfRRELywqO0_7dnl55cfPSqUPccIBdfju1uvUT2Mn8wFKN-nwEBI08NTl6RPZqpv521BxDL3ZiPk5OyqYkKcJmt1n_kZw0yFHaN9KI94jJGbtpX_MpfwzS8ISj2eBgAr_hv8Z0yOEkbtXQ",
     "fe26960b2089d7d6ec17ce53879d31cd": "AYCBlWa5ndxnd-fLLZ4ZU-9mD1YbqpAVkC-ZjLYLMuRyzJ2tZ_Q0NbWEGsDAJgFq34R0XOUn6HXoHwkvNqLR9xR5jLMGzsXM7v_7Lh4gcQz19DHo203dcfNDcClnkuWTqBo9pbFPZ0eoTY4oNus3WD0wxpyzxJoA24VyMtmMYhcor1c",
     "7c54ecc8d625fc0973b7585eaf819d1b": "AYCBlWa5ndxnd-fLLZ4Zhw0DpuM9XLObe6Y0QL2tqHoLMupP8BQIrsgkGwRrBnEpllvmLwABO3cy6bUFheVGkK5E_nsyw52dRsnTLgWzc0Z7I4J0jKUNBD-M8YJ5qkXRfu0huRoaN1d8HQAJCBfRdl4A43rK8xEtlcsjsDhtXEzBkiY",
-    "ffb485a9abe465867099977da2879a6e": "AYCBlWa5ndxnd-fLLZ4ZVbqiMH-Ii5N_vG-8PAQcyHdjX6zHT6v8863J5-4O1q2kXvs-TfZQVVvXbkqlO-k6vO3Tobpv9fLoCeczPgPHvdIAlsvbj6LoO9LwVjKgnl3IkiIpJ16b6PlYok50GvAQ-fNqcQP7C2Nv1TL2oLLZiBYQ2FU"
+    "ffb485a9abe465867099977da2879a6e": "AYCBlWa5ndxnd-fLLZ4ZVbqiMH-Ii5N_vG-8PAQcyHdjX6zHT6v8863J5-4O1q2kXvs-TfZQVVvXbkqlO-k6vO3Tobpv9fLoCeczPgPHvdIAlsvbj6LoO9LwVjKgnl3IkiIpJ16b6PlYok50GvAQ-fNqcQP7C2Nv1TL2oLLZiBYQ2FU",
+    "cae0064c43d0d1ec156ea707ef190275": "AYCDlWa5ndxnd-fLLZ4ZQIc3TVc9rsQTR10dIopu_tPa-Po3AzuPdWQSDujbxNnquq6AIEVlHs-ezQwfXKuUQbSrRAkyypmoqJVx6PGYu-g_nWqbF_KMf2ZVVaAGJgIXcdtiuFO3vMrEF7mFfSZetcmnWAgx_3c52B-P7HPfa6TmeqHicA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://u-datha.ru/upload/iblock/338/338b1290b9a4d66b52e0eed9da39b71d.jpg",
       "https://i.sunhome.ru/poetry/212/kto-bolshe.orig.jpg",
       "https://centrfenix.ru/upload/iblock/a4d/pq6gggqm99wwl2heipwhi4grhtxbakbz.jpg",
       "https://aif-s3.aif.ru/images/026/869/6cf9ff00c089f85c815ce250426d506f.jpg",
@@ -314,10 +314,10 @@
       "http://www.severinform.ru/media/img/17/044/800x600_45114_1570611327_28119.jpg",
       "https://aif-s3.aif.ru/images/034/635/8b3cd7c6aa496658601f9ae01afed5eb.jpg",
       "https://fintrends.ru/uploads/posts/2019-10/1570987726_alimenty.jpg",
-      "https://regionsamara.ru/wp-content/uploads/2026/04/dc9e6251cfd6db2f9be4e46c1568e1b9.webp"
+      "https://regionsamara.ru/wp-content/uploads/2026/04/dc9e6251cfd6db2f9be4e46c1568e1b9.webp",
+      "https://progorodsamara.ru/userfiles/images/image-10-2022/na_fone_rakety.jpg"
     ],
     "hashes": [
-      "44c4d373569acc3d2db95ac0d3e7e54e42e8ec45",
       "4025d7e39481562522f498db8e06179f6cc081b2",
       "552409a6b188bc1ab80d47ea17ce75df07ecfc5d",
       "ce3373c3bd5944eb74e66e804c4c2ad74bbec61d",
@@ -616,7 +616,8 @@
       "d7debd8d2d05745dbe2af631496039b4d9d38164",
       "f1e54c683b0d372fdd2be213931c687d3b69f5ba",
       "079a8ee4bc9bc79cdcb2e7d0a5319257a570aa7b",
-      "5a439a580be92d604242eda90b3cbf424bf5f47e"
+      "5a439a580be92d604242eda90b3cbf424bf5f47e",
+      "a69090d076fe891c98669207febc58509dadc4ba"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
