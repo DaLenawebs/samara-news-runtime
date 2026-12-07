@@ -1,47 +1,13 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "images": {
-    "bf2dcb0b61f9ea3da25d769577db9cee": "AYCBlWa5ndxnd-fLLZ4ZXnQFrQ7jHP4te5wO26qYua78OI9prFO7u7YUyoAqnsfGqKTMFFGPzpakTaXg6qkx6S8s-ELKo1G8devI4C4Xq72cYji3x8m-pyKfoRB_NlA6F3UPjDBFlTAwqMWAIAtJrjHL47LLD1mxWZqorZzABHzgJE0",
-    "ab81e41d8e32d468baa822ca4321d701": "AYCHlWa5ndxnd-fLLZ4ZZRx6R0zB_uq1oW8OQ1aIVvLP_oDaGKmwklCO_c3NmPVYxouITPtP8CpM0qJeseducRbcXv3qbUe_QftwaJhdEJ814J7MciHLn72xzKYQ0hK7G2BNKNraIw3KsQOp4LWHUZxadp1P9f0KxmsmZz7VzkDyONyMqjre2ig",
-    "f883cad7b478edb7618b313fc61da740": "AYCBlWa5ndxnd-fLLZ4ZjRDeOUhLr_ToRvrCw3y731Q3VGRbu_bYp_9bhJNTZbAnwM1INnqCaGIA-2OuObyPiFvOP08qwqQUrfE9oKDtLUAubWWDIKWbLEgFY3Ppb45NLWlY1GmZF1wRw_wsdXDtjZKHSjEY6aY18YUQnrRHa9-cNyw",
-    "641ff93738afa9afe39692040673d688": "AYCBlWa5ndxnd-fLLZ4Zt0vfZM0nKu7gmtjd16g0VJt0BuuPoqVLsAWvYl8FMuevooqjgKPMnYlsxJLoCZTXCpOG3kTIcYBi5kie3F-b0xQAkpHQFbfdt5oGu-iWKpwRh7puJ-xHaMifqKvrnrmuDdHkcKawT1ey103dpdSypOIQmi0",
-    "5706eb750363aaa41cf0e426824b40dd": "AXSVZrmd3Gd358stnhn5aZ9PWDxJppKK6iS1rQ1NCC6KEJZsr3W9AOnmaZ6iTPg3gE44M4v5fvCmvv7C3aAB7aAok-R3NB4-RQ8sPtWb02toZnswbmw6dQ1_jct-55xxccIusSiJNHYK4dhVfMaJIcuS61_F",
-    "64be0e052e7e6b79ef58bc63e8c586ae": "AYCMlWa5ndxnd-fLLZ4Z2v7KFhSLy4L_gkXTvyWLT1m69sMBa7E_tII1eSQr4EOOnIw_6IREV3Gc8dT4OkQXGUGI4Yz1MYMcrb6IBQgbTLPsvzzp1MQLoYVkcA3gtvZT_OhwQspaLK3K1MCw_NFF3xsTpSc2mAJaJvpLM8qfEdiX7kezvBYv0ic4Tj6Fpw",
-    "f596181969c2ecc3facd75132fa65455": "AYCBlWa5ndxnd-fLLZ4ZAaBYrcYxITz3XQ_DZKI0xRmbu5Ebo6aIx1q3OeUSrO9uMzHzu6sRA94TcnnJ2To1WZZq3MJsHPxnQF00wTpoDHR_gRdDLuTLNj-CDcfTerGkh18hRGysZ-lNJYYSJkFH8w7CHdODQh0TVdeWe92IbgVD_us",
-    "7fa3926a71879607aaed2f8de26fb42d": "AYCBlWa5ndxnd-fLLZ4ZfASfvl2_Q8_GK6GESnm-EyNL_eXvK_MKYdYw_jFPkHZbqRLdS5WqgMSWdmPfHSEpGRcpMj82cxGP1e7N5zm-aU2XJgIdmIv04wScAx1t4qk4Ow-AGy2I-GGUJPcoLyOWO5l7TPPophWc1x2RSzLttjJJTxk",
-    "b93ab03d7cbc032ef3ae899896c0f167": "AX-VZrmd3Gd358stnhnErqZjCCvtczxwzRV_8iazsliigZ8dpct3dgKMWaBAAH3bWZ3p8d_dKu8Pa-sWgGafhl_tEzSf3xxNSpr4HACJaTdKEbZhN2ZhW91MOb4axbwtRPYdeKS-zg5sLT-_zCBkpl2Tk7Yk4I6dYkiFK3XVx-Q",
-    "868e654a39a672d63666e8c8c9ef5f1f": "AYCDlWa5ndxnd-fLLZ4ZC92LCnYjapxJuv7oVuEMsglrC37tkOfnuE1p7V9Q1pDjVbzwNlNneeD3HNAB4a0vJdHkEK3UgYOhlfJW7LRW4OTKjkH7fMOTKxwZliaeMd1a64yvdREHqCKOMIQ1Vq77cssr48rn7QjC68UO-be_tXXCWzpqwQ",
-    "24fb04314612cc2c68dcdae8250a3782": "AXSVZrmd3Gd358stnhl4HgjITnLv55WmZZwj92EmUGkgLG_cyzNOLxzcAXKJD2cJe_PVKOsWHZALuEpv6iy1KVcWO1lV09DtkZyMAxVbiwqXeaNBiPZ0M7VNIZBhGDzEu8y6wVWt4AN6L4Ae0-rLYKoS3jaF",
-    "2bf73d8a42fb25d60e47700998568f35": "AYCBlWa5ndxnd-fLLZ4Z7CI-LnWNrkHUFH4BOkSXlXCejidxo5xtXOJ2qPAHBeju2CBOyz8bJYZC0eQcEecCy34DWWVxLFwfh7iLpVQmhZXzwojfUwg4z5HWA0zV-rdQrtLZSj1y9kBV29C51KOq_ooPH7iTIVGBATmw1uanE5BalGI",
-    "1f69db8d8fc1ae9111eae60eb1f76366": "AX-VZrmd3Gd358stnhmLdx8bUFZifBq21a32LBxyUXF1FwgEg1llJSTXGdOC_wXsZW3RK1oY_6I1AtbvgS2QqKYzNv055ScsK4d2mUQa5oc7_P1z1Y_UYqlI844uoSe56Oe8qol8yFH50r8Ea3hmXzUt-O5Zz15LfCbvthXpWUg",
-    "eb01a77881476a4239e6392b43d7bf4b": "AYCBlWa5ndxnd-fLLZ4Z62ErEY1NuV-SrHzNC61iqW7RHZmx20sf-xvvMDFpY6o9xBKXIG7Y9QFT_35vfCVMt4P2WYx_0RZRTMY5togHjS6g2LRSnqfBxeC-S6JcMiaGasvxEojkFHH_NHtlHxARniqmByHqq-ByHVbTwPkGu9AHJ90",
-    "e07c94a915a46e448f8898e6a15f61d8": "AYCHlWa5ndxnd-fLLZ4ZjJfAeMMVGtms05g8tbRFiisFZxGPIXzKpZHogLpp5NctlkgJhHi_l0IryrlNCBdUkKheOeLd_IVdaYI6W2yB2dlYuDLA7DnmG9xJy8EmJak_WtqpiN3NwWK2XlcbKTYyDskDnHiUXafoSlbmOX8x03yUQ3Hxxg67iNo",
-    "45624a38444ac48451f0845043cb73b9": "AX-VZrmd3Gd358stnhksnAB0bID3Rv6XnLzILBNKUHYRkMH_T9E92ynx5_RPBVzxoFJPK2TtawqWt7_adRg5s6xwhhrpRfN-BhiqxBDW0ID46yqbyq3cikiIyYVG3XdyXqEWMKL6m8r7tjR5LJs0X3REwFewXnbRQ3vdzECgLoo",
-    "40b5c64c12623c2c7e901d62cedf79b5": "AYCBlWa5ndxnd-fLLZ4ZT4tWrZFTizooG8esXBR5vXEPrD6IvQ33digfhCt4FscKdskvnDjHEZsdlvvqvo7z6h-W4Xc4UHTv4smn8O2cANmEe3hbK78hVAqah8K_wKo1BIwJbGmiLrdi4HKzbI2QOJhTh6adY8JIYlR7xU70KVd9jog",
-    "2486fda99872e518bee4a60174334385": "AYCBlWa5ndxnd-fLLZ4ZgTVSksQWqEB5AsAWn6WXtgYZ6GciWRcrHOD8rPFxINHSpZVSVDyhUCl2AOFU3ZeiuC1SeqUEsEnRtRQuu6jnvDhmXCNcQBhY79r-aiJmeWPCVVXHChw8Xq5r50dZoGWRcit5ycVo9dRcPMZqTbxclItn8BA",
-    "3c93319c6f46461d7104eecbe4497a04": "AYCBlWa5ndxnd-fLLZ4Z5hUgzaZvtgdXmeh0US6GAsQL4_ltGBHyUkjWRavepQ8ptrhXhonZVgtaSINKFodtrxY-jrXYxo1LGctL0tMeJe9Ub9h-gUxX4s31shZm5eOsMYlkQ3YY4rR0iS11b-Og_CpEydThm84u9KWxB684DGmEFfQ",
-    "4eae404f3695ff8a116e627471ab6f49": "AYCBlWa5ndxnd-fLLZ4Zeylvn_49APsc-gfjq5ROalydmnoj7p5FUlBDODaVeaZmYxHVkntN8e0ffxg3T4S5-fDGnspfJ0euCHzA2wtF3DyHv-u8FrdBrqnQevU9mzflXKzo-OHNK8MGaU3-EGfG2ugPkZ3EdhrfvzSMKawSQXobQSo",
-    "3b9a40ebd6726a38955599203d03840d": "AYCJlWa5ndxnd-fLLZ4Z4gSpJfz4IwTMF-VPH331LrEmvN89N9xxS_CNWaAaPnoSh4uvldesJVAkn3x_jCE6JZ_xLDz3TJgVrOSfHjhVD_QrYUte2W5Jj-sXs0G3Rg7HfiJwJUEuDZMlwJuBu5JCGLLitJ_jOA8yjbhz0-Ma-Wk1Mpb6kKnw-dHYCA",
-    "80deb26696b527a8063cb5f4a8b039f0": "AYCBlWa5ndxnd-fLLZ4Z1idvmtpOKpPZ0QaUhavm4n3aWJucGU1IYAauDaaBSlsJHiQ-bBsi7iJiaGjIqukK96JgNNFkYqvi4sbmonbbSGk9tnlDRx1LjxMfhmCaNlW5A3UsT9FTh2pYL5J4ba6ayR4E4H_fwIyDx2dLqJ3K6hXRCHs",
-    "539b810484cc7272a72ee5382cde0470": "AYCBlWa5ndxnd-fLLZ4Z3lmk5uPjOy4wFQq5o_26qmBBHSmWv1GyWmrg6QtWYqEa_wGegBrrm3ugkZXmW1mb8AGxYUYMOm8YzfOi_FFdkX1S40dkOyuBV2nad6hT3wre-xXT2UJ96oCIubkWIpyuIbDYiyygflYyXug_tp3RRgofSF8",
-    "d95620067f0f20b341d5c9d588f64c93": "AX-VZrmd3Gd358stnhlTeROE2S2Jy5YT-cFmn8Bzge2ex884PWo2c5hYLWh_hCQggvW81uKsGv5oeORApV4SUoXHsQqdKhJ4vff1wUpGi366hv4C9MpsXyVGJN1EaCY2-OJABTzMWuF49hnPm7xsi75ZTRFgYZ9cMXvSe4iUBkY",
-    "52b425ac3b7c455a40df1746bcb87ccf": "AX-VZrmd3Gd358stnhlupeJTRJZ1_nfrm5tazGfWi80ZtkVzOgdPvAfGdmwO7YMYxvFdlwKLH73nTVsmg6MheXpuZ0Bld7KcePRRwVR3wpdpEC3VFuIa0rX6FntIsPWr9FekFSXpyIJ-JwVZZ8tI20mVWLvPlg2DVKp-DZH7q9I",
-    "84167fedb7cd584733bbd3585047849f": "AX-VZrmd3Gd358stnhnHBksMWqacK6pYkuuNksmgDZ22L0wSQWrroQo2UUp6Bku-hHE-mYAMf7UmMe9e47z4yql_MFkrfk7KFyR9SERQOiy0ah-ITfP0TyMGr9nReJBm5JDvf7lZE194QZrR1NC1iak_xpLJGOeLtTMjkOHcJJA",
-    "5f433870efd8a2e60708283399485d9e": "AX-VZrmd3Gd358stnhlP07aKlC_gdacyDoZRcU4RhjpeSdSlkmzWM4LBujMeJSJTHq3HbiIQEsoOtkPJ0_u8lS4N75gSFiAhn9ugpP0UrwdyXkZ32aI9Av7q_1wz6XEDXFevyPjIdlIkh3vGZ9_f6GWMuGi4KRC-vq2g_7GyHmg",
-    "b797f2a17e2e9fa0d8369c3cdfcd9fce": "AYCElWa5ndxnd-fLLZ4ZsoVAiWAT8-ipqK8kfbFgdNNa5w1ZyeikUCa7ZZ8Xg-9dVEokUkEeXj_iYyEoqIM9MZu9nJE1_ALAa783TG3XNWXhPHaE-ETNPQxbAei66cuitiAFOpPzmiUgXYyurp-sVDsJBlXGZ8DJRZpRQda8ue7dd5NF0oE",
-    "55fe1ea542b404d27c4098d1f007c0f1": "AYCJlWa5ndxnd-fLLZ4ZRf0-4cQI4riykcD2o_W9Xs9w2xn5HN5vZaCkybz-Ay-b08NvQsm6Y1Vo9a9d3gFghvaaT7DgbZLVps3ADL8rQpNeuJAbgjeAtEGDbzUbwag1rNAl_UlexN40sJk7Nukjehh3NQw0fzJbvZiIJDwlKFIFKc0L-suFo0yQYQ",
-    "caf0a4788d7dd344c819a679f3979ba0": "AYCDlWa5ndxnd-fLLZ4ZFHKxicKqavbpqSWCgLNAUF64u97UeFMNn7_R-u18dv_BXl-C6Hs2VPtxeH2fUYks8_aSJMbQKh2EFM-A8hA09bTNjkxPKojMCToEpzv0O9a-_wK809DtfLOOAjjN5i5haHlBRskzyI0bhIXw7GG-spCXEF-kKg",
-    "80e239565a9289e7bbf22eb049a3c456": "AYCBlWa5ndxnd-fLLZ4Zm6Rmn6K8f7vCkqAuVhHOyAoEi7eiVkBNDxqQMxE_nxd511zLcDpiKSdd5rJaSMkFopK_IDthUSMeF7Ys6JN6RjUWDY6bUC1HIXGYwXxW7ghs0NWsLGFRTtu6O0-d13E2GVJuU0GeUhxbH-A37U887RyggEQ",
-    "0cec57ef011746273b41b6757db175a2": "AYCBlWa5ndxnd-fLLZ4Z3xN6KYDFWwyjg-0f9AAomhO2YnT4f78I0bMbYciOXKMyWkDMjMiPaMmajOmcURq9wvJvJD2dneThYfZciIBKHBLqTJTu-lMoHrbid4gzFN6HqqrJCmOWVrF42Tgn5hiazr3ASDpDRIL1N8fr4kZXCcDTdb4",
-    "b7b4745feab84a0dbdfcd1249df66879": "AYCBlWa5ndxnd-fLLZ4ZSwLg2CLesVwt1P7EIl3Ao4a35LpwCwNnEm87zC64ocUXQkupou9tB1Uj-a7pGmw-GQxibv8kOCkCALU_puXKBXE4ABAJuyJYwj-M00k2GXgmx_AiladrT0tmfLjYXh1IukAuWRS7kTSU8OaAAAoDXDcs2vE",
-    "c390f4f548abf392a284396788421938": "AYCBlWa5ndxnd-fLLZ4Zjzboa44NNR72QqcNrZZw4airwv92sQWkA_stUclrJ_WYsY9fRIFO5V7I57mzpqjsFuaeKbdk40Zg8zVzdJI5b0waUV-OatsPy41wSpoz63mBw7iygg4DkmLFab9lXY2-YO3qujpufUACf5yjlDU2tSPOa4A"
+    "6bdd2a3c8e44220e839044cbd7f06f6b": "AYCHlWa5ndxnd-fLLZ4ZlYE7qFkpoutcmJuIS35OlxvGgPuRd8XaxGlQDwzCzCqQu7W1lJQSFlKdR-jVIMWZ0rec5W3XVsde7cbKfnjgxbx1RPWJcBHsHrThNP5-JPFAtsoQWKdUqPgsBsgaVwqoRWh5TbRcVW0ICRJCsSolfOlLwAPFRtaVXzc"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://s.poembook.ru/diary/4e/6a/9d/1b98e5117b98fa68b2e809d0d4b0d7e4a768f148.png",
       "https://haknem.ru/wp-content/uploads/2024/06/migranti-rabotayut-na-sklade.jpg",
       "https://cdn.radiosputnik.ru/images/07e5/03/02/1599635763_240:0:1681:1081_1920x0_80_0_0_6437eab72a8c1fbd8f58dd0027cb1b0b.jpg",
       "https://a1.drive-data.ru/bfc052es-1920.jpg",
@@ -340,10 +306,10 @@
       "https://view-photo.ru/wp-content/uploads/2015/09/DSC01003.jpg",
       "https://samara-news.ru/img/20261204/ec5d242ef9133024a7c39cb087647d41_o.jpg",
       "https://samarasuper.ru/wp-content/uploads/2017/05/13-Dom-spetsialistov-skver.jpg",
-      "https://vse-na-katok.ru/wp-content/uploads/2023/01/naberezhnaya-samara-5.jpg"
+      "https://vse-na-katok.ru/wp-content/uploads/2023/01/naberezhnaya-samara-5.jpg",
+      "https://tvsamara.ru/i/3c/3c94cf31096568e869e394f0885fe0f3.jpg"
     ],
     "hashes": [
-      "98a50e51d2a27298f8048fec17da76e19700dd5b",
       "5db9e7864876556c25f76eaf46b15d8b11a91c39",
       "9b92ec11af1883b032b2755a1f6c69a583900e3c",
       "ee722a99470e462b6bc63b294794f768795eaae2",
@@ -642,7 +608,8 @@
       "838ce8dcf4909eb29dc55bc3b7e30fed198e0491",
       "19120b7cdc8eade6318c141af6a859fbfe3d25ce",
       "2d2e29b32c22e9153bf902fa2f0ced49049aac0a",
-      "be5ae32fbe6e1b5daf826e11250160a809b085c5"
+      "be5ae32fbe6e1b5daf826e11250160a809b085c5",
+      "c6e63eefa9797c63a8a072be92a6b4866bb21d3f"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
