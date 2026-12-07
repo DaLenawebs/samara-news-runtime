@@ -2,14 +2,14 @@
   "date": "2026-12-07",
   "images": {
     "6bdd2a3c8e44220e839044cbd7f06f6b": "AYCHlWa5ndxnd-fLLZ4ZlYE7qFkpoutcmJuIS35OlxvGgPuRd8XaxGlQDwzCzCqQu7W1lJQSFlKdR-jVIMWZ0rec5W3XVsde7cbKfnjgxbx1RPWJcBHsHrThNP5-JPFAtsoQWKdUqPgsBsgaVwqoRWh5TbRcVW0ICRJCsSolfOlLwAPFRtaVXzc",
-    "7d543b7d4a264472dbba3498848bc16c": "AXSVZrmd3Gd358stnhmt5AFf84XJsU5Qd30PDCM0R4Hmjt0e-biAIbhYNHqADNyeZ6maLD43NQEnWz_rYx5N8mZUpDH7md8snXmmLIIXSCinr76IiIcax2sxtQicdTzGCzYlw5VIz7-cqT4Okr0LU4vrjjhq"
+    "7d543b7d4a264472dbba3498848bc16c": "AXSVZrmd3Gd358stnhmt5AFf84XJsU5Qd30PDCM0R4Hmjt0e-biAIbhYNHqADNyeZ6maLD43NQEnWz_rYx5N8mZUpDH7md8snXmmLIIXSCinr76IiIcax2sxtQicdTzGCzYlw5VIz7-cqT4Okr0LU4vrjjhq",
+    "f8ec1393356708b2bc59b5e5919d9f0c": "AYCBlWa5ndxnd-fLLZ4ZPPAspb7lcjkXpBnorP5wxPNGUxDVGDKIfvEPyq4zJgeOhTPwwBZJXsWEZrIhue3seCkJWAEX5XJLLMRStPiFrAr5O_Gb-NJfv-g0ohDDi-nvvuFqqI396x8csNx9apvt13PJM2Vzofa4VDD6DlOAYmlr_8s"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn.radiosputnik.ru/images/07e5/03/02/1599635763_240:0:1681:1081_1920x0_80_0_0_6437eab72a8c1fbd8f58dd0027cb1b0b.jpg",
       "https://a1.drive-data.ru/bfc052es-1920.jpg",
       "https://files.sudrf.ru/1159/user/prigovor.jpg",
       "https://static34.tgcnt.ru/posts/_0/2b/2b8203fc914438d6379dc6cd975fcd9e.jpg",
@@ -308,10 +308,10 @@
       "https://samarasuper.ru/wp-content/uploads/2017/05/13-Dom-spetsialistov-skver.jpg",
       "https://vse-na-katok.ru/wp-content/uploads/2023/01/naberezhnaya-samara-5.jpg",
       "https://tvsamara.ru/i/3c/3c94cf31096568e869e394f0885fe0f3.jpg",
-      "https://sun9-52.vkuserphoto.ru/s/v1/ig2/Ed2Fe6duLOGZ9RXPwCspUBlHR4FYd_HsafS4G4Yi-B4xQsl6AAgY0TsMQ8kovhoGuRY1XHWenNPZ93oc8TJ2pjrU.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,612x612&from=bu&cs=612x0"
+      "https://sun9-52.vkuserphoto.ru/s/v1/ig2/Ed2Fe6duLOGZ9RXPwCspUBlHR4FYd_HsafS4G4Yi-B4xQsl6AAgY0TsMQ8kovhoGuRY1XHWenNPZ93oc8TJ2pjrU.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,612x612&from=bu&cs=612x0",
+      "https://sun9-56.vkuserphoto.ru/s/v1/ig2/xXCOAvx_YX2UhbkHC99BwxwKipjpsp92I2l_mziZigt9y6sfDUFiwKMeoBfAhZh84XX_HaCy2Id9JLCw2dswxvly.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,807x605&from=bu&cs=640x0"
     ],
     "hashes": [
-      "9b92ec11af1883b032b2755a1f6c69a583900e3c",
       "ee722a99470e462b6bc63b294794f768795eaae2",
       "53205139cd5eac54888351d2bbcde5643cec6a6c",
       "6aef35eb700a60b4134e0d8f85ad18c1f2d9138b",
@@ -610,7 +610,8 @@
       "2d2e29b32c22e9153bf902fa2f0ced49049aac0a",
       "be5ae32fbe6e1b5daf826e11250160a809b085c5",
       "c6e63eefa9797c63a8a072be92a6b4866bb21d3f",
-      "dcad99a2314ee8173b9c8480f9192507e1dcbeb3"
+      "dcad99a2314ee8173b9c8480f9192507e1dcbeb3",
+      "e5d76a7c66e1b1128e8dac4a010a71082d5ee56d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
