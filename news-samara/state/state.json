@@ -21,14 +21,14 @@
     "3e679d17857b6de2efcac5d0007499e9": "AYCBlWa5ndxnd-fLLZ4ZnNRiBkDZF-juSyr5W9ZshADosiU56QKbqQbjGVn3DqLGskUq1RE9Ag6Cm8DOaaktXd3-GItqIght_ChBCzkkAE3edphYdzNhy5PqG_mNfr7H8ec4Uz4xje0ehGVKkBSIProaCxeAIAOzB9_9NFNsWnWz2AQ",
     "f0e0600d8e399a3aa2214a35f52db0c9": "AYCBlWa5ndxnd-fLLZ4ZYO8rRwm-nWFoocWnl9pt_efKKsBk1DFu-CEoY2aJYCY-zyNMQVBtJd-AOLPBEgT0BbILly1vuv2HML1eebAIBVn7R0z1RTfwvKUoeIu2lKZWD_PTOdnJjBXMRsrijPyp5NnOK5VSLdgeMcJ8kr_p2p3tYaE",
     "6641ef7771b047a42f15871b93f77f1f": "AYCBlWa5ndxnd-fLLZ4Zr5LxQoI42zNxYtfKJ6pOKYZSucpfJ5WgUZo_d6fDdVtwzGuMSgNT29tfaf-gTg1ACVMcl0N5IHp_EGI9D7etGc2vpbf_O72O0DW7T2ePbknFyShIsJg_vM0yq2G5cg-yBxcFVkYx1bl4Am6uRKL5ATv5ssQ",
-    "7ac7d8842b41ca97aeaf838c2a8b1758": "AX-VZrmd3Gd358stnhnZlfPye9dc4-Mk-CZHDxu0mn7RY5O4WQZVoEzj5jV4OHhwnSh-SvuWVguhtu9UERXWiDnq9BK9R-EDuLBDcvq-M4EUo3iMX0-9oMdL7jE4tOpjiWwFWPWwog5qzs9tLHnemG643G3aLP2t-S4_WEkqbkY"
+    "7ac7d8842b41ca97aeaf838c2a8b1758": "AX-VZrmd3Gd358stnhnZlfPye9dc4-Mk-CZHDxu0mn7RY5O4WQZVoEzj5jV4OHhwnSh-SvuWVguhtu9UERXWiDnq9BK9R-EDuLBDcvq-M4EUo3iMX0-9oMdL7jE4tOpjiWwFWPWwog5qzs9tLHnemG643G3aLP2t-S4_WEkqbkY",
+    "4f3510ebf55339603823465a25c5e7b5": "AYCJlWa5ndxnd-fLLZ4Zq74gNiY248zR3j8vV29zMj5w-IfXbGf2HV2oLcnL_xnenGI2BVgDFQ5AIhz_BjOWKd3Tz6lIPE1dMZmO1SGb7fRvsZzGO21m5uq-SAWvupFWH_sj-NaoBdoegZ9XU-hAu56ttcUOrWpAN8A8upFWWi3fXDh0CXoaEDhtzA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://vedomostiural.ru/uploadedFiles/newsimages/big/photo_2023-03-09_20-31-17.jpg",
       "https://www.scat-tv.ru/wp-content/uploads/2024/12/Oktyabr-7_Samara-novokujbyshevsk-1.jpeg",
       "https://sun9-49.vkuserphoto.ru/WXA38jD8aRQaFnEPbY1NWAII9sQI3RaAKuyjNw/3wCuRSl5kw0.jpg",
       "https://novvedomosti.ru/images/news/110874-news-image.jpg?1767976761",
@@ -327,10 +327,10 @@
       "https://tvsamara.ru/media/news/8690331-090306122026.jpg",
       "https://shpilenok.ru/images/photo/30-W2VZUXZ3VDZ5IN23EUAGCEY37OBPQTXH.jpg",
       "https://meteo.visota63.ru/uploads/photo/link/2038/_K3A4733.JPG",
-      "https://photocentra.ru/images/main74/742550_main.jpg"
+      "https://photocentra.ru/images/main74/742550_main.jpg",
+      "https://olimpiada.ru/files/m_foto_vos/14514/NCFU3948.jpg"
     ],
     "hashes": [
-      "9d9db7555d95b03d39faba4fe2074741969b97fd",
       "1a37287628542ae73a830ff0678278070800030e",
       "6eed84a082c1c1229ec64b9e71ee1c4748bf6d8e",
       "9c82d8b8aaddaa60138513ef70e363bf9bca95ce",
@@ -629,7 +629,8 @@
       "d3432a224d10cdccaf75c223146af7fe212af5a9",
       "169e46ba476fadbb3e0aa8054193bd304666dd78",
       "f7453d622e4db1796722bbe64daa57d1db0fa01f",
-      "caf5864e909bd85bb7e7e5372d606e39d732e900"
+      "caf5864e909bd85bb7e7e5372d606e39d732e900",
+      "dc348e8b8ba8d6c08015707f94057c8a6fe8b734"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
