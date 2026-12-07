@@ -75,8 +75,7 @@
       "imageType": "object",
       "imageQuery": "бронеплёнка на окнах школы",
       "imageSite": "",
-      "imageUrl": "https://aif-s3.aif.ru/images/034/635/8b3cd7c6aa496658601f9ae01afed5eb.jpg",
-      "imageFile": "news-samara/output/2026-12-07/img/2026-12-07-0930.jpg"
+      "skipImage": true
     },
     {
       "time": "10:00",
@@ -88,7 +87,7 @@
       "imageType": "illustration",
       "imageQuery": "иллюстрация суд деньги алименты",
       "imageSite": "",
-      "imageUrl": "https://sun9-13.vkuserphoto.ru/c840127/v840127543/6a7af/TDYBKxYfUXE.jpg",
+      "imageUrl": "https://fintrends.ru/uploads/posts/2019-10/1570987726_alimenty.jpg",
       "imageFile": "news-samara/output/2026-12-07/img/2026-12-07-1000.jpg"
     },
     {
@@ -101,7 +100,7 @@
       "imageType": "object",
       "imageQuery": "торговые ларьки у ЦУМа Самара зима",
       "imageSite": "",
-      "imageUrl": "https://ic.pics.livejournal.com/hazelsamara/26762755/280817/280817_original.jpg",
+      "imageUrl": "https://regionsamara.ru/wp-content/uploads/2026/04/dc9e6251cfd6db2f9be4e46c1568e1b9.webp",
       "imageFile": "news-samara/output/2026-12-07/img/2026-12-07-1030.jpg"
     },
     {
@@ -127,7 +126,7 @@
       "imageType": "object",
       "imageQuery": "чемпионат Профессионалы награждение",
       "imageSite": "",
-      "imageUrl": "https://sun9-4.vkuserphoto.ru/impg/4W77c4sMdIaQ9MKMUwjXmpLe2OhMSVV5Y6f6lg/2Zjm_cU188k.jpg?quality=90&proxy=1&sign=1607cbe38c6fcb0898812c7d8a789837&type=video_thumb",
+      "imageUrl": "https://st.volga.news/image/w1300/h900/max/ed75e9a2-6b8c-4a58-8f2b-01967cf54d25.jpg",
       "imageFile": "news-samara/output/2026-12-07/img/2026-12-07-1130.jpg"
     },
     {
@@ -140,8 +139,7 @@
       "imageType": "object",
       "imageQuery": "армрестлинг соревнования медали",
       "imageSite": "",
-      "imageUrl": "https://www.vest-news.ru/upload/iblock/ca1/z81uof7eeld2a4e0nktnj3ezuqamwrz5/1000044913.jpg",
-      "imageFile": "news-samara/output/2026-12-07/img/2026-12-07-1200.jpg"
+      "skipImage": true
     },
     {
       "time": "12:30",
@@ -166,7 +164,7 @@
       "imageType": "object",
       "imageQuery": "отключение холодной воды кран",
       "imageSite": "",
-      "imageUrl": "https://nmosk-tv.ru/wp-content/uploads/2021/09/kG7YdGIGbFqPlALg0IqO-k0mRvq1zyIn.jpg",
+      "imageUrl": "https://testgkpsp.tw1.ru/upload/iblock/885/8856047687ee6fee7976c640a366546c.JPG",
       "imageFile": "news-samara/output/2026-12-07/img/2026-12-07-1300.jpg"
     },
     {
