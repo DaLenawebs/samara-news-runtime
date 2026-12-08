@@ -30,14 +30,14 @@
     "8dd943e91ba6e9a2ae363a842abf00f0": "AX-VZrmd3Gd358stnhkpOn8xre3K76kiOZscDOGbeuHkI4Uv4l0CbmFn5TyKF7mPpC-83zMcw6e6kxQS_DI_vL0Wgwxa57KV2krmaPseWOOJklTN6pA6_pqM-wDUT3ddqrRLaI7Q4AFRHc-ff5DgugqD7ERmtxakuPLRHhPv7aE",
     "49bf25e897ae333928a4b6f90cded1fd": "AYCBlWa5ndxnd-fLLZ4ZRGktMPiqkAvt5xEwvOHVK1FjfyvOrkXKjYDg7npplg8SqQpAEMwMgXcpbdX3IRR3K7IYa4nH3AWoyqTtNCV0twmdKGoNOzUzAIyvZxfe0JRfXu7cCdIL9BXUGagJI1OFm27eq-RL9bRNbAi74T0KyLuH_3M",
     "d1440ba3c8a3d7eae1f5716afae9e6b3": "AYCBlWa5ndxnd-fLLZ4Zv6KaMWDIpxqpXlvcirikgBsJROjEIwwcJq_noEWssoAdS4ODH4McCw0AU6OYWdKUnki3O5GU_U-r_RHM3uf4R-0T-qGa6bBAD2DoyZa0iBlp9Urqt8mFKRcnKJvK-qFUrwOsg5420EimrxWwgFkc-RRJxDk",
-    "c2fbf7efd4d35b4820963ef64e7f2af6": "AYCBlWa5ndxnd-fLLZ4ZZ1F_ds2uYVrXfZuc-knBV7_VhH0DCDYeH2FhI7z-tDb7Zg4qTISNH3ZfFYCJzMNmHnhrPB6k15nYQHEnPApuEChozaFUg3IG42ALXLCgOnB0ZSfrFdAu_Al44GnNzNmSeVFMaPHMeWRibUJW0-HTtgyo78Y"
+    "c2fbf7efd4d35b4820963ef64e7f2af6": "AYCBlWa5ndxnd-fLLZ4ZZ1F_ds2uYVrXfZuc-knBV7_VhH0DCDYeH2FhI7z-tDb7Zg4qTISNH3ZfFYCJzMNmHnhrPB6k15nYQHEnPApuEChozaFUg3IG42ALXLCgOnB0ZSfrFdAu_Al44GnNzNmSeVFMaPHMeWRibUJW0-HTtgyo78Y",
+    "a1de56cf98bbb0ac0d42a9ceb1e28084": "AYCBlWa5ndxnd-fLLZ4Zu48lDOe1ykWxM5vMnQokezHakfaUm7w_WrfxdRCO1RU8Y7NxZnH6cvD_-HPIs2PZsFAbWFxsks-kVK6D27Ik5eClf2P-Wt2QbH1w7E1xCQMV2OY0shLpdUn-2AIDhrRzYNfSbVSCudUgpXnCXm81RKU9p2o"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn1.img.sputnikportal.rs/img/07e9/0a/06/1191051834_351:0:2399:2048_1920x0_80_0_0_7b9656223fc8b001eae157a7e6fba7ab.jpg",
       "https://sun9-62.vkuserphoto.ru/s/v1/ig2/CNFnyrIuwW_APDc3z7dGHFolDBSuK8vJd2tMFSGcaFzA0Znx0Qq49NJgczdPMuDlILKGscTiLl4hdxh4wjMcJ4IK.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=640x0",
       "https://hotel-rossia63.ru/wp-content/uploads/2025/04/2048px-Samara_cosmos-1393x2048.jpg",
       "https://img.meddoclab.ru/img/a6/a8/600/a6a894094ee5abc2a02541ae08f2477d.jpg",
@@ -336,10 +336,10 @@
       "https://cdn.radiosputnik.ru/images/154824/09/1548240978_0:161:3070:1888_1920x0_80_0_0_a1f6f0a7fbbeec9c42b820b4b404bf88.jpg",
       "https://aif-s3.aif.ru/images/026/804/381599c9a10d5c89d95df843292e2f28.jpg",
       "https://senatinform.ru/upload/sprint.editor/705/qil3smzl33249d5jlowvygn8wboxblpv.jpg",
-      "https://gorodovoy.ru/upload/upload/news/455588827404.jpg"
+      "https://gorodovoy.ru/upload/upload/news/455588827404.jpg",
+      "https://icdn.lenta.ru/images/2025/12/24/19/20251224193956859/original_6732d37da1e11a3c7ae9bbdd690ee05d.jpg"
     ],
     "hashes": [
-      "d5c118b414d4ba06c02759eaaa8e385690acf2cc",
       "346f0f94c9ccc3f4b58460fcbfedc809d6aa9379",
       "72fd1b9d3566b3f05f6fc94b554e021d5e22dc7b",
       "2876aa8aa5e6b48f7e6114ebcbc40770ac012e90",
@@ -638,7 +638,8 @@
       "5fe18dc07b35369346d96a5b07c8698696306013",
       "c7d891a434d2d140eeee7b59ed553c06e05c24f3",
       "c4155ad207e881122d6d82bc138c88593419d4e8",
-      "c2c4574ae5a50876ba006b5878fde52cfdfd6c9b"
+      "c2c4574ae5a50876ba006b5878fde52cfdfd6c9b",
+      "4f8375daf1f60be01ddb7aebef5a6c8c6e4a71c2"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
