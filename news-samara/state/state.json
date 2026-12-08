@@ -40,14 +40,14 @@
     "64c0fc35949c8cd8718d23405dd5a4d2": "AXSVZrmd3Gd358stnhmPNCYT8ANqFvgMg-YVikadVOchsqwOAFjOK04teSokfuOu7fFIOKN5djEs9eS5h2JL6Gy1jB2R3csZhoQBZbQR7kIYTOJAxj2rkXOWsRxN39Fls5QyZc55hNLc2E8EQ_fviUcE9W67",
     "48a1b0c1d8ff5f7c785b55006a8aa435": "AXSVZrmd3Gd358stnhkzr3y41IBftMd3l_KTTvp11cZPERpGQxV5K4kXSWjPDQyBS0qluGg7UFllBQpsZ53vBkvON52dyD-Fgp5Yv1WW6f1M5qRe3Xj__9Mci2Z-K39ZYdH9XeAUqGpc7N0Barw0xDIT56JU",
     "d8c69a51dbb9a63b34019512c5d650e9": "AYCHlWa5ndxnd-fLLZ4ZX1E9X7CenlFzexLPsIC8TXthCBpYdWlPBcJSHa-be3qKgyBohquq_z_I3AOpG327Nuw1eNfpGNj-Q0o1iBxC-djKM8wsxCo5POD6V7263DXvihwTuFftHJsVuSaTViihdeF3MBqGC-wyDKBRg-1GErskgRVQcir0UTA",
-    "b34a671385b665f819913ce4d35b8dad": "AYCBlWa5ndxnd-fLLZ4ZB1398DHx8YFvPQXa5fPg-Ag_Ilz5m5HSZxu_xTm4Y73pwL4CPvCTjdwv8EbfiQB3cMGCInIuPKioJB8VAtqAfD7078dAkvRfV7XQ04QmFfLKNy6jbVGgNhrHJ_7jRDJ3ax5XZ_leqwNGgZKrt2iOf7Vt6BQ"
+    "b34a671385b665f819913ce4d35b8dad": "AYCBlWa5ndxnd-fLLZ4ZB1398DHx8YFvPQXa5fPg-Ag_Ilz5m5HSZxu_xTm4Y73pwL4CPvCTjdwv8EbfiQB3cMGCInIuPKioJB8VAtqAfD7078dAkvRfV7XQ04QmFfLKNy6jbVGgNhrHJ_7jRDJ3ax5XZ_leqwNGgZKrt2iOf7Vt6BQ",
+    "06c33ef50394f8786522bf2dff04ad79": "AX2VZrmd3Gd358stnhn2Ysxdt5KjWl4cPiWhYUuhjCu1tePwWmO_0RTxg_BDiSX1o8SD2US5bipn4xto39uzCsjzxV1OSQ-ltuB_9UuGwsJxgm-AyPlZevs_HjNsr9btMSPsjyVb4mIFT8gfSDD2uDutnHqKg2D8odsfvctp"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://342031.selcdn.ru/rusplt/175/368/TASS_3273027.jpg",
       "https://cdn.progorod62.ru/articles/images/compressed/101c79974abee53d9c15e508a726e14d95f52b139a1e08055a54e431a09a12d2-1920x1080.webp",
       "https://cdn.progorod62.ru/articles/images/compressed/147981ded27b27876102de4855f3dace95f65d3d64e61118e10625ae5d64b6d7-1920x1080.webp",
       "https://img.goodfon.ru/original/5760x3840/c/2b/semia-roditeli-deti-priroda-progulka.jpg",
@@ -346,10 +346,10 @@
       "https://demosite.mz63.ru/upload/tg_bot/1710507602_AQADqNUxG61TqUt-.jpg",
       "https://tvsamara.ru/media/news/5088945-182225122025.jpg",
       "https://n1s1.hsmedia.ru/fb/98/0a/fb980af4b6184454236eed62f3862eca/2999x1875_0xzZA9LLDG_2775160388791421963.jpg",
-      "https://www.sportbeach.ru/netcat_files/multifile/390/599/FoU5lTjZz4k.jpg"
+      "https://www.sportbeach.ru/netcat_files/multifile/390/599/FoU5lTjZz4k.jpg",
+      "https://sun1-23.vkuserphoto.ru/s/v1/ig2/QSubkKZf_ldXahn5r2DiU8Pdz0QomV7TKUBTW2I1YjLqLbVwFC3oIQ27exLIBcug0J81jXY-qG7GEnDT2bTxh7EG.jpg?quality=96&as=32x14,48x21,72x31,108x46,160x69,240x103,360x154,480x206,540x231,640x274,720x308,1080x463,1280x548,1440x617,1800x771&from=bu&cs=1280x0"
     ],
     "hashes": [
-      "eb595e76f941911cf7a369b2eeb611b7f5666862",
       "09af6f62dab2359d1ca7dc510b86e352c95fb7f4",
       "2da938392c0a6c2df488ee6b72f6f7e4c204a4f1",
       "dfc2ed63c06992c583ac1e5c23d4370390f0bfcc",
@@ -648,7 +648,8 @@
       "99bc52e95d48ad87e472b180e28cd915680fb732",
       "6dcedbdb38914b7a4840c400682858127b26f5c7",
       "441d68679e8a62e4cf16f236790ee0c989525dbe",
-      "029c09aca3e7d544edec739725223236dc55ac53"
+      "029c09aca3e7d544edec739725223236dc55ac53",
+      "a9345718ecfeb7c539b4ff2e9d4372e399459062"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
