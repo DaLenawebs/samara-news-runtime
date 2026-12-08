@@ -16,14 +16,14 @@
     "7ae4f963ecbfe2640e8105f83d523dcb": "AYCBlWa5ndxnd-fLLZ4Z_iOjRTN6-BX73DGlBzCvHtuCIwmi9KkoXZ40oz0SkSE_pzXVXLldyJflt3alXEXCMUFfCPRWuyIwdLXyzc2FAlB85ekev5N7Ti9L8DMs6TM3jIeAmsaBFXavOuIkQ-JSJqYIRgLBUXCfbG2_LNX2M1wMHxQ",
     "db3df14224cee0b817b4f4264292c52c": "AX-VZrmd3Gd358stnhk4diQZZj9maCLu1EIFHMYcVfRB6eKr2V8gqpANjZXDpm6D-s1xKPb7MdNwS9ildnO4s_dVbNciy63yr1zYk915zuVGg8bTD1pRPzXK-84kkU07ZuyHUSW0UWHEA-Gq8toQlj2-HbwBGzJzbrtLdRQ04T0",
     "de52803e76ea4d221373f8c3fd871d31": "AYCLlWa5ndxnd-fLLZ4ZPLay4BNCU76ccTI468DVBGAJBCGIwXKh8r_cDQ9U-wYU1fsZsxOvQ4baXADJxwV9rASVUBMwQGQpsliP78byWYCFvNFEsJjxhJDlSZkL6EeOZq0_NO_kX31Coz7SESWQUOLnjogsvV2ZzWpDcDRzoY8PQKcSvy5Nny8vhorg",
-    "90cf8b84ec09d73a4237dbd9b9c9c086": "AYCBlWa5ndxnd-fLLZ4ZuBMjuJRhwzmKz7vJJDiALKsQV2Ov-pzVkU3pTGsinIHnQfqsE4Vys0YpxKPRduqgYQHGCibxh1FKe6F9AwBR3kTGknxmI0I0KwvgEu9enwsaXdXB3iso_dzT2FpR1Xbqh8XVLN6e9qkPuFIK5ok1CAA6RNQ"
+    "90cf8b84ec09d73a4237dbd9b9c9c086": "AYCBlWa5ndxnd-fLLZ4ZuBMjuJRhwzmKz7vJJDiALKsQV2Ov-pzVkU3pTGsinIHnQfqsE4Vys0YpxKPRduqgYQHGCibxh1FKe6F9AwBR3kTGknxmI0I0KwvgEu9enwsaXdXB3iso_dzT2FpR1Xbqh8XVLN6e9qkPuFIK5ok1CAA6RNQ",
+    "029f6dfd5c5650812dc93bbca85d70d0": "AYCBlWa5ndxnd-fLLZ4ZlH5mi-pvlCspiQOVv-fBhY6CLBBVGG7QLQLznxDv-JZbr8XTHlpBYcCL37KtLGQ_EukQK6DDe0ly-cR8QTLQMlMNN8HLm3QBotCFbEH4dxOLsZk09cNaSyNpKzClHUATmmhBPtyNUO4ImHZpBVOhogVbqwU"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://imtos-samara.ru/uploads/posts/2025-02/8.jpg",
       "https://sun1-89.vkuserphoto.ru/s/v1/ig2/mqQTG7y_YCqjlf9lTNo2FSE2HrTeaNAfGXjmEnZdNwINmoH5oixVviAT0lYz8Mkilms3_3gEXN_n1e6VJ2bStv76.jpg?quality=95&crop=0,0,656,590&as=32x29,48x43,72x65,108x97,160x144,240x216,360x324,480x432,540x486,640x576,656x590&from=bu&cs=640x0",
       "https://aif-s3.aif.ru/images/044/789/6e6e1625521f5d8b6dd06095bf5f94c1.webp",
       "https://tempovn.ru/sites/default/files/styles/portfolio_view/public/razrabotka_proekta_likvidacii_paroprovoda.jpg?itok=lGVk_SbE",
@@ -322,10 +322,10 @@
       "https://sun9-76.vkuserphoto.ru/s/v1/ig2/3dcyb0-NAhKKRAyZNtB6Dc1ko0eY40snfUu2BpdxQZNsuk7oXDxu1PC-jddy-SaSts4jUqQI-Anv8PEuROUeuFCf.jpg?quality=95&as=32x41,48x62,72x93,108x139,160x206,240x309,360x464,480x618,540x695,640x824,720x927,1080x1391&from=bu&cs=640x0",
       "https://sun9-43.vkuserphoto.ru/Sr88FIUQoxvaqHoWYtAfvMYypyjXdD6rNPmHYA/AHlVfdpWdVs.jpg",
       "https://pic.rtbcdn.ru/video/2026-08-31/0b/4c/0b4c0b81d6839da1f45d84e6a82d2ee4.jpg",
-      "https://musor-msk.ru/upload/iblock/a45/sneg-pridomovoy-territorii-3.jpg"
+      "https://musor-msk.ru/upload/iblock/a45/sneg-pridomovoy-territorii-3.jpg",
+      "https://rsk-piter.ru/upload/filemanager/1(5).jpg"
     ],
     "hashes": [
-      "5e55916a915bd46d2107cd2afa45a5bb55d46891",
       "105530f1773f9e624dbe852d5c2dcd3fb56bef81",
       "5fe59e0a430cb1b2555e9c75838b413681abe623",
       "c21a695138d5b88806750fb8771a4056701330d8",
@@ -624,7 +624,8 @@
       "94e856111b935a5efae11193464bd0d8717734f2",
       "883002233edfab2963b38787dcf950e9d33755ce",
       "66d214d92bd01ec5765de089d94dd77127676a56",
-      "09ca285b37864fa10b345eb362a34e9894ffd92e"
+      "09ca285b37864fa10b345eb362a34e9894ffd92e",
+      "de3a2e1c7644853c159a1a499accfd612922f7ae"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
