@@ -20,14 +20,14 @@
     "029f6dfd5c5650812dc93bbca85d70d0": "AYCBlWa5ndxnd-fLLZ4ZlH5mi-pvlCspiQOVv-fBhY6CLBBVGG7QLQLznxDv-JZbr8XTHlpBYcCL37KtLGQ_EukQK6DDe0ly-cR8QTLQMlMNN8HLm3QBotCFbEH4dxOLsZk09cNaSyNpKzClHUATmmhBPtyNUO4ImHZpBVOhogVbqwU",
     "9639484e052ab70c2343ab5cce21157b": "AYCMlWa5ndxnd-fLLZ4ZUzWOoRY_ZArt2lmqVTh-wwcDXCmKphj4VLzi4D4HsxvxGi6i6_6GKY4XEhU1_Xo7loYG_5SJkCRa9QLG-sFDcNRtuBpMbXsU-AVAbK4Y9JNx-5FPWHqRG-bNTSpxLE0gzWfL3wQy4mUAMQaRUJPY7uMruLRiIYjv0eziS3uD2A",
     "d049e806be71e263316d67697f7fb634": "AYCBlWa5ndxnd-fLLZ4Z7o7Ugi7EPF8LELG5iVN4qyOZbHCVzJCNDNlAOqa-TJHznX7gwMDWZvrkEY52QnqYI2zQCzGHnzVozFxl5ScasGf8r9fjvo52A4rCgf5uo7jApP1n9uzON1Ab3XFiLGZmZbAKcvmQEfex2aSsZrHGxjlh8pA",
-    "84d160ce0cf89efa674a3c01b9a2b10c": "AX-VZrmd3Gd358stnhn2uix5JTE7Kh8cv5yx0EdDGdrNBu9VqPq1kGiZ3P74-2pKyCL5oIDUGEDvcqqf6rpKWu5J0psexki-3GxgMKNBaPPF4SPDa7Cc-ua6CKj7ZqjEprPfZpqWErKXkcpnibNZf8ThWUtWKGFY7KrpO4X5aDY"
+    "84d160ce0cf89efa674a3c01b9a2b10c": "AX-VZrmd3Gd358stnhn2uix5JTE7Kh8cv5yx0EdDGdrNBu9VqPq1kGiZ3P74-2pKyCL5oIDUGEDvcqqf6rpKWu5J0psexki-3GxgMKNBaPPF4SPDa7Cc-ua6CKj7ZqjEprPfZpqWErKXkcpnibNZf8ThWUtWKGFY7KrpO4X5aDY",
+    "bd5e775bebea13094db3c9b5215a3f66": "AX-VZrmd3Gd358stnhlLg2tw96zDHEUpddlJoyFI1xXgWIg2Rv_DLAE2Nno3n2kHez5XcnjKHAtFrrQWoJVxuPVxNQ58pDlXHJt4pUPHeC68mZ9TTaRjxInx3UQk7JtzTtRESBa_PYcfgqGFa4vmTq39JWVKT1TVRaktcfGxcFU"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://st.volga.news/image/w1300/h900/max/6a944d51-f1c6-4e76-8849-01673b512588.jpg",
       "https://regions.kp.ru/samara/Itogi-goda-v-samare-2021/images/tild6436-6363-4366-b265-343737306230___2020___.jpg",
       "https://molniya.ru/attachments/4465e2f4de5c4c5e6a98490858e1579d369e4192/store/crop/0/0/986/658/800/0/0/0/6d0046cd63b3b463a8f0cf715c77b4543365ac5529e0367bae915feca2db/6d0046cd63b3b463a8f0cf715c77b4543365ac5529e0367bae915feca2db.jpeg.jpg",
       "http://aaaooo.ru/img/gorshochek_kashi_101.jpg",
@@ -326,10 +326,10 @@
       "https://rsk-piter.ru/upload/filemanager/1(5).jpg",
       "https://cdnn11.img.sputnik.by/img/102619/64/1026196409_294:0:2383:2089_1920x0_80_0_0_0c08648ff2a2ff96ea14ede32cba5c35.jpg",
       "https://progorodsamara.ru/userfiles/picoriginal/img-20221025142005-954.jpg",
-      "https://ed-ts.ru/wp-content/uploads/2023/11/zimnij-dizel-scaled-1.jpg"
+      "https://ed-ts.ru/wp-content/uploads/2023/11/zimnij-dizel-scaled-1.jpg",
+      "https://progorod76.ru/userfiles/picmedia/image-1773750084_0958.png.webp"
     ],
     "hashes": [
-      "937f8f2201137d654d50798ee90be5ae81ba31c5",
       "c38bc29b4a7d43d667f2a3a62a45a9ae9d8874d4",
       "e73f4ba6d173206ea9a4d6a33da8850f1954177b",
       "8af59920503058e6d87e5fad6c8b08a37bd81363",
@@ -628,7 +628,8 @@
       "de3a2e1c7644853c159a1a499accfd612922f7ae",
       "67e1e3d6e83eb9de5ae8d3a03414f63ba0cdb200",
       "873a6068b768f88bbb8b6244c1126492b3c3f1ec",
-      "223df839e161e6b00bdc09029e1ff7e14bab13a9"
+      "223df839e161e6b00bdc09029e1ff7e14bab13a9",
+      "a56c75541cfbc626814d949d6bd1f5fa49b5b78b"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
