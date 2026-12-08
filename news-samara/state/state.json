@@ -4,14 +4,14 @@
     "663bad91af08c75fbe7890639cfdd0dd": "AYCMlWa5ndxnd-fLLZ4ZJqiE0zk-h73yR1qHyBQbpiFxO1fhPbZZJTxz4ybeAmo_WQV0yvGnZrmKqUkK729ZJSEYQSwSPUu4FYcerwhQfeaVEsbXfJ7ht698Ft7IAwu3xLN06JpQyIdKZJWXOxHdcWatpMBCXSxudOlG1sd7S-E3maT43Sk-xL_OQbS8BQ",
     "b5af1665b8fd16a5718c1b85ad9d1ceb": "AYCLlWa5ndxnd-fLLZ4Zrv40EnkW6_URHJXIo5DsRgmHKr_KFBqTfjzFeYfOSDM_Y20T5AfDjafQ54qnBbF346HTtreqo1jCZ8aNrfAW_R0VdNzK45_zr-Sxu1fNA-bH0IP7ZHVxzy55UiJYlDvJ919bxcEmbds7DShzpX7PYT2gxbgrhDdGlOIKlHnX",
     "0f653bead77280c15d21917f40e7cbc1": "AYCBlWa5ndxnd-fLLZ4ZOUbcAFQYNFolD4TO0Dpzd9cswaMuKZ6QIn2_reZF8h217GkmN1dhDGseUnJyNEQAXxwz0Os3bRm_7OJqdplxJlR5mO-LxH5DrvYL6cUomDah37tI-jjVxwJwGgZZGZvJxCbrzqqb_plt2deh777vlwismYE",
-    "4db3a2d3c50924e096c44684aac84a11": "AYCBlWa5ndxnd-fLLZ4ZdXPRucRVhBnGB5CzpdEw93sql-bekZM_Z2gI2jqONW0zf6xnbWR71TvxbKDFKkAlYwkhlc3VI8kkeaW27FonBaqdV1OIXzjbMXfuSQ2ScDFAPElzm_tiW-92qYwddRWtJmX3git_-msZZgDrnxyEudidTVg"
+    "4db3a2d3c50924e096c44684aac84a11": "AYCBlWa5ndxnd-fLLZ4ZdXPRucRVhBnGB5CzpdEw93sql-bekZM_Z2gI2jqONW0zf6xnbWR71TvxbKDFKkAlYwkhlc3VI8kkeaW27FonBaqdV1OIXzjbMXfuSQ2ScDFAPElzm_tiW-92qYwddRWtJmX3git_-msZZgDrnxyEudidTVg",
+    "c1f41f4cb056940d836f415789934f18": "AX-VZrmd3Gd358stnhlHwu6x-Nb5HvI4tixl5kOTIEiwS2NGSTkq8YDOM5A186C60oddRlGzy15v4GYMUWQcBtI1ZirTx9CSrDPd4WUrhyfAWKoMQ8gDXHglnyPr_hJYPYG9WadOreWLUdfyqYDLaKA-oCJbdPsRpMyqCt3tXoI"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-77.vkuserphoto.ru/s/v1/ig2/RA1g2vwwpyIiN0Hkk6ahwgd9SVCce1sHsgD3S7QAkQeMshvDk5OkaIUOkA5NVk97iHgX1lDNoYedS4uz8cnRMC98g-KeHQ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,1920x1920&from=bu&cs=1280x0",
       "https://almetievsk-ru.ru/images/uploads/ckeditor/jpg/69204f7eefe04_komnata-v-stile-anime-v-ogne%20(1).jpg",
       "https://63.ru/html-to-img/og/p8Y4T2Xrt6-VYfcFXQBtDA/article-id6997917-16x9.jpg?1777478401",
       "https://hotel-rossia63.ru/wp-content/uploads/2024/11/249a12c69ca611eeb4bfb61765e8ab70-upscaled-768x768.jpeg",
@@ -310,10 +310,10 @@
       "https://cdn.iportal.ru/news/99/preview/d7ac5e8fa4b4956c391102edec357dd703bdb7f4_1000.jpg",
       "https://sun9-25.vkuserphoto.ru/s/v1/ig2/oJ61osK6MzqhlseaYcw0_71RnsGOgfKjRyZs_eb1QwPsfXM5Old1X2CkP3j-npVCoHJZrhIe7Qa87dSVZZbe8GPt.jpg?quality=95&crop=0,0,640,570&as=32x28,48x43,72x64,108x96,160x142,240x214,360x321,480x427,540x481,640x570&from=bu",
       "https://vse-na-katok.ru/wp-content/uploads/2023/01/naberezhnaya-samara-2.webp",
-      "http://volgafoto.ru/files/pages/14338/17636114820_20_november_2025_i14338_nurnbergskii_process.jpg"
+      "http://volgafoto.ru/files/pages/14338/17636114820_20_november_2025_i14338_nurnbergskii_process.jpg",
+      "https://www.ferra.ru/thumb/1720x0/filters:quality(75):no_upscale()/imgs/2025/04/18/10/6791215/ede833d76e091f24b8c45612ee48dc60b9cd7c7e.png"
     ],
     "hashes": [
-      "eb46265847c2d52b72a2f0b96eca46ae2a7acb1d",
       "3cba2db57487c7ea14325ea232f8ca4bd6f8c721",
       "02a76262122d02b9f0573db028a3483d02b54877",
       "07bb4710278067a262fddf3485a79f7ba368e78e",
@@ -612,7 +612,8 @@
       "63df31c06442f092d9457096110c9f8e4f641706",
       "43c329afaa22c5cd00cf805bb2a33d095acedac2",
       "692c0b123617ece0ac86c4d9aa580ae45c128313",
-      "7de21d688745dfec843118e036e81504e64b58b5"
+      "7de21d688745dfec843118e036e81504e64b58b5",
+      "2fd7e652fa0e84a54f963a5a151718d9cc9f9895"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
