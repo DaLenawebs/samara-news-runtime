@@ -28,14 +28,14 @@
     "26e097fd5a1adee65eecb0b6fcdde61f": "AYCBlWa5ndxnd-fLLZ4ZdlqlBQMBb4A24dBJV1swzJLtXsfT4iVMljeMZVZYVhz9funAkO3JEQTX6pxMYYX7btZicuMB8PLsmASCCjwM4_HfYMcZsmrBz6JGP-hVrtHMndWBlgh2uhvqfKCunizYl7kfIBbAx2D6ZONBhEA34d10t-g",
     "6a02a02779a37b9d14f30df07edb97b9": "AYCBlWa5ndxnd-fLLZ4ZJ92zSPqKRfB_uQXFXbQk4F5g-ZEVEWrVM8QPso0nsvNfRLiPlZCFueGyaxNyyn2O6HG_5JiYM7Z895UfgZnscHkJo90ZWkjIWyGmReqoy1tAVGRrH01K6j_jJUI0hcP-hEBidQ2V2svYM-77UUResUPJaPE",
     "8dd943e91ba6e9a2ae363a842abf00f0": "AX-VZrmd3Gd358stnhkpOn8xre3K76kiOZscDOGbeuHkI4Uv4l0CbmFn5TyKF7mPpC-83zMcw6e6kxQS_DI_vL0Wgwxa57KV2krmaPseWOOJklTN6pA6_pqM-wDUT3ddqrRLaI7Q4AFRHc-ff5DgugqD7ERmtxakuPLRHhPv7aE",
-    "49bf25e897ae333928a4b6f90cded1fd": "AYCBlWa5ndxnd-fLLZ4ZRGktMPiqkAvt5xEwvOHVK1FjfyvOrkXKjYDg7npplg8SqQpAEMwMgXcpbdX3IRR3K7IYa4nH3AWoyqTtNCV0twmdKGoNOzUzAIyvZxfe0JRfXu7cCdIL9BXUGagJI1OFm27eq-RL9bRNbAi74T0KyLuH_3M"
+    "49bf25e897ae333928a4b6f90cded1fd": "AYCBlWa5ndxnd-fLLZ4ZRGktMPiqkAvt5xEwvOHVK1FjfyvOrkXKjYDg7npplg8SqQpAEMwMgXcpbdX3IRR3K7IYa4nH3AWoyqTtNCV0twmdKGoNOzUzAIyvZxfe0JRfXu7cCdIL9BXUGagJI1OFm27eq-RL9bRNbAi74T0KyLuH_3M",
+    "d1440ba3c8a3d7eae1f5716afae9e6b3": "AYCBlWa5ndxnd-fLLZ4Zv6KaMWDIpxqpXlvcirikgBsJROjEIwwcJq_noEWssoAdS4ODH4McCw0AU6OYWdKUnki3O5GU_U-r_RHM3uf4R-0T-qGa6bBAD2DoyZa0iBlp9Urqt8mFKRcnKJvK-qFUrwOsg5420EimrxWwgFkc-RRJxDk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.oknamedia.ru/uploads/ckeditor/pictures/5170/content_Stadion-_Samara-Arena__-inoplanetnoe-chudo-1_no_index_.jpg",
       "https://sun9-51.vkuserphoto.ru/s/v1/ig2/cZAByq1RtafhRVvtYNPHvyqX6412ZIVBYnEno77FE3yVxJh7Rf5unUu6m5intVrCYh_RccU2w1lcQciwWPidWLLe.jpg?quality=96&as=32x20,48x30,72x45,108x68,160x101,240x151,360x226,480x302,540x339,640x402,670x421&from=bu&cs=640x0",
       "https://cdn1.img.sputnikportal.rs/img/07e9/0a/06/1191051834_351:0:2399:2048_1920x0_80_0_0_7b9656223fc8b001eae157a7e6fba7ab.jpg",
       "https://sun9-62.vkuserphoto.ru/s/v1/ig2/CNFnyrIuwW_APDc3z7dGHFolDBSuK8vJd2tMFSGcaFzA0Znx0Qq49NJgczdPMuDlILKGscTiLl4hdxh4wjMcJ4IK.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=640x0",
@@ -334,10 +334,10 @@
       "https://radiokp.ru/sites/default/files/2020-02/2833152oxxh.jpg",
       "https://aif-s3.aif.ru/images/048/933/3af4bc05d7b36f55646454aaeae1f2b9.webp",
       "https://cdn.radiosputnik.ru/images/154824/09/1548240978_0:161:3070:1888_1920x0_80_0_0_a1f6f0a7fbbeec9c42b820b4b404bf88.jpg",
-      "https://aif-s3.aif.ru/images/026/804/381599c9a10d5c89d95df843292e2f28.jpg"
+      "https://aif-s3.aif.ru/images/026/804/381599c9a10d5c89d95df843292e2f28.jpg",
+      "https://senatinform.ru/upload/sprint.editor/705/qil3smzl33249d5jlowvygn8wboxblpv.jpg"
     ],
     "hashes": [
-      "0cf092717d088c8cb4637dfa40e0ec59ed0d6eaa",
       "afb3e918726a27013421e377ed94e932a9fd143f",
       "d5c118b414d4ba06c02759eaaa8e385690acf2cc",
       "346f0f94c9ccc3f4b58460fcbfedc809d6aa9379",
@@ -636,7 +636,8 @@
       "613485f5067c09b196b4d401b364dc5f1e9b8746",
       "d4d38576e20faefaf376300613cc1e8470252fda",
       "5fe18dc07b35369346d96a5b07c8698696306013",
-      "c7d891a434d2d140eeee7b59ed553c06e05c24f3"
+      "c7d891a434d2d140eeee7b59ed553c06e05c24f3",
+      "c4155ad207e881122d6d82bc138c88593419d4e8"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
