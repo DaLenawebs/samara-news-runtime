@@ -23,14 +23,14 @@
     "84d160ce0cf89efa674a3c01b9a2b10c": "AX-VZrmd3Gd358stnhn2uix5JTE7Kh8cv5yx0EdDGdrNBu9VqPq1kGiZ3P74-2pKyCL5oIDUGEDvcqqf6rpKWu5J0psexki-3GxgMKNBaPPF4SPDa7Cc-ua6CKj7ZqjEprPfZpqWErKXkcpnibNZf8ThWUtWKGFY7KrpO4X5aDY",
     "bd5e775bebea13094db3c9b5215a3f66": "AX-VZrmd3Gd358stnhlLg2tw96zDHEUpddlJoyFI1xXgWIg2Rv_DLAE2Nno3n2kHez5XcnjKHAtFrrQWoJVxuPVxNQ58pDlXHJt4pUPHeC68mZ9TTaRjxInx3UQk7JtzTtRESBa_PYcfgqGFa4vmTq39JWVKT1TVRaktcfGxcFU",
     "c3493e623c56c1dccdbff10f8c007789": "AX-VZrmd3Gd358stnhkVD5H6k27bapmJAkqw6JjcwRx_l_aFE_Y9HkeJH6T3LqY8piGFDBJJoHmXRqbuNUid8KxQxiG1Ei9w3LH2PAesrjezkj506MO0Z3XhHzMrZw4_7DNgBQ8DmxwmqIHAiyUHQYeFf4LHHKxI5-bYCGFZc8Q",
-    "ff2c519b661fa196b3d1ad1edf4119e5": "AYCBlWa5ndxnd-fLLZ4ZjOI6AIKaf1AerM8pjPzrP0uAQ5pnZKGC4h80rK68Y5-KY0_UDN6-JuORHIZiXFJ4JC3fohgNDvN2anro7qkfpH6jQ6ylKq9SkflH265Esv_mJ0euVf2b2FNOptE_DLiWUucmuX66otjk_5YjfyFGIzokX9I"
+    "ff2c519b661fa196b3d1ad1edf4119e5": "AYCBlWa5ndxnd-fLLZ4ZjOI6AIKaf1AerM8pjPzrP0uAQ5pnZKGC4h80rK68Y5-KY0_UDN6-JuORHIZiXFJ4JC3fohgNDvN2anro7qkfpH6jQ6ylKq9SkflH265Esv_mJ0euVf2b2FNOptE_DLiWUucmuX66otjk_5YjfyFGIzokX9I",
+    "d09d0376a25334e8c9aebeabf1cf441d": "AYCBlWa5ndxnd-fLLZ4ZLz0gwjyHJLz4WUdS-wB12tjj4MMmXWzhK2DvPreGQf3FQZcg4U25EFxq5v5iD9Msa9bmlVdX_OMik1gCHQ7Fbl1P9RWiqVb_1D0YNQjO-_slcnsrtHmoycjAD54g_RDSqzHaah29QR8MBOozovk4zzWFtSQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "http://aaaooo.ru/img/gorshochek_kashi_101.jpg",
       "https://demotivation.ru/wp-content/uploads/2020/02/48722.jpg",
       "https://spb.ritual.ru/upload/iblock/7ac/Propal-chelovek-v-Sankt_Peterburge.jpg",
       "https://lahta-olgino.ru/wp-content/uploads/2026/02/hacker-doing-account-phishing-using-fishing-rod-vector-1170x725.jpg",
@@ -329,10 +329,10 @@
       "https://ed-ts.ru/wp-content/uploads/2023/11/zimnij-dizel-scaled-1.jpg",
       "https://progorod76.ru/userfiles/picmedia/image-1773750084_0958.png.webp",
       "https://progorod58.ru/userfiles/picfullsize/img-63953-15825402249411.jpg",
-      "https://www.gov.spb.ru/static/writable/mediact/photo/2021/08/07/A54I7773.jpg"
+      "https://www.gov.spb.ru/static/writable/mediact/photo/2021/08/07/A54I7773.jpg",
+      "https://aif-s3.aif.ru/images/031/636/179fbda01acb5147696b6ad6d7973afb.JPG"
     ],
     "hashes": [
-      "8af59920503058e6d87e5fad6c8b08a37bd81363",
       "e49d19483aa3fa0f53307b0372764ba7bd2a2cf1",
       "fa9c7cb4972826eb8ecc3e3285b535f1c9fc7c4e",
       "cd3b94b34297382ae702992f3f65bc0b0ed67422",
@@ -631,7 +631,8 @@
       "223df839e161e6b00bdc09029e1ff7e14bab13a9",
       "a56c75541cfbc626814d949d6bd1f5fa49b5b78b",
       "b99328627b6755a3e6678afdd05258c07bcbde63",
-      "f5c9adf3490181d4e3aff95cabf0c9e6d0b4adfc"
+      "f5c9adf3490181d4e3aff95cabf0c9e6d0b4adfc",
+      "49b1335ccb7c925afc26be7e8a014680d428ab80"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
