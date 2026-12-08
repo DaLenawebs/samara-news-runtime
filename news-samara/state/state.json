@@ -6,14 +6,14 @@
     "0f653bead77280c15d21917f40e7cbc1": "AYCBlWa5ndxnd-fLLZ4ZOUbcAFQYNFolD4TO0Dpzd9cswaMuKZ6QIn2_reZF8h217GkmN1dhDGseUnJyNEQAXxwz0Os3bRm_7OJqdplxJlR5mO-LxH5DrvYL6cUomDah37tI-jjVxwJwGgZZGZvJxCbrzqqb_plt2deh777vlwismYE",
     "4db3a2d3c50924e096c44684aac84a11": "AYCBlWa5ndxnd-fLLZ4ZdXPRucRVhBnGB5CzpdEw93sql-bekZM_Z2gI2jqONW0zf6xnbWR71TvxbKDFKkAlYwkhlc3VI8kkeaW27FonBaqdV1OIXzjbMXfuSQ2ScDFAPElzm_tiW-92qYwddRWtJmX3git_-msZZgDrnxyEudidTVg",
     "c1f41f4cb056940d836f415789934f18": "AX-VZrmd3Gd358stnhlHwu6x-Nb5HvI4tixl5kOTIEiwS2NGSTkq8YDOM5A186C60oddRlGzy15v4GYMUWQcBtI1ZirTx9CSrDPd4WUrhyfAWKoMQ8gDXHglnyPr_hJYPYG9WadOreWLUdfyqYDLaKA-oCJbdPsRpMyqCt3tXoI",
-    "6f61af06cdce9b6faacba42d6f865546": "AXSVZrmd3Gd358stnhnUVehXnrTeIBQ-LQGYWKO7NoEZIAKuCgKWAVreiHAd89wOStGyQbkb64Ch1PxqELUFooHRq-u61h8xw3PEHZUzM60Z9yTNlLj_-dX8gdEwIx02UE2Y7kngHNcvTy9-8tNjtK-aHkIn"
+    "6f61af06cdce9b6faacba42d6f865546": "AXSVZrmd3Gd358stnhnUVehXnrTeIBQ-LQGYWKO7NoEZIAKuCgKWAVreiHAd89wOStGyQbkb64Ch1PxqELUFooHRq-u61h8xw3PEHZUzM60Z9yTNlLj_-dX8gdEwIx02UE2Y7kngHNcvTy9-8tNjtK-aHkIn",
+    "1e74e563187079338ba3c26ca6d5292e": "AYCElWa5ndxnd-fLLZ4Z7OnKrvGpcE1iZHjKzQm8yg_2UrlizW0lZcEpbeOOjoAJBV2JqxeXuTUiTExlYmhO6-duBGVpSBqRHMnZOVzzXKnxjGQiMe6nTlAddUgDPUWOePntjBHQisxIL5rwsQnZScLgy0CC7OyL4X2eDYLuedFKdvzqNeg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://63.ru/html-to-img/og/p8Y4T2Xrt6-VYfcFXQBtDA/article-id6997917-16x9.jpg?1777478401",
       "https://hotel-rossia63.ru/wp-content/uploads/2024/11/249a12c69ca611eeb4bfb61765e8ab70-upscaled-768x768.jpeg",
       "https://aif-s3.aif.ru/images/021/931/ea2d047ca53f5db3fed2cfad5f598771.jpg",
       "https://www.samru.ru/content/Image/News/samara_news/news2022/hirurgi_(1).jpg",
@@ -312,10 +312,10 @@
       "https://vse-na-katok.ru/wp-content/uploads/2023/01/naberezhnaya-samara-2.webp",
       "http://volgafoto.ru/files/pages/14338/17636114820_20_november_2025_i14338_nurnbergskii_process.jpg",
       "https://www.ferra.ru/thumb/1720x0/filters:quality(75):no_upscale()/imgs/2025/04/18/10/6791215/ede833d76e091f24b8c45612ee48dc60b9cd7c7e.png",
-      "https://school114don.gosuslugi.ru/netcat_files/193/4186/1692727274_pushinka_top_p_uchitel_s_detmi_kartinki_dlya_prezentatsii_65.jpg"
+      "https://school114don.gosuslugi.ru/netcat_files/193/4186/1692727274_pushinka_top_p_uchitel_s_detmi_kartinki_dlya_prezentatsii_65.jpg",
+      "https://tvsamara.ru/media/news/3205-12012024.jpg"
     ],
     "hashes": [
-      "02a76262122d02b9f0573db028a3483d02b54877",
       "07bb4710278067a262fddf3485a79f7ba368e78e",
       "84806841b07819224eb6430de2e7a91dc5da91a1",
       "6ff6d98339c8bb6c134ce2ea2967cf075b23205e",
@@ -614,7 +614,8 @@
       "692c0b123617ece0ac86c4d9aa580ae45c128313",
       "7de21d688745dfec843118e036e81504e64b58b5",
       "2fd7e652fa0e84a54f963a5a151718d9cc9f9895",
-      "9dc2f0eb77c68fba3e8e76da27b77ad1d8bb3938"
+      "9dc2f0eb77c68fba3e8e76da27b77ad1d8bb3938",
+      "2ba366bd568c0b2e26f464bde7564cb28d76ed3d"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
