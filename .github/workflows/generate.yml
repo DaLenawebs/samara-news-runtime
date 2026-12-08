@@ -1,8 +1,18 @@
 name: Generate news queue
 
-# ПУБЛИЧНЫЙ репозиторий: только очередь и картинки. Код берётся из приватного
-# DaLenawebs/dsh-workspace по секрету CODE_TOKEN во временный news-samara/bot
+# ПУБЛИЧНЫЙ репозиторий: только очередь, картинки, state и журнал. Код берётся из
+# приватного DaLenawebs/dsh-workspace по секрету CODE_TOKEN во временный news-samara/bot
 # (.gitignore). Запускается Cloudflare-воркером в 21:00 и 07:00 по Самаре.
+#
+# ЗАЩИТА ОТ ЛИШНИХ РАСХОДОВ (см. news-samara/COST-GUARD.md):
+#   • шаг Preflight сначала проверяет готовность очереди БЕЗ модели; если выпуск уже
+#     собран (в т.ч. повторный dispatch воркера) — сборка не запускается, 0 токенов;
+#   • concurrency-группа не даёт двум сборкам идти одновременно;
+#   • gen.js делает не больше 2 платных запросов на выпуск (основной + один добор);
+#   • каждый выпуск пишется в news-samara/state/generation-journal.jsonl
+#     (дата, облако/резерв, запросы, токены, стоимость) и коммитится в репозиторий;
+#   • при исчерпании суточного лимита платная сборка не стартует, предупреждение
+#     уходит в существующий Telegram-пульт через tg.js (без отдельного ИИ-агента).
 
 on:
   workflow_dispatch:
@@ -18,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: generate-news
@@ -45,7 +56,7 @@ jobs:
 
       - name: Prepare working copy
         run: |
-          mkdir -p news-samara/bot news-samara/state
+          mkdir -p news-samara/bot news-samara/state news-samara/queue
           cp -R _code/news-samara/bot/. news-samara/bot/
           cp -R _code/news-samara/certs news-samara/certs
           rm -rf _code
@@ -79,17 +90,29 @@ jobs:
           echo "part=$PART" >> "$GITHUB_OUTPUT"
           echo "Сборка: $DATE / $PART"
 
-      - name: Generate queue
+      # Проверка готовности + сборка одним вызовом. Если выпуск уже готов — 0 платных
+      # запросов. Код выхода 40 (лимит), 2 (очередь не читается), 3 (занято) не роняют
+      # job: статус уходит в outputs и в Telegram-пульт.
+      - name: Preflight / generate (no model if already ready)
+        id: preflight
+        continue-on-error: true
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
           NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
         run: |
-          node news-samara/bot/gen.js "${{ steps.plan.outputs.date }}" --part "${{ steps.plan.outputs.part }}" --no-images 2>&1 | tee gen.log
+          node news-samara/bot/run-edition.js "${{ steps.plan.outputs.date }}" \
+            --part "${{ steps.plan.outputs.part }}" \
+            --mode cloud --trigger cloud --no-images --github-output 2>&1 | tee preflight.log
+          echo "---"
+          cat preflight.log
 
       - name: Fill images
         id: images
+        if: steps.preflight.outputs.status == 'built'
         continue-on-error: true
         env:
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
@@ -102,7 +125,7 @@ jobs:
           echo "none=$NONE" >> "$GITHUB_OUTPUT"
 
       - name: Send image review to Telegram
-        if: always()
+        if: always() && steps.preflight.outputs.status == 'built'
         continue-on-error: true
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
@@ -116,23 +139,49 @@ jobs:
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
+          STATUS: ${{ steps.preflight.outputs.status }}
+          POSTS: ${{ steps.preflight.outputs.posts }}
+          REQUESTS: ${{ steps.preflight.outputs.requests }}
+          COST: ${{ steps.preflight.outputs.cost_rub }}
+          REASON: ${{ steps.preflight.outputs.reason }}
+          IMG_OK: ${{ steps.images.outputs.ok }}
+          IMG_NONE: ${{ steps.images.outputs.none }}
         run: |
-          node news-samara/bot/tg.js send "Очередь на ${{ steps.plan.outputs.date }} (${{ steps.plan.outputs.part }}) собрана. С картинками: ${{ steps.images.outputs.ok || 0 }}, без картинки: ${{ steps.images.outputs.none || 0 }}." || true
+          node -e '
+            const s = process.env.STATUS || "unknown";
+            const posts = process.env.POSTS || "0";
+            const req = process.env.REQUESTS || "0";
+            const cost = process.env.COST || "0";
+            let text;
+            if (s === "ready") {
+              text = "☁️ Выпуск уже готов (" + posts + " постов). Повторная сборка не запускалась, 0 платных запросов.";
+            } else if (s === "built") {
+              text = "✅ Выпуск собран: " + posts + " постов, платных запросов: " + req + ", ~" + cost + " ₽." +
+                (process.env.IMG_OK ? " С картинками: " + process.env.IMG_OK + ", без картинки: " + (process.env.IMG_NONE || 0) + "." : "");
+            } else if (s === "budget") {
+              text = "⛔ Суточный лимит платной генерации исчерпан — сборка не запускалась. " + (process.env.REASON || "");
+            } else {
+              text = "⚠️ Сборка выпуска не выполнена (статус: " + s + "). " + (process.env.REASON || "") +
+                " Проверьте логи GitHub Actions.";
+            }
+            require("child_process").execFileSync(process.execPath, ["news-samara/bot/tg.js", "send", text], { stdio: "ignore" });
+          ' || true
 
       - name: Commit and push queue
+        if: always()
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add -A news-samara/queue news-samara/output
+          git add -A news-samara/queue news-samara/output news-samara/state
           if git diff --cached --quiet; then
             echo "нет изменений"
             exit 0
           fi
-          git commit -m "generate ${{ steps.plan.outputs.date }} ${{ steps.plan.outputs.part }}"
+          git commit -m "generate ${{ steps.plan.outputs.date }} ${{ steps.plan.outputs.part }} (status=${{ steps.preflight.outputs.status }})"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main || true
             if git push; then
-              echo "очередь отправлена"
+              echo "очередь и журнал отправлены"
               exit 0
             fi
             sleep 5
