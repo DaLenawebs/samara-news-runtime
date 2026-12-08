@@ -33,14 +33,14 @@
     "c2fbf7efd4d35b4820963ef64e7f2af6": "AYCBlWa5ndxnd-fLLZ4ZZ1F_ds2uYVrXfZuc-knBV7_VhH0DCDYeH2FhI7z-tDb7Zg4qTISNH3ZfFYCJzMNmHnhrPB6k15nYQHEnPApuEChozaFUg3IG42ALXLCgOnB0ZSfrFdAu_Al44GnNzNmSeVFMaPHMeWRibUJW0-HTtgyo78Y",
     "a1de56cf98bbb0ac0d42a9ceb1e28084": "AYCBlWa5ndxnd-fLLZ4Zu48lDOe1ykWxM5vMnQokezHakfaUm7w_WrfxdRCO1RU8Y7NxZnH6cvD_-HPIs2PZsFAbWFxsks-kVK6D27Ik5eClf2P-Wt2QbH1w7E1xCQMV2OY0shLpdUn-2AIDhrRzYNfSbVSCudUgpXnCXm81RKU9p2o",
     "adf938d8aecb753b1dbb36ecfda4a2a0": "AYCBlWa5ndxnd-fLLZ4ZOg2wnt79Sc9XCWDkoGUjST4viDJexDtaQrO0-ZPDrTSCu2jD1Micp81EwFlm5EnwsaEd8BKTyPA0svwgBcb4S4IyObDqe_yJFF6hDBfGGSfXH9uII2kqGL2Tuve_f8GjFP2SlkyIGWY1uUt4MUKJ6ekw-ww",
-    "8358d8987d68aa3ef9cb00c385590859": "AYCBlWa5ndxnd-fLLZ4ZnF5s_ojVfXvEj73_6Dn1w9M4vIG5Ge2H2yQzd1QocJHKpfOkCAPD-TnBqdZDJSHZePHN1xJWTpexNMwLVGgNjcJOiqbmcxWdPx31b6eIhSpXZ-h_5mKTaZZMaiI8hsxx65kM9ucNJmLbDyEObHrSafMYeP8"
+    "8358d8987d68aa3ef9cb00c385590859": "AYCBlWa5ndxnd-fLLZ4ZnF5s_ojVfXvEj73_6Dn1w9M4vIG5Ge2H2yQzd1QocJHKpfOkCAPD-TnBqdZDJSHZePHN1xJWTpexNMwLVGgNjcJOiqbmcxWdPx31b6eIhSpXZ-h_5mKTaZZMaiI8hsxx65kM9ucNJmLbDyEObHrSafMYeP8",
+    "b8b0fbe8ecca852a1da2fc39486a8e63": "AYCBlWa5ndxnd-fLLZ4Z8IWVMyi-HHPgQcIopj1l5U8cvzeldefFMXUWqXQ6wwK6FcK6zYbTwZaH7qN9l0EwOclY3q1VO_ImI31ZJ7WPxOosyaU3bzSdg-rCxW_q-pFGZKTeWD51a2fDa5-hC_IhUSPcaqapCU1NlpSJfESWarJlgWk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://img.meddoclab.ru/img/a6/a8/600/a6a894094ee5abc2a02541ae08f2477d.jpg",
       "https://sgpress.ru/wp-content/uploads/2022/07/72104D4E-7882-4C28-8B6B-3E2C4DB9521E.jpeg",
       "https://tvsamara.ru/media/news/2000869-181322052025.jpg",
       "https://mcdn2.tvzvezda.ru/storage/news_other_images/2025/06/17/0d71124967de4e04a7b626e53bbbd7af.jpg",
@@ -339,10 +339,10 @@
       "https://gorodovoy.ru/upload/upload/news/455588827404.jpg",
       "https://icdn.lenta.ru/images/2025/12/24/19/20251224193956859/original_6732d37da1e11a3c7ae9bbdd690ee05d.jpg",
       "https://files.pravda-nn.ru/2023/07/volgaenergo_remont-_13.07.23.jpg",
-      "https://static.life.ru/posts/2017/06/1020837/227320a08df7d3ae5096b7bf8a734eb6.jpg"
+      "https://static.life.ru/posts/2017/06/1020837/227320a08df7d3ae5096b7bf8a734eb6.jpg",
+      "https://4ham.ru/wp-content/uploads/2016/11/DSCN0164_1.jpg"
     ],
     "hashes": [
-      "2876aa8aa5e6b48f7e6114ebcbc40770ac012e90",
       "a7325012dd27100ffd1237d63d771cfeac2e6cdd",
       "481ef6f6a197fe8a7a618cdc2c49ffd1c8a5e1c8",
       "609759445934862bb7001d97d50fb94362bbf807",
@@ -641,7 +641,8 @@
       "c2c4574ae5a50876ba006b5878fde52cfdfd6c9b",
       "4f8375daf1f60be01ddb7aebef5a6c8c6e4a71c2",
       "3d6f3062fa8feb9c994e825d3e62ceba81bbc5d1",
-      "dd4020f4584bf2dcd8878630238387659398676b"
+      "dd4020f4584bf2dcd8878630238387659398676b",
+      "23b7a6d3b197aedaa90e8d8ecaf4d834fd5d3597"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
