@@ -10,14 +10,14 @@
     "4242c2a31a5a7a9f868e3451633c2c51": "AYCJlWa5ndxnd-fLLZ4ZfrlAlM632YZDGXBH-W8WhnlKZ2LY8M_MBoq0gf9xaCc4caugzW0AjyCQ8JtEUmVtxjv0KVxKa3XXIp7kM8OtLMaB_Mq0xMPYGShU0-2GyW3OsNrBpArjOAHrOieP2jASdZeLEYCtiqX8T13wbhejNtZyHPJ-A8Hc5yT1-A",
     "d4d90ecae75463c989938dfc460ebac2": "AYCBlWa5ndxnd-fLLZ4ZdZpZC_wAsb2vvAmbM65pLQvMRyuzhJTfphpyfJzDvpIQGWC_FQGzdrHkt3clF1nTPTgM1D9_bxhYzCuMkuPRc00oX0z4QaPDPoAvlEYoZNkQ8SbKL_VQz_gxlAHYGWqjtR4PooGsI4Fb58TarZSgKSvxTXc",
     "1520102b4d1a18134574df7e6a67d600": "AX-VZrmd3Gd358stnhnixTruxujXlXODojuVrhE8eYapoxBc6lwks4VicWIjfRLPmzAiTUU8g7AkRDeCgEUCfh6-GxhK4o-AhwTO6lyS-glPJ5QmZesXcZw41ZlqF6ux50x760mCVeW30LBRT9DJ_6GpHo1pJopFU12dbQWFCyY",
-    "43d2ae4a27e51bea32ff839cc0fc49e7": "AYCElWa5ndxnd-fLLZ4Zw2uAkFKfWvW6UZJsfixgUYxq_c6-Gaaw9Tcc3qTQyxsaxRn5OW4A0nAcFpchxEvW654AlRV0dABTxlpeIoLED-UwEf6CAXUGsoL8R6ofXFWZeG2a-c9kmHcYkUS7RHMwqjL34atoCM0gpT9yZjCMWdJp2_qtqtM"
+    "43d2ae4a27e51bea32ff839cc0fc49e7": "AYCElWa5ndxnd-fLLZ4Zw2uAkFKfWvW6UZJsfixgUYxq_c6-Gaaw9Tcc3qTQyxsaxRn5OW4A0nAcFpchxEvW654AlRV0dABTxlpeIoLED-UwEf6CAXUGsoL8R6ofXFWZeG2a-c9kmHcYkUS7RHMwqjL34atoCM0gpT9yZjCMWdJp2_qtqtM",
+    "0e477e7db58a94b8b075de7cf133ca7c": "AYCBlWa5ndxnd-fLLZ4ZviGKeTpqSEsEr6B72B-OX_pd41z1w1HCJKS4beJ2tt_29bvXApySBsE2JIhP9wo2XlVHkFEbq5NzoG8y9ZB0ciNFHK23vVMfsWeiVq96fh7x19Z_Oulw7Xd0eA_96FYyB7TDyatmcjWVA1ZtRcSBpnHtCjk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://rusdtp.ru/wp-content/uploads/2023/01/coche-quemado.jpg",
       "https://static1-repo.aif.ru/1/db/1356560/c/948a82c9cacbfdec48e1ffb695602611.jpg",
       "https://astravolga.ru/upload/iblock/630/790s05nmktv0kilqrh2u0k0dfbilyv84.jpg",
       "https://www.dobrovet69.ru/upload/iblock/d0b/sd9zqhv1efdivhvnnvy1php3c78piis8.jpg",
@@ -316,10 +316,10 @@
       "https://rpn.gov.ru/upload/iblock/fed/y16wqo8d85l8cgsnq5ouhg898zf4yilu/Kartinka.jpg",
       "https://aif-s3.aif.ru/images/046/162/98f105eb0d2eb3afabf0c05255e8bf4f.webp",
       "https://uc-professiya.ru/wp-content/uploads/0-138-1536x819.jpg",
-      "https://images.wallpaperscraft.ru/image/single/most_reka_sneg_543019_3415x3415.jpg"
+      "https://images.wallpaperscraft.ru/image/single/most_reka_sneg_543019_3415x3415.jpg",
+      "https://kadrovest.ru/wp-content/uploads/2021/10/k5b1ivcq.jpg"
     ],
     "hashes": [
-      "6ad105bb9c92a8475b4a545facd37c1ee3058a0a",
       "cbb867eef524f8f69339f44d076718d52ebb5b7e",
       "db108d377fea904b11502448aded4d4fee4c6a93",
       "ccb1085a03aec58f5fafc53d2c265c3f524b73de",
@@ -618,7 +618,8 @@
       "1da309a7564e49840f8240d531e762025eb9ae49",
       "8f245a70b8d17e0fec4083a92760e8ca67d06a5d",
       "9a6a7ae945abc5e306b0c25ebd91f495384d5454",
-      "520bbc03f802479ab942f6615d005448548f14db"
+      "520bbc03f802479ab942f6615d005448548f14db",
+      "621b5a74974f8ecfcb5023d0af72a205a5a0b9e4"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
