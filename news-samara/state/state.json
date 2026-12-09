@@ -12,14 +12,14 @@
     "1520102b4d1a18134574df7e6a67d600": "AX-VZrmd3Gd358stnhnixTruxujXlXODojuVrhE8eYapoxBc6lwks4VicWIjfRLPmzAiTUU8g7AkRDeCgEUCfh6-GxhK4o-AhwTO6lyS-glPJ5QmZesXcZw41ZlqF6ux50x760mCVeW30LBRT9DJ_6GpHo1pJopFU12dbQWFCyY",
     "43d2ae4a27e51bea32ff839cc0fc49e7": "AYCElWa5ndxnd-fLLZ4Zw2uAkFKfWvW6UZJsfixgUYxq_c6-Gaaw9Tcc3qTQyxsaxRn5OW4A0nAcFpchxEvW654AlRV0dABTxlpeIoLED-UwEf6CAXUGsoL8R6ofXFWZeG2a-c9kmHcYkUS7RHMwqjL34atoCM0gpT9yZjCMWdJp2_qtqtM",
     "0e477e7db58a94b8b075de7cf133ca7c": "AYCBlWa5ndxnd-fLLZ4ZviGKeTpqSEsEr6B72B-OX_pd41z1w1HCJKS4beJ2tt_29bvXApySBsE2JIhP9wo2XlVHkFEbq5NzoG8y9ZB0ciNFHK23vVMfsWeiVq96fh7x19Z_Oulw7Xd0eA_96FYyB7TDyatmcjWVA1ZtRcSBpnHtCjk",
-    "358ea465bdafa5fa004d714b6f78b551": "AYCBlWa5ndxnd-fLLZ4ZaKeUPtSHNuNPgIbInUzaKGcxV2i5SwXg1cpSgLE2pUQJTCvMcdSAkpo0O6JGWtkucdM3xbyj0Jc0KMeStKMNLUckZoq5XgEVjFWkiu40TjCS5BmUbARTqNWbHDMdrhVZ7s-E5AVNNtS6iKT8Kwbo5IVt7EI"
+    "358ea465bdafa5fa004d714b6f78b551": "AYCBlWa5ndxnd-fLLZ4ZaKeUPtSHNuNPgIbInUzaKGcxV2i5SwXg1cpSgLE2pUQJTCvMcdSAkpo0O6JGWtkucdM3xbyj0Jc0KMeStKMNLUckZoq5XgEVjFWkiu40TjCS5BmUbARTqNWbHDMdrhVZ7s-E5AVNNtS6iKT8Kwbo5IVt7EI",
+    "1b06fe1c775151be2315c9e6a2cb5fbf": "AYCJlWa5ndxnd-fLLZ4Z5d_CPWcEwjAaqrB-ymKJ885e_m7c6pu7w9tbXDsstMBAtSpJxr9Q8YLWDc8AUilN4SRvDhLyB5P44lWn8Z_ENns0OO-VlbE7imImFYssViYq75ForSf_W4KM5q0SpfAD9iSGf269oN6CaOBm4v-Tk0k_YXTvPkDJhaC1_Q"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://astravolga.ru/upload/iblock/630/790s05nmktv0kilqrh2u0k0dfbilyv84.jpg",
       "https://www.dobrovet69.ru/upload/iblock/d0b/sd9zqhv1efdivhvnnvy1php3c78piis8.jpg",
       "https://news-samara.ru/img/20261129/922d3cfd9a2856a0784e5b5e67a8dc77_o.jpg",
       "https://regionsamara.ru/wp-content/uploads/2026/06/a5f2730c82693efd626d259b9c1f3088.jpg",
@@ -318,10 +318,10 @@
       "https://uc-professiya.ru/wp-content/uploads/0-138-1536x819.jpg",
       "https://images.wallpaperscraft.ru/image/single/most_reka_sneg_543019_3415x3415.jpg",
       "https://kadrovest.ru/wp-content/uploads/2021/10/k5b1ivcq.jpg",
-      "https://flash-imperia.ru/wp-content/uploads/2024/09/perevozki-pb-ap-1-1.webp"
+      "https://flash-imperia.ru/wp-content/uploads/2024/09/perevozki-pb-ap-1-1.webp",
+      "https://aif-s3.aif.ru/images/028/502/ceaf4dfd4fcdce681a0c864da74c0f97.jpg"
     ],
     "hashes": [
-      "db108d377fea904b11502448aded4d4fee4c6a93",
       "ccb1085a03aec58f5fafc53d2c265c3f524b73de",
       "c6756a406c1a16286d840b009c088de980efd369",
       "8f87a6870a09acc0f65c9b15cd59ad458ea00a54",
@@ -620,7 +620,8 @@
       "9a6a7ae945abc5e306b0c25ebd91f495384d5454",
       "520bbc03f802479ab942f6615d005448548f14db",
       "621b5a74974f8ecfcb5023d0af72a205a5a0b9e4",
-      "179d15a6dfd7bdaae02f456d4e837023c048f62c"
+      "179d15a6dfd7bdaae02f456d4e837023c048f62c",
+      "c9d9178d870063079703a229da254bcd921a3453"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
