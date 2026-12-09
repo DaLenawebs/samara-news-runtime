@@ -23,14 +23,14 @@
     "03300f5c6d1a9b3645d974e7021d1c7c": "AXSVZrmd3Gd358stnhkIFOFLIfWXyo689rGq8daoQNU6XgYgMM08hvV6ZBHgEBOJglNiYoM7koJZQQBCVSmszqQX8shgiG-oOGKU64JQrD0n4ZDVXYaOtJLyx8K9p-xXilxjQihrXehUEyp45GlToWTRL1BJ",
     "6140e0f4158b074f5da5124b066ca91f": "AYCBlWa5ndxnd-fLLZ4ZbJHOnaWsvKS9PJIBwBvnNDK1xs9LQPACvK45QOfMiu1F2NS0RaIpWLOK-QBIFPghU32mxDZ21EUWPahQo5O81_8XYcosxUwGzxt3mcZKtvwEGBaSpcO6-SMEt3hVGs1ktr8ZNoGQX5fLnJj9sfXIiz_xkjo",
     "3994f2a109d91d213ca1fe8f7de56d0a": "AX-VZrmd3Gd358stnhlwmswneVCxriMumbXGLFJ7ZTHpoNSyUBzMDN2xQz3MIr9093DDlMTP1A_pcL-Ll2BemiThWMadhPOuUUrdnEr9r1w9NVDGHQHNXnomHg70iXiY6mks57aBqdwkL7ek6OX9roDEgllrn3lngOe0-AXcgGM",
-    "639c077f876ae883a600f440264e546c": "AX-VZrmd3Gd358stnhnwJdFMkzuC5gK_dHClKJ8es7jI3D0p0BOrTkXKc2Xo-I6crdqpYk4ybUnf7u7YdGBdeeNmMw92fV27k22SrjIUkWJmaw2qc-mExqNxdYZZ4lW_JA_WD7NRlOA3qEJ2xekJPWxRGw0jqysP8cWBTbiRkSs"
+    "639c077f876ae883a600f440264e546c": "AX-VZrmd3Gd358stnhnwJdFMkzuC5gK_dHClKJ8es7jI3D0p0BOrTkXKc2Xo-I6crdqpYk4ybUnf7u7YdGBdeeNmMw92fV27k22SrjIUkWJmaw2qc-mExqNxdYZZ4lW_JA_WD7NRlOA3qEJ2xekJPWxRGw0jqysP8cWBTbiRkSs",
+    "5bad1240e31e8a15a8311e4b1c680d53": "AYCBlWa5ndxnd-fLLZ4ZFOdpbho4YVFrLf6Q2Pp2U0R3RmSMoLizuC-i-Bi0KVI6ViWcrHiL-l3JLP4XYlMFADehocQsCNmrcNKMef6gJBmRVga5WavK1NNsF0VUg4ww2lxPmU7kcq3K_sy3kp4ENFXgqcUb27abbx2aMgkT2XKGejM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://progorodsamara.ru/userfiles/images/file-12-2023/files/IMG_6486%20%281%29.JPG",
       "https://www.ssk63.ru/upload/DSC07560.JPG",
       "https://news-samara.ru/img/20261127/5761c1dbf2c363d64a77d775489861e1_o.jpg",
       "https://aif-s3.aif.ru/images/029/761/ad653558a7b1b780cc11d31d1ca6bfe2.jpg",
@@ -329,10 +329,10 @@
       "https://storage.mwsapis.ru/primamedia-files/original/5990/5989255.jpg?30e4606480fa43a72fb83a3255ff8173",
       "https://sun9-52.vkuserphoto.ru/s/v1/ig2/p9Wm67BCaXgtjrcnEQYGV30bPjCiUSUS0Xz73zBVc1jkUUBqVYPlwnBddGbwq1qmNQ-vQBS7VouokXnuSrEKa5Z4.jpg?quality=96&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,900x1200&from=bu&cs=640x0",
       "https://samara-news.ru/img/20261208/229062b8410a5fae2a50ff1acfae4886_o.jpg",
-      "https://karachenkov.ru/wp-content/uploads/2018/07/Vzyskanie-zadolzhennosti-1024x576.jpg"
+      "https://karachenkov.ru/wp-content/uploads/2018/07/Vzyskanie-zadolzhennosti-1024x576.jpg",
+      "https://staryjoskol-r31.gosweb.gosuslugi.ru/netcat_files/32/115/zaderzhanie_fsb.jpg"
     ],
     "hashes": [
-      "ded80601ee56bf234c325fbc451af64f6e34c39e",
       "100448ec824e29c2435350b4e96a39d4261a7b37",
       "067f226a2c912e606ae79560def7dc371fe77d10",
       "a6f17626f18b036d610418f9cff0fb148f0878fa",
@@ -631,7 +631,8 @@
       "e460b2db6d834583769d8f771759604a812bea3b",
       "6a771478926ff68cd3253787c0e591b00a19417c",
       "f8953787e82efd32d664e67acef89cb63ca3d46e",
-      "02fc791239a3a03bc23d188e1fa24b5a3db14f35"
+      "02fc791239a3a03bc23d188e1fa24b5a3db14f35",
+      "cd64ffb23fcc5b4b6e6b97e5d6a0bb090401e8fe"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
