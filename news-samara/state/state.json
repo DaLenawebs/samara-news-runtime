@@ -28,14 +28,14 @@
     "9e21667a8d00d87b95a8cb7b556a2ccd": "AX-VZrmd3Gd358stnhllghZ799DQoGNriSNR2mLBG3GGvE47RLbIWE2UG2EoyZCXy-jVoXe1p-Z3kZ3bAIew24LIifDcudmxxK-qbZPXnrexayumrFtJ2Ze_jeY8asmEoQv0qgX41pSIb-ZOmb_RDTYp1zIXM99-UTf0PKQueFY",
     "c394fa18893c76862546ba74aa6b8714": "AYCHlWa5ndxnd-fLLZ4ZniL60Z77ie_VxOSsCzUfqkGjndWTzb1dnbTonqBjsMB4j3RxYh5Nu9xLrkBxuKpZ8RMkIsV8CE1ipWW9SpwA6GfLsFlnVzEWtGjmXAo83kL85nWxv0xc6_x-9vORrQF3RNWtz6XEmueysIAyzSdsQT5xQnbQhk28mp8",
     "52807bce6667fc0bab8ffd00c43c2750": "AX-VZrmd3Gd358stnhmYJRrvC2K6AEJUCPLuxyBo_vQzIyp5S5Emy_C3UjsaVJlofLoKmut_tf-aAYLGWUxN4G5fELcZqBO59geYyU8n89oY3MLBtcomY3GWuYRKDC79MGxCgzxxLQnDDs7AaG8HN4yQQolbS81Z0AtS-izX6bM",
-    "acd94a91a45c0fb3fc3d9248e2ed36bd": "AYCBlWa5ndxnd-fLLZ4ZJpDdUF6FoPK9LdlL9UJ_eQo_JSQIGtnXfrJ7UiwgZfSPusy00KdwKNI3KV3snyoPiNf8Nbs8BySiDxQAP8oYkC50tjDV4ghAdM0plztZypy4ze9MVY1tcVVU4ksmzjMY20fhN_z0jaZYwvqZBWCFyPPUfls"
+    "acd94a91a45c0fb3fc3d9248e2ed36bd": "AYCBlWa5ndxnd-fLLZ4ZJpDdUF6FoPK9LdlL9UJ_eQo_JSQIGtnXfrJ7UiwgZfSPusy00KdwKNI3KV3snyoPiNf8Nbs8BySiDxQAP8oYkC50tjDV4ghAdM0plztZypy4ze9MVY1tcVVU4ksmzjMY20fhN_z0jaZYwvqZBWCFyPPUfls",
+    "3cd753288187ade53fd77831ab7f5e23": "AX-VZrmd3Gd358stnhmBKiChCMwqCUKxs3wuwglz9tt3VzUOeauy4B49vPgnYh5SXK5NOkddVOcZwRrwR94XYq2mH8QlhnnYwbm2ByU9ifUk3xzCVW1jP0sVPlDmxg302W4LUn27O1jDDGHNoCrwoTMNBv11nOGAlqRMDff_9aY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://ucare.timepad.ru/f51c9f79-a8af-469f-bccd-09f9c5a8ead9/poster_event_2309336.jpg",
       "https://news-samara.ru/img/20261128/ddf44a070cc23a31c0f6faf81164fe96_o.jpg",
       "https://www.samara.kp.ru/share/i/4/1920649/inx960x1280.jpg",
       "https://content-8.foto.my.mail.ru/community/samara_news/_groupsphoto/h-108144.jpg",
@@ -334,10 +334,10 @@
       "https://i0.wp.com/gslimansky.ru/wp-content/uploads/2020/02/cropped-maxresdefault-1.jpg?fit=1280%2C720&ssl=1",
       "https://listaj.ru/wp-content/uploads/2026/09/ennnnnoen.jpg",
       "https://63.ru/html-to-img/og/9PpeeEAp72VyBysMiOCw0A/article-id6712206-16x9.jpg?1765725603",
-      "https://img.ttransport.ru/photo/35/24/352414.jpg"
+      "https://img.ttransport.ru/photo/35/24/352414.jpg",
+      "https://mf.b37mrtl.ru/russian/images/2026.01/article/696cc7dfae5ac95c9f51d89a.jpeg"
     ],
     "hashes": [
-      "48d5419164e2a649587bb0068b4eaf9295dfc786",
       "23c49a8d58e3e03004d2e3b210fa3923eaf6d605",
       "b30866cf6c1e511d0aad7cff142d7b91d2281907",
       "e57a49d1ff686693ea1ae833d3e0d35e57f3d34e",
@@ -636,7 +636,8 @@
       "06c148b613821392b0e0001cf73693df73a3ba72",
       "8a97fbb255c53dbe9c41c961bea9ee256594dad2",
       "bea8edfd6aa8d0e232517c4424ab386b43e5782e",
-      "81a96b0ae574de69ded1c6dda7b651b857ca5c9e"
+      "81a96b0ae574de69ded1c6dda7b651b857ca5c9e",
+      "f3d9383ee627d35052b09499b3b8d928e666a162"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
