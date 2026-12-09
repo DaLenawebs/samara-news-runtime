@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
   "images": {
-    "47c1627edf61ee81938e0d227b3a5a0f": "AYCElWa5ndxnd-fLLZ4ZINMQhsXKe-v8X3wenlk489yba21FZutoYNOMAd2oh4ndo8CS0ojNxkWS-cM5XzKROv6ucHO34C-CByk8BomTnNPFIuOMKbjGCUV28vr9k4aFRg2qqO23ClzMnRFgf9yWIpL4u0eJzARxa_1MvBK_cEKKQns4w_4"
+    "47c1627edf61ee81938e0d227b3a5a0f": "AYCElWa5ndxnd-fLLZ4ZINMQhsXKe-v8X3wenlk489yba21FZutoYNOMAd2oh4ndo8CS0ojNxkWS-cM5XzKROv6ucHO34C-CByk8BomTnNPFIuOMKbjGCUV28vr9k4aFRg2qqO23ClzMnRFgf9yWIpL4u0eJzARxa_1MvBK_cEKKQns4w_4",
+    "426fba96fee6454a6f212c1b5859c471": "AYCBlWa5ndxnd-fLLZ4ZQYHeiHRs1J1YF7PNYH1m_gL9Tu4yQXLNhRALJaYx8zD0CZQdxjG5ewso73PQh3LnWB0AGCKiu-DTeCyyhevusNK_yylK9pNidlBVDHl1fK8UmDFGbJm7kffkKakw8jw-lZ8CVyu8aIWSKrE3gF-ox2J6Ckg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn.progorod62.ru/articles/images/compressed/147981ded27b27876102de4855f3dace95f65d3d64e61118e10625ae5d64b6d7-1920x1080.webp",
       "https://img.goodfon.ru/original/5760x3840/c/2b/semia-roditeli-deti-priroda-progulka.jpg",
       "https://tvsamara.ru/i/0b/0b1e4d4d7f7d11e59cb0a8a61cd1b734.jpeg",
       "https://zags-region63.ru/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%8C%D0%B5%D1%80/2.jpg",
@@ -307,10 +307,10 @@
       "https://n1s1.hsmedia.ru/fb/98/0a/fb980af4b6184454236eed62f3862eca/2999x1875_0xzZA9LLDG_2775160388791421963.jpg",
       "https://www.sportbeach.ru/netcat_files/multifile/390/599/FoU5lTjZz4k.jpg",
       "https://sun1-23.vkuserphoto.ru/s/v1/ig2/QSubkKZf_ldXahn5r2DiU8Pdz0QomV7TKUBTW2I1YjLqLbVwFC3oIQ27exLIBcug0J81jXY-qG7GEnDT2bTxh7EG.jpg?quality=96&as=32x14,48x21,72x31,108x46,160x69,240x103,360x154,480x206,540x231,640x274,720x308,1080x463,1280x548,1440x617,1800x771&from=bu&cs=1280x0",
-      "https://cdn1.img.sputniknews.africa/img/07e8/0c/1a/1069906075_722:0:2770:2048_1920x0_80_0_0_884d72ab2c910cce4705b2bc02041fa7.jpg"
+      "https://cdn1.img.sputniknews.africa/img/07e8/0c/1a/1069906075_722:0:2770:2048_1920x0_80_0_0_884d72ab2c910cce4705b2bc02041fa7.jpg",
+      "https://tvsamara.ru/media/news/3824707-142430122024.jpg"
     ],
     "hashes": [
-      "2da938392c0a6c2df488ee6b72f6f7e4c204a4f1",
       "dfc2ed63c06992c583ac1e5c23d4370390f0bfcc",
       "fbd63533eae99c37d824c8e6061fe98608f1557c",
       "1f6ec30a5fa5a22cde9a0269005417946916a270",
@@ -609,7 +609,8 @@
       "441d68679e8a62e4cf16f236790ee0c989525dbe",
       "029c09aca3e7d544edec739725223236dc55ac53",
       "a9345718ecfeb7c539b4ff2e9d4372e399459062",
-      "c39a437c892b6cdaec7b26b1c92410160a62f07e"
+      "c39a437c892b6cdaec7b26b1c92410160a62f07e",
+      "c2f2ea4b0f9b7320b600b0ed5e106fb2026aa95c"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
