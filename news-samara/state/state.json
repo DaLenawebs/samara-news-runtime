@@ -29,14 +29,14 @@
     "c394fa18893c76862546ba74aa6b8714": "AYCHlWa5ndxnd-fLLZ4ZniL60Z77ie_VxOSsCzUfqkGjndWTzb1dnbTonqBjsMB4j3RxYh5Nu9xLrkBxuKpZ8RMkIsV8CE1ipWW9SpwA6GfLsFlnVzEWtGjmXAo83kL85nWxv0xc6_x-9vORrQF3RNWtz6XEmueysIAyzSdsQT5xQnbQhk28mp8",
     "52807bce6667fc0bab8ffd00c43c2750": "AX-VZrmd3Gd358stnhmYJRrvC2K6AEJUCPLuxyBo_vQzIyp5S5Emy_C3UjsaVJlofLoKmut_tf-aAYLGWUxN4G5fELcZqBO59geYyU8n89oY3MLBtcomY3GWuYRKDC79MGxCgzxxLQnDDs7AaG8HN4yQQolbS81Z0AtS-izX6bM",
     "acd94a91a45c0fb3fc3d9248e2ed36bd": "AYCBlWa5ndxnd-fLLZ4ZJpDdUF6FoPK9LdlL9UJ_eQo_JSQIGtnXfrJ7UiwgZfSPusy00KdwKNI3KV3snyoPiNf8Nbs8BySiDxQAP8oYkC50tjDV4ghAdM0plztZypy4ze9MVY1tcVVU4ksmzjMY20fhN_z0jaZYwvqZBWCFyPPUfls",
-    "3cd753288187ade53fd77831ab7f5e23": "AX-VZrmd3Gd358stnhmBKiChCMwqCUKxs3wuwglz9tt3VzUOeauy4B49vPgnYh5SXK5NOkddVOcZwRrwR94XYq2mH8QlhnnYwbm2ByU9ifUk3xzCVW1jP0sVPlDmxg302W4LUn27O1jDDGHNoCrwoTMNBv11nOGAlqRMDff_9aY"
+    "3cd753288187ade53fd77831ab7f5e23": "AX-VZrmd3Gd358stnhmBKiChCMwqCUKxs3wuwglz9tt3VzUOeauy4B49vPgnYh5SXK5NOkddVOcZwRrwR94XYq2mH8QlhnnYwbm2ByU9ifUk3xzCVW1jP0sVPlDmxg302W4LUn27O1jDDGHNoCrwoTMNBv11nOGAlqRMDff_9aY",
+    "b9fb71aed451974cadef217559b3c6fa": "AXSVZrmd3Gd358stnhmuamIGdtumZZNt5Yx7rAvjIdVjJv8iuCYeXAM0hdToTAYv096EzXZDGtdpw5siDS6JcWPozRWESydzg-LVi0zqRu-shho_Ge2AwLsgXqlZilTJNUOuI_bwtlWDCnjh86ViwJ6ZdWPG"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://news-samara.ru/img/20261128/ddf44a070cc23a31c0f6faf81164fe96_o.jpg",
       "https://www.samara.kp.ru/share/i/4/1920649/inx960x1280.jpg",
       "https://content-8.foto.my.mail.ru/community/samara_news/_groupsphoto/h-108144.jpg",
       "https://tvsamara.ru/i/02/02ce23fa724cdc700b559286b0a2a19d.jpg",
@@ -335,10 +335,10 @@
       "https://listaj.ru/wp-content/uploads/2026/09/ennnnnoen.jpg",
       "https://63.ru/html-to-img/og/9PpeeEAp72VyBysMiOCw0A/article-id6712206-16x9.jpg?1765725603",
       "https://img.ttransport.ru/photo/35/24/352414.jpg",
-      "https://mf.b37mrtl.ru/russian/images/2026.01/article/696cc7dfae5ac95c9f51d89a.jpeg"
+      "https://mf.b37mrtl.ru/russian/images/2026.01/article/696cc7dfae5ac95c9f51d89a.jpeg",
+      "https://files.sudrf.ru/1159/user/prigovor.jpg"
     ],
     "hashes": [
-      "23c49a8d58e3e03004d2e3b210fa3923eaf6d605",
       "b30866cf6c1e511d0aad7cff142d7b91d2281907",
       "e57a49d1ff686693ea1ae833d3e0d35e57f3d34e",
       "2576fcd3ab18168fe1650b59e7ba4e3bcf0269a8",
@@ -637,7 +637,8 @@
       "8a97fbb255c53dbe9c41c961bea9ee256594dad2",
       "bea8edfd6aa8d0e232517c4424ab386b43e5782e",
       "81a96b0ae574de69ded1c6dda7b651b857ca5c9e",
-      "f3d9383ee627d35052b09499b3b8d928e666a162"
+      "f3d9383ee627d35052b09499b3b8d928e666a162",
+      "53205139cd5eac54888351d2bbcde5643cec6a6c"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
