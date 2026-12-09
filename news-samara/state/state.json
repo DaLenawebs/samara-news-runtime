@@ -15,14 +15,14 @@
     "358ea465bdafa5fa004d714b6f78b551": "AYCBlWa5ndxnd-fLLZ4ZaKeUPtSHNuNPgIbInUzaKGcxV2i5SwXg1cpSgLE2pUQJTCvMcdSAkpo0O6JGWtkucdM3xbyj0Jc0KMeStKMNLUckZoq5XgEVjFWkiu40TjCS5BmUbARTqNWbHDMdrhVZ7s-E5AVNNtS6iKT8Kwbo5IVt7EI",
     "1b06fe1c775151be2315c9e6a2cb5fbf": "AYCJlWa5ndxnd-fLLZ4Z5d_CPWcEwjAaqrB-ymKJ885e_m7c6pu7w9tbXDsstMBAtSpJxr9Q8YLWDc8AUilN4SRvDhLyB5P44lWn8Z_ENns0OO-VlbE7imImFYssViYq75ForSf_W4KM5q0SpfAD9iSGf269oN6CaOBm4v-Tk0k_YXTvPkDJhaC1_Q",
     "61ec05d947ec1430f2d2b48ec72ce0fd": "AYCBlWa5ndxnd-fLLZ4ZDMxDAcdUgertzngqEocFuEKQ0DwNd4HDqNvKkbfNpISdYMn61YTIopIGDRC3SO2VZvFkKkqct4QrvW4TcmVA44rHx5-mGVcy_Y9x6W6FEXmZVXH9ik7egLuZl94k6ZNTRWAaHZaEmAjMwXwD1v5zKAK9P7s",
-    "00c32e971cdd6bc5fc3268f394d5d5d6": "AYCJlWa5ndxnd-fLLZ4ZBbIfIPK5WdYGB9pPeadKZjvBuKkj3kKKrErwt4gg-n0U_RYv0pBFduI3OVRiBeYKBnEJwGY1EJnXK5X2KulH7DG8Ol2nYz4fn435qydc5NZBgDbQnIdW6yO2u0WElD57UslC2fXmpU54rajy8JjIu7nApMLIxT5yrw_n9A"
+    "00c32e971cdd6bc5fc3268f394d5d5d6": "AYCJlWa5ndxnd-fLLZ4ZBbIfIPK5WdYGB9pPeadKZjvBuKkj3kKKrErwt4gg-n0U_RYv0pBFduI3OVRiBeYKBnEJwGY1EJnXK5X2KulH7DG8Ol2nYz4fn435qydc5NZBgDbQnIdW6yO2u0WElD57UslC2fXmpU54rajy8JjIu7nApMLIxT5yrw_n9A",
+    "87ab0f7dd8999f576630faa5fa7b856a": "AX-VZrmd3Gd358stnhlgB3aETMz5ttJXRKwyGvSb-FiW6Pxog0n_fiBhd91KdxJNNbFQVvwfNy-eDjchS_MBmZB027bgPKeiahiT6zrNrx0OTq30aK04gQyHfwm721sQuZxZ3Sc84S-KnOyvlKbF627gH4bc59Kt52RhhbOg5ng"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://regionsamara.ru/wp-content/uploads/2026/06/a5f2730c82693efd626d259b9c1f3088.jpg",
       "https://portal.edufire37.ru/uploads/articles/QK5Y4TX0.jpg",
       "https://cdnn1.img.sputnik-ossetia.ru/img/07e4/07/1b/10923300_102:0:1817:1715_1920x0_80_0_0_bf03dd4c4308e7695ea4ee07db11b79b.jpg",
       "https://oskolregion.gosuslugi.ru/netcat_files/32/115/Elderly_man_and_woman_on_huge_hands_flat_vector_illustration.jpg",
@@ -321,10 +321,10 @@
       "https://flash-imperia.ru/wp-content/uploads/2024/09/perevozki-pb-ap-1-1.webp",
       "https://aif-s3.aif.ru/images/028/502/ceaf4dfd4fcdce681a0c864da74c0f97.jpg",
       "https://m.findesk.ru/upload/iblock/dce/dce9bd74d6c1556895b5ac11bae1c779.jpg",
-      "https://aif-s3.aif.ru/images/027/439/0e1425835706ce538baf6baca63095a1.jpg"
+      "https://aif-s3.aif.ru/images/027/439/0e1425835706ce538baf6baca63095a1.jpg",
+      "https://liczejluxovskij-r13.gosweb.gosuslugi.ru/netcat_files/121/2060/1_AdobeStock_419992428_scaled.jpeg"
     ],
     "hashes": [
-      "8f87a6870a09acc0f65c9b15cd59ad458ea00a54",
       "0822236505676f649189d582c34feca3d325d35a",
       "15a79c12311c65125bfa10b338c8c84d08db48cf",
       "4cf35d0e5bc6cad97f198320828871b342753a87",
@@ -623,7 +623,8 @@
       "179d15a6dfd7bdaae02f456d4e837023c048f62c",
       "c9d9178d870063079703a229da254bcd921a3453",
       "f8eeecdef2bc3a6cf55e1b12a6233e6dc41c2d7e",
-      "f1500984ab0b09e27c73b21a2e0a0c204b36675c"
+      "f1500984ab0b09e27c73b21a2e0a0c204b36675c",
+      "b4c60f0e37d46025e6e2b30ca52405d9f8b26e3e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
