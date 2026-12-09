@@ -17,14 +17,14 @@
     "61ec05d947ec1430f2d2b48ec72ce0fd": "AYCBlWa5ndxnd-fLLZ4ZDMxDAcdUgertzngqEocFuEKQ0DwNd4HDqNvKkbfNpISdYMn61YTIopIGDRC3SO2VZvFkKkqct4QrvW4TcmVA44rHx5-mGVcy_Y9x6W6FEXmZVXH9ik7egLuZl94k6ZNTRWAaHZaEmAjMwXwD1v5zKAK9P7s",
     "00c32e971cdd6bc5fc3268f394d5d5d6": "AYCJlWa5ndxnd-fLLZ4ZBbIfIPK5WdYGB9pPeadKZjvBuKkj3kKKrErwt4gg-n0U_RYv0pBFduI3OVRiBeYKBnEJwGY1EJnXK5X2KulH7DG8Ol2nYz4fn435qydc5NZBgDbQnIdW6yO2u0WElD57UslC2fXmpU54rajy8JjIu7nApMLIxT5yrw_n9A",
     "87ab0f7dd8999f576630faa5fa7b856a": "AX-VZrmd3Gd358stnhlgB3aETMz5ttJXRKwyGvSb-FiW6Pxog0n_fiBhd91KdxJNNbFQVvwfNy-eDjchS_MBmZB027bgPKeiahiT6zrNrx0OTq30aK04gQyHfwm721sQuZxZ3Sc84S-KnOyvlKbF627gH4bc59Kt52RhhbOg5ng",
-    "13617b2e7c91cca6e4a825b26ec14654": "AX-VZrmd3Gd358stnhna8Yu_KH50lHpEWL8QK11ygQ7sFrkdFlvsqy-SQ4D1QJKchqtMThLF91ISqydOMd0PPZ1he8jAENZbzQYiU1Mfcv19vT06g-ajs8xxmnzbaVvYcKvUO_4Dz34Yb2qUEq78-Ykcu6lXDm-W0jOAcBnukvE"
+    "13617b2e7c91cca6e4a825b26ec14654": "AX-VZrmd3Gd358stnhna8Yu_KH50lHpEWL8QK11ygQ7sFrkdFlvsqy-SQ4D1QJKchqtMThLF91ISqydOMd0PPZ1he8jAENZbzQYiU1Mfcv19vT06g-ajs8xxmnzbaVvYcKvUO_4Dz34Yb2qUEq78-Ykcu6lXDm-W0jOAcBnukvE",
+    "b4beb8259782cda4f2ee4a4dfe848c53": "AYCBlWa5ndxnd-fLLZ4Z4waGUwscdLtaq6g9ogaOxKYckh-gEsmMS13qBmhe-JEseO_Nsf9VLG6yW01-U6CszHbTEEfqfbRVuV0D0HARhchTQNYCLSfjidwTTYdGBcQDDPnxddzDTTHqhHdUnrBGj3QkeZwhvuo1ncVtkvrn_9V9qto"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdnn1.img.sputnik-ossetia.ru/img/07e4/07/1b/10923300_102:0:1817:1715_1920x0_80_0_0_bf03dd4c4308e7695ea4ee07db11b79b.jpg",
       "https://oskolregion.gosuslugi.ru/netcat_files/32/115/Elderly_man_and_woman_on_huge_hands_flat_vector_illustration.jpg",
       "https://drugoigorod.ru/wp-content/uploads/2017/06/DSC03776.jpg",
       "https://sport-63.ru/upload/iblock/af0/jtr11mf982yp8yomds05vd2ptuv32bbp/%D0%94%D0%B5%D0%B3%D1%82%D1%8F%D1%80%D0%B5%D0%B2%20%D0%9C%D0%92.jpg",
@@ -323,10 +323,10 @@
       "https://m.findesk.ru/upload/iblock/dce/dce9bd74d6c1556895b5ac11bae1c779.jpg",
       "https://aif-s3.aif.ru/images/027/439/0e1425835706ce538baf6baca63095a1.jpg",
       "https://liczejluxovskij-r13.gosweb.gosuslugi.ru/netcat_files/121/2060/1_AdobeStock_419992428_scaled.jpeg",
-      "https://ngnovoros.ru/userfiles/picmedia/image-1774265474_607.jpg.webp"
+      "https://ngnovoros.ru/userfiles/picmedia/image-1774265474_607.jpg.webp",
+      "http://auto-babilon.roscontent.ru/uploads/news/image/65406/7897e08be383a34d7686ae5d136afcc3_14e36d53a1b49f62f8931d41f17e339d.jpg"
     ],
     "hashes": [
-      "15a79c12311c65125bfa10b338c8c84d08db48cf",
       "4cf35d0e5bc6cad97f198320828871b342753a87",
       "461c84d94bb5559add6aab182de25ea9d18e47bc",
       "9470ae80739fbeb8d6328c9d9974944939e9f2c1",
@@ -625,7 +625,8 @@
       "f8eeecdef2bc3a6cf55e1b12a6233e6dc41c2d7e",
       "f1500984ab0b09e27c73b21a2e0a0c204b36675c",
       "b4c60f0e37d46025e6e2b30ca52405d9f8b26e3e",
-      "0561eb517f319f4b803959bc205242c7a5529834"
+      "0561eb517f319f4b803959bc205242c7a5529834",
+      "4cf1edc2416d6d043655642b63fdcca3727fd590"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
