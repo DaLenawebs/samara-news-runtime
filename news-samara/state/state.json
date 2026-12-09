@@ -5,14 +5,14 @@
     "426fba96fee6454a6f212c1b5859c471": "AYCBlWa5ndxnd-fLLZ4ZQYHeiHRs1J1YF7PNYH1m_gL9Tu4yQXLNhRALJaYx8zD0CZQdxjG5ewso73PQh3LnWB0AGCKiu-DTeCyyhevusNK_yylK9pNidlBVDHl1fK8UmDFGbJm7kffkKakw8jw-lZ8CVyu8aIWSKrE3gF-ox2J6Ckg",
     "b33de6c13993192e0f14c2b07ddafb5d": "AYCBlWa5ndxnd-fLLZ4Z2uxQ2A-GmomyZRTo43pNVZ5vozOqm9tCeKS424_7BkkW6dWrZfAS7IyFzfWKBV0gSe6GZrj_YqmMGaDuLEsNYC94HVk8zYg_KrVk-ruOOtXo7R9w1x7_hg6JlsQSwHEkJAZ3Eon7EbcjH5up_HD_lttMp2Y",
     "c44d4e1f7982e6745d1b3c95849566f9": "AYCJlWa5ndxnd-fLLZ4Z6ZcyLKsr1LTDdSPn6IMUj8QMSpCKaV_CQD9dWOhGScWyvcAbqYNUyu6wzKF1esuRy0Kv5bDxUXIdmSheXN0XQH7jCVHuCjYRFAg-bk8cf0nbbmNnP8QieFULiKgWn2pn18pfkUOZkp2R4yY_HwB7aeCq0jKcIEXT7iOyuQ",
-    "65839764c20a1fbe20baf7139e44149c": "AXSVZrmd3Gd358stnhmIqupZRHDhx_uLgen0nM5WuUNHLlobqhox4oan6zUmzkEuH3geXooX9jMN1Q5VoXo3MagiYhbQ4SIi-j82XayWJ22ylx57pP3Kyts748vGxLm4oaJdeQLMMkWy1rPthi6lK_LOLG_X"
+    "65839764c20a1fbe20baf7139e44149c": "AXSVZrmd3Gd358stnhmIqupZRHDhx_uLgen0nM5WuUNHLlobqhox4oan6zUmzkEuH3geXooX9jMN1Q5VoXo3MagiYhbQ4SIi-j82XayWJ22ylx57pP3Kyts748vGxLm4oaJdeQLMMkWy1rPthi6lK_LOLG_X",
+    "f58e54ac98a79e3264a105714c07aa5a": "AX-VZrmd3Gd358stnhnVINfJ9J0u107v8gcDSbfd9aHNfKjn0ctzRgoZoMJIVnaCbVGovbOoWNx43T3aBkylrpPpvYz4_cy2crpY8No_Bbqpn2Go8Hvvif1ZC2ZBtdaDURCSibbIQoBAzxZzbBTB14JUSkpe_eWinfT9Kz12hJ0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.stu.edu.iq/wp-content/uploads/2023/06/%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A2-scaled.jpg",
       "https://suzory.ru/attachments/6f0a3154c11c3c6609f751c72572916a7b31b79c/store/crop/0/0/1024/1024/1600/0/0/5044403c09b3b83acead666edeadf4c5673f582a8b1d5aec98f68a46a565/8fcb143ee6c7e82c31b66da7b1c5e283.jpg",
       "https://orel-ds42.obr57.ru/media/ckeditor/orel-ds42-adm/2024/09/26/vakcinacija-2.jpg",
       "https://gubkinsk-r31.gosweb.gosuslugi.ru/netcat_files/32/115/d9fa0eb20b384b47608eb4a28d5f2d3a.jpg",
@@ -311,10 +311,10 @@
       "https://tvsamara.ru/media/news/3824707-142430122024.jpg",
       "https://aif-s3.aif.ru/images/026/455/73b00cd9e8531c648b9802cc5443e05c.JPG",
       "https://www.irk.kp.ru/share/i/12/11014336/inx960x640.jpg",
-      "https://volgasib.ru/wp-content/uploads/2020/02/Zimnee-soderzhanie-avtomobilnyh-dorog.jpg"
+      "https://volgasib.ru/wp-content/uploads/2020/02/Zimnee-soderzhanie-avtomobilnyh-dorog.jpg",
+      "https://cdn34.region29.ru/67ce86975aa2bd5ac5052ad5/67ce87890de35.jpg"
     ],
     "hashes": [
-      "1498995f44491b0700d422cd09369d11f805dcd9",
       "9ff85c2aa484798f57f11ba8638cb9384aac35f5",
       "d0fb7f336294e673f5ad6ec1f4a9f50a472072fc",
       "c81a40cd3775c759497d12ab4045c09ee297f078",
@@ -613,7 +613,8 @@
       "c2f2ea4b0f9b7320b600b0ed5e106fb2026aa95c",
       "fae7dd32bfc4a1bfc86c90c849ece9c3c7920a84",
       "8df25489e50f0e8251a86b0b299cb2853db9c3fe",
-      "7fcb4efb83d6442816ce9c25593b01f185051d5e"
+      "7fcb4efb83d6442816ce9c25593b01f185051d5e",
+      "191e99dfe565bd19fbe88327c6119bbef6d49796"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
