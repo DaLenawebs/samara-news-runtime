@@ -8,14 +8,14 @@
     "65839764c20a1fbe20baf7139e44149c": "AXSVZrmd3Gd358stnhmIqupZRHDhx_uLgen0nM5WuUNHLlobqhox4oan6zUmzkEuH3geXooX9jMN1Q5VoXo3MagiYhbQ4SIi-j82XayWJ22ylx57pP3Kyts748vGxLm4oaJdeQLMMkWy1rPthi6lK_LOLG_X",
     "f58e54ac98a79e3264a105714c07aa5a": "AX-VZrmd3Gd358stnhnVINfJ9J0u107v8gcDSbfd9aHNfKjn0ctzRgoZoMJIVnaCbVGovbOoWNx43T3aBkylrpPpvYz4_cy2crpY8No_Bbqpn2Go8Hvvif1ZC2ZBtdaDURCSibbIQoBAzxZzbBTB14JUSkpe_eWinfT9Kz12hJ0",
     "4242c2a31a5a7a9f868e3451633c2c51": "AYCJlWa5ndxnd-fLLZ4ZfrlAlM632YZDGXBH-W8WhnlKZ2LY8M_MBoq0gf9xaCc4caugzW0AjyCQ8JtEUmVtxjv0KVxKa3XXIp7kM8OtLMaB_Mq0xMPYGShU0-2GyW3OsNrBpArjOAHrOieP2jASdZeLEYCtiqX8T13wbhejNtZyHPJ-A8Hc5yT1-A",
-    "d4d90ecae75463c989938dfc460ebac2": "AYCBlWa5ndxnd-fLLZ4ZdZpZC_wAsb2vvAmbM65pLQvMRyuzhJTfphpyfJzDvpIQGWC_FQGzdrHkt3clF1nTPTgM1D9_bxhYzCuMkuPRc00oX0z4QaPDPoAvlEYoZNkQ8SbKL_VQz_gxlAHYGWqjtR4PooGsI4Fb58TarZSgKSvxTXc"
+    "d4d90ecae75463c989938dfc460ebac2": "AYCBlWa5ndxnd-fLLZ4ZdZpZC_wAsb2vvAmbM65pLQvMRyuzhJTfphpyfJzDvpIQGWC_FQGzdrHkt3clF1nTPTgM1D9_bxhYzCuMkuPRc00oX0z4QaPDPoAvlEYoZNkQ8SbKL_VQz_gxlAHYGWqjtR4PooGsI4Fb58TarZSgKSvxTXc",
+    "1520102b4d1a18134574df7e6a67d600": "AX-VZrmd3Gd358stnhnixTruxujXlXODojuVrhE8eYapoxBc6lwks4VicWIjfRLPmzAiTUU8g7AkRDeCgEUCfh6-GxhK4o-AhwTO6lyS-glPJ5QmZesXcZw41ZlqF6ux50x760mCVeW30LBRT9DJ_6GpHo1pJopFU12dbQWFCyY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://gubkinsk-r31.gosweb.gosuslugi.ru/netcat_files/32/115/d9fa0eb20b384b47608eb4a28d5f2d3a.jpg",
       "https://illustrators.ru/uploads/illustration/image/1978016/%D0%98%D0%BB%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B1%D0%B5%D0%B7_%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_47a.jpg",
       "https://rusdtp.ru/wp-content/uploads/2023/01/coche-quemado.jpg",
       "https://static1-repo.aif.ru/1/db/1356560/c/948a82c9cacbfdec48e1ffb695602611.jpg",
@@ -314,10 +314,10 @@
       "https://volgasib.ru/wp-content/uploads/2020/02/Zimnee-soderzhanie-avtomobilnyh-dorog.jpg",
       "https://cdn34.region29.ru/67ce86975aa2bd5ac5052ad5/67ce87890de35.jpg",
       "https://rpn.gov.ru/upload/iblock/fed/y16wqo8d85l8cgsnq5ouhg898zf4yilu/Kartinka.jpg",
-      "https://aif-s3.aif.ru/images/046/162/98f105eb0d2eb3afabf0c05255e8bf4f.webp"
+      "https://aif-s3.aif.ru/images/046/162/98f105eb0d2eb3afabf0c05255e8bf4f.webp",
+      "https://uc-professiya.ru/wp-content/uploads/0-138-1536x819.jpg"
     ],
     "hashes": [
-      "c81a40cd3775c759497d12ab4045c09ee297f078",
       "1101ff9e230bf97043a06e4e5e0ef53f18ba56e3",
       "6ad105bb9c92a8475b4a545facd37c1ee3058a0a",
       "cbb867eef524f8f69339f44d076718d52ebb5b7e",
@@ -616,7 +616,8 @@
       "7fcb4efb83d6442816ce9c25593b01f185051d5e",
       "191e99dfe565bd19fbe88327c6119bbef6d49796",
       "1da309a7564e49840f8240d531e762025eb9ae49",
-      "8f245a70b8d17e0fec4083a92760e8ca67d06a5d"
+      "8f245a70b8d17e0fec4083a92760e8ca67d06a5d",
+      "9a6a7ae945abc5e306b0c25ebd91f495384d5454"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
