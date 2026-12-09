@@ -25,14 +25,14 @@
     "3994f2a109d91d213ca1fe8f7de56d0a": "AX-VZrmd3Gd358stnhlwmswneVCxriMumbXGLFJ7ZTHpoNSyUBzMDN2xQz3MIr9093DDlMTP1A_pcL-Ll2BemiThWMadhPOuUUrdnEr9r1w9NVDGHQHNXnomHg70iXiY6mks57aBqdwkL7ek6OX9roDEgllrn3lngOe0-AXcgGM",
     "639c077f876ae883a600f440264e546c": "AX-VZrmd3Gd358stnhnwJdFMkzuC5gK_dHClKJ8es7jI3D0p0BOrTkXKc2Xo-I6crdqpYk4ybUnf7u7YdGBdeeNmMw92fV27k22SrjIUkWJmaw2qc-mExqNxdYZZ4lW_JA_WD7NRlOA3qEJ2xekJPWxRGw0jqysP8cWBTbiRkSs",
     "5bad1240e31e8a15a8311e4b1c680d53": "AYCBlWa5ndxnd-fLLZ4ZFOdpbho4YVFrLf6Q2Pp2U0R3RmSMoLizuC-i-Bi0KVI6ViWcrHiL-l3JLP4XYlMFADehocQsCNmrcNKMef6gJBmRVga5WavK1NNsF0VUg4ww2lxPmU7kcq3K_sy3kp4ENFXgqcUb27abbx2aMgkT2XKGejM",
-    "9e21667a8d00d87b95a8cb7b556a2ccd": "AX-VZrmd3Gd358stnhllghZ799DQoGNriSNR2mLBG3GGvE47RLbIWE2UG2EoyZCXy-jVoXe1p-Z3kZ3bAIew24LIifDcudmxxK-qbZPXnrexayumrFtJ2Ze_jeY8asmEoQv0qgX41pSIb-ZOmb_RDTYp1zIXM99-UTf0PKQueFY"
+    "9e21667a8d00d87b95a8cb7b556a2ccd": "AX-VZrmd3Gd358stnhllghZ799DQoGNriSNR2mLBG3GGvE47RLbIWE2UG2EoyZCXy-jVoXe1p-Z3kZ3bAIew24LIifDcudmxxK-qbZPXnrexayumrFtJ2Ze_jeY8asmEoQv0qgX41pSIb-ZOmb_RDTYp1zIXM99-UTf0PKQueFY",
+    "c394fa18893c76862546ba74aa6b8714": "AYCHlWa5ndxnd-fLLZ4ZniL60Z77ie_VxOSsCzUfqkGjndWTzb1dnbTonqBjsMB4j3RxYh5Nu9xLrkBxuKpZ8RMkIsV8CE1ipWW9SpwA6GfLsFlnVzEWtGjmXAo83kL85nWxv0xc6_x-9vORrQF3RNWtz6XEmueysIAyzSdsQT5xQnbQhk28mp8"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://news-samara.ru/img/20261127/5761c1dbf2c363d64a77d775489861e1_o.jpg",
       "https://aif-s3.aif.ru/images/029/761/ad653558a7b1b780cc11d31d1ca6bfe2.jpg",
       "https://samara.er.ru/media/news/March2025/1R7Q1qyvcDQuzEKgEmfH.jpg",
       "https://ucare.timepad.ru/f51c9f79-a8af-469f-bccd-09f9c5a8ead9/poster_event_2309336.jpg",
@@ -331,10 +331,10 @@
       "https://samara-news.ru/img/20261208/229062b8410a5fae2a50ff1acfae4886_o.jpg",
       "https://karachenkov.ru/wp-content/uploads/2018/07/Vzyskanie-zadolzhennosti-1024x576.jpg",
       "https://staryjoskol-r31.gosweb.gosuslugi.ru/netcat_files/32/115/zaderzhanie_fsb.jpg",
-      "https://i0.wp.com/gslimansky.ru/wp-content/uploads/2020/02/cropped-maxresdefault-1.jpg?fit=1280%2C720&ssl=1"
+      "https://i0.wp.com/gslimansky.ru/wp-content/uploads/2020/02/cropped-maxresdefault-1.jpg?fit=1280%2C720&ssl=1",
+      "https://listaj.ru/wp-content/uploads/2026/09/ennnnnoen.jpg"
     ],
     "hashes": [
-      "067f226a2c912e606ae79560def7dc371fe77d10",
       "a6f17626f18b036d610418f9cff0fb148f0878fa",
       "6e7d11fbd3b31c631a5fd7da196a5dfdf57ffe5b",
       "48d5419164e2a649587bb0068b4eaf9295dfc786",
@@ -633,7 +633,8 @@
       "f8953787e82efd32d664e67acef89cb63ca3d46e",
       "02fc791239a3a03bc23d188e1fa24b5a3db14f35",
       "cd64ffb23fcc5b4b6e6b97e5d6a0bb090401e8fe",
-      "06c148b613821392b0e0001cf73693df73a3ba72"
+      "06c148b613821392b0e0001cf73693df73a3ba72",
+      "8a97fbb255c53dbe9c41c961bea9ee256594dad2"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
