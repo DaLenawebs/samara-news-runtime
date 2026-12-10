@@ -16,14 +16,14 @@
     "7b0cb87303d3e32d94cb57be9979ed3d": "AYCBlWa5ndxnd-fLLZ4Z9djCB5jpiExYCxMmVBLkn-ZViPRLmq7nYcAFe5b4Qv2ylnA3mvmgCbutHC2szDtPrPCHDFlteclZwRNqLQ-hWrPsqVgnmCdoQtnp_cC3yQ9HsVQzFufULrsmcdcvhHnHBhPhFY96oFs0aShUNHyIDIRflr4",
     "475966e3007764487a4e5acf0a19c1df": "AYCJlWa5ndxnd-fLLZ4ZsnWxh2cQqMg9l5C6pI_qQ9RVo0YADh6gSBwIvgBcGl573cPWyZRBCYK2BSbW6IoUQ_XPQ2u0h-nsQMhKAMW0P3uaxWOWj096cRnOjHhgIPWY134KTOQmt1AMD7LsCjDmEVOa8tHpVAIr0hhkg8rrTyTnYMNImVRFpfqFoQ",
     "25dc12387438022b6aa07d2b05bf63d1": "AYCBlWa5ndxnd-fLLZ4ZVDAg5EIgZ0q8Dht2LBy-Sur_5jZ_cgiH-wQr5SUrzYmEzZt3Eabh2erxjEGychIcShjmePoKPO9PH82hh1NASFU5_Q1XHOgRwEAzLcBGJB5aGBKi4UrDdfb44xfK-NtpGyiD67_vp2Jmc04zpdu6bPfjB8U",
-    "fa288c31ae22e34c24ab5e7c6c7432b5": "AYCBlWa5ndxnd-fLLZ4ZMYAkqVI6ASLShMtb99JPYYEHF9Zwgl5WiIyndFe11F-bDVLuT4DyujJH7Joowoh6ueyKJWdBxGaLf46KEopAYaH_gpZA9zI_O4PumhZBXKFxQCa7MmHUb_s_jGDw0DQx7qMZRkTAM154kJtAbG05nC2tJT4"
+    "fa288c31ae22e34c24ab5e7c6c7432b5": "AYCBlWa5ndxnd-fLLZ4ZMYAkqVI6ASLShMtb99JPYYEHF9Zwgl5WiIyndFe11F-bDVLuT4DyujJH7Joowoh6ueyKJWdBxGaLf46KEopAYaH_gpZA9zI_O4PumhZBXKFxQCa7MmHUb_s_jGDw0DQx7qMZRkTAM154kJtAbG05nC2tJT4",
+    "671a44c2038d51a803696d4795f168a7": "AX-VZrmd3Gd358stnhnBBvxxDhfk0i60tE-jg-4O5ksEintkFkSzuGlUaTIb_bkhfIyonCEk4Vrv8zIrFx916aQEjkoTXvApRX8YSJn1fFfYJev9eTTZSKPpN64xkz_eEdbIJUsRkbX3m0KMpxdUFfhHX_v6U3ElCjR6JZwAY80"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://atlas-soft.ru/wp-content/uploads/Wavy-C_Bus-14_Single-01-2048x2048.jpg",
       "https://aif-s3.aif.ru/images/027/174/c41d2c98a2ecc1fec0cf2be2af8d83de.JPG",
       "https://cdnn21.imgria.ru/images/07ea/0b/1d/2134693291_0:0:1281:720_1920x0_80_0_0_f16415b15912c594e81a82660517a59e.jpg",
       "https://astravolga.ru/upload/iblock/0d7/9a9tjw2u41idpr9o7re1aj8jv4thmpcv.jpg",
@@ -322,10 +322,10 @@
       "https://cdnstatic.rg.ru/uploads/images/185/59/00/TASS_27690869.jpg",
       "https://mokshan.pnzreg.ru/upload/iblock/1ab/1ab6c95d4b5169afd3948af469f19e50.jpg",
       "https://u.9111s.ru/uploads/202211/10/1997c8701c5886bb8b9e70e59fb6ef32.jpg",
-      "https://static1-repo.aif.ru/1/01/3557673/c/46fe3c9faaa93ad4e5672a40875f67a7.webp"
+      "https://static1-repo.aif.ru/1/01/3557673/c/46fe3c9faaa93ad4e5672a40875f67a7.webp",
+      "https://samara.spravka.ru/uploads/0/0/QH/TQsNJcvIsLUJ6Ylp1yZ_0DvxEhSdtF/original_554c7ca640c088c4788b47ee_555718aa7be59.jpg"
     ],
     "hashes": [
-      "228ff48b9a8639b962aaba700cd40a29722a2822",
       "96c9c6867bdcbb422ea343fc234933c7eeac2c86",
       "17c4693f11da63bfe0dd9d6d94aa5e3c99aa5db1",
       "2aad8cba7dc307142bb94edb1ab588c0fe53c517",
@@ -624,7 +624,8 @@
       "b1e71ddc5d6048cfd6d758c32b20d5aa56e8fcdc",
       "3dd0b023354d24be6f253f1f6981baabd80a3996",
       "f19ac29a4797d8d8e41a70fef15a628946bf0316",
-      "5fa9acc16fe0bc9aa0dfb06c0f8647f921bbee03"
+      "5fa9acc16fe0bc9aa0dfb06c0f8647f921bbee03",
+      "660dff17ff988cc2635010de7a7e2daed8690a5f"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
