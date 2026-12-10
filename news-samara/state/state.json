@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
   "images": {
-    "91e213d7c4529c2e72c9402503ecf0d0": "AYCBlWa5ndxnd-fLLZ4ZoZ9RP3g09wL97wYeZO2a0k5a4rhONCye1TxNdSssrzEAxLsQ5QdGZODmB5FL8OJaN8uo1-NyPYLRkyRpKqkJpISTUAPuEEOxqj1o0DXRZI3BQh7nA3Vh_pQtm1XmNYhGtiT-vX1D3jER8nksNQOQLY-umb4"
+    "91e213d7c4529c2e72c9402503ecf0d0": "AYCBlWa5ndxnd-fLLZ4ZoZ9RP3g09wL97wYeZO2a0k5a4rhONCye1TxNdSssrzEAxLsQ5QdGZODmB5FL8OJaN8uo1-NyPYLRkyRpKqkJpISTUAPuEEOxqj1o0DXRZI3BQh7nA3Vh_pQtm1XmNYhGtiT-vX1D3jER8nksNQOQLY-umb4",
+    "f4f9216b0ddd8af38341289b986290c2": "AYCBlWa5ndxnd-fLLZ4ZrXSUkp3cZcd6I0Wq-Kly9OBZnSouktP3zPugFVNzS0VbN5lDeOn3x0c3ew64VWP5ITc3cjndbVFrYJWLHHKmTRwV12zgonaoOFSol6MSJo9b3xIvXjhB5x7C5Q6RiKTBjxGewUhgHrk_AmSKOm9tBBDK17I"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://content-8.foto.my.mail.ru/community/samara_news/_groupsphoto/h-108144.jpg",
       "https://tvsamara.ru/i/02/02ce23fa724cdc700b559286b0a2a19d.jpg",
       "https://news-samara.ru/img/20261130/5d24131d854704d44f06d658fa3edbf7_o.jpg",
       "https://admin.vechorka.ru/wp-content/uploads/2025/05/5269545811719617597.jpg",
@@ -307,10 +307,10 @@
       "https://img.ttransport.ru/photo/35/24/352414.jpg",
       "https://mf.b37mrtl.ru/russian/images/2026.01/article/696cc7dfae5ac95c9f51d89a.jpeg",
       "https://files.sudrf.ru/1159/user/prigovor.jpg",
-      "https://multi-admin.ru/mediabank_blog/11/337759/44c3bdbdbcb66c62a991505b76696c4a_337759.jpg"
+      "https://multi-admin.ru/mediabank_blog/11/337759/44c3bdbdbcb66c62a991505b76696c4a_337759.jpg",
+      "http://viola-samara.ru/img/pic/olga/zimnij-tramvaj.jpg"
     ],
     "hashes": [
-      "e57a49d1ff686693ea1ae833d3e0d35e57f3d34e",
       "2576fcd3ab18168fe1650b59e7ba4e3bcf0269a8",
       "f489365d06eac8296932c24b44ef90a6bbd1c08f",
       "423aa6bd9adccd56bbe53a1206578fbadc2048e1",
@@ -609,7 +609,8 @@
       "81a96b0ae574de69ded1c6dda7b651b857ca5c9e",
       "f3d9383ee627d35052b09499b3b8d928e666a162",
       "53205139cd5eac54888351d2bbcde5643cec6a6c",
-      "1ebff9a05120f0627b6fd8a0ebde084b2602bef1"
+      "1ebff9a05120f0627b6fd8a0ebde084b2602bef1",
+      "f0875eac61cf9ecb506813201399651c94aad38e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
