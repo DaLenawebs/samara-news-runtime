@@ -11,14 +11,14 @@
     "fc910e800501c594635b0d113f71e2f0": "AYCBlWa5ndxnd-fLLZ4ZK_7T25DhQlGnMcAARpHiI-QOpEh2oieWTfWpd1DdfOqW357eNZZ_5h5g43DTeJ0r9oxh1k0FIyeezIAAbqdV0cFlJN6rq7ZB1e_rNS5Q_Oyj24IPSxX4JkAEQUR7lwtJkC9iFOQi9_NPaU5nOW_7hxejHPs",
     "320c874b99345a07938dff8e41676e24": "AXSVZrmd3Gd358stnhly3XLfNuyY72UdE1lg1Rbw4X6fi2R9k74OG3bt1fXqfyiRtPHc1D0VUczydXYQGmNotaQh1v7q9nrzpepyWetgrn76O7FI9v3uk9tqN3wN91-srmZy1Tz85YQr9c4FgDJdO8OX3Lll",
     "2d41c0a8e832792691fa2cb7a44b2882": "AYCBlWa5ndxnd-fLLZ4Z_v1PaFZrwUtKB-jySQL1pmdpTH3GabmFNXnhnd_cSkPWmdIZTDjeO90LHL1GHrsZY_zMWCj5V2oWAWOjRhKp4rdT3lvo-MOIIaZfj9Glt_MjJqOuiGcURMBR2DwAUaMESB29iTYmSPL3IbXHG_v4uYM8whE",
-    "6c3aae2e2e7f3b1bd46deafe124d7611": "AYCJlWa5ndxnd-fLLZ4ZPpbCcTCFSjR5iDbkfytPdlaA_O3IuRyxX2yY5p0quj8o5nv3pXE8pjbVrYNp02FlFdt_5V-lc-yaRWkxynm-oTlGyE7KIkNvGmbVxuBDRLzaYwKmHeJeJlMlk000EHRlK-OjsWj3Bwx6kJSf5nZmpWOIWMi3xjXZJzzUMQ"
+    "6c3aae2e2e7f3b1bd46deafe124d7611": "AYCJlWa5ndxnd-fLLZ4ZPpbCcTCFSjR5iDbkfytPdlaA_O3IuRyxX2yY5p0quj8o5nv3pXE8pjbVrYNp02FlFdt_5V-lc-yaRWkxynm-oTlGyE7KIkNvGmbVxuBDRLzaYwKmHeJeJlMlk000EHRlK-OjsWj3Bwx6kJSf5nZmpWOIWMi3xjXZJzzUMQ",
+    "e15353d29c5368360ebf99de33d35de4": "AX-VZrmd3Gd358stnhlxJ2UQYHah2XvMLUvm5tG3t0NdFpAo9utJI6PSE9VpPMrwUXgmvrPtTRrftCxR_Kd4kL13EmuEyojRKbhRRCValxEPQY3Y7igEaTsutceoUpVVeBiamumQ0Jj-pM6hOBN7SwUAq6jxx5mkhNs3xiEtLuo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://samara.er.ru/media/news/May2025/TTgpy23NcwgX16787N68.jpg",
       "https://cdn1.img.sputniknews.uz/img/649/80/6498018_0:273:1365:1774_1920x0_80_0_0_b98c187dca51a3225b73c60aa3c3a233.jpg",
       "https://aif-s3.aif.ru/images/030/733/ced9b9bda5b7185f9f4ab7a351d8b08f.jpg",
       "https://aif-s3.aif.ru/images/045/401/e771a8f8b6c0f8124f9d25ede45c1a3d.webp",
@@ -317,10 +317,10 @@
       "https://samara-news.ru/img/20261209/735add1112e2d13bfaa5f900332049b8.jpg",
       "https://n1s1.hsmedia.ru/ad/db/a0/addba0c2dfc5dcf9dcff9371533542a9/1500x1000_0xrc1sQvub_1543673442474951065.jpg",
       "https://dailystorm.ru/media/images/2019/12/30/aa0660d3-aa8b-47d4-b5b0-76fc7338134b.jpg",
-      "https://notariat.ru/media/news/bf/c4/bfc44a4366484592809c7126d43939bd.jpg"
+      "https://notariat.ru/media/news/bf/c4/bfc44a4366484592809c7126d43939bd.jpg",
+      "https://samaraintour.ru/Content/Img/page-34616-superbig.jpg"
     ],
     "hashes": [
-      "841a633e9c65ff8e7127a3081693872bb0457663",
       "73b8c1d7932929ab9cb41196949f233f876016a2",
       "6f86fb4eff20be8d13d0d93372855200112a44ef",
       "4f02aeb030ed530b9ddf3f079b6c1cf0239d6609",
@@ -619,7 +619,8 @@
       "e1563506bb12d0123d2229187b986bee085398b4",
       "2bc6bf82d38b45b5cb908111112e5e6560f14cfd",
       "53156d17159262369e53069685dff6eac2cd1ffd",
-      "932606093415f15b7643f3b21afe169236fa4780"
+      "932606093415f15b7643f3b21afe169236fa4780",
+      "943135c55f3fd41d6e075821c2cb442a979515aa"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
