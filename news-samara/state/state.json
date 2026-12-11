@@ -15,14 +15,14 @@
     "efcc51bcb872437bebe7a59ac01f8ef5": "AYCBlWa5ndxnd-fLLZ4ZTnlyCeLSK23AyjkKdrCEm2rJSP2JmZ6TH2PTKuKgmd0uqajUhONfB02xzaitpp5Xa0DvQVBHQuKtDlntl8Odwpc46RMKOYcB8pLw5soOoTsoZubyuXNSyDUKmOoV4q8UXfEu4gnxG1Y1JGe-lHO8c_m9f3Y",
     "218d03a152a07a0d2b1daade01e42513": "AYCBlWa5ndxnd-fLLZ4ZLXEb9KV-ZB_VXOYBjCx9TRRy5Dn8lCnLHONl3wHBLtvjk4AaVFMETlRRSucX6ZRlilRGv7uzL4WOIvw2hKf9EX5sHewb5PWPr0Hx-8_QIOZbk5I-uUlrWv1cYLx3yFJuF4XJryyO5BL9TYXBCFkT3NxF7Tk",
     "fb38e9976d1567bf836a002b4f01e4e1": "AYCBlWa5ndxnd-fLLZ4Zhi_dbuJmqNUx4gJTrrbzewVHookRntEJUyOEamNh2-_tRWeZdASuN6fSW1QCv5km_1PVJHeoBe8JB-S4Boy-qn1PSY9XHJxNhkXQK3Yc7Cuo6utxDmQZcKy76kJ6wpxXDOvijLQrgRAFp3uiL-38ENuoXZc",
-    "e2f22162bb232a1b281120cd9da3ba00": "AXSVZrmd3Gd358stnhmXnfmdU5EzNTuGPTak7t6EMRYctD1iFOP7zlbNEsti-ilLWkhEZ_gV0ZT30kjmwNjBmJ6FoOKDtksuNibfRAki5oMXqsS1-zP75MzFoAfcqpdt-ZThUgRDIZ3PsgBNIGomc_YJqSKm"
+    "e2f22162bb232a1b281120cd9da3ba00": "AXSVZrmd3Gd358stnhmXnfmdU5EzNTuGPTak7t6EMRYctD1iFOP7zlbNEsti-ilLWkhEZ_gV0ZT30kjmwNjBmJ6FoOKDtksuNibfRAki5oMXqsS1-zP75MzFoAfcqpdt-ZThUgRDIZ3PsgBNIGomc_YJqSKm",
+    "24990865554c04a7a7a5746df34a9bca": "AYCBlWa5ndxnd-fLLZ4Zy1oVYSUeGGtosG7sQGL8_6ZM3pP-KCuYcnYILEZyTH76xlvQmB6IU9ZbqOSBSINsue8PngknA0SHuf1mWhyms7_I5s8BNrH8Hpn_4HMqbR2LFsPMrc29rM2p6Hfo-FWPBpzqCf7PXoL0R63hqf3snAchrAg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.bragazeta.ru/wp-content/uploads/2025/10/eshe-crop-1024x640.webp",
       "https://cdn.iportal.ru/news/2015/99/preview/e53223abc3a009fa75eda319f432dbe3045a4fb6_3000.jpeg",
       "https://sun9-13.vkuserphoto.ru/s/v1/ig2/CUQlo0DzqBgmWvYkQDs9cJM5Fk3Wf1gAlXsTg_NwwOtp7hsc3s4ltcrxb1vwCYrrY5FsUn0rLfKwAwmdTRsbgt6h.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&from=bu&cs=640x0",
       "https://ricynok.ru/foto/6465/narisovat_ozero_karandashom_8.webp",
@@ -321,10 +321,10 @@
       "https://n1s1.hsmedia.ru/4e/2e/6f/4e2e6fa24a72bc7c9b4b5eda96b57bb7/656x438_1_411e5c3f100e6d61f155306d4734abc8%401920x1280_0xVDjsu9uO_5865427696309865670.jpg.webp",
       "https://sun9-33.vkuserphoto.ru/s/v1/ig2/eS3wJbDAs0YW9va7J-tARx4avr4hGNDEmhdePPh_X3Xujmf2SLmXtmeZPWvuhqJjQom9f2aHkATM3rtpd2eKgQRm.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1200x1600&from=bu&cs=1080x0",
       "https://sdelanounas.ru/i/a/w/1/aW1nLWZvdGtpLnlhbmRleC5ydS9nZXQvMTU0OTUvMzAzNDgxNTIuMWIwLzBfODU2YTZfMjQ0NGY5NTlfb3JpZz9fX2lkPTU3MzQ2.jpg",
-      "https://www.tv21.ru/res/upload/ba/9c37128b2421.jpg"
+      "https://www.tv21.ru/res/upload/ba/9c37128b2421.jpg",
+      "http://ardip.ru/wp-content/uploads/2020/12/orig.jpg"
     ],
     "hashes": [
-      "d23680fb6c8a3a19ca4bc0619eb37caa5890db49",
       "1ea257c65fd6c4c3bf847f37156277e73976dd34",
       "120bf5e0208a305816107770e9ff8bd5b5fe753e",
       "9481ac1c252c379267bbf7037d3d9bc3fc3f858a",
@@ -623,7 +623,8 @@
       "c3bc599dd2cb85cc2bd4e803134e21d3477bc3d9",
       "3a12799e42ca07f5bbd74e355e2082e45c3853e3",
       "d1ef1edfa0669031184a38bc9e48b998d6ad67c4",
-      "20262e8368482f9def9b5f8857be9575dc609fdb"
+      "20262e8368482f9def9b5f8857be9575dc609fdb",
+      "c795ca89fa391715c697deea3cdedb9b18ef20f7"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
