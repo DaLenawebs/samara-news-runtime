@@ -20,14 +20,14 @@
     "a9b72be0e4548b63fed0bb330d0bb687": "AXSVZrmd3Gd358stnhngF65Qv7fHMxO8pqM3hccCL-pfDXpg3XFp9UcDHh96Dvj7x5hDltVSYEabB5QnVl5y06OzrB5IVUO4LQLJKlOlB49RqObHRfm2YFKmbzsvgy409DIYVpvM1xeZmjSQwf3XVbcFokhE",
     "6bdf07e590d8d1a9e277c276cc755c31": "AX-VZrmd3Gd358stnhm1qzodjihRV8fmqqJSU5XFcP2IlybnXGEecP6eSbrqYhRNEHHUicTHxKSozsb1i3BjNSMmJ48GAlD7qbPeJA-COctKMfe7r554kJLEiwYkdvtl566CrnFiQc9nsS3Kh9IIqabTqJrX-2eTO32cA6wZOvU",
     "aeb3b205a0535c3219ca6b29206ed308": "AYCBlWa5ndxnd-fLLZ4Z5CdYVYqBrpB1AWX-Wwa0W0K2b9DhPAwmZKP2bolDY8y2SYyHhS8mBSkUNWcDKDCNVnRgeM6OEm0xmxuNQP2uTe6RDwKsl3DJFtkBWOhFRNViNxKfwJIBEKJtrdV9CC2YCCVcuyfRo-ylo8AD5TQYy6ozAms",
-    "e08db755282135386f3424c5d97e0e8e": "AYCJlWa5ndxnd-fLLZ4ZbTaYafFDdDU_fLvN4JTXG7JlBGR9q9on8Z3DZcZS-2K52a-zToLiI_NWdkWv7SrQ4pGv0CEmgZ3889d-K3S1XGkfEjy3mUeGqsFL9gykxXMsCAsL5zZpc5xXislStLq2X4pgSKciBeMCNdCOONX1nuy2TROIspu5tFy5zA"
+    "e08db755282135386f3424c5d97e0e8e": "AYCJlWa5ndxnd-fLLZ4ZbTaYafFDdDU_fLvN4JTXG7JlBGR9q9on8Z3DZcZS-2K52a-zToLiI_NWdkWv7SrQ4pGv0CEmgZ3889d-K3S1XGkfEjy3mUeGqsFL9gykxXMsCAsL5zZpc5xXislStLq2X4pgSKciBeMCNdCOONX1nuy2TROIspu5tFy5zA",
+    "fff1e6ca13f1f879b75634c73c8b88d7": "AX-VZrmd3Gd358stnhnZ7w_sIYaWvk8EbiGSy-di9y4n_9obN6uDFxtSbvcFO54RpVcYJlfhrqbGqux0fhr8qM-J3FvguWufL6rbFRw4Y-GBx17UsttOiY2Mi6CngrWOzL6bBHmLt0AqxsjIXr77klKmN1-WSGbI8vbw1dZOfIE"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.4vsar.ru/i/gallery/18578/big/170607.jpg",
       "http://gym2.citycheb.ru/images/Novosti/2025/12_23/zapret_salyut-1536x864.jpg",
       "https://cdn1.img.sputniknews.uz/img/570/96/5709602_0:165:3071:1902_2072x0_60_0_0_917a5328d70a96a05edb940ef7cb4e6b.jpg",
       "https://samara-news.ru/img/20261201/e948d98636df0d8a12390ad5a6ec9f5c_o.jpg",
@@ -326,10 +326,10 @@
       "https://ivdelgazeta.ru/media/project_smi3_782/1c/ec/71/ee/49/df/inx960x640.jpg",
       "https://progorodsamara.ru/userfiles/article/D8ZGrJ6mBAHTlDE7fq43IVhLNaTyYE5B.jpg",
       "https://sun9-75.vkuserphoto.ru/s/v1/ig2/ARrl_K31QEaSeB7Knvv5WOLdvmEVHpLStENECQppUl1fp3YVR3RILCjRUtVwFJvl0hjKmffxZ5LJ3xWPyJuGlSaY.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1058x705&from=bu&cs=640x0",
-      "https://user92440.clients-cdnnow.ru/wp-content/uploads/2022/04/dizajn-sada-11-1536x1023-1.jpg"
+      "https://user92440.clients-cdnnow.ru/wp-content/uploads/2022/04/dizajn-sada-11-1536x1023-1.jpg",
+      "https://sun9-1.vkuserphoto.ru/UPVaQshyrqbkqa-zgjFH3chVkLDZyXXbmXka8Q/-P6hO2qBRxU.jpg"
     ],
     "hashes": [
-      "7d33135b2c5e16ba64753465ad9f35947ee0d1cc",
       "8905d19afbd8ddfdf2e85c77dc2e75f69b4b9f23",
       "1fc87b0dcdf793fdedf73e4ec07ec909f55d77a9",
       "b9fef091ad18b9be6d478844a3cc3d4804e7cf89",
@@ -628,7 +628,8 @@
       "b801c4ea11c9bbd252bc830ac7719665237bff2a",
       "285145d9032723a3144813e91175ac6dbe37c7ae",
       "034300746b248a745ab6d83fd01784f96146cd5b",
-      "cf062c1f4c555f52bf8efb8b6062c81bfa1b0415"
+      "cf062c1f4c555f52bf8efb8b6062c81bfa1b0415",
+      "6b98ed89289d07e176b9b58c23595d63dc99f9d5"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
