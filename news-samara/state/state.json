@@ -11,14 +11,14 @@
     "ba726ad2873b42824da16b3ccca5abaa": "AYCBlWa5ndxnd-fLLZ4ZFt9HFQ03KK4SAxrltXsCoHCtKbDnbJ_1rEuj2wOQvnIMgesK81EjVkjon660EvoUGpY09u_W467nwg6JjQESicAOUUV4NlrUVIIILHC3A1w9cHLDcXqEMnwVc7Xzq3f2qqfV8jI76QjE23Haqg6rPdWOptE",
     "40cc17a709d55cfc8d0830542538a289": "AYCBlWa5ndxnd-fLLZ4ZZ8iS4KbhCMs1Vf5bHnZhLpGrGa79bEbfU9788IL8NRxSGtp1FMOQ7uELMTmbxd2uQMcgf966Z2-LhuyLbCIQIskxa2nkj6_2mNL8oHZkPrdhAffETGlJXGmZsTShptN3_MCzwhUvh-WjL8cx2T1lUI-iU5o",
     "45d3e7d88bf26e78cf9cb716d0a9d581": "AYCBlWa5ndxnd-fLLZ4ZaW5ON-jBvjCBRqnmRHR5QQv86G8ny9NxlBZW1sIJrzvoIKifU6LUHXWROb8kIeZP6mFZNuRQg7fwJsZ1XP3hHz5T6AJnWHBU3QVBYB5juPb3oj4XKmdnDqs5AZhUDOGdZC6mE8Txa1GbzGyTuL00ZdH3kTw",
-    "e61f20ac1d01c0e5a90ced1ccb555777": "AYCBlWa5ndxnd-fLLZ4ZoQppuL99zmfP1Zx6eASmZcAVDOJEdWkvqoJEJGPJnbtxZijf_aS2Pzv6k3PsEqG7A2oG4lRHR-gXu77oOQVLCeiqmPWLFy6AsojwgyTK6l261tw9hoL8FDIfnkaHt-eKNLmB3LGLbVM24BWQH_etuG3LVpM"
+    "e61f20ac1d01c0e5a90ced1ccb555777": "AYCBlWa5ndxnd-fLLZ4ZoQppuL99zmfP1Zx6eASmZcAVDOJEdWkvqoJEJGPJnbtxZijf_aS2Pzv6k3PsEqG7A2oG4lRHR-gXu77oOQVLCeiqmPWLFy6AsojwgyTK6l261tw9hoL8FDIfnkaHt-eKNLmB3LGLbVM24BWQH_etuG3LVpM",
+    "efcc51bcb872437bebe7a59ac01f8ef5": "AYCBlWa5ndxnd-fLLZ4ZTnlyCeLSK23AyjkKdrCEm2rJSP2JmZ6TH2PTKuKgmd0uqajUhONfB02xzaitpp5Xa0DvQVBHQuKtDlntl8Odwpc46RMKOYcB8pLw5soOoTsoZubyuXNSyDUKmOoV4q8UXfEu4gnxG1Y1JGe-lHO8c_m9f3Y"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://scorpion-krd.ru/wp-content/uploads/2023/08/12.jpg.webp",
       "https://www.vserazrulim.ru/_nw/9/52933609.jpg",
       "https://sun9-40.vkuserphoto.ru/s/v1/ig2/JU18kehyq2l5IedG_E0gPE0ZUC1wSPYmJHT8VNhDl5VLygXo8ziIninz4UNP5kHQor7OR_o-_-8Byt0my_AVXB7r.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1200x900&from=bu&cs=640x0",
       "https://dvteplo.ru/templates/land3/img/portfolio/app1.jpg",
@@ -317,10 +317,10 @@
       "https://sun9-74.vkuserphoto.ru/s/v1/ig2/_LGPhlFfVHGrpbmeMDAHLTZLI62KCDJr-CoSObQeNrnIiXC88AAFtAnKatX9MbFIq7bfT54oBoPLXSuLrvaNE8GE.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,736x1104&from=bu&cs=640x0",
       "https://news.sarbc.ru/images/orig/2025/02/img_KJvKqn.jpg",
       "https://parki-samara.ru/wp-content/uploads/7020.jpg",
-      "https://vsedomarossii.ru/photos/area_63/city_2468/street_42/134876_1.jpg"
+      "https://vsedomarossii.ru/photos/area_63/city_2468/street_42/134876_1.jpg",
+      "https://n1s1.hsmedia.ru/4e/2e/6f/4e2e6fa24a72bc7c9b4b5eda96b57bb7/656x438_1_411e5c3f100e6d61f155306d4734abc8%401920x1280_0xVDjsu9uO_5865427696309865670.jpg.webp"
     ],
     "hashes": [
-      "be7d9ad2b9053676d5ade0cb665fd655223a417b",
       "7baf9977f116d0fe021532da1350ecac560c9e13",
       "0a3bb726c2cfaa7eaf3981d426e84888a375e7fb",
       "d0ac0f1e595937c9080a10fb4a5790f34286b67c",
@@ -619,7 +619,8 @@
       "8bd94a3a04d87cafbe8c4655197de7cdb754ab12",
       "23cc42011fc57ecf98539f00e9ff0b7ff7081d5c",
       "fbf17e12ab0f5211d24fad7a5a8fd8472a0579f2",
-      "eb0b82900631e562d2d838655c3c359a1d6c3e62"
+      "eb0b82900631e562d2d838655c3c359a1d6c3e62",
+      "c3bc599dd2cb85cc2bd4e803134e21d3477bc3d9"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
