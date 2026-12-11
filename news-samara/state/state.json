@@ -1,14 +1,14 @@
 {
   "date": "2026-12-11",
   "images": {
-    "28ef2911b34c18f9db405f53bfedd24e": "AYCBlWa5ndxnd-fLLZ4Z2a27KtLi3RPhc5hKWFKEpUjUupmfNAWskV2hGODC2NhCk32AwjhGumorfml2Xi7TTncDQ1NiO6qa3yz0CCBytQ8UkaLf2cYUwbqXrj97TYR-csDtnvtgpwQSwr9YJftwFD9vkP1lq5NSufA67AiLUPA1dj8"
+    "28ef2911b34c18f9db405f53bfedd24e": "AYCBlWa5ndxnd-fLLZ4Z2a27KtLi3RPhc5hKWFKEpUjUupmfNAWskV2hGODC2NhCk32AwjhGumorfml2Xi7TTncDQ1NiO6qa3yz0CCBytQ8UkaLf2cYUwbqXrj97TYR-csDtnvtgpwQSwr9YJftwFD9vkP1lq5NSufA67AiLUPA1dj8",
+    "21c889f957556160772b3846df8ecede": "AYCJlWa5ndxnd-fLLZ4ZVRsx7WZRaLGQO1Q4C7LN-wGBbzBIgqennsQTUCD5gsahp-p4khY7alNnVwlAMl-JFRxOcNvwizE36kaT7LyRPpV2Hjo8CL3foMBbpI8blA0QD2pUjc0-ti5lz0UUsFo0mYT_Soq4lWi4r4k7PwA-zqn1jb2CM0a6ACPJGw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/043/858/ff5ac45df590c9f42232f676ea914ced.webp",
       "https://aif-s3.aif.ru/images/029/525/3204e131e5b6409e8d832fad2ea3528d.jpg",
       "https://sun9-30.vkuserphoto.ru/s/v1/ig2/g7pJZ4EQ2LIT8Dq6_uAx3DSG7nDjB0GXL-eB_x2lFDQDd1WrXLOUUxNFU1csncikdmNPYyfknx3FB0Z1jPf_lDf3.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x181,360x271,480x361,540x406,602x453&from=bu",
       "https://sibnovosti.ru/media/gallery/picture/6b/70/fa/6b70fa2367ff8df657c10c4f84136f05308c4e22.webp",
@@ -307,10 +307,10 @@
       "https://aif-s3.aif.ru/images/045/965/0fcff45b1314de10b9426b8fc47fc596.webp",
       "https://63.ru/html-to-img/og/7InsnMtUA1d_tHtFZ1sLJg/article-id2591364-16x9.jpg?1715063157",
       "https://aif-s3.aif.ru/images/024/254/8b39911fddec73eabf5b418c252fc8aa.jpeg",
-      "https://cdn.ananasposter.ru/image/cache/catalog/poster/pos22/16/57278-1000x830.jpg"
+      "https://cdn.ananasposter.ru/image/cache/catalog/poster/pos22/16/57278-1000x830.jpg",
+      "https://aif-s3.aif.ru/images/025/954/3441e0de26ab6b3dd63351572f53aa35.jpg"
     ],
     "hashes": [
-      "1da1fff39271178650e2abda6fdac6660b17ff35",
       "f3d1bdebf1bc23854235ecc2eb4c5bd88221c481",
       "8f8f8c7adae99c976cbedd80687ff047c29fecdf",
       "04091f836f6c1368ebcacc92ab56886740ff9ce6",
@@ -609,7 +609,8 @@
       "772ccc6fe81bf0ff9731715be8025669a870d509",
       "8b9a073f43bf534074fc78f0c4a23c646f7b901f",
       "4bfc26cc6475702e69f87fd185bd8e7b3fc4bf4b",
-      "3d2ca1bbdf0f28a08d6132f7966eddacfd9ea5fa"
+      "3d2ca1bbdf0f28a08d6132f7966eddacfd9ea5fa",
+      "445adaebe0ad7aa24842591058ab696e0cdb11d7"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
