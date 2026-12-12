@@ -13,14 +13,14 @@
     "090c32e299f9aa2d72e5a879616a762e": "AXSVZrmd3Gd358stnhnFG5zowEvJPBoER3vB28QnCmsagQEmhCU14JP5U7BP9P92Ni8vC_wbVnkjfOxZ5ZSVLdc7XBlHvxmcJ8LtdLL0VNDMs3KKBNM-biIs9_5Aw7trV5TQdkZfvyjRBnPDB0cLXLVw3tW0",
     "da39acca5a57629c4f3cca918642d1bb": "AYCBlWa5ndxnd-fLLZ4ZKAqjErcth2Msgj4CVeBgimPGDG6RgwRTZ5bLex2HuuD3rTtF1219e_we_29h0V7FVl7XGy35NbjM0HZCLSeFt-AAixypM6NG0BuDho4zolVcP4_XwV9kZWy5qZFGTt8QmjVPudVGH5oIfgCFkZKIVvjfFgs",
     "8ecf856c9729fa67f05d353c472b4271": "AYCLlWa5ndxnd-fLLZ4ZPqvBua8sPQfcy63Lstn6m69YqFS3_outZGOsLlr_anjN4YHJbenICbqhgzhAOc7EEt0oxBE4TjRu6LNqACLnBBZxAEbCkaywLiYSlcjve-y4CtBz0PvLE44FZHjOq1BRardjojK-HLFetEB0FJ_UKbX_PlgZSs3OX2tqTvGu",
-    "e50569773167ac2d36921c7492faaef3": "AYCJlWa5ndxnd-fLLZ4ZU4OcY5N4WP67oPCOJdAUjt3rAtGtqKEreydQlnDEwoY1_H1eWdVN0Koa-VMr8mlH9GXX6gOeRByJG_aw2Khv_kMqFyWpjP6Ys5csd61PvhNEasQGP3ymofrL4xt6NSEUa3JccfL5eS0mRHDtO80O4GoZgk5yZuGvzHvL4g"
+    "e50569773167ac2d36921c7492faaef3": "AYCJlWa5ndxnd-fLLZ4ZU4OcY5N4WP67oPCOJdAUjt3rAtGtqKEreydQlnDEwoY1_H1eWdVN0Koa-VMr8mlH9GXX6gOeRByJG_aw2Khv_kMqFyWpjP6Ys5csd61PvhNEasQGP3ymofrL4xt6NSEUa3JccfL5eS0mRHDtO80O4GoZgk5yZuGvzHvL4g",
+    "963fa73ec9dbdd11e05a79b341f2222c": "AYCBlWa5ndxnd-fLLZ4ZiQoE4o4S2ediLKCYDgjJ6Fs-FzViKdmdQPar5EfJTXIFQVbQ8QAlW_J0IEvS1Ku1rcFACW9zK2OAapr0xerJWbAqo4Wgzd7jHyI5DgAu0nplddooqwnmj1uoO-cfVo8zvzzZq2l_V2MWqeW77kTIL7uIiiM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-27.vkuserphoto.ru/s/v1/ig2/cyWC_Xdgi__RabthyXtrtYZl7vJs6ktPqVe69X4soaBEWD0Ry1OMZoOb2Qp8gTfkpmXpq5Naz28KqTujxDDD3hJH.jpg?quality=95&as=32x20,48x30,72x45,108x67,160x100,240x150,360x225,480x300,540x337,640x400,720x450,960x600&from=bu&cs=640x0",
       "https://cdn-storage-media.tass.ru/resize/1312x868/tass_media/2024/05/31/2/1717151394926799_2GtlAzOJ.jpg",
       "https://www.pogostite.ru/images/1280/960/0/admin/images/5781/samara_g_samara_s_zavtrakom_23.jpg",
       "https://63.ru/html-to-img/og/oJNyK5-WilRz-EHccS4Ksw/article-id6407167-16x9.jpg?1750339452",
@@ -319,10 +319,10 @@
       "https://shentschool2.minobr63.ru/wp-content/uploads/2023/05/s8oGJMr8zaU.jpg",
       "https://tvsamara.ru/upload/iblock/c51/c51169781ef9ba844ef57ffa7b4a711d.jpg",
       "https://tcek63.ru/upload/medialibrary/759/wf6plap366fk04jjy0mu83ijkc2uq7r2.jpg",
-      "https://ink-project.ru/sites/1-ink-project/photoalbums/7853.jpg"
+      "https://ink-project.ru/sites/1-ink-project/photoalbums/7853.jpg",
+      "https://sun9-9.vkuserphoto.ru/s/v1/ig2/RpsBGQuQ9uo25GO0-LxO3OYdGWF44jejjvcn7SBxbx4a1z8ci6sGs13kYedi3elq3h9389fHwtLR-4i_qw1fwb9M.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1200x1600&from=bu&cs=640x0"
     ],
     "hashes": [
-      "324dbb56c4c6200d9504a7a388b03799f8442cc4",
       "e4af9b6717087fdf4e1bb15abf2121085443fa43",
       "9e6ab62682a1ef6446289a6c449f80219369e09d",
       "0164e8a797312b98aa64eef6b7195dd7b3e6fb06",
@@ -621,7 +621,8 @@
       "ab5fcf0f1907dce3e2ef87ff74697082f6b116bb",
       "558eef05873e1246c9253eee96648aed7e035496",
       "350971bcd59cb5ca6c3f809bc2c68e2eaa53e102",
-      "bc1a5d5888b72638ed1009a2eb0edfa6a99fbe16"
+      "bc1a5d5888b72638ed1009a2eb0edfa6a99fbe16",
+      "7cd469f22abd7b1377c743d83066c6ddfdf4f6b1"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
