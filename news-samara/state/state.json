@@ -1,14 +1,14 @@
 {
   "date": "2026-12-12",
   "images": {
-    "f331dec8a08216a2d99318e10d17f445": "AXSVZrmd3Gd358stnhmv8ay0My_ryGPJ7o3n_C1MqpS23SuNmhfu2YsHtzmUf4R2wxbFEWYnJGoyK55rm8mCQHS5xDkDDxq__U4Ldx8pDlXjoBCS_y9d9o70NCjVVHbLF6TKtS_bzfJao8lT1oCamJLGCevm"
+    "f331dec8a08216a2d99318e10d17f445": "AXSVZrmd3Gd358stnhmv8ay0My_ryGPJ7o3n_C1MqpS23SuNmhfu2YsHtzmUf4R2wxbFEWYnJGoyK55rm8mCQHS5xDkDDxq__U4Ldx8pDlXjoBCS_y9d9o70NCjVVHbLF6TKtS_bzfJao8lT1oCamJLGCevm",
+    "a4e01ab1b60e475450d56aa183e0711e": "AYCBlWa5ndxnd-fLLZ4ZTJQlqlMGQ7turnVAeRuchlRvBub3nc6JfOKUWPXHcaZ7Zm-jG8JdzU_L17Yhpf_cVTZ7e_omot8H3-0uc4BeZsxV9-uCje2IAHFyPqp7Msuhf6ts6_3wFZ534dqlsy0Q9lgaOsgmNrHzg8hrHoFTwUhO1jM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://samara-news.ru/img/20261201/e948d98636df0d8a12390ad5a6ec9f5c_o.jpg",
       "https://samara-news.ru/img/20261201/8acda6ac739da34f60a1deadf94b100a_o.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Samara_city_administration.JPG/960px-Samara_city_administration.JPG",
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samara_Arena.jpg/960px-Samara_Arena.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
@@ -307,10 +307,10 @@
       "https://user92440.clients-cdnnow.ru/wp-content/uploads/2022/04/dizajn-sada-11-1536x1023-1.jpg",
       "https://sun9-1.vkuserphoto.ru/UPVaQshyrqbkqa-zgjFH3chVkLDZyXXbmXka8Q/-P6hO2qBRxU.jpg",
       "https://samara.infodoctor.ru/imgs/org/396/4396/medicinskiy-centr-bioorto_1.webp",
-      "https://www.gasdetecto.ru/files/332/ygarn-gaz-13.jpg"
+      "https://www.gasdetecto.ru/files/332/ygarn-gaz-13.jpg",
+      "https://pp.userapi.com/c639921/v639921624/2168/_ft4vSDtKqs.jpg"
     ],
     "hashes": [
-      "b9fef091ad18b9be6d478844a3cc3d4804e7cf89",
       "786a989ee992c0d81fb9506ea2123481489aec23",
       "10f8190ba3484b6a4737a546af0c1fdab3dd28a9",
       "9efccbd8a365613b7a8d02507d62a305e6efb1f8",
@@ -609,7 +609,8 @@
       "cf062c1f4c555f52bf8efb8b6062c81bfa1b0415",
       "6b98ed89289d07e176b9b58c23595d63dc99f9d5",
       "b145c641f6343d5b5983d6f8f5cdcbf31d7d6402",
-      "e0a9fdd970a937eeaf0db47432893476f46bf83f"
+      "e0a9fdd970a937eeaf0db47432893476f46bf83f",
+      "b217a6b8c0d58593c142843f46ac6d2f736edd11"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
