@@ -5,14 +5,14 @@
     "a4e01ab1b60e475450d56aa183e0711e": "AYCBlWa5ndxnd-fLLZ4ZTJQlqlMGQ7turnVAeRuchlRvBub3nc6JfOKUWPXHcaZ7Zm-jG8JdzU_L17Yhpf_cVTZ7e_omot8H3-0uc4BeZsxV9-uCje2IAHFyPqp7Msuhf6ts6_3wFZ534dqlsy0Q9lgaOsgmNrHzg8hrHoFTwUhO1jM",
     "0fb9313a28d56f631c12770f10946649": "AYCBlWa5ndxnd-fLLZ4ZNs8Ajfc8mDbbOLufenBAEWYzNxX6jEUixpTyGbueHvsU65PASOqw6-lwXIJlP5PZ10fxhw-q1sbs2xW1sz7f0WQBcug5db4Q6GQKMN5iT1cTU6NvWRA_Kj5EynBP0lflXpsZhBPmvcW7mjE3L8I-SJ7sVNk",
     "bb2a33c053cef7f94c47e7f6a1fc9883": "AYCBlWa5ndxnd-fLLZ4ZBHYDvevLxVN3wtSvv8MIeTThqQ0rVEjM9hhd_fJsykcqj_q569ExHH-r4wh5uRqzPSTB9j8ZY6MiOsJX-8H_NK0Rmsc5oo0ktqvq37VBAKSsYg1HW_kFOypWGaDMFoQb8HxGdW-RD_hQss3xsmWtRSFjEDA",
-    "8c39ee878c4fbc4be544f9f10198dcef": "AYCBlWa5ndxnd-fLLZ4ZPRKtGBQvHYLbge-D1dn-F2z70zJGdr-dSYYoMGVDK1fHUbVQgtA9rjHFHrAXQnHTg5bRPwVdQd3O5sSV_uJocVPDRjHVE9Gnd9f8yitJG-5JCqdWij1MRHjrbRllTHfv_fZKkwR7uCkrrYTn5kxhBG-xFos"
+    "8c39ee878c4fbc4be544f9f10198dcef": "AYCBlWa5ndxnd-fLLZ4ZPRKtGBQvHYLbge-D1dn-F2z70zJGdr-dSYYoMGVDK1fHUbVQgtA9rjHFHrAXQnHTg5bRPwVdQd3O5sSV_uJocVPDRjHVE9Gnd9f8yitJG-5JCqdWij1MRHjrbRllTHfv_fZKkwR7uCkrrYTn5kxhBG-xFos",
+    "259f6f1628958530102444398fe9b1bd": "AYCJlWa5ndxnd-fLLZ4ZFMIhZVhM11vqpelzkjN5VX6n0Zj6V83DTgI5SYNNmvASpCJLOvdssxyvZ28LGXrHH0eDco6qHJfZ_zBUmlWCbDEOamsXNKISw9aFZkITsczevrC1kkScwdTCIdQslHREC-cBeQM-DXiNNB8UTe_nb_UaBxzIm7ICmvtZvg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://1sn.ru/storage/posts/tzEs3jDPj3yBswU2g2cN18MQveYsiNAAHvoZjVCh.webp",
       "https://static.life.ru/publications/2025/6/21/101014232971.24977.webp",
       "https://images.wallpaperscraft.ru/image/single/fejerverk_iskry_noch_351854_6144x4608.jpg",
       "https://docstyle.ru/upload/iblock/f36/bqbqt529g58n3rdtns0pfh1tef3y1pno.jpg",
@@ -311,10 +311,10 @@
       "https://pp.userapi.com/c639921/v639921624/2168/_ft4vSDtKqs.jpg",
       "https://novayasamara.ru/wp-content/uploads/2016/07/135A_1.jpg",
       "https://static26.tgcnt.ru/posts/_0/a3/a3a0dff1445727f315a3c8c6ebfeeb1b.jpg",
-      "https://pickimage.ru/wp-content/uploads/images/detskie/bailiff/sudebniepristavi11.jpg"
+      "https://pickimage.ru/wp-content/uploads/images/detskie/bailiff/sudebniepristavi11.jpg",
+      "https://basket-25.wbbasket.ru/vol4446/part444642/444642750/images/big/1.webp"
     ],
     "hashes": [
-      "490f89e5d3d476e337c3454842b181a7338bb507",
       "ed235c5ffdd6083229f99e73fd443dbd1c775460",
       "2c8194b2d4372ca06261b5495a75abeff6496a83",
       "ee6c3a5486a86cf48f2153ba3a7cb9da44b7dc4d",
@@ -613,7 +613,8 @@
       "b217a6b8c0d58593c142843f46ac6d2f736edd11",
       "e20104633942d3edf427963d82cb231c0e95cebc",
       "454522f1132b3a314ab0979f0632c81fe56b39e1",
-      "56ca1accd167bb091f56335662fae69796061811"
+      "56ca1accd167bb091f56335662fae69796061811",
+      "9b2ea1053e309c5280e2251284833b1315d50006"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
