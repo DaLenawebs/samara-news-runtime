@@ -3,14 +3,14 @@
   "images": {
     "f331dec8a08216a2d99318e10d17f445": "AXSVZrmd3Gd358stnhmv8ay0My_ryGPJ7o3n_C1MqpS23SuNmhfu2YsHtzmUf4R2wxbFEWYnJGoyK55rm8mCQHS5xDkDDxq__U4Ldx8pDlXjoBCS_y9d9o70NCjVVHbLF6TKtS_bzfJao8lT1oCamJLGCevm",
     "a4e01ab1b60e475450d56aa183e0711e": "AYCBlWa5ndxnd-fLLZ4ZTJQlqlMGQ7turnVAeRuchlRvBub3nc6JfOKUWPXHcaZ7Zm-jG8JdzU_L17Yhpf_cVTZ7e_omot8H3-0uc4BeZsxV9-uCje2IAHFyPqp7Msuhf6ts6_3wFZ534dqlsy0Q9lgaOsgmNrHzg8hrHoFTwUhO1jM",
-    "0fb9313a28d56f631c12770f10946649": "AYCBlWa5ndxnd-fLLZ4ZNs8Ajfc8mDbbOLufenBAEWYzNxX6jEUixpTyGbueHvsU65PASOqw6-lwXIJlP5PZ10fxhw-q1sbs2xW1sz7f0WQBcug5db4Q6GQKMN5iT1cTU6NvWRA_Kj5EynBP0lflXpsZhBPmvcW7mjE3L8I-SJ7sVNk"
+    "0fb9313a28d56f631c12770f10946649": "AYCBlWa5ndxnd-fLLZ4ZNs8Ajfc8mDbbOLufenBAEWYzNxX6jEUixpTyGbueHvsU65PASOqw6-lwXIJlP5PZ10fxhw-q1sbs2xW1sz7f0WQBcug5db4Q6GQKMN5iT1cTU6NvWRA_Kj5EynBP0lflXpsZhBPmvcW7mjE3L8I-SJ7sVNk",
+    "bb2a33c053cef7f94c47e7f6a1fc9883": "AYCBlWa5ndxnd-fLLZ4ZBHYDvevLxVN3wtSvv8MIeTThqQ0rVEjM9hhd_fJsykcqj_q569ExHH-r4wh5uRqzPSTB9j8ZY6MiOsJX-8H_NK0Rmsc5oo0ktqvq37VBAKSsYg1HW_kFOypWGaDMFoQb8HxGdW-RD_hQss3xsmWtRSFjEDA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Samara_city_administration.JPG/960px-Samara_city_administration.JPG",
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samara_Arena.jpg/960px-Samara_Arena.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "https://1sn.ru/storage/posts/tzEs3jDPj3yBswU2g2cN18MQveYsiNAAHvoZjVCh.webp",
       "https://static.life.ru/publications/2025/6/21/101014232971.24977.webp",
@@ -309,10 +309,10 @@
       "https://samara.infodoctor.ru/imgs/org/396/4396/medicinskiy-centr-bioorto_1.webp",
       "https://www.gasdetecto.ru/files/332/ygarn-gaz-13.jpg",
       "https://pp.userapi.com/c639921/v639921624/2168/_ft4vSDtKqs.jpg",
-      "https://novayasamara.ru/wp-content/uploads/2016/07/135A_1.jpg"
+      "https://novayasamara.ru/wp-content/uploads/2016/07/135A_1.jpg",
+      "https://static26.tgcnt.ru/posts/_0/a3/a3a0dff1445727f315a3c8c6ebfeeb1b.jpg"
     ],
     "hashes": [
-      "10f8190ba3484b6a4737a546af0c1fdab3dd28a9",
       "9efccbd8a365613b7a8d02507d62a305e6efb1f8",
       "490f89e5d3d476e337c3454842b181a7338bb507",
       "ed235c5ffdd6083229f99e73fd443dbd1c775460",
@@ -611,7 +611,8 @@
       "b145c641f6343d5b5983d6f8f5cdcbf31d7d6402",
       "e0a9fdd970a937eeaf0db47432893476f46bf83f",
       "b217a6b8c0d58593c142843f46ac6d2f736edd11",
-      "e20104633942d3edf427963d82cb231c0e95cebc"
+      "e20104633942d3edf427963d82cb231c0e95cebc",
+      "454522f1132b3a314ab0979f0632c81fe56b39e1"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
