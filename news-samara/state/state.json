@@ -21,14 +21,14 @@
     "38fd8c6b65542f07072bb110cb119d1d": "AYCBlWa5ndxnd-fLLZ4ZaRqAdv3P80X6aZrp_wBMgjCbiczze3FL45XkMnHi5xDw_rh2jhI1DBmGF4Q-xVr6pJI3sCyh1dsTX1uH_7W-FpkvVfVCM6lNcTOjk5ISl0ybzXmNwya_pxjzd5raMXIrdpDlW4XbPVo4j5zbrxu8T5YcIYQ",
     "857215ae27d3171a73d12a9d8e598d86": "AYCBlWa5ndxnd-fLLZ4ZP5C6UIPx5H12PG-hKkLOyIFTd47GiRC7twvZlbDj2LgO03KX_RIzWCc6KdbqVdal41lqkyUeT6de60Xzp_nIg7qho3RhjLk0IH9_tYVWVHVMAqZ6rJuK1Y6fumA8es8GZbTBBS26rTob9IA6px5V-dDB5uA",
     "88b03f174e386587cb8703d79a347a7a": "AYCBlWa5ndxnd-fLLZ4ZU8FGofSHqOHGL-gINnCM2TmThepzaLa_5JCRFbYBAZj7Ahj0SfhXmu-k70YUYhE7TfwHIC-UBenv9TDgtdCIWeGjsnUXH7_qgTu_8dM59tDD8obwrZN2CKZ_5a_bKXZ2ClVAq3auFZkNO9b3tqh5_GaGptQ",
-    "793b1c47f7141f8aa148965e60232a43": "AYCBlWa5ndxnd-fLLZ4Zs6x3P0mcdM0xxJVgzUZYNlfLwvM2ib-5QbIdz1-L_p_7iblxRB1qpY4bQa-Fb0pN-5efTd7fQqBHD_FpvudpIDoqFpbqoiz-bIOTepyLJGo1HHo5WUyPpCg2a6C-RXd2HS-vjZXzbtGOMDkFgSD6LXxJy5c"
+    "793b1c47f7141f8aa148965e60232a43": "AYCBlWa5ndxnd-fLLZ4Zs6x3P0mcdM0xxJVgzUZYNlfLwvM2ib-5QbIdz1-L_p_7iblxRB1qpY4bQa-Fb0pN-5efTd7fQqBHD_FpvudpIDoqFpbqoiz-bIOTepyLJGo1HHo5WUyPpCg2a6C-RXd2HS-vjZXzbtGOMDkFgSD6LXxJy5c",
+    "16144dca9193c1b2e98628c47d454105": "AYCDlWa5ndxnd-fLLZ4ZKFp31GNG6C9bcIu9jLC3dQvSwgn2NnHoLBASYMv5HDrUB_jOagMx6Rj7CV6GpOQvfwLCmAmOX4l5GIkN3HQg7J8X6nNMzUGXwXswQhnxySf1mBIf3AdiHWbH9GPmpQHKmjlNKvSCDjIbNgOVe1XIw8MFaOwT-A"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://ruzaria.ru/wp-content/uploads/2022/11/1-127.jpg",
       "https://belem.ru/files/education_news/insha_3.jpg",
       "https://aif-s3.aif.ru/images/031/118/2bb2d1c04fb46321c6408b4b9f337d6c.jpg",
       "https://www.promenergoavtomatika.ru/proizvodstvo/modernization/nasosnaya/images/bigstock-Pumping-Station-44487046.jpg",
@@ -327,10 +327,10 @@
       "https://shig.minobr63.ru/wp-content/uploads/2024/06/IMG-8e8ab3f75866476412ca04abdb922178-V.jpg",
       "https://static38.tgcnt.ru/posts/_0/e5/e5e106046ec4fc3687f809a8bf3204f3.jpg",
       "https://inright.ru/wp-content/uploads/2025/11/Dengi.jpg",
-      "https://sun9-70.vkuserphoto.ru/s/v1/ig2/kwJBr1atVOpqb568-HrAgqHVf32b318cI2uCY-Bk4T0D09mOSVz4NJNqM0zsmu00YoUykkvoME_ZrVldhN_74NOI.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720&from=bu&cs=640x0"
+      "https://sun9-70.vkuserphoto.ru/s/v1/ig2/kwJBr1atVOpqb568-HrAgqHVf32b318cI2uCY-Bk4T0D09mOSVz4NJNqM0zsmu00YoUykkvoME_ZrVldhN_74NOI.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720&from=bu&cs=640x0",
+      "https://kudabilet.net/wp-content/uploads/2023/02/noch-samara.jpg"
     ],
     "hashes": [
-      "8094f195fe1894ce14369f99181f3caf54b113b2",
       "3314b4fd3ebebdbd784dd62282f1adb8e7c17f32",
       "4060698e16f2ca08c770bb34207576319da305e1",
       "4396a9c26c0fa3d4895dd91d7d926d4bf62e1c9b",
@@ -629,7 +629,8 @@
       "0ec8dda0b0858bad6b59c17e6afe5d779ee51c1d",
       "143888008cb78736c7c4428ed1ab7ac06a471fbe",
       "b998fc11cc7e522f6b257e8b4d368e746fa96932",
-      "2de1313f1de6fc9c5dae3e6186154674332e8991"
+      "2de1313f1de6fc9c5dae3e6186154674332e8991",
+      "7f42b8a4a3ac2de70037039bbe18de8159e24663"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
