@@ -15,14 +15,14 @@
     "8ecf856c9729fa67f05d353c472b4271": "AYCLlWa5ndxnd-fLLZ4ZPqvBua8sPQfcy63Lstn6m69YqFS3_outZGOsLlr_anjN4YHJbenICbqhgzhAOc7EEt0oxBE4TjRu6LNqACLnBBZxAEbCkaywLiYSlcjve-y4CtBz0PvLE44FZHjOq1BRardjojK-HLFetEB0FJ_UKbX_PlgZSs3OX2tqTvGu",
     "e50569773167ac2d36921c7492faaef3": "AYCJlWa5ndxnd-fLLZ4ZU4OcY5N4WP67oPCOJdAUjt3rAtGtqKEreydQlnDEwoY1_H1eWdVN0Koa-VMr8mlH9GXX6gOeRByJG_aw2Khv_kMqFyWpjP6Ys5csd61PvhNEasQGP3ymofrL4xt6NSEUa3JccfL5eS0mRHDtO80O4GoZgk5yZuGvzHvL4g",
     "963fa73ec9dbdd11e05a79b341f2222c": "AYCBlWa5ndxnd-fLLZ4ZiQoE4o4S2ediLKCYDgjJ6Fs-FzViKdmdQPar5EfJTXIFQVbQ8QAlW_J0IEvS1Ku1rcFACW9zK2OAapr0xerJWbAqo4Wgzd7jHyI5DgAu0nplddooqwnmj1uoO-cfVo8zvzzZq2l_V2MWqeW77kTIL7uIiiM",
-    "4dbafc0d4bb55026a426fd7ccdd8a21f": "AYCBlWa5ndxnd-fLLZ4Zox7IJtM1_itAo6oODcYohuUGrgNfu9Z6icczg4tcbvJ82Af0jQ9smkh03zarfaBiapR8oRpdu7sRmN7n-rI6nCs840klrFz5zVlWEIp__v97wXnNfUoIvj7WGPOYZH9UL5VCEQ7K2AXxc-JOON5zjdvMj6E"
+    "4dbafc0d4bb55026a426fd7ccdd8a21f": "AYCBlWa5ndxnd-fLLZ4Zox7IJtM1_itAo6oODcYohuUGrgNfu9Z6icczg4tcbvJ82Af0jQ9smkh03zarfaBiapR8oRpdu7sRmN7n-rI6nCs840klrFz5zVlWEIp__v97wXnNfUoIvj7WGPOYZH9UL5VCEQ7K2AXxc-JOON5zjdvMj6E",
+    "9066ff11fe60ec55648c9b32849a5190": "AX-VZrmd3Gd358stnhlEzZdqCJOVeal93DkFZtb0HKVtyw7HQaZ6tXQcz4ZVxp82q2jUJTVw2mrnBtpvBhHkqll5IZsJ4784ClkTCmBXy4xzKGOpRD4fqMl5IgV2EGFouazJgU-t6L_obUBqeJlYDNBwbmQLGW1LoqzkK_KEXp4"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.pogostite.ru/images/1280/960/0/admin/images/5781/samara_g_samara_s_zavtrakom_23.jpg",
       "https://63.ru/html-to-img/og/oJNyK5-WilRz-EHccS4Ksw/article-id6407167-16x9.jpg?1750339452",
       "https://vladimir.spm-33.ru/assets/media/%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D1%82%D1%80%D0%B8%D0%B1%D1%83%D0%BD.jpg",
       "https://img.earthol.net/dt/samara.png",
@@ -321,10 +321,10 @@
       "https://tcek63.ru/upload/medialibrary/759/wf6plap366fk04jjy0mu83ijkc2uq7r2.jpg",
       "https://ink-project.ru/sites/1-ink-project/photoalbums/7853.jpg",
       "https://sun9-9.vkuserphoto.ru/s/v1/ig2/RpsBGQuQ9uo25GO0-LxO3OYdGWF44jejjvcn7SBxbx4a1z8ci6sGs13kYedi3elq3h9389fHwtLR-4i_qw1fwb9M.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1200x1600&from=bu&cs=640x0",
-      "https://aif-s3.aif.ru/images/039/737/e8c7c9654a3ff998df5955a47922071d.webp"
+      "https://aif-s3.aif.ru/images/039/737/e8c7c9654a3ff998df5955a47922071d.webp",
+      "https://tvsamara.ru/i/ee/eeef3d4844e329a26e55334657f99a8f.jpg"
     ],
     "hashes": [
-      "9e6ab62682a1ef6446289a6c449f80219369e09d",
       "0164e8a797312b98aa64eef6b7195dd7b3e6fb06",
       "7d98843136e45d9794cadde6911f582cd9a36622",
       "926d27dd105a780b93def331856b2109ba1b2e70",
@@ -623,7 +623,8 @@
       "350971bcd59cb5ca6c3f809bc2c68e2eaa53e102",
       "bc1a5d5888b72638ed1009a2eb0edfa6a99fbe16",
       "7cd469f22abd7b1377c743d83066c6ddfdf4f6b1",
-      "2c2ee396ba374a42dfe5fda23ae94dd1c1c8a189"
+      "2c2ee396ba374a42dfe5fda23ae94dd1c1c8a189",
+      "0487597e60ac3f843a8264cdbff37605071243ae"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
