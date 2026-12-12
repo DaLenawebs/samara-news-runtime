@@ -23,14 +23,14 @@
     "88b03f174e386587cb8703d79a347a7a": "AYCBlWa5ndxnd-fLLZ4ZU8FGofSHqOHGL-gINnCM2TmThepzaLa_5JCRFbYBAZj7Ahj0SfhXmu-k70YUYhE7TfwHIC-UBenv9TDgtdCIWeGjsnUXH7_qgTu_8dM59tDD8obwrZN2CKZ_5a_bKXZ2ClVAq3auFZkNO9b3tqh5_GaGptQ",
     "793b1c47f7141f8aa148965e60232a43": "AYCBlWa5ndxnd-fLLZ4Zs6x3P0mcdM0xxJVgzUZYNlfLwvM2ib-5QbIdz1-L_p_7iblxRB1qpY4bQa-Fb0pN-5efTd7fQqBHD_FpvudpIDoqFpbqoiz-bIOTepyLJGo1HHo5WUyPpCg2a6C-RXd2HS-vjZXzbtGOMDkFgSD6LXxJy5c",
     "16144dca9193c1b2e98628c47d454105": "AYCDlWa5ndxnd-fLLZ4ZKFp31GNG6C9bcIu9jLC3dQvSwgn2NnHoLBASYMv5HDrUB_jOagMx6Rj7CV6GpOQvfwLCmAmOX4l5GIkN3HQg7J8X6nNMzUGXwXswQhnxySf1mBIf3AdiHWbH9GPmpQHKmjlNKvSCDjIbNgOVe1XIw8MFaOwT-A",
-    "cd85a2c3fe987030e02b2b20b8b23ed3": "AX-VZrmd3Gd358stnhlfWnFY372JbVIdaBFEcePCAiLlrnTvRxO42_cMYhJwoiSux2BWvQz1lz6N6DX0RZWu940pjF0hHBVMY_cRGcIf1haP9u69BjYpAQJ1oRbcgkAL1ng7IQ5JLp15rDvqIHLUt-WFf_cGE9IIbAhMB8FaYoA"
+    "cd85a2c3fe987030e02b2b20b8b23ed3": "AX-VZrmd3Gd358stnhlfWnFY372JbVIdaBFEcePCAiLlrnTvRxO42_cMYhJwoiSux2BWvQz1lz6N6DX0RZWu940pjF0hHBVMY_cRGcIf1haP9u69BjYpAQJ1oRbcgkAL1ng7IQ5JLp15rDvqIHLUt-WFf_cGE9IIbAhMB8FaYoA",
+    "b2754ccc982882112b47df773a1a8c4a": "AYCElWa5ndxnd-fLLZ4Z61owFWkRJmiGwc4fAOlKLRSilwPYomA64eeP9Y0IH_GjdeZqO6n6_8sUsU_YrBa72TEqsYXb-qoQ4CNoFVZjrX-1ItvdZY4JManVkiGtWueOrYCZpTnoYG2xMkrJIp7oUW2tUaU558-QLAYoaeynYbycO2p0L98"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/031/118/2bb2d1c04fb46321c6408b4b9f337d6c.jpg",
       "https://www.promenergoavtomatika.ru/proizvodstvo/modernization/nasosnaya/images/bigstock-Pumping-Station-44487046.jpg",
       "https://im2.kommersant.ru/Issues.photo/REGIONS/SAMARA_News/2020/09/29/KSA_004555_00004_1_t218_113128.jpg",
       "https://ivanor.ru/upload/iblock/031/er1vzs4g7vvmm9bu8rcfb3d2xfct6bm8.jpg",
@@ -329,10 +329,10 @@
       "https://inright.ru/wp-content/uploads/2025/11/Dengi.jpg",
       "https://sun9-70.vkuserphoto.ru/s/v1/ig2/kwJBr1atVOpqb568-HrAgqHVf32b318cI2uCY-Bk4T0D09mOSVz4NJNqM0zsmu00YoUykkvoME_ZrVldhN_74NOI.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720&from=bu&cs=640x0",
       "https://kudabilet.net/wp-content/uploads/2023/02/noch-samara.jpg",
-      "http://www.xn--80aaxucapghcr.xn--p1ai/file/samara/Samara_do_1917_goda._Obschii_vid_na_gorod_i_Volgu..jpg"
+      "http://www.xn--80aaxucapghcr.xn--p1ai/file/samara/Samara_do_1917_goda._Obschii_vid_na_gorod_i_Volgu..jpg",
+      "https://torg-sv.ru/wp-content/uploads/2022/12/289d8d6298a7503fbdb3e80417802406-600x600.jpg"
     ],
     "hashes": [
-      "4060698e16f2ca08c770bb34207576319da305e1",
       "4396a9c26c0fa3d4895dd91d7d926d4bf62e1c9b",
       "897aea1a270c441af9255013fc1238a0f35fe5e2",
       "92528c51550e73ba50f551b4ea8ca3f7c0e0f370",
@@ -631,7 +631,8 @@
       "b998fc11cc7e522f6b257e8b4d368e746fa96932",
       "2de1313f1de6fc9c5dae3e6186154674332e8991",
       "7f42b8a4a3ac2de70037039bbe18de8159e24663",
-      "bbc0b2f44865354d6e788955f25c84b7b9fa1dcb"
+      "bbc0b2f44865354d6e788955f25c84b7b9fa1dcb",
+      "301bafc8c78046419e1be3b66250dbe805e13486"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
