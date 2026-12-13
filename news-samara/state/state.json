@@ -17,14 +17,14 @@
     "8b8f5e9899d76a67f19d9def8fb9d1db": "AX-VZrmd3Gd358stnhlSo_WGnwTVEH-6GIxMkQCV_FUxJP7FaldlK0lxzdlyfaRA4rCM2OwNJY10ixWZnVg1X-616T5ol2LLCJbOoFvaRSeTxN3iRUX7CecmlLHQUpsX9rYjRHk2N7onSdDD15GNtAkJ2nJP6zVXG8TkIsW781I",
     "7565635dcd1999c41b9fd991426712aa": "AYCBlWa5ndxnd-fLLZ4ZNdzXAd6JJY_XrDLEQDjNDaXW6B4QgV6JR0HU8mPWRJ4flOuougiprkd0Gyt4yRN7tFqwPck2qIweyhj5b7-NJmaHumWMeSXpHFBQ1iG7ieK5ImDIUFbevUj0LNJp4EzkTfD4O5MTf-FXmBvPw7tNRGiAh0s",
     "d7c134e7216a6450b66da4b3c5b5e331": "AYCBlWa5ndxnd-fLLZ4ZpxvWkQO9_9eWKELppLXAyFA3yIMkBRIgIspIXo3M-6Rfe8d6fqnVRCOEJ1Ub10ucx1sJq8hzFyelrJCKxYXNdvIpDiwweuyz7oSuGra1r6nAKvqJFLGYE8WM6pNrO0YHF0r27767T1ZFQZX74oi4CnEVMko",
-    "8d643f5893cabe939823c71d409f33cb": "AYCJlWa5ndxnd-fLLZ4ZoSaJO2fdHWWAIB0ruwqgKx__wjogp5-gZvB7NjiH0vPELIvqYFfaDd-ywApipyH-iFYr6DQHr1ehLhQ4w4OEev6lEFTZuyHLqIv7CqybcwM9CDnd6ccAijjuRqzeqDp2SAghQQGRh9omb3x4TEplP1XUf1gilXpRBx6Y-g"
+    "8d643f5893cabe939823c71d409f33cb": "AYCJlWa5ndxnd-fLLZ4ZoSaJO2fdHWWAIB0ruwqgKx__wjogp5-gZvB7NjiH0vPELIvqYFfaDd-ywApipyH-iFYr6DQHr1ehLhQ4w4OEev6lEFTZuyHLqIv7CqybcwM9CDnd6ccAijjuRqzeqDp2SAghQQGRh9omb3x4TEplP1XUf1gilXpRBx6Y-g",
+    "3e1a5db44112799e4a72b5eebcf60a17": "AYCBlWa5ndxnd-fLLZ4Z1n5AsXtpU9_bH9XS5hSz8aNi7Cd3zEZ2hxmwVtmSLp62XXPKErYunAhRFFwJBafFE2_m081o35-BqaOPV8Z-_N7qkrWSRtHD2opsbLxtW6ekq7918De9-NyEzeyi5uecEPPwD-GilI2xF4fbx5Wp2qJYC64"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn.radiosputnik.ru/images/07e8/06/03/1950139155_0:160:3070:1887_1920x0_80_0_0_6bfb05259b0d561e59dea38bc10f7a97.jpg",
       "https://cdn.ananasposter.ru/image/cache/catalog/poster/pos23/38/73342-1000x830.jpg",
       "https://mairhof.ru/wp-content/uploads/2020/03/IMG_0145.jpg",
       "https://api.cdn.sgpress.ru/sgpress/2026/05/20260515_115723_1-kopiya-scaled.jpg",
@@ -323,10 +323,10 @@
       "https://63.ru/html-to-img/og/_lhGXnCw3WT0gHJTa2qvhQ/article-id2622689-16x9.jpg?1728834675",
       "https://legostaevo24.gosuslugi.ru/netcat_files/37/45/1673560494_gas_kvas_com_p_detskii_risunok_pozhar_v_dome_47.jpg",
       "https://aif-s3.aif.ru/images/040/891/7682690b0b8b1c047920edaa474fe4af.webp",
-      "https://progorod43.ru/userfiles/picoriginal/image-1649257146_1375.jpeg"
+      "https://progorod43.ru/userfiles/picoriginal/image-1649257146_1375.jpeg",
+      "https://static21.tgcnt.ru/posts/_0/7c/7c2100addd83da43ddde053fcc65199c.jpg"
     ],
     "hashes": [
-      "dd4421938faa30370d680b6064f5abf48bca87e5",
       "f5d8ab2c3e779de30ab4ac77369a97524e33ed6a",
       "37349ea9715ec54376c92e8344a0f126501199dc",
       "447941e51a8abc981f51780cc142d8a3eee08b3c",
@@ -625,7 +625,8 @@
       "0ff5edec671a1285b91424c11b6d2b60b0e95be7",
       "42df06b21924319b98ed3f0d71f71de5ff04e5ae",
       "5710f0994563969c949943852f5901560e96c9b3",
-      "671a8336af1bbd3c48ecc86bf55aa7afc404dae6"
+      "671a8336af1bbd3c48ecc86bf55aa7afc404dae6",
+      "26d3fe57f8cffdb86a39b6ddd91980f298293a03"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
