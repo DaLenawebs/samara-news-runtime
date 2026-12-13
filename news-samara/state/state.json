@@ -13,14 +13,14 @@
     "ecac53213a2f5eaf6c877e36088611b8": "AYCBlWa5ndxnd-fLLZ4ZQBbjjJJ7dN7cLlqsIDxLj5SuNLOnv0n6PvRBrH6t3TnYHusM0EtmTGBveN_NG-Aqzh89LVuwjKT0tOstcKzfIfZtoSBp2jsVSnSZEptRpQXOhvybovG5L-kKEU7W0RE-EMGZ3ZswGamCI2DKNR6548aURns",
     "3f51b92e92eaa9410a274282e93ec707": "AYCHlWa5ndxnd-fLLZ4ZfZWaKRJhwkE_W_3OKwA4DNwOOirO7mWhq2huS2-6G60TQZclYQTXGGoQ0D5nDS1hYgWXQjLnuI9lAtZ4Kcj5tsqpsi8535_6n6GRgAOxi-OGCiN_goNDoe20RmPcaj-v9RsErX_wGX-OibcaCtfQ0Q_puLQekdexeFw",
     "99907e24ae299d6dc2f26574bbd95077": "AYCBlWa5ndxnd-fLLZ4Za869u02AdE0XbTVTpoWxI4vykCgvaVI5nz-TGaI3QlQWAF2Ar5Iop1mssSs6XnKaRwDCxQS--u7-6lcLu89yEX_I0bU1zTd-O3Jz5hdyxIFUQhS2HEh-xKI_xuI5TKva0LToxaC_czTJh9JN-nCCQ7ICWbM",
-    "757234659d01549ea6f2d3bbc7f230db": "AYCBlWa5ndxnd-fLLZ4ZwOC9aeuxCj1skQz0mXvMZa92CXoQld6YO5tnr57DbWTP20WYfEaVa5bB0oOGdH0U7myZ6Bzo4pbi55lTqPiErGxbl1XTYqjD3Rkma7lNSumLEtw4MXITQzeSid96gJgTJk0XEJwOcGPY24_kmRDOhwEb94s"
+    "757234659d01549ea6f2d3bbc7f230db": "AYCBlWa5ndxnd-fLLZ4ZwOC9aeuxCj1skQz0mXvMZa92CXoQld6YO5tnr57DbWTP20WYfEaVa5bB0oOGdH0U7myZ6Bzo4pbi55lTqPiErGxbl1XTYqjD3Rkma7lNSumLEtw4MXITQzeSid96gJgTJk0XEJwOcGPY24_kmRDOhwEb94s",
+    "8b8f5e9899d76a67f19d9def8fb9d1db": "AX-VZrmd3Gd358stnhlSo_WGnwTVEH-6GIxMkQCV_FUxJP7FaldlK0lxzdlyfaRA4rCM2OwNJY10ixWZnVg1X-616T5ol2LLCJbOoFvaRSeTxN3iRUX7CecmlLHQUpsX9rYjRHk2N7onSdDD15GNtAkJ2nJP6zVXG8TkIsW781I"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://tvsamara.ru/i/78/785caa84f679f020b1748c4f2acd90e2.jpg",
       "https://tvsamara.ru/i/9a/9a0d1089d2a62e118b1b242025074af9.jpg",
       "https://shatrovskij-r45.gosweb.gosuslugi.ru/netcat_files/32/115/_1680.jpg",
       "https://nacexpert.ru/wp-content/uploads/2016/10/%D0%B3%D0%BE%D1%81%D0%B4%D1%83%D0%BC%D0%B0.jpg",
@@ -319,10 +319,10 @@
       "https://regions.kp.ru/samara/klinika-goda-2025/images/tild6161-3434-4838-a664-656161326463__photo_2025-12-23_16-.jpg",
       "https://sun9-56.vkuserphoto.ru/6O_Kv5g8MrjztmpNKz-DgBwNaTw-sAK7jvFNMA/a9LzqQKe1zY.jpg",
       "https://img.goodfon.ru/original/3295x2415/d/78/law-judge-gavel.jpg",
-      "https://fintrends.ru/uploads/posts/2019-09/1568113822_restrukturizacija-kreditov.jpg"
+      "https://fintrends.ru/uploads/posts/2019-09/1568113822_restrukturizacija-kreditov.jpg",
+      "https://63.ru/html-to-img/og/_lhGXnCw3WT0gHJTa2qvhQ/article-id2622689-16x9.jpg?1728834675"
     ],
     "hashes": [
-      "7eeab0de3dcb77f23efdbf479b84ab1db898310f",
       "17f92ce8da0e2770a3590427bb385c655a4511c9",
       "8ec416152f0c5e5d8b30b4103cf0a6f8337f1467",
       "83702173b952ed10427e8e3e31d7269c515c34ce",
@@ -621,7 +621,8 @@
       "b19f1323333777a08cf36fdf9c60e7f90300b267",
       "e949e947c684816a2af60ff84a45aa71432428a9",
       "c9a7c4f450938e12506534d7a19deaaa20ca3d16",
-      "860613f0f7f9dd350e25f52d2eb46f4672d9b249"
+      "860613f0f7f9dd350e25f52d2eb46f4672d9b249",
+      "0ff5edec671a1285b91424c11b6d2b60b0e95be7"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
