@@ -1,14 +1,14 @@
 {
   "date": "2026-12-13",
   "images": {
-    "0838eccb4eadbb92835d3ee613b1e5ba": "AYCJlWa5ndxnd-fLLZ4ZBSZQMDGk3Acm80XokmfX_EOHsN5_Wa-8loo3NFbNtixZhLnrSV3GDjJh-S--0tatVFxeI1UZJgnR7JZI0mKpM_nIwnAgGOq8zgPipmUO248aUtDydsovQh3x62nyBksQPROPNBDMjIxT4q3xPv5bJggObQIO7PZF_mgPHQ"
+    "0838eccb4eadbb92835d3ee613b1e5ba": "AYCJlWa5ndxnd-fLLZ4ZBSZQMDGk3Acm80XokmfX_EOHsN5_Wa-8loo3NFbNtixZhLnrSV3GDjJh-S--0tatVFxeI1UZJgnR7JZI0mKpM_nIwnAgGOq8zgPipmUO248aUtDydsovQh3x62nyBksQPROPNBDMjIxT4q3xPv5bJggObQIO7PZF_mgPHQ",
+    "7e9bc8dc4629b365b7f7c36ba3e31b7e": "AX-VZrmd3Gd358stnhmyER9KQCUBRLZzqICDZzi6zGYbvZROE9G4k6R_bQ6Zn5zFXyXiGNwdYKzJ7uTG6_iT7uyqGvnkqWKQ5CcD12YfMIYCnbe81u682FFsd8jo7QilA9azqSxZFmMxX3iWsEShg_fiifhpdOgbQHIcAX9EwIc"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://ivanor.ru/upload/iblock/031/er1vzs4g7vvmm9bu8rcfb3d2xfct6bm8.jpg",
       "https://soldiersmothers.ru/wp-content/uploads/2017/03/zal_sudebnogo_zasedaniya.jpg",
       "https://aif-s3.aif.ru/images/028/330/dd8b43fc4745a9c945b0f70f969967c1.jpeg",
       "https://progorodsamara.ru/userfiles/picoriginal/img-20221129135305-415.jpg",
@@ -307,10 +307,10 @@
       "http://www.xn--80aaxucapghcr.xn--p1ai/file/samara/Samara_do_1917_goda._Obschii_vid_na_gorod_i_Volgu..jpg",
       "https://torg-sv.ru/wp-content/uploads/2022/12/289d8d6298a7503fbdb3e80417802406-600x600.jpg",
       "https://u.9111s.ru/uploads/202102/05/972f86e19ba0388c25971408060fa551.jpg",
-      "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261207_130931_856.jpg"
+      "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261207_130931_856.jpg",
+      "https://cdnn21.imgria.ru/images/07ea/0c/0c/2137943911_0:0:1344:756_1920x0_80_0_0_397a91f6c1e41621517d1d292aa3be2f.jpg"
     ],
     "hashes": [
-      "92528c51550e73ba50f551b4ea8ca3f7c0e0f370",
       "21f2e0ce17aea90199aaf8a50d0f09d4778e5bdf",
       "f9ee254969979e378a5abc90e902a0fc07d8a0e0",
       "6cccccd70520675b07d8875e543ef0eb173cd17e",
@@ -609,7 +609,8 @@
       "bbc0b2f44865354d6e788955f25c84b7b9fa1dcb",
       "301bafc8c78046419e1be3b66250dbe805e13486",
       "44d5dd0e2a756e9915ce162a4f2f00c687b97c17",
-      "f886bd8e0b3e0284ff0c3c2080acdc460e54daec"
+      "f886bd8e0b3e0284ff0c3c2080acdc460e54daec",
+      "23b4c0bd61e0b8cd8b99e6505789138b329106a0"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
