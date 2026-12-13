@@ -7,14 +7,14 @@
     "dd96f700081d66c63196b1e2f57da935": "AYCHlWa5ndxnd-fLLZ4Zf0WPOl4XpQIidqA3xg2GLU3_YuMt0wdd16UDf18nJyKDw7C_SXIsUsKoApyq7Q2WrsExKycGA-GQ80EbCU33P33ij1rHeqIaJkxAbIroNtdq4bGLZ40mqVtLX5q6as3cekMLIuHvI-MggPYzkrAz182OoYY0-mX0gpo",
     "702933442f6c85132c1b0fd56efa1bfd": "AYCElWa5ndxnd-fLLZ4ZwEQbrriOqzgcb4pZXAgI8ZfO9qJ7n7wanIRQWdPm1ktyJVmuGnPWns4wkxRBlP7gG9lOaKwXMbUo2iIMNO3XzaNcYext4Wl21bkfgz9lgvv1_B4sBMxT_zvvdwA1CIYIC_ZyTzSqmYp6u-_J16qr2q4dP2ErI8Q",
     "7da8fc3085deb409553b29a406a0bd37": "AYCBlWa5ndxnd-fLLZ4Z5L5r4w_YGD6Mx3Jf34qwUlCc6f1bL32RMiXELH-sQcNYeKmTvKoIOygmy6-dpXMV_7fTGAyK8HMvI0LW5sc07qe-bSSMbEm8Q66YdqzhIpcX35iRpAU87grz3OkASKe3cd_NeCRxoROtqx00ynET_NQoTaM",
-    "5b8b6495727869fce04aa416f114ecb4": "AYCBlWa5ndxnd-fLLZ4Z-g3Q906I3bC8zjkZrdwk2XN9GQBFOco_qJFYiaiWQKPU7pl0DL6a2ey1E3s91aAnQKqiyfwZiE6R4SywVobhESnS65UnWwe1q_Is6RBthUL3mOUDiapQtokYPj2EW9AePykzQeSnCTdSNRinfg1riW5CxUM"
+    "5b8b6495727869fce04aa416f114ecb4": "AYCBlWa5ndxnd-fLLZ4Z-g3Q906I3bC8zjkZrdwk2XN9GQBFOco_qJFYiaiWQKPU7pl0DL6a2ey1E3s91aAnQKqiyfwZiE6R4SywVobhESnS65UnWwe1q_Is6RBthUL3mOUDiapQtokYPj2EW9AePykzQeSnCTdSNRinfg1riW5CxUM",
+    "c0246dadf92e7a4bde6873a734e4736c": "AX-VZrmd3Gd358stnhlixFKXh9ARBlstglcCI8qx1DeOcOt0XR3OKcZffi3fOknXXYVmKk1XHGTjwwBKuQJtaOnL-qaHXCR405cO8L3HlWE_iU_BqFEb_9QmPnwQadbmlWFCpNWIVb04InXnsuIZCQBNA-QgNF8np9l_Cz3ypdk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://news-samara.ru/img/20261202/5dbabfe2295bd155b4443e4b2990775d_o.jpg",
       "https://www.ivd.ru/images/cache/2025/12/29/fit_130_105_false_q90_4186202_f5d5b133c262faa90a37bc793.jpeg",
       "https://rkmolniya.fox-web.ru/images/ciencia.jpg",
       "https://avers-company.ru/wp-content/uploads/2021/10/hd_img_9283_wepznayg.jpg",
@@ -313,10 +313,10 @@
       "https://cdn-storage-media.tass.ru/resize/1312x868/tass_media/2024/05/31/2/1717151394926799_2GtlAzOJ.jpg",
       "https://cdnn1.img.sputnik-ossetia.ru/img/07e7/04/07/22409337_252:0:1284:1032_1920x0_80_0_0_86769a44ea4a1e5fadaa01f67d2d49a3.jpg",
       "https://3dtoday.ru/upload/main/eb4/eb4c249fd463b538e35dbafdded7ce06.JPG",
-      "https://gtrk-saratov.ru/files/2024-04/692755ad-2711-4096-b458-3e9fcbe89a5a.jpg"
+      "https://gtrk-saratov.ru/files/2024-04/692755ad-2711-4096-b458-3e9fcbe89a5a.jpg",
+      "https://st.volga.news/image/w1300/h900/max/30680021-dc60-4860-a41a-014edad497f3.jpg"
     ],
     "hashes": [
-      "a8dd3657704bc30ce7f89155bf94cff1a668d89a",
       "c589af1a6105eba44822800abdc9c415aa12b7d2",
       "59bca1a4b6dd5dcb63c13aeee4130fb66dda0b59",
       "63ae9b2cf04318fb6001c4e197999e1759fc83fa",
@@ -615,7 +615,8 @@
       "e4af9b6717087fdf4e1bb15abf2121085443fa43",
       "dea9995333533db956c2382f1bee1a5668e98645",
       "1e9db63c95bd1accd49f7aa32b6e46c52c992792",
-      "3e483f7ec492de95aced3f5f9f78650fc88a7baf"
+      "3e483f7ec492de95aced3f5f9f78650fc88a7baf",
+      "41c629566bdcf65de58e851081b478088db7bc70"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
