@@ -19,14 +19,14 @@
     "d7c134e7216a6450b66da4b3c5b5e331": "AYCBlWa5ndxnd-fLLZ4ZpxvWkQO9_9eWKELppLXAyFA3yIMkBRIgIspIXo3M-6Rfe8d6fqnVRCOEJ1Ub10ucx1sJq8hzFyelrJCKxYXNdvIpDiwweuyz7oSuGra1r6nAKvqJFLGYE8WM6pNrO0YHF0r27767T1ZFQZX74oi4CnEVMko",
     "8d643f5893cabe939823c71d409f33cb": "AYCJlWa5ndxnd-fLLZ4ZoSaJO2fdHWWAIB0ruwqgKx__wjogp5-gZvB7NjiH0vPELIvqYFfaDd-ywApipyH-iFYr6DQHr1ehLhQ4w4OEev6lEFTZuyHLqIv7CqybcwM9CDnd6ccAijjuRqzeqDp2SAghQQGRh9omb3x4TEplP1XUf1gilXpRBx6Y-g",
     "3e1a5db44112799e4a72b5eebcf60a17": "AYCBlWa5ndxnd-fLLZ4Z1n5AsXtpU9_bH9XS5hSz8aNi7Cd3zEZ2hxmwVtmSLp62XXPKErYunAhRFFwJBafFE2_m081o35-BqaOPV8Z-_N7qkrWSRtHD2opsbLxtW6ekq7918De9-NyEzeyi5uecEPPwD-GilI2xF4fbx5Wp2qJYC64",
-    "e6da6efe4049525554e0c454128e8a0b": "AYCBlWa5ndxnd-fLLZ4ZEG26JVkeGX3Vmz9LdmtvVU14QY4UaCMWEPIsGFO7CSxBxirB9SNjj4o0rfyPoEi46bIEdOkWTC8I7ud0pSwZvHS_H43TG6otdp6-GGlydg_r8pMN3adBOHK52q87YbMTUCmoJDsejA-8lVl7uuHynfwBOqc"
+    "e6da6efe4049525554e0c454128e8a0b": "AYCBlWa5ndxnd-fLLZ4ZEG26JVkeGX3Vmz9LdmtvVU14QY4UaCMWEPIsGFO7CSxBxirB9SNjj4o0rfyPoEi46bIEdOkWTC8I7ud0pSwZvHS_H43TG6otdp6-GGlydg_r8pMN3adBOHK52q87YbMTUCmoJDsejA-8lVl7uuHynfwBOqc",
+    "30ac8495e713ee7dceebe6d6368ad51c": "AYCBlWa5ndxnd-fLLZ4ZE_ht9Yd0SskORDZw2gHQCEJ6FrpuczyWqhTNkasCfW1YOp-8KarhnFbkYrtpm35tcKv42J15xbXszmuin8XM0GoXZerTYTuhF22DRZ75xS5KqLhceQiaQ-AnJfFbOXqRsQbkSSJp5Z_VIRok6xNAFry7_50"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://mairhof.ru/wp-content/uploads/2020/03/IMG_0145.jpg",
       "https://api.cdn.sgpress.ru/sgpress/2026/05/20260515_115723_1-kopiya-scaled.jpg",
       "https://samaraonko.ru/c/source/3571.jpg",
       "https://cdn-storage-media.tass.ru/resize/1312x868/tass_media/2022/03/04/a/1646422850492762_aOs6becU.jpg",
@@ -325,10 +325,10 @@
       "https://aif-s3.aif.ru/images/040/891/7682690b0b8b1c047920edaa474fe4af.webp",
       "https://progorod43.ru/userfiles/picoriginal/image-1649257146_1375.jpeg",
       "https://static21.tgcnt.ru/posts/_0/7c/7c2100addd83da43ddde053fcc65199c.jpg",
-      "https://i.wfolio.ru/x/D48ScH1DA6jxU_uSH-Or-C0cJClpP-QP/lEAL128xEMPGM2o_rKw_kMPHKR9vAJ80/pFfk9-MEFBv0szeyX0F2ARrlt_NWx6Ln/sQbxA1EVBKDcj2QnZvaTBPglKVq20nVF/dlee11QeHuOBVn0oSj0eRQ.jpg"
+      "https://i.wfolio.ru/x/D48ScH1DA6jxU_uSH-Or-C0cJClpP-QP/lEAL128xEMPGM2o_rKw_kMPHKR9vAJ80/pFfk9-MEFBv0szeyX0F2ARrlt_NWx6Ln/sQbxA1EVBKDcj2QnZvaTBPglKVq20nVF/dlee11QeHuOBVn0oSj0eRQ.jpg",
+      "https://aif-s3.aif.ru/images/044/557/d6e940c8a1b2e98289b0e5e9ea61f003.webp"
     ],
     "hashes": [
-      "37349ea9715ec54376c92e8344a0f126501199dc",
       "447941e51a8abc981f51780cc142d8a3eee08b3c",
       "19079c4d1b0d486da02b263c99d3bfb4e3d416e4",
       "3baf5754c1b42304f017aba39a09a5c766fad3d8",
@@ -627,7 +627,8 @@
       "5710f0994563969c949943852f5901560e96c9b3",
       "671a8336af1bbd3c48ecc86bf55aa7afc404dae6",
       "26d3fe57f8cffdb86a39b6ddd91980f298293a03",
-      "7a0d4e9f410c66e93b23de7dddaa1518f7a7167a"
+      "7a0d4e9f410c66e93b23de7dddaa1518f7a7167a",
+      "59e6daa202568ebedb18e1f2884e4f19e3b2d4b5"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
