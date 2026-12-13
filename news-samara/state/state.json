@@ -5,14 +5,14 @@
     "7e9bc8dc4629b365b7f7c36ba3e31b7e": "AX-VZrmd3Gd358stnhmyER9KQCUBRLZzqICDZzi6zGYbvZROE9G4k6R_bQ6Zn5zFXyXiGNwdYKzJ7uTG6_iT7uyqGvnkqWKQ5CcD12YfMIYCnbe81u682FFsd8jo7QilA9azqSxZFmMxX3iWsEShg_fiifhpdOgbQHIcAX9EwIc",
     "c423f8748fa520fe0e076c9e8193aab2": "AYCBlWa5ndxnd-fLLZ4Z1KK6ZswhN1cnKM49Qo12HiJbE_UwBjyAwZB_fFAikXjY_FWzT1Qc9_Zx1ZaEcbQURFKUBQ45HQF4u6Vf5S8EDvCeKmm4_ynylDM3Vw7gTZDh9PLPaFqsnbcR69tQj_C4ERdpNo9wHV4m7QCiTNOLuGDagyk",
     "dd96f700081d66c63196b1e2f57da935": "AYCHlWa5ndxnd-fLLZ4Zf0WPOl4XpQIidqA3xg2GLU3_YuMt0wdd16UDf18nJyKDw7C_SXIsUsKoApyq7Q2WrsExKycGA-GQ80EbCU33P33ij1rHeqIaJkxAbIroNtdq4bGLZ40mqVtLX5q6as3cekMLIuHvI-MggPYzkrAz182OoYY0-mX0gpo",
-    "702933442f6c85132c1b0fd56efa1bfd": "AYCElWa5ndxnd-fLLZ4ZwEQbrriOqzgcb4pZXAgI8ZfO9qJ7n7wanIRQWdPm1ktyJVmuGnPWns4wkxRBlP7gG9lOaKwXMbUo2iIMNO3XzaNcYext4Wl21bkfgz9lgvv1_B4sBMxT_zvvdwA1CIYIC_ZyTzSqmYp6u-_J16qr2q4dP2ErI8Q"
+    "702933442f6c85132c1b0fd56efa1bfd": "AYCElWa5ndxnd-fLLZ4ZwEQbrriOqzgcb4pZXAgI8ZfO9qJ7n7wanIRQWdPm1ktyJVmuGnPWns4wkxRBlP7gG9lOaKwXMbUo2iIMNO3XzaNcYext4Wl21bkfgz9lgvv1_B4sBMxT_zvvdwA1CIYIC_ZyTzSqmYp6u-_J16qr2q4dP2ErI8Q",
+    "7da8fc3085deb409553b29a406a0bd37": "AYCBlWa5ndxnd-fLLZ4Z5L5r4w_YGD6Mx3Jf34qwUlCc6f1bL32RMiXELH-sQcNYeKmTvKoIOygmy6-dpXMV_7fTGAyK8HMvI0LW5sc07qe-bSSMbEm8Q66YdqzhIpcX35iRpAU87grz3OkASKe3cd_NeCRxoROtqx00ynET_NQoTaM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://nov-okruga.ru/wp-content/uploads/sites/13/2020/10/13-PARKOVKA_MIHAIL-POCHUEV_TASS.jpg",
       "https://stroi.mos.ru/uploads/cache/gallery_media_full/gallery_media/0002/49/86d73ab7dc1cff89612d8d1d0f27a56b5e9b29af.jpeg",
       "https://news-samara.ru/img/20261202/5dbabfe2295bd155b4443e4b2990775d_o.jpg",
       "https://www.ivd.ru/images/cache/2025/12/29/fit_130_105_false_q90_4186202_f5d5b133c262faa90a37bc793.jpeg",
@@ -311,10 +311,10 @@
       "https://cdnn21.imgria.ru/images/07ea/0c/0c/2137943911_0:0:1344:756_1920x0_80_0_0_397a91f6c1e41621517d1d292aa3be2f.jpg",
       "https://aif-s3.aif.ru/images/049/014/1b615a1a674db4eda0aa20b34988e8f4.webp",
       "https://cdn-storage-media.tass.ru/resize/1312x868/tass_media/2024/05/31/2/1717151394926799_2GtlAzOJ.jpg",
-      "https://cdnn1.img.sputnik-ossetia.ru/img/07e7/04/07/22409337_252:0:1284:1032_1920x0_80_0_0_86769a44ea4a1e5fadaa01f67d2d49a3.jpg"
+      "https://cdnn1.img.sputnik-ossetia.ru/img/07e7/04/07/22409337_252:0:1284:1032_1920x0_80_0_0_86769a44ea4a1e5fadaa01f67d2d49a3.jpg",
+      "https://3dtoday.ru/upload/main/eb4/eb4c249fd463b538e35dbafdded7ce06.JPG"
     ],
     "hashes": [
-      "e8c3443d9035d022c8735429044467a9f4693fc4",
       "c969aee3e26df2649afe7cd1d4abba5a0a603810",
       "a8dd3657704bc30ce7f89155bf94cff1a668d89a",
       "c589af1a6105eba44822800abdc9c415aa12b7d2",
@@ -613,7 +613,8 @@
       "23b4c0bd61e0b8cd8b99e6505789138b329106a0",
       "f09806edec8729da652ea0110de206c894109f01",
       "e4af9b6717087fdf4e1bb15abf2121085443fa43",
-      "dea9995333533db956c2382f1bee1a5668e98645"
+      "dea9995333533db956c2382f1bee1a5668e98645",
+      "1e9db63c95bd1accd49f7aa32b6e46c52c992792"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
