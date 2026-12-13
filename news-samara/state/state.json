@@ -11,14 +11,14 @@
     "c0246dadf92e7a4bde6873a734e4736c": "AX-VZrmd3Gd358stnhlixFKXh9ARBlstglcCI8qx1DeOcOt0XR3OKcZffi3fOknXXYVmKk1XHGTjwwBKuQJtaOnL-qaHXCR405cO8L3HlWE_iU_BqFEb_9QmPnwQadbmlWFCpNWIVb04InXnsuIZCQBNA-QgNF8np9l_Cz3ypdk",
     "4dec0a5013f420b7b1ab359262a02edf": "AYCBlWa5ndxnd-fLLZ4ZUSq07M6qyo6-XtZjIPKGB25yxFCiIlShnxPvJSL_3YaCnadHPMGQqchKDm3RuIZQVkAZrf4RKJyM85UbF7dmfj6m0jwN0LIwK5NTqk1secyQHT8WewaLZpxY1zL7D3KyWKsvvnQ5rYfsGTPUALQ_vGAKAq8",
     "ecac53213a2f5eaf6c877e36088611b8": "AYCBlWa5ndxnd-fLLZ4ZQBbjjJJ7dN7cLlqsIDxLj5SuNLOnv0n6PvRBrH6t3TnYHusM0EtmTGBveN_NG-Aqzh89LVuwjKT0tOstcKzfIfZtoSBp2jsVSnSZEptRpQXOhvybovG5L-kKEU7W0RE-EMGZ3ZswGamCI2DKNR6548aURns",
-    "3f51b92e92eaa9410a274282e93ec707": "AYCHlWa5ndxnd-fLLZ4ZfZWaKRJhwkE_W_3OKwA4DNwOOirO7mWhq2huS2-6G60TQZclYQTXGGoQ0D5nDS1hYgWXQjLnuI9lAtZ4Kcj5tsqpsi8535_6n6GRgAOxi-OGCiN_goNDoe20RmPcaj-v9RsErX_wGX-OibcaCtfQ0Q_puLQekdexeFw"
+    "3f51b92e92eaa9410a274282e93ec707": "AYCHlWa5ndxnd-fLLZ4ZfZWaKRJhwkE_W_3OKwA4DNwOOirO7mWhq2huS2-6G60TQZclYQTXGGoQ0D5nDS1hYgWXQjLnuI9lAtZ4Kcj5tsqpsi8535_6n6GRgAOxi-OGCiN_goNDoe20RmPcaj-v9RsErX_wGX-OibcaCtfQ0Q_puLQekdexeFw",
+    "99907e24ae299d6dc2f26574bbd95077": "AYCBlWa5ndxnd-fLLZ4Za869u02AdE0XbTVTpoWxI4vykCgvaVI5nz-TGaI3QlQWAF2Ar5Iop1mssSs6XnKaRwDCxQS--u7-6lcLu89yEX_I0bU1zTd-O3Jz5hdyxIFUQhS2HEh-xKI_xuI5TKva0LToxaC_czTJh9JN-nCCQ7ICWbM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://gordumasamara.ru/upload/iblock/1c7/5shuwxhmd0se7ika2ybh2zozqikt0wbn.jpg",
       "https://aif-s3.aif.ru/images/046/258/b7a8e83e72475c0d792f605aba304fa7.webp",
       "https://tvsamara.ru/i/78/785caa84f679f020b1748c4f2acd90e2.jpg",
       "https://tvsamara.ru/i/9a/9a0d1089d2a62e118b1b242025074af9.jpg",
@@ -317,10 +317,10 @@
       "https://st.volga.news/image/w1300/h900/max/30680021-dc60-4860-a41a-014edad497f3.jpg",
       "https://novvedomosti.ru/images/news/94814-news-image.jpg?1749368711",
       "https://regions.kp.ru/samara/klinika-goda-2025/images/tild6161-3434-4838-a664-656161326463__photo_2025-12-23_16-.jpg",
-      "https://sun9-56.vkuserphoto.ru/6O_Kv5g8MrjztmpNKz-DgBwNaTw-sAK7jvFNMA/a9LzqQKe1zY.jpg"
+      "https://sun9-56.vkuserphoto.ru/6O_Kv5g8MrjztmpNKz-DgBwNaTw-sAK7jvFNMA/a9LzqQKe1zY.jpg",
+      "https://img.goodfon.ru/original/3295x2415/d/78/law-judge-gavel.jpg"
     ],
     "hashes": [
-      "393c2a39c2fbc2524d30d7523b0d824c7c0aa201",
       "2891e6c7462e44eb0870a61b3e9a62e878081503",
       "7eeab0de3dcb77f23efdbf479b84ab1db898310f",
       "17f92ce8da0e2770a3590427bb385c655a4511c9",
@@ -619,7 +619,8 @@
       "41c629566bdcf65de58e851081b478088db7bc70",
       "04fea1abc6181a83db80797c687d2524675a4242",
       "b19f1323333777a08cf36fdf9c60e7f90300b267",
-      "e949e947c684816a2af60ff84a45aa71432428a9"
+      "e949e947c684816a2af60ff84a45aa71432428a9",
+      "c9a7c4f450938e12506534d7a19deaaa20ca3d16"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
