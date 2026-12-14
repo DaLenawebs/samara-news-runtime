@@ -7,14 +7,14 @@
     "bacdaec240f8e6ab631fb70a24998bf5": "AX2VZrmd3Gd358stnhntJx496-8z-7CyX5ZEVuuCP4PEprAlK_m4W6jWYIKfYYQjSgoT93DxY9cPf5xLe8qBHXRHTIKiWd4-HSn_YNh5LNix11Rjep2fqbxE7FBUP2t_dCGBwi0Sv1hOFwgGdd781IhJzNP-61F4JSQQrDi2",
     "6fa075f00b666ad05819063dcb0ce928": "AYCJlWa5ndxnd-fLLZ4Z7p2q86zqtUjVq2ZWZzIbT9qJLdqQkRI3d8129DFecy7qRlazq1Ynnq8S0a0IxD9QfyUpFXQN4TnTgiot0o7GoOMflF9ciHi4Fzdmj0M7dJDA9-mTt2nUOg_wF9JV86XIsU0tMC28Z7d9tYlZzeG-rKjBVvVwqG36_uxIgQ",
     "26c958dcdaba343d9243063cbd46c049": "AYCBlWa5ndxnd-fLLZ4ZIesym9iTIQXCcPJvi8NM-ZYA4JBXzKs3b6GrACkBHvwEt40rqg3SB4i1BjGCWU-S0fyGpdWdLIcPp31Bn22uWIRLXOgd81Nh9grewc7Ic1eXj775zLlqySFAwtYKGp6tYs80hEQTIgOtB5kT7lGmkJ-cFis",
-    "dcd3485b3fe97b12e5d31270659c027b": "AXSVZrmd3Gd358stnhlQii5eUtyFxvBk-aPiNS5wAR7MvgXBcgeWZYCVBboYU9-bKWAttdkw2hXvuKmb7ZQ6pZLZWrDzq_U1NjdTx6ceD-3_W0HOKmWrqxOcGwNVqoe2MgItznSwbR-EXaxqc6i3p3FUqFIk"
+    "dcd3485b3fe97b12e5d31270659c027b": "AXSVZrmd3Gd358stnhlQii5eUtyFxvBk-aPiNS5wAR7MvgXBcgeWZYCVBboYU9-bKWAttdkw2hXvuKmb7ZQ6pZLZWrDzq_U1NjdTx6ceD-3_W0HOKmWrqxOcGwNVqoe2MgItznSwbR-EXaxqc6i3p3FUqFIk",
+    "9ec6ac36cd7d4e338d0ae225ab018115": "AXSVZrmd3Gd358stnhnIFi-KiFoa5yZRNwL0obIlfu1TWqB9o8FANHi6f-VbSKgSb9LemEk0_vWmdpl9yW9vfBAYHaWRC3ou28jNnuE2OU26svdfzgbNQ4KxAENZxo6J4NVhf5DEmV-By17Z37pozM14PreQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-70.vkuserphoto.ru/q9jSmgE3RF2Z81f5h62E2OUwhfEfx1BPnh3yFQ/Zowub3RoCvw.jpg",
       "https://aif-s3.aif.ru/images/027/333/8eddf98b9f6ec095a27ad2d95cf6ecc4.jpg",
       "https://przrf.ru/upload/iblock/abf/le3qo260ww7hxkeuw7vylraf7kc75gdv/Samara-Profsoyuz-dobilsya-pensii-dlya-zamestitelya-glavvracha.jpg",
       "https://news-samara.ru/img/20261203/f85cba6250a3692ec1899ce5a307e074_o.jpg",
@@ -313,10 +313,10 @@
       "https://r4.mt.ru/r21/photoC3D4/20207503339-0/jpg/wnd.webp",
       "https://i-dgtl.ru/content/uploads/2024/04/smish.jpg",
       "https://sun9-86.vkuserphoto.ru/s/v1/ig2/89G_FyINXE12iIoQ6esEuq0uIPwpt5i6zcyVhH-h6IGUKuBoak2oRx9045bmAb6UuzQ4JjmaEz__U1YoVsJJFPJB.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x106,240x159,360x238,480x318,540x358,640x424,720x477,800x530&from=bu",
-      "https://ulpravda.ru/pictures/news/big/84635_big.jpg"
+      "https://ulpravda.ru/pictures/news/big/84635_big.jpg",
+      "https://aif-s3.aif.ru/images/007/061/c83f59ac669681e50997b88d522a1132.jpg"
     ],
     "hashes": [
-      "63956e562ca459b4ebbbecc38b32da4066cb1d01",
       "558e449f3cca9029d0a5115bb115f7f41b0dfa5e",
       "4a270a2ff590e6e19fadec9dafcd5a846e0d902e",
       "e7c364972e6640ce29393835b2a27481a5d7d639",
@@ -615,7 +615,8 @@
       "4d22af94e6907bb2445464e44be5c1ae39644f0f",
       "a487ce318faa636e1586dc75938fc61237d21187",
       "7c8f2da73d964436961aa4db44a4d9d7e75063c9",
-      "4c13ceadbbadd60c902c8be1b355fd6ccf60c620"
+      "4c13ceadbbadd60c902c8be1b355fd6ccf60c620",
+      "0d7dcb04732927df161fbb7bc77056b31c2f07bb"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
