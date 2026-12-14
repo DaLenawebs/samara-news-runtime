@@ -17,14 +17,14 @@
     "16f3e0edb915b0694799d52506be662f": "AYCBlWa5ndxnd-fLLZ4Z8SccHJfuVuLAta9HFT-83ETcosPc6H4wxGBdBMW8A57zRuJD5hPk8rL-T-aWTkR9yBzsZoDy5XsISOdzbe7L9RqCeEM_AVeGHe3Io2k8koY3sUMdCTGPGzQEjWWbHH16iVDImLV16vqlD564Q0uvoW-tITM",
     "e498c738609425f567e6bb887c854eae": "AX-VZrmd3Gd358stnhmMKi_i0AxKM65xvLdNCGb4PTWVQkt-ha747wzb8uIgVvzrxDU4hUUamkfUt83gx4BjEAmfCLpoaoOpKIPr_ZKoDyfCUzkDhPfHA0BD-_uR6XQa0eY2pI9N1AI-5yoSx6ARMJw5bz3EirDi6eJRbiLJE6I",
     "75185004e1a3237d9b035499c2d6f446": "AYCBlWa5ndxnd-fLLZ4ZvbkD4vee7sC2X_CjOSTZDy7gtB5PGwVYWABZuIVuYMIvyYd9SgjXYLvWnRW5RwjZoeroowwSzvtQU0yAMoZwLnBa7lw8rToYGE8tKo3l8-N8Z_NFa_bTo-uTQjCr0Ho3JZQBCMqCvm1fuEJlely4pZoKS7I",
-    "26d83fbfcba59d7a41fd672dae3c6a6b": "AYCBlWa5ndxnd-fLLZ4ZmcrwDBGtiDhTurTceHkWyq5oEJ1L2PyoP16jEvLKtfGUD7C75M4g06wUGtSzngQLlTtdbRM34K2KX9OafzBkQ5jFpR2JPnpmIaycHwWI0eor67cEGiKU8-NgtrnmY146vyiU5Yn-QtK7AlmG4k7CUaYbSh0"
+    "26d83fbfcba59d7a41fd672dae3c6a6b": "AYCBlWa5ndxnd-fLLZ4ZmcrwDBGtiDhTurTceHkWyq5oEJ1L2PyoP16jEvLKtfGUD7C75M4g06wUGtSzngQLlTtdbRM34K2KX9OafzBkQ5jFpR2JPnpmIaycHwWI0eor67cEGiKU8-NgtrnmY146vyiU5Yn-QtK7AlmG4k7CUaYbSh0",
+    "82e23479702f40c5103bbe8f559e85f4": "AYCBlWa5ndxnd-fLLZ4Zu5QqnspYbW-x3oc9s_p0T2lIsi_mvRqXTjUOqzJavupnARmp_A5pUViKfb9zev8cHUJfMgPr-BQ4KfxhXuPbd9ehgN4IZKTyAPTHYrpj8vqZB191T7IRr7IxZ52B4AhgDfYUataPgFxZ-iiBK_hoheMIs1I"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-67.userapi.com/impg/889HT3Pf3wM7QKjCCiXisGQT6q8wqyXDLJUobg/9404vdiq_4o.jpg?size=800x600&quality=95&sign=c440b5bb8867ca1465dc824b68e7e019&c_uniq_tag=mgyFHnOk2DD5Iqh-LcYr_OwbLTjUoglqrtaF1N1-vac&type=album",
       "https://quto.ru/service-imgs/64/cb/96/c5/64cb96c559024.jpeg",
       "https://cdn.radiosputnik.ru/images/156033/46/1560334690_313:0:2361:2048_1920x0_80_0_0_d558aa54441c24ea86a556c0884f1e4e.jpg",
       "https://sunway.su/wp-content/uploads/2024/04/ebca1a196f3092746a7d739038bd67b9-scaled.jpg",
@@ -323,10 +323,10 @@
       "https://sun9-48.vkuserphoto.ru/s/v1/ig2/vAB-rcwkE1_Nh3pfJf1ZJuRkQa2tE1brtj9N65kv-g14GiUg5A1ixmewYhk4O2rmdqLPktXy4s1fM-qAGj8L6p3h.jpg?quality=95&as=32x25,48x37,72x55,108x83,160x123,240x185,360x277,480x370,540x416,640x493,720x555,872x672&from=bu&cs=640x0",
       "https://sun9-75.userapi.com/impf/qtgug9G5vmz3NhjC2sZ9ZqNaJVTCAHYCmmYMVg/Zh6ENSlme1I.jpg?size=1280x798&quality=96&sign=f3acfacfdcd4ca701704b5c75cd62314&type=album",
       "https://sun9-61.userapi.com/impg/65FRDxgMR50CjifFYdED7gY1mCbi4TPO8LcBkg/dwPrJOSpwG8.jpg?size=604x427&quality=95&sign=9060ed1d35de78fe95ac58eef5cc24fd&type=album",
-      "https://montycafe.ru/wp-content/uploads/2024/11/location1-cropped.jpg"
+      "https://montycafe.ru/wp-content/uploads/2024/11/location1-cropped.jpg",
+      "https://thyme-cook.ru/wp-content/uploads/2024/11/356e857bf8e85db55bea45b45bde2f46-1-1536x1024.jpg"
     ],
     "hashes": [
-      "812d2ecb772f1d26d353ff1fffd05202eb93dfca",
       "79dac27cacaff091d2b06385820bbe2d3eb8dda3",
       "b2b03053127521833d77cc01f1566e748c675b2e",
       "c716e1c354738eed9b374f919461e6d48d6f1fb0",
@@ -625,7 +625,8 @@
       "78466d014449a7b7f0324db0200015ce91199e6b",
       "ffa0940080ad7c754028dc10ffd40b3906db7916",
       "187950eb24759ababb6397865060318867f3ef9e",
-      "0e502897684f2ee062a97b1caca496b491cce3d3"
+      "0e502897684f2ee062a97b1caca496b491cce3d3",
+      "d2366b00f38daf0c4234e199f2eeb55c49406393"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
