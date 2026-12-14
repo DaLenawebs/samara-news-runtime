@@ -24,14 +24,14 @@
     "38fd0266b79774dcb356f6072e635f42": "AYCBlWa5ndxnd-fLLZ4ZPxB6nDNHtd_ON6R2JRuIRoR8fdMKYZx9eud-W1EK3LJ5nSigiZtEaWry_-0FvuOVZFCb4sBIs9cajRK078JCei8tyTDnKud00uQMG3cVGwndy6G_DZkx6LoWxMpbcRv0n9BbWnP-JqsfogVjcbDBuCaXng0",
     "c9040aea303d9a96770a61203b7952c1": "AYCDlWa5ndxnd-fLLZ4ZTgpMawPtmQ3BI_YgULWHETdMzLIyfaREemc1V1r6LHj784w4UOCIDL2Jm24HMCCZWB11L_tARBjLgQBNXcAOaDXn9w3X50fjg9dpLQJfE9sFWVhxUZJa8mzGdolBFbFPAMJb5SSYbUJb2Epya2tZxlgZF-1hUA",
     "513d876506460973475caddebea36db1": "AXSVZrmd3Gd358stnhmBkNiEX7GiybaruNli8TOQfoF-fBNRDOjktcwP84v1EydDjzr8nLKhL9FQQ9McYQ253m252iFsCNxAUA9OG61UZLvKWGBg0Tiy-RY288RJ-Ebg3nfABUp_QF5Ai-25DjuiSaus2qzw",
-    "47478b5401edbf36aa168777ef7d6a28": "AYCBlWa5ndxnd-fLLZ4Z8k-OJRJkCyaOJ3FJYv76zDIPw1vZafXbNDK6wB9lnl8iWtZdL5NZGmTuV5v-K7L5OrmHb_gRM2-sy8Niy6pEUB9TSDeYLpXzzupgHrzwDs7nl0f9JIgNPexpGWlzVyVRHL1L4OYE2YHqKoxWxV_HzyEU4vk"
+    "47478b5401edbf36aa168777ef7d6a28": "AYCBlWa5ndxnd-fLLZ4Z8k-OJRJkCyaOJ3FJYv76zDIPw1vZafXbNDK6wB9lnl8iWtZdL5NZGmTuV5v-K7L5OrmHb_gRM2-sy8Niy6pEUB9TSDeYLpXzzupgHrzwDs7nl0f9JIgNPexpGWlzVyVRHL1L4OYE2YHqKoxWxV_HzyEU4vk",
+    "875bfedb8dd50579578c58b737bbc219": "AYCBlWa5ndxnd-fLLZ4ZzdxYapa-rB__AsmoNCHeME2sZbCO9GcabgN6OCYlIIR1_3fabYqCk-XHQdsNDZSfozBx2LDXDpCK0GBn2O-OmgCNrj2kqEKJ62WgU3oQC50VbfNkd_9H6FWgh6ZpNgQqsSt45p5G9SSw5PDQfZK-R8Vvk-0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-78.vkuserphoto.ru/s/v1/if2/c8lUAytJd-K8L4V19UktgWgg6BUNZiHlrGvvrJ8s3rFIds9kOcXxUOhc-WMbX8nR8rWSNE6NEwvGrrVRg1pW3xVV.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1259x839&from=bu&cs=1259x0",
       "https://obozvrn.ru/wp-content/uploads/2024/09/girl-talking-with-boy-lesson_23-2147848704.jpg",
       "https://cdn5.vedomosti.ru/image/2016/6k/12u5yx/original-1ec0.jpg",
       "https://dai-zharu.ru/samara/sites/default/files/dopphoto/xxxl_2_2.jpg",
@@ -330,10 +330,10 @@
       "https://grachcson.ru/images/002025/3-21.jpg",
       "https://static.spbdnevnik.ru/uploads/block/image/1020252/__medium_photo_2025-03-11%2012.46.29.jpeg.jpg",
       "https://oboz.info/wp-content/uploads/2026/03/photo_2026-03-10_09-29-29.jpg",
-      "https://goarctic.ru/upload/iblock/493/b8tt0ezfoxcedq7egmjvdwllj6w00j9g.jpg"
+      "https://goarctic.ru/upload/iblock/493/b8tt0ezfoxcedq7egmjvdwllj6w00j9g.jpg",
+      "https://progorodsamara.ru/userfiles/images/file-12-2023/files/1(2).jpg"
     ],
     "hashes": [
-      "645c0dcde24270c5eeef74a6f6c6c84c5018972b",
       "c564a5bfeee298c04484ede970cb83be5f86a52e",
       "b4754a611d2f93124b61647f092150c113b68ea4",
       "c6363a471e39d51286f329c8652f96edbef2805d",
@@ -632,7 +632,8 @@
       "a21f281f4aa3ae047b69a4db64e225e1848b7f97",
       "7b1318e7796cdf98f6dd81de1f669e098b8323f6",
       "2c1703a33c9f772aaf4d7d54119324db8f5338fe",
-      "92893dd45d5a393931d216866059171ec791c661"
+      "92893dd45d5a393931d216866059171ec791c661",
+      "280d3945a3dcf9088e4d9ce2d03694ad177df960"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
