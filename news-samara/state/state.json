@@ -2,14 +2,14 @@
   "date": "2026-12-14",
   "images": {
     "2c77da68ecaf564ca3f1fb9a3399d360": "AXSVZrmd3Gd358stnhkX35qON9Vw_SM380gRDus8nNe6mcyof3JHNz9poeiU-8YZ1Shu6enNmzKOiJzWglfIwLFV4O2FNBdm6G23cUMwS7okRqCwD3HQQoUqJr_MBKe0naj2l7UDvrkztN8JvVcfP7AenLKK",
-    "d01fa66e5e30043da6d6a175e1c21e34": "AYCBlWa5ndxnd-fLLZ4Z8ajjBVy3SHnPyeg28Zr2DzOuKIkY2y_-4FcN1oLHpbp6zytMOpYEJEk9bYfkO6uV9DXeNSRnvzm_jMA4CpHP-CzNm7ZyvM2BzPyYRcksW3EAu6ySe1XnXpgrnjfvzsbA-kkLdopyQmg-jy8Mm8aHhRov6U4"
+    "d01fa66e5e30043da6d6a175e1c21e34": "AYCBlWa5ndxnd-fLLZ4Z8ajjBVy3SHnPyeg28Zr2DzOuKIkY2y_-4FcN1oLHpbp6zytMOpYEJEk9bYfkO6uV9DXeNSRnvzm_jMA4CpHP-CzNm7ZyvM2BzPyYRcksW3EAu6ySe1XnXpgrnjfvzsbA-kkLdopyQmg-jy8Mm8aHhRov6U4",
+    "0bbc79a19e0927bcf21766ca5ad5a549": "AYCBlWa5ndxnd-fLLZ4Zs1x-wCFP_KhAh7GQsBYWUYQjUOU6NqiZOeeUM6V-dZ4yHgXek1sO1Qd5mmx653LTns8RrDmIxR7pqdxngeqaj53tZlF_3xnYT_SKQOq0ilXt8-eRCsWABsSq0pG068Jen_Yu0m2CAzVvGTIfrXQ0pQrTUa0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/028/815/a0dec1f3ea2ce435489d71bf2d1d42c9.jpg",
       "https://cpb-runo.ru/upload/iblock/6e1/8-osnovnykh-zadach_-kotorye-neobkhodimo-sdelat-kazhdomu-rabotniku-otdela-kadrov-v-noyabre_dekabre-2019-goda.jpg",
       "https://mfhc.ru/med-uslugi/online4.jpg",
       "https://sun9-29.vkuserphoto.ru/s/v1/ig2/JELwy8RjlDgj02tXxQ1LT_LaU89bAv8AiVpvHaZ0YolAXFp-LjOEMSrfGYhxM7EUOtwdmBKRwsIUpdniee_6k6Ix.jpg?quality=95&as=32x21,48x31,72x47,108x70,160x104,240x156,360x233,480x311,540x350,640x415&from=bu",
@@ -308,10 +308,10 @@
       "https://aif-s3.aif.ru/images/044/557/d6e940c8a1b2e98289b0e5e9ea61f003.webp",
       "https://img.gazeta.ru/files3/81/6646081/upload-TASS_10789288-pic4_zoom-1000x1000-72475.jpg",
       "https://prorisuem.ru/foto/6432/risunok_na_temu_bezopasnye_kanikuly_4.webp",
-      "https://aif-s3.aif.ru/images/043/662/fd56bd7e062b151ecc7ae0945e37aa9b.webp"
+      "https://aif-s3.aif.ru/images/043/662/fd56bd7e062b151ecc7ae0945e37aa9b.webp",
+      "https://photocentra.ru/images/main89/898855_main.jpg"
     ],
     "hashes": [
-      "ffac96f393a8e44cb4a98972c92356b2fd165960",
       "853fa208c7f5ccf44e2189da0893bf2df1ac22be",
       "16d2daffba87fa033650fff92b64069aef54a5ab",
       "7fe45916588fff20ca41a9d8c751cb8edc050cad",
@@ -610,7 +610,8 @@
       "59e6daa202568ebedb18e1f2884e4f19e3b2d4b5",
       "680d2f456a7b7d61e750a9e6e5f81490cae42a68",
       "765e701cc72bcead6876e8dacd11a3260a2139df",
-      "470665f09990cc4290ee69a196269fe3257545fe"
+      "470665f09990cc4290ee69a196269fe3257545fe",
+      "3137139c6719316041e330ca36245bd38f3eb002"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
