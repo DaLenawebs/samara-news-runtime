@@ -25,14 +25,14 @@
     "c9040aea303d9a96770a61203b7952c1": "AYCDlWa5ndxnd-fLLZ4ZTgpMawPtmQ3BI_YgULWHETdMzLIyfaREemc1V1r6LHj784w4UOCIDL2Jm24HMCCZWB11L_tARBjLgQBNXcAOaDXn9w3X50fjg9dpLQJfE9sFWVhxUZJa8mzGdolBFbFPAMJb5SSYbUJb2Epya2tZxlgZF-1hUA",
     "513d876506460973475caddebea36db1": "AXSVZrmd3Gd358stnhmBkNiEX7GiybaruNli8TOQfoF-fBNRDOjktcwP84v1EydDjzr8nLKhL9FQQ9McYQ253m252iFsCNxAUA9OG61UZLvKWGBg0Tiy-RY288RJ-Ebg3nfABUp_QF5Ai-25DjuiSaus2qzw",
     "47478b5401edbf36aa168777ef7d6a28": "AYCBlWa5ndxnd-fLLZ4Z8k-OJRJkCyaOJ3FJYv76zDIPw1vZafXbNDK6wB9lnl8iWtZdL5NZGmTuV5v-K7L5OrmHb_gRM2-sy8Niy6pEUB9TSDeYLpXzzupgHrzwDs7nl0f9JIgNPexpGWlzVyVRHL1L4OYE2YHqKoxWxV_HzyEU4vk",
-    "875bfedb8dd50579578c58b737bbc219": "AYCBlWa5ndxnd-fLLZ4ZzdxYapa-rB__AsmoNCHeME2sZbCO9GcabgN6OCYlIIR1_3fabYqCk-XHQdsNDZSfozBx2LDXDpCK0GBn2O-OmgCNrj2kqEKJ62WgU3oQC50VbfNkd_9H6FWgh6ZpNgQqsSt45p5G9SSw5PDQfZK-R8Vvk-0"
+    "875bfedb8dd50579578c58b737bbc219": "AYCBlWa5ndxnd-fLLZ4ZzdxYapa-rB__AsmoNCHeME2sZbCO9GcabgN6OCYlIIR1_3fabYqCk-XHQdsNDZSfozBx2LDXDpCK0GBn2O-OmgCNrj2kqEKJ62WgU3oQC50VbfNkd_9H6FWgh6ZpNgQqsSt45p5G9SSw5PDQfZK-R8Vvk-0",
+    "e9400480bec3f0c08f26103b0ab768bb": "AXSVZrmd3Gd358stnhk9HRIM1HUE5A0BOYg2z-UX_29uaR0FraVc76jHWcnSP9fqL9AHFUTjb-ENdHg486W4L8dnUt2V5TRduu4oMtG8lZxJNSeLkTFT60hrGzizFGTfVcEzPP5CDPjMYSFJVllqmok-IsJC"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://obozvrn.ru/wp-content/uploads/2024/09/girl-talking-with-boy-lesson_23-2147848704.jpg",
       "https://cdn5.vedomosti.ru/image/2016/6k/12u5yx/original-1ec0.jpg",
       "https://dai-zharu.ru/samara/sites/default/files/dopphoto/xxxl_2_2.jpg",
       "https://fs.znanio.ru/8f170e/30/59/663733ef6b631f326bbbd2831c4afffd02.jpg",
@@ -331,10 +331,10 @@
       "https://static.spbdnevnik.ru/uploads/block/image/1020252/__medium_photo_2025-03-11%2012.46.29.jpeg.jpg",
       "https://oboz.info/wp-content/uploads/2026/03/photo_2026-03-10_09-29-29.jpg",
       "https://goarctic.ru/upload/iblock/493/b8tt0ezfoxcedq7egmjvdwllj6w00j9g.jpg",
-      "https://progorodsamara.ru/userfiles/images/file-12-2023/files/1(2).jpg"
+      "https://progorodsamara.ru/userfiles/images/file-12-2023/files/1(2).jpg",
+      "https://tvsamara.ru/media/news/1587769-175821012026.jpg"
     ],
     "hashes": [
-      "c564a5bfeee298c04484ede970cb83be5f86a52e",
       "b4754a611d2f93124b61647f092150c113b68ea4",
       "c6363a471e39d51286f329c8652f96edbef2805d",
       "bd5fafe0ef6bc60b65df01af372631c3ea9538ca",
@@ -633,7 +633,8 @@
       "7b1318e7796cdf98f6dd81de1f669e098b8323f6",
       "2c1703a33c9f772aaf4d7d54119324db8f5338fe",
       "92893dd45d5a393931d216866059171ec791c661",
-      "280d3945a3dcf9088e4d9ce2d03694ad177df960"
+      "280d3945a3dcf9088e4d9ce2d03694ad177df960",
+      "fa665b8949f1f6db46e76633d2a7b9c4eb72c16c"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
