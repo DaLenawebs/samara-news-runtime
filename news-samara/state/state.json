@@ -1,34 +1,13 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "images": {
-    "0838eccb4eadbb92835d3ee613b1e5ba": "AYCJlWa5ndxnd-fLLZ4ZBSZQMDGk3Acm80XokmfX_EOHsN5_Wa-8loo3NFbNtixZhLnrSV3GDjJh-S--0tatVFxeI1UZJgnR7JZI0mKpM_nIwnAgGOq8zgPipmUO248aUtDydsovQh3x62nyBksQPROPNBDMjIxT4q3xPv5bJggObQIO7PZF_mgPHQ",
-    "7e9bc8dc4629b365b7f7c36ba3e31b7e": "AX-VZrmd3Gd358stnhmyER9KQCUBRLZzqICDZzi6zGYbvZROE9G4k6R_bQ6Zn5zFXyXiGNwdYKzJ7uTG6_iT7uyqGvnkqWKQ5CcD12YfMIYCnbe81u682FFsd8jo7QilA9azqSxZFmMxX3iWsEShg_fiifhpdOgbQHIcAX9EwIc",
-    "c423f8748fa520fe0e076c9e8193aab2": "AYCBlWa5ndxnd-fLLZ4Z1KK6ZswhN1cnKM49Qo12HiJbE_UwBjyAwZB_fFAikXjY_FWzT1Qc9_Zx1ZaEcbQURFKUBQ45HQF4u6Vf5S8EDvCeKmm4_ynylDM3Vw7gTZDh9PLPaFqsnbcR69tQj_C4ERdpNo9wHV4m7QCiTNOLuGDagyk",
-    "dd96f700081d66c63196b1e2f57da935": "AYCHlWa5ndxnd-fLLZ4Zf0WPOl4XpQIidqA3xg2GLU3_YuMt0wdd16UDf18nJyKDw7C_SXIsUsKoApyq7Q2WrsExKycGA-GQ80EbCU33P33ij1rHeqIaJkxAbIroNtdq4bGLZ40mqVtLX5q6as3cekMLIuHvI-MggPYzkrAz182OoYY0-mX0gpo",
-    "702933442f6c85132c1b0fd56efa1bfd": "AYCElWa5ndxnd-fLLZ4ZwEQbrriOqzgcb4pZXAgI8ZfO9qJ7n7wanIRQWdPm1ktyJVmuGnPWns4wkxRBlP7gG9lOaKwXMbUo2iIMNO3XzaNcYext4Wl21bkfgz9lgvv1_B4sBMxT_zvvdwA1CIYIC_ZyTzSqmYp6u-_J16qr2q4dP2ErI8Q",
-    "7da8fc3085deb409553b29a406a0bd37": "AYCBlWa5ndxnd-fLLZ4Z5L5r4w_YGD6Mx3Jf34qwUlCc6f1bL32RMiXELH-sQcNYeKmTvKoIOygmy6-dpXMV_7fTGAyK8HMvI0LW5sc07qe-bSSMbEm8Q66YdqzhIpcX35iRpAU87grz3OkASKe3cd_NeCRxoROtqx00ynET_NQoTaM",
-    "5b8b6495727869fce04aa416f114ecb4": "AYCBlWa5ndxnd-fLLZ4Z-g3Q906I3bC8zjkZrdwk2XN9GQBFOco_qJFYiaiWQKPU7pl0DL6a2ey1E3s91aAnQKqiyfwZiE6R4SywVobhESnS65UnWwe1q_Is6RBthUL3mOUDiapQtokYPj2EW9AePykzQeSnCTdSNRinfg1riW5CxUM",
-    "c0246dadf92e7a4bde6873a734e4736c": "AX-VZrmd3Gd358stnhlixFKXh9ARBlstglcCI8qx1DeOcOt0XR3OKcZffi3fOknXXYVmKk1XHGTjwwBKuQJtaOnL-qaHXCR405cO8L3HlWE_iU_BqFEb_9QmPnwQadbmlWFCpNWIVb04InXnsuIZCQBNA-QgNF8np9l_Cz3ypdk",
-    "4dec0a5013f420b7b1ab359262a02edf": "AYCBlWa5ndxnd-fLLZ4ZUSq07M6qyo6-XtZjIPKGB25yxFCiIlShnxPvJSL_3YaCnadHPMGQqchKDm3RuIZQVkAZrf4RKJyM85UbF7dmfj6m0jwN0LIwK5NTqk1secyQHT8WewaLZpxY1zL7D3KyWKsvvnQ5rYfsGTPUALQ_vGAKAq8",
-    "ecac53213a2f5eaf6c877e36088611b8": "AYCBlWa5ndxnd-fLLZ4ZQBbjjJJ7dN7cLlqsIDxLj5SuNLOnv0n6PvRBrH6t3TnYHusM0EtmTGBveN_NG-Aqzh89LVuwjKT0tOstcKzfIfZtoSBp2jsVSnSZEptRpQXOhvybovG5L-kKEU7W0RE-EMGZ3ZswGamCI2DKNR6548aURns",
-    "3f51b92e92eaa9410a274282e93ec707": "AYCHlWa5ndxnd-fLLZ4ZfZWaKRJhwkE_W_3OKwA4DNwOOirO7mWhq2huS2-6G60TQZclYQTXGGoQ0D5nDS1hYgWXQjLnuI9lAtZ4Kcj5tsqpsi8535_6n6GRgAOxi-OGCiN_goNDoe20RmPcaj-v9RsErX_wGX-OibcaCtfQ0Q_puLQekdexeFw",
-    "99907e24ae299d6dc2f26574bbd95077": "AYCBlWa5ndxnd-fLLZ4Za869u02AdE0XbTVTpoWxI4vykCgvaVI5nz-TGaI3QlQWAF2Ar5Iop1mssSs6XnKaRwDCxQS--u7-6lcLu89yEX_I0bU1zTd-O3Jz5hdyxIFUQhS2HEh-xKI_xuI5TKva0LToxaC_czTJh9JN-nCCQ7ICWbM",
-    "757234659d01549ea6f2d3bbc7f230db": "AYCBlWa5ndxnd-fLLZ4ZwOC9aeuxCj1skQz0mXvMZa92CXoQld6YO5tnr57DbWTP20WYfEaVa5bB0oOGdH0U7myZ6Bzo4pbi55lTqPiErGxbl1XTYqjD3Rkma7lNSumLEtw4MXITQzeSid96gJgTJk0XEJwOcGPY24_kmRDOhwEb94s",
-    "8b8f5e9899d76a67f19d9def8fb9d1db": "AX-VZrmd3Gd358stnhlSo_WGnwTVEH-6GIxMkQCV_FUxJP7FaldlK0lxzdlyfaRA4rCM2OwNJY10ixWZnVg1X-616T5ol2LLCJbOoFvaRSeTxN3iRUX7CecmlLHQUpsX9rYjRHk2N7onSdDD15GNtAkJ2nJP6zVXG8TkIsW781I",
-    "7565635dcd1999c41b9fd991426712aa": "AYCBlWa5ndxnd-fLLZ4ZNdzXAd6JJY_XrDLEQDjNDaXW6B4QgV6JR0HU8mPWRJ4flOuougiprkd0Gyt4yRN7tFqwPck2qIweyhj5b7-NJmaHumWMeSXpHFBQ1iG7ieK5ImDIUFbevUj0LNJp4EzkTfD4O5MTf-FXmBvPw7tNRGiAh0s",
-    "d7c134e7216a6450b66da4b3c5b5e331": "AYCBlWa5ndxnd-fLLZ4ZpxvWkQO9_9eWKELppLXAyFA3yIMkBRIgIspIXo3M-6Rfe8d6fqnVRCOEJ1Ub10ucx1sJq8hzFyelrJCKxYXNdvIpDiwweuyz7oSuGra1r6nAKvqJFLGYE8WM6pNrO0YHF0r27767T1ZFQZX74oi4CnEVMko",
-    "8d643f5893cabe939823c71d409f33cb": "AYCJlWa5ndxnd-fLLZ4ZoSaJO2fdHWWAIB0ruwqgKx__wjogp5-gZvB7NjiH0vPELIvqYFfaDd-ywApipyH-iFYr6DQHr1ehLhQ4w4OEev6lEFTZuyHLqIv7CqybcwM9CDnd6ccAijjuRqzeqDp2SAghQQGRh9omb3x4TEplP1XUf1gilXpRBx6Y-g",
-    "3e1a5db44112799e4a72b5eebcf60a17": "AYCBlWa5ndxnd-fLLZ4Z1n5AsXtpU9_bH9XS5hSz8aNi7Cd3zEZ2hxmwVtmSLp62XXPKErYunAhRFFwJBafFE2_m081o35-BqaOPV8Z-_N7qkrWSRtHD2opsbLxtW6ekq7918De9-NyEzeyi5uecEPPwD-GilI2xF4fbx5Wp2qJYC64",
-    "e6da6efe4049525554e0c454128e8a0b": "AYCBlWa5ndxnd-fLLZ4ZEG26JVkeGX3Vmz9LdmtvVU14QY4UaCMWEPIsGFO7CSxBxirB9SNjj4o0rfyPoEi46bIEdOkWTC8I7ud0pSwZvHS_H43TG6otdp6-GGlydg_r8pMN3adBOHK52q87YbMTUCmoJDsejA-8lVl7uuHynfwBOqc",
-    "30ac8495e713ee7dceebe6d6368ad51c": "AYCBlWa5ndxnd-fLLZ4ZE_ht9Yd0SskORDZw2gHQCEJ6FrpuczyWqhTNkasCfW1YOp-8KarhnFbkYrtpm35tcKv42J15xbXszmuin8XM0GoXZerTYTuhF22DRZ75xS5KqLhceQiaQ-AnJfFbOXqRsQbkSSJp5Z_VIRok6xNAFry7_50",
-    "2880a4c080434211458a79a5eebcb250": "AYCBlWa5ndxnd-fLLZ4ZQbKes-KwNHZX8-zK3hXJTjcqOWWBaiCppTWDRlWIPqGJp1aqdZkb057UJTIorlNNGJssXKfNcnTvciL-ilC2d0gy4AuzkvUzuWZ0yTNIIonpLfMVNoe5Xjih_L6yHYcFHQJ1DwDoA9VlRleKhzmIhY5mSRY"
+    "2c77da68ecaf564ca3f1fb9a3399d360": "AXSVZrmd3Gd358stnhkX35qON9Vw_SM380gRDus8nNe6mcyof3JHNz9poeiU-8YZ1Shu6enNmzKOiJzWglfIwLFV4O2FNBdm6G23cUMwS7okRqCwD3HQQoUqJr_MBKe0naj2l7UDvrkztN8JvVcfP7AenLKK"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://samaraonko.ru/c/source/3571.jpg",
       "https://cdn-storage-media.tass.ru/resize/1312x868/tass_media/2022/03/04/a/1646422850492762_aOs6becU.jpg",
       "https://aif-s3.aif.ru/images/028/815/a0dec1f3ea2ce435489d71bf2d1d42c9.jpg",
       "https://cpb-runo.ru/upload/iblock/6e1/8-osnovnykh-zadach_-kotorye-neobkhodimo-sdelat-kazhdomu-rabotniku-otdela-kadrov-v-noyabre_dekabre-2019-goda.jpg",
@@ -327,10 +306,10 @@
       "https://static21.tgcnt.ru/posts/_0/7c/7c2100addd83da43ddde053fcc65199c.jpg",
       "https://i.wfolio.ru/x/D48ScH1DA6jxU_uSH-Or-C0cJClpP-QP/lEAL128xEMPGM2o_rKw_kMPHKR9vAJ80/pFfk9-MEFBv0szeyX0F2ARrlt_NWx6Ln/sQbxA1EVBKDcj2QnZvaTBPglKVq20nVF/dlee11QeHuOBVn0oSj0eRQ.jpg",
       "https://aif-s3.aif.ru/images/044/557/d6e940c8a1b2e98289b0e5e9ea61f003.webp",
-      "https://img.gazeta.ru/files3/81/6646081/upload-TASS_10789288-pic4_zoom-1000x1000-72475.jpg"
+      "https://img.gazeta.ru/files3/81/6646081/upload-TASS_10789288-pic4_zoom-1000x1000-72475.jpg",
+      "https://prorisuem.ru/foto/6432/risunok_na_temu_bezopasnye_kanikuly_4.webp"
     ],
     "hashes": [
-      "19079c4d1b0d486da02b263c99d3bfb4e3d416e4",
       "3baf5754c1b42304f017aba39a09a5c766fad3d8",
       "ffac96f393a8e44cb4a98972c92356b2fd165960",
       "853fa208c7f5ccf44e2189da0893bf2df1ac22be",
@@ -629,7 +608,8 @@
       "26d3fe57f8cffdb86a39b6ddd91980f298293a03",
       "7a0d4e9f410c66e93b23de7dddaa1518f7a7167a",
       "59e6daa202568ebedb18e1f2884e4f19e3b2d4b5",
-      "680d2f456a7b7d61e750a9e6e5f81490cae42a68"
+      "680d2f456a7b7d61e750a9e6e5f81490cae42a68",
+      "765e701cc72bcead6876e8dacd11a3260a2139df"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
