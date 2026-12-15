@@ -6,14 +6,14 @@
     "0e09cd691e638dd7ea21e4ba55f27736": "AYCBlWa5ndxnd-fLLZ4ZsTWoOYQJf_K5bc-lZT2uyGVidjsqcdLa667cs1d9CytyxZ7bPX9TJs-cuwD4cnR8ejsngSovuTWjR3JU4ON2IzdTpDWtRThuitUkzxr7L3LPnnw5WYilSu04h0IzLCQwmzSVlK4NPAhaq1LpYDoLHhWhaVc",
     "128e5e82f85d8e4c0b112ce2a69477b3": "AYCBlWa5ndxnd-fLLZ4ZUiZdaa_hOsMrve__PIvjTo_OCR5H6JqH8gorK6Z-TsQADaqF3yGwMeYKRbDEE1K6d06bW-hYc7qVIgstho8OJyy0cbIyYywk3rTlo_ANpV5NtAvRTu9xQD6v7QEI-ZTgsCmpEN93XulYtO5sr-owVFtLXWI",
     "d0e393e71ce5923275418aa09b9194ac": "AYCBlWa5ndxnd-fLLZ4Z9Tl1fHz3SlRlw6L5SNg4jd-5n2i5r0Y2IqSB7zWt9KOQwdlPQfzBOhulmDuDFJxHqN_jSk6Bt8XGLq5NO5TSOJ4-tdec375b7pEy2Lxm55OVoaNFGF9CjqjgJkwUlRUbhITUUzUR1BhM9WeRhP-WXIJCeVg",
-    "57c045da0e3ed35fb2beb8ac37c48d2e": "AYCBlWa5ndxnd-fLLZ4ZZycGM2UHuRtSTY73-4dKjcQ-ydIqFeBbPIlqFOx3HiSqwBlt2q2VJauMV7SPRVzP0G8_Bkz4ORuoCXK8NcCmvV9D6C0HwVhFOSznl2xVMPrPSjm3kt1R4Kx23FcTKUlkXTEVzWT2oD7gIg4s2lgHfuGrbc4"
+    "57c045da0e3ed35fb2beb8ac37c48d2e": "AYCBlWa5ndxnd-fLLZ4ZZycGM2UHuRtSTY73-4dKjcQ-ydIqFeBbPIlqFOx3HiSqwBlt2q2VJauMV7SPRVzP0G8_Bkz4ORuoCXK8NcCmvV9D6C0HwVhFOSznl2xVMPrPSjm3kt1R4Kx23FcTKUlkXTEVzWT2oD7gIg4s2lgHfuGrbc4",
+    "1a2406d98fb2af3f5aa7118b8905bfc9": "AYCBlWa5ndxnd-fLLZ4Z9rVLNWbtUYIEvXEt9qqLmc-YWMynji5CnVq-99UIA_yuzLHVA0ObUBDzJ74-2HCZz94mxKHVtPzD7IPvG4MmmhzHNVYk_dkLteQro5igYI1FNkYE-4A2-VlSyC8_VAFTy1oPRaZ-5n_bpn4xjGVyi9qI3Bg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://specavto.ru/static/uploads/publications/168827/92g4w5nbwcez7613gxhflot3myphw59g_medium.webp",
       "https://lgz.ru/upload/dairy-cow-looks-camera-while-other-cows-are-eating-hay-straw-cattle-farm-1.jpg",
       "https://advokat-krasnogorsk.ru/wp-content/uploads/2021/08/%D0%B7%D0%B0%D0%BB-%D1%81%D1%83%D0%B4%D0%B0.jpg",
       "https://aif-s3.aif.ru/images/028/190/36ca554105773b9ccd3c04877605e2f4.jpg",
@@ -312,10 +312,10 @@
       "https://tvsamara.ru/media/news/7937426-162218112025.jpg",
       "https://radiokp.ru/sites/default/files/styles/kp_670_446/public/2022-07/photo_2022-07-21_10-51-47_1658387411_1658387423.webp?itok=cww5_h-b",
       "https://tvsamara.ru/media/news/7616867-142827012025.jpg",
-      "https://aif-s3.aif.ru/images/004/392/956f84efdece21fcaad01b03ca7d42a6.jpg"
+      "https://aif-s3.aif.ru/images/004/392/956f84efdece21fcaad01b03ca7d42a6.jpg",
+      "https://cdnstatic.rg.ru/uploads/images/2025/12/28/zolushka-1000_9b0.jpg"
     ],
     "hashes": [
-      "71b6dd8899a5f0ceafebb3ef149c627117a9b811",
       "6c245c57051a8ce7e0811f056ec133cc14afc828",
       "1385b7f9f7628e20dccb7dbeef50cd89a6408716",
       "aa7cfeac19219da07ea22e125a98ea1b2f1dc8f7",
@@ -614,7 +614,8 @@
       "e1f4741c15617ba6cb1e86c1a31da13979c49993",
       "7de30333cfc8acebc593d62ad79fbe02edabd92c",
       "cfedb5377d607c4a3cef867020f042f4ecddf39c",
-      "296549b433bb4d4f7cb5c9fb56e245fcbd7e12f4"
+      "296549b433bb4d4f7cb5c9fb56e245fcbd7e12f4",
+      "5d777a57f9d6b74c0f4c298c0426be13c1127476"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
