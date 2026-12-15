@@ -5,14 +5,14 @@
     "caadaa7812b4ea2fb70c441b4949474f": "AYCBlWa5ndxnd-fLLZ4ZU0T8hs7E0IBQw90rzmeIIM-r3HQCaMZxirZCtPIEclX797m6LLTSLOSgJTbG2me5usk6lmhpuiD9E_Xf4OkonQLvaNG74gvySJ_tUJWTtOD_958lBOHd4jsfSGvzi2o-3frhBcQ32uRWtHKpEnOgSCYkb1Y",
     "0e09cd691e638dd7ea21e4ba55f27736": "AYCBlWa5ndxnd-fLLZ4ZsTWoOYQJf_K5bc-lZT2uyGVidjsqcdLa667cs1d9CytyxZ7bPX9TJs-cuwD4cnR8ejsngSovuTWjR3JU4ON2IzdTpDWtRThuitUkzxr7L3LPnnw5WYilSu04h0IzLCQwmzSVlK4NPAhaq1LpYDoLHhWhaVc",
     "128e5e82f85d8e4c0b112ce2a69477b3": "AYCBlWa5ndxnd-fLLZ4ZUiZdaa_hOsMrve__PIvjTo_OCR5H6JqH8gorK6Z-TsQADaqF3yGwMeYKRbDEE1K6d06bW-hYc7qVIgstho8OJyy0cbIyYywk3rTlo_ANpV5NtAvRTu9xQD6v7QEI-ZTgsCmpEN93XulYtO5sr-owVFtLXWI",
-    "d0e393e71ce5923275418aa09b9194ac": "AYCBlWa5ndxnd-fLLZ4Z9Tl1fHz3SlRlw6L5SNg4jd-5n2i5r0Y2IqSB7zWt9KOQwdlPQfzBOhulmDuDFJxHqN_jSk6Bt8XGLq5NO5TSOJ4-tdec375b7pEy2Lxm55OVoaNFGF9CjqjgJkwUlRUbhITUUzUR1BhM9WeRhP-WXIJCeVg"
+    "d0e393e71ce5923275418aa09b9194ac": "AYCBlWa5ndxnd-fLLZ4Z9Tl1fHz3SlRlw6L5SNg4jd-5n2i5r0Y2IqSB7zWt9KOQwdlPQfzBOhulmDuDFJxHqN_jSk6Bt8XGLq5NO5TSOJ4-tdec375b7pEy2Lxm55OVoaNFGF9CjqjgJkwUlRUbhITUUzUR1BhM9WeRhP-WXIJCeVg",
+    "57c045da0e3ed35fb2beb8ac37c48d2e": "AYCBlWa5ndxnd-fLLZ4ZZycGM2UHuRtSTY73-4dKjcQ-ydIqFeBbPIlqFOx3HiSqwBlt2q2VJauMV7SPRVzP0G8_Bkz4ORuoCXK8NcCmvV9D6C0HwVhFOSznl2xVMPrPSjm3kt1R4Kx23FcTKUlkXTEVzWT2oD7gIg4s2lgHfuGrbc4"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://hi-news.ru/wp-content/uploads/2025/12/steps_number_1.jpg",
       "https://specavto.ru/static/uploads/publications/168827/92g4w5nbwcez7613gxhflot3myphw59g_medium.webp",
       "https://lgz.ru/upload/dairy-cow-looks-camera-while-other-cows-are-eating-hay-straw-cattle-farm-1.jpg",
       "https://advokat-krasnogorsk.ru/wp-content/uploads/2021/08/%D0%B7%D0%B0%D0%BB-%D1%81%D1%83%D0%B4%D0%B0.jpg",
@@ -311,10 +311,10 @@
       "https://aif-s3.aif.ru/images/033/955/90a5dc7951f80e9f3c56012473376aa6.jpg",
       "https://tvsamara.ru/media/news/7937426-162218112025.jpg",
       "https://radiokp.ru/sites/default/files/styles/kp_670_446/public/2022-07/photo_2022-07-21_10-51-47_1658387411_1658387423.webp?itok=cww5_h-b",
-      "https://tvsamara.ru/media/news/7616867-142827012025.jpg"
+      "https://tvsamara.ru/media/news/7616867-142827012025.jpg",
+      "https://aif-s3.aif.ru/images/004/392/956f84efdece21fcaad01b03ca7d42a6.jpg"
     ],
     "hashes": [
-      "59c3e21a9671227bbd6ba5fb8114c8825c0c76db",
       "71b6dd8899a5f0ceafebb3ef149c627117a9b811",
       "6c245c57051a8ce7e0811f056ec133cc14afc828",
       "1385b7f9f7628e20dccb7dbeef50cd89a6408716",
@@ -613,7 +613,8 @@
       "a8936b7ee97088246cbef6c7766b23f9bdd36546",
       "e1f4741c15617ba6cb1e86c1a31da13979c49993",
       "7de30333cfc8acebc593d62ad79fbe02edabd92c",
-      "cfedb5377d607c4a3cef867020f042f4ecddf39c"
+      "cfedb5377d607c4a3cef867020f042f4ecddf39c",
+      "296549b433bb4d4f7cb5c9fb56e245fcbd7e12f4"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
