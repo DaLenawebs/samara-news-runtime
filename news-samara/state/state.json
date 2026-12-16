@@ -18,14 +18,14 @@
     "0e93b1168805e7641eebdb4854a3d9d7": "AYCJlWa5ndxnd-fLLZ4ZhO-L7FSAB3nI0cwtcwByZ4bzMSymahbtHhwgt3othQ3NwIocRtrwsRrBfGy3C1erGBXUmqgyX6S6B1Jk-6N_XSTq63EI7zbYGCBfcOjtj1NiQ9Bul1GeKZ8UVSdvEzIB1LF9EJAfU2Aak9SPBO4Sbga6SsCAjqt4TwahYQ",
     "071eb1c6b55f08944f76039762c302c5": "AYCElWa5ndxnd-fLLZ4Z6RdwH_F1Q0MIILt8XDBjytrqxEZcd8DisN2iKgaTSySq3uYhGTY3N6_CwcrTu6EUOdtuEn8hA0zEy-_JzMSKwjxcwOJGtZfT6-h_nQ7ICx79oSxOTRz3XqMuuwJeKY1ftoOs-Nh1MRIfO6RBA6g8sOlquIsGD-w",
     "671594f3fde19e6492dfb20a63d09586": "AYCBlWa5ndxnd-fLLZ4ZWslozvLYEHzymjH34sCKIa9iNi0HVA-5FgBmf8tJNBBV00mkXev1rDnpTtrYbXkP2oe05dYk7EBkUuLk4ZTLc2sG7hFgUxqEITWqTSxmvcKkalBbBqbEf-ajkygvdVKr20LGKQpLOXSk-JvkBwoGvbDhLlg",
-    "3acce5c30396c9400a4a2a6d249ee374": "AYCBlWa5ndxnd-fLLZ4Z6JNoFUnU-1DE3WxeFyhyBIllfy2HjRTJ5omVoj2avchO-4dXIKWjX5JoPkPcz8WO2HY3bwlnkveSHcjXxDWZdL0EXE9AWpnw-pFmbCGtuAc86H8hKTUnSYJI_lHz-XHeBuk1S1DedXzZOo56eb6oo68ULGs"
+    "3acce5c30396c9400a4a2a6d249ee374": "AYCBlWa5ndxnd-fLLZ4Z6JNoFUnU-1DE3WxeFyhyBIllfy2HjRTJ5omVoj2avchO-4dXIKWjX5JoPkPcz8WO2HY3bwlnkveSHcjXxDWZdL0EXE9AWpnw-pFmbCGtuAc86H8hKTUnSYJI_lHz-XHeBuk1S1DedXzZOo56eb6oo68ULGs",
+    "5c138671e72a2c5e74c3585f554e96e1": "AYCBlWa5ndxnd-fLLZ4ZhP7AJvrq6nXCGs44Gvlnd86Q_YDgM2ETJ7wh9J_jdOfzIGoH9UOI3lvK9uejzrkwNR0PM92CpEfjh49AYDl7JVhWxbrmNUIdkSZ5OzuboyHQW02A3kfmBiG-pYZCLAMV2xhMt-tlPYrVKiWcU3bjHaZdlA0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdnstatic.rg.ru/crop1000x1334/uploads/images/2025/10/08/m_photo_2025-09-26_12-24-09_97f.jpg",
       "https://aif-s3.aif.ru/images/044/560/97f927aaed6bb64a92d8b773cd87f32a.webp",
       "https://img-fotki.yandex.ru/get/9162/239440294.1/0_d766c_8a701e0a_XL.jpg",
       "https://static.life.ru/ip/unsafe/rs:fit:1200:/q:98/sh:0.5/czM6Ly9saWZlLXN0YXRpYy9wdWJsaWNhdGlvbnMvMjAyNC81LzE5LzgyNTEwOTQzNTAwNi43NjQud2VicA==.webp",
@@ -324,10 +324,10 @@
       "https://samara-news.ru/img/20261215/1a04d2f601d52ac95af0b7e02d4df22e_o.jpg",
       "https://sun9-1.vkuserphoto.ru/s/v1/ig2/wSNwqgI8jsXHC9wdvaqlSrnCsBDpozdFGIfuufSuM4Nx6Mv5lOeN5Td8rt7dAz-aLf9TppiquDSaHsnUaU9bGulg.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280&from=bu",
       "https://ktv-ray.ru/pic/upld_41501.jpg",
-      "https://img.meddoclab.ru/img/e1/5e/900/e15e5e59e7e06eb69d394d0275021ac1.jpg"
+      "https://img.meddoclab.ru/img/e1/5e/900/e15e5e59e7e06eb69d394d0275021ac1.jpg",
+      "https://isamara.ru/upload/medialibrary/733/jfrrmfj5fbmx6dsi7cvzbf00d2nea1hk/%D0%BC%D0%BE%D0%B9%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%206.jpg"
     ],
     "hashes": [
-      "0361db910a227a69be7d7224f256b64be54f3810",
       "f9ad3ada2d21df30c2c31dcf928946251fdf4215",
       "7a28bbde64f1e71c69162d76bc30a461a9e55b84",
       "fa87de7929b8e0da71d7203357a69fa695d6d4d6",
@@ -626,7 +626,8 @@
       "b8edba7c896237e696eafdf5cb22a226b5e41edd",
       "af5983ae0998d9f353c7d3fe21f748034887de7f",
       "748dc76b67bb7712c974af2a890b7aa44c6311e2",
-      "d260314095989d2e0347dc9daed208f5b65f7dc9"
+      "d260314095989d2e0347dc9daed208f5b65f7dc9",
+      "53b706344d7f22993b54b8fb4895ecdd48e714ac"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
