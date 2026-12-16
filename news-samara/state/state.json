@@ -20,14 +20,14 @@
     "671594f3fde19e6492dfb20a63d09586": "AYCBlWa5ndxnd-fLLZ4ZWslozvLYEHzymjH34sCKIa9iNi0HVA-5FgBmf8tJNBBV00mkXev1rDnpTtrYbXkP2oe05dYk7EBkUuLk4ZTLc2sG7hFgUxqEITWqTSxmvcKkalBbBqbEf-ajkygvdVKr20LGKQpLOXSk-JvkBwoGvbDhLlg",
     "3acce5c30396c9400a4a2a6d249ee374": "AYCBlWa5ndxnd-fLLZ4Z6JNoFUnU-1DE3WxeFyhyBIllfy2HjRTJ5omVoj2avchO-4dXIKWjX5JoPkPcz8WO2HY3bwlnkveSHcjXxDWZdL0EXE9AWpnw-pFmbCGtuAc86H8hKTUnSYJI_lHz-XHeBuk1S1DedXzZOo56eb6oo68ULGs",
     "5c138671e72a2c5e74c3585f554e96e1": "AYCBlWa5ndxnd-fLLZ4ZhP7AJvrq6nXCGs44Gvlnd86Q_YDgM2ETJ7wh9J_jdOfzIGoH9UOI3lvK9uejzrkwNR0PM92CpEfjh49AYDl7JVhWxbrmNUIdkSZ5OzuboyHQW02A3kfmBiG-pYZCLAMV2xhMt-tlPYrVKiWcU3bjHaZdlA0",
-    "e4f4496244d53398c22461f9636e74ea": "AX-VZrmd3Gd358stnhnxk0hgHSHvWLeepIwVUxVoxjvmjwbAdScEta0v9fciaxq-L5QIEacoDxrMNRuVfOlzCXIsAiy6E_qYFNFaNkty_Csh041HH5Fxuy_shOdrsv3xJb2yeTXqm7-mp3vAMbcaAMuRo3s_uexS2au21Myb2QI"
+    "e4f4496244d53398c22461f9636e74ea": "AX-VZrmd3Gd358stnhnxk0hgHSHvWLeepIwVUxVoxjvmjwbAdScEta0v9fciaxq-L5QIEacoDxrMNRuVfOlzCXIsAiy6E_qYFNFaNkty_Csh041HH5Fxuy_shOdrsv3xJb2yeTXqm7-mp3vAMbcaAMuRo3s_uexS2au21Myb2QI",
+    "8233e8d84dc8a2cd693bb03e100844cd": "AYCJlWa5ndxnd-fLLZ4ZgRq76hsZadzhurOg6KeOW3969oZY-VnolKTOSJEss_Glhev60jN4-7qio4MtZF-QUUwaLnkJtrzkMJiJRFEosinkbgPLnoWloWwjAyoZxM8UjEZaXuQL57Hky3EWYwF8qO9xx8uwFkZqZh4ILbkTyGUJnbd7ATt5jjPcSw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://img-fotki.yandex.ru/get/9162/239440294.1/0_d766c_8a701e0a_XL.jpg",
       "https://static.life.ru/ip/unsafe/rs:fit:1200:/q:98/sh:0.5/czM6Ly9saWZlLXN0YXRpYy9wdWJsaWNhdGlvbnMvMjAyNC81LzE5LzgyNTEwOTQzNTAwNi43NjQud2VicA==.webp",
       "https://www.sec-company.ru/upload/iblock/676/6mx7lwcws0n24f5jieggjf37af223ha6.jpg",
       "https://progorod33.ru/userfiles/picmedia/image-1780615853_7826.jpeg.webp",
@@ -326,10 +326,10 @@
       "https://ktv-ray.ru/pic/upld_41501.jpg",
       "https://img.meddoclab.ru/img/e1/5e/900/e15e5e59e7e06eb69d394d0275021ac1.jpg",
       "https://isamara.ru/upload/medialibrary/733/jfrrmfj5fbmx6dsi7cvzbf00d2nea1hk/%D0%BC%D0%BE%D0%B9%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%206.jpg",
-      "https://lezgigazet.ru/wp-content/uploads/sites/12/sites/12/2026/02/i-1-copy-3-2048x1152.webp"
+      "https://lezgigazet.ru/wp-content/uploads/sites/12/sites/12/2026/02/i-1-copy-3-2048x1152.webp",
+      "https://stolicaonego.ru/images/pics/eb/%D0%BC%D0%B0%D1%86%D0%BA%D0%B5%D0%B2%D0%B8%D1%87.jpg2_.jpg"
     ],
     "hashes": [
-      "7a28bbde64f1e71c69162d76bc30a461a9e55b84",
       "fa87de7929b8e0da71d7203357a69fa695d6d4d6",
       "17b9c08994be7e0306b7fbd4e2b4bdeb14dd04de",
       "623ada163b238b27c2b460a77217302143eee5f3",
@@ -628,7 +628,8 @@
       "748dc76b67bb7712c974af2a890b7aa44c6311e2",
       "d260314095989d2e0347dc9daed208f5b65f7dc9",
       "53b706344d7f22993b54b8fb4895ecdd48e714ac",
-      "dc88ed6e81491d94af19f04fad2d250d6e9976fa"
+      "dc88ed6e81491d94af19f04fad2d250d6e9976fa",
+      "218c4de0ce5624e14fa1c272dc70096a2f144129"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
