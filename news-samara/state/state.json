@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
   "images": {
-    "5cce3974f9fbe4f6520b489b35361534": "AYCBlWa5ndxnd-fLLZ4ZJ5ObC7qhBmAToUg2L-Vu15ELMPHto00s5LHfmKKZMxIrz0fOiS45rKzmDg1JWjLcKf99bo4CACjvBA6eIevWLWc3kbh8AKlAqYxWinZcp0aOHmthJHx-od1GYWJt9Q28bi77xW3LVykXCrKNVIEPqknARPo"
+    "5cce3974f9fbe4f6520b489b35361534": "AYCBlWa5ndxnd-fLLZ4ZJ5ObC7qhBmAToUg2L-Vu15ELMPHto00s5LHfmKKZMxIrz0fOiS45rKzmDg1JWjLcKf99bo4CACjvBA6eIevWLWc3kbh8AKlAqYxWinZcp0aOHmthJHx-od1GYWJt9Q28bi77xW3LVykXCrKNVIEPqknARPo",
+    "1f3a46a927c514632df204c121e8901d": "AYCBlWa5ndxnd-fLLZ4ZlX_otmzRV4gYoN7hELCO-xHyCW4dITZWPz6PleYQp8gdRfXJSs3I1aLbD8M_3x-TUmJxKnMie0EMTFltoatjdh1M5eju9CLlg9b1iiOQKd8ZXbE5fsDkFEFgg1itmdG018lE8gVP646JUQDw_c72BiyLgpE"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/028/190/36ca554105773b9ccd3c04877605e2f4.jpg",
       "https://grizha-pozvonochnika.ru/wp-content/uploads/2017/12/3-2.jpg",
       "https://visit-samara.ru/assets/templates/mainTemplate/images/main-page/fill-image.jpg",
       "https://img.goodfon.com/original/4608x3072/a/d9/samara-povolzhe-ploshchad-kuibysheva-zima-sneg-iolka.jpg",
@@ -307,10 +307,10 @@
       "https://aif-s3.aif.ru/images/004/392/956f84efdece21fcaad01b03ca7d42a6.jpg",
       "https://cdnstatic.rg.ru/uploads/images/2025/12/28/zolushka-1000_9b0.jpg",
       "https://fsd.multiurok.ru/html/2021/10/31/s_617e7dbd210c5/phpzajxo8_Turnir-znatakov_html_f4d00229aa4bbeaa.jpg",
-      "https://aif-s3.aif.ru/images/005/099/dcf91d64dc2578d163cd004803198213.jpg"
+      "https://aif-s3.aif.ru/images/005/099/dcf91d64dc2578d163cd004803198213.jpg",
+      "https://static49.tgcnt.ru/posts/_0/4d/4d1032748ff993c1ace929335710f2d3.jpg"
     ],
     "hashes": [
-      "aa7cfeac19219da07ea22e125a98ea1b2f1dc8f7",
       "92fb2301c6453b00f4569a8d8d76fdf362c4f1c0",
       "26d086c1ec7ed32d07e0bd661388ec592fbe2993",
       "12674f9285bb4c71f5536c99cc0db2ef410594b9",
@@ -609,7 +609,8 @@
       "296549b433bb4d4f7cb5c9fb56e245fcbd7e12f4",
       "5d777a57f9d6b74c0f4c298c0426be13c1127476",
       "552d2b792e714ebb4a6db0b384f0dde461b081f9",
-      "fa7b3e70c8359676d32903eebecf1865a74f459b"
+      "fa7b3e70c8359676d32903eebecf1865a74f459b",
+      "5476b662021a885a461c4869a574ea564891f017"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
