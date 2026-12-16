@@ -5,14 +5,14 @@
     "1f3a46a927c514632df204c121e8901d": "AYCBlWa5ndxnd-fLLZ4ZlX_otmzRV4gYoN7hELCO-xHyCW4dITZWPz6PleYQp8gdRfXJSs3I1aLbD8M_3x-TUmJxKnMie0EMTFltoatjdh1M5eju9CLlg9b1iiOQKd8ZXbE5fsDkFEFgg1itmdG018lE8gVP646JUQDw_c72BiyLgpE",
     "22a08d62bb38de973c20a0210c446d85": "AXSVZrmd3Gd358stnhkjrIEiJo6YmtnblPn6NWSwP_nfteSxuNyNP8B_nIwsyIejMCQ5cDesk9MNuC6gh_qlGFb34jibiICLX622Xb-zoyNjHX6QDnLDCMBd5gg4NisN1zv7N0Q7OpdytTbBcFiy0XTbDi1P",
     "327097a634ba81c7db277a58d655465f": "AYCBlWa5ndxnd-fLLZ4ZidvLqzhz47dEmhfOBqt9ponpRI2UnSgA0J9o4DgI0WugP6A10qDzrgdHICG84FNKcyQXgepzgyxKqAbA5VDMw4oNor3__0nytKrhM4K3bq6FawwjWaEsMWNDxXNb3kpmhw5xxMXYitERu-UWuzxEATPB1jY",
-    "b69119dadf4b29ffe1d04ece64cdffdc": "AYCBlWa5ndxnd-fLLZ4ZiDRNH0UOw6Vaak1-Boz7f5j85pJDjKjSs_E6c66M9KezoCOy5eE852KQFxtUuFJ0PScfvTTuYqebirq4AGIHtHxCJ9BGqvFD4DdoLGR3kfKYj5FlYJvqfT4sbvr1LCGmNrUHtXwBaf4Sz2H0Jc-9fF7UI9o"
+    "b69119dadf4b29ffe1d04ece64cdffdc": "AYCBlWa5ndxnd-fLLZ4ZiDRNH0UOw6Vaak1-Boz7f5j85pJDjKjSs_E6c66M9KezoCOy5eE852KQFxtUuFJ0PScfvTTuYqebirq4AGIHtHxCJ9BGqvFD4DdoLGR3kfKYj5FlYJvqfT4sbvr1LCGmNrUHtXwBaf4Sz2H0Jc-9fF7UI9o",
+    "efef65feeddcad882895b95c029ce334": "AYCBlWa5ndxnd-fLLZ4ZtL3jl1Osd8MTB-uSKUXwO0BwkcAC7hLxCZ5iy2wh7qNZiawQhFSW-wiTcPtGekiQNOqpVjjtnu0Q-O7VKotBxqNwIKoe45dndlTl3bK3S54NmDjWvo6fkr9lhFGP8HAdvTnabeg381ziIas4At54-Pmg-fo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/029/968/108cb464584bbc14f2363e867164c303.jpg",
       "https://primcult.ru/uploads/07abeeef44686493b9fc3f5d4762f529.jpg",
       "https://aif-s3.aif.ru/images/048/898/1d02855bd8d8b8ef6efd31aa4f69d959.webp",
       "https://n1s1.hsmedia.ru/f7/bf/2a/f7bf2aa5c65524d54966e7dc7be14e0c/2998x1999_0xDQVQG4vS_3592153760950218883.jpg",
@@ -311,10 +311,10 @@
       "https://static49.tgcnt.ru/posts/_0/4d/4d1032748ff993c1ace929335710f2d3.jpg",
       "https://tvsamara.ru/upload/iblock/d5a/d5aa26108a004701b4d73a8fbd7072bb.jpg",
       "https://static.life.ru/publications/2023/5/7/1199160428661.5005.jpg",
-      "https://samara-news.ru/img/20261215/4550b8219acbb4b48ced3623eba0dd8f_o.jpg"
+      "https://samara-news.ru/img/20261215/4550b8219acbb4b48ced3623eba0dd8f_o.jpg",
+      "https://ocozmp33.ru/upload/iblock/478/yor714p6kcr6x701f8eegqqscxib6y7t.jpg"
     ],
     "hashes": [
-      "5f58988cb1437a1f36cd94997cb8e696375189af",
       "4d14650ebcd41a10324fae509d2785c0ce4510d6",
       "4a7cc19b82f63bceab405cb12791d5eb3a1656e3",
       "78bcf5e6efa5dd10abf00177fccdf0087d9d9a9d",
@@ -613,7 +613,8 @@
       "5476b662021a885a461c4869a574ea564891f017",
       "60b52b628f0ef3d4bfc498b8d6bf92b7eff52383",
       "6d3f8f10969fbba05b09a62ef8039b6d23cfda61",
-      "9b6e73e0970cd932cfb596fb909271ea70d1688e"
+      "9b6e73e0970cd932cfb596fb909271ea70d1688e",
+      "e9e6c54693a5e875eef35bdd6104e4795f55b141"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
