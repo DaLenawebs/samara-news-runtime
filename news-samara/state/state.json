@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
   "images": {
-    "a9b992d3ae9c95a584bc4cd35eed39be": "AYCMlWa5ndxnd-fLLZ4ZBdA1i4pAseUSIRKmdax4LNM5KWds6mjabXRcIcM3UliYvq6sCqRguGvbg5mNbv2HNvgnNOL3xi2xnXmYwdSA1M6v5WArhg872_LEFx8pRMMXzeDOjiikF7K9vVYVmXlPkoXT3LrHTpbfzIWnhygd5RMgdQLL0uabiiZ6_Ppt0Q"
+    "a9b992d3ae9c95a584bc4cd35eed39be": "AYCMlWa5ndxnd-fLLZ4ZBdA1i4pAseUSIRKmdax4LNM5KWds6mjabXRcIcM3UliYvq6sCqRguGvbg5mNbv2HNvgnNOL3xi2xnXmYwdSA1M6v5WArhg872_LEFx8pRMMXzeDOjiikF7K9vVYVmXlPkoXT3LrHTpbfzIWnhygd5RMgdQLL0uabiiZ6_Ppt0Q",
+    "e3546a244257a751c15af29a4d01f685": "AYCBlWa5ndxnd-fLLZ4ZT_bwTC2PmSH5eTha7osiqOmimBxSOEtMTBKGkwfL87sRlt41uBf6VOOOpx9ty9gWZ5dRpHW21Prk-NlFehG8ThPQQJrCvuwbaDppqRbX5_yj1o1s84vgBQk-GhlIO9wi7d6d4QvnHLwnw28Y-T6fVAT7zmQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.sec-company.ru/upload/iblock/676/6mx7lwcws0n24f5jieggjf37af223ha6.jpg",
       "https://progorod33.ru/userfiles/picmedia/image-1780615853_7826.jpeg.webp",
       "http://img-fotki.yandex.ru/get/5641/75065982.2a/0_7a5ff_116d0dab_XXL.jpg",
       "https://i.wfolio.ru/x/D48ScH1DA6jxU_uSH-Or-C0cJClpP-QP/lEAL128xEMPGM2o_rKw_kMPHKR9vAJ80/z04XDiFsRSCaYmuSbx_iOCdPQeNiaWz9/6vlNQdOEKqa4PFN6kRq_vOX1efu-s_B0.jpg",
@@ -307,10 +307,10 @@
       "https://isamara.ru/upload/medialibrary/733/jfrrmfj5fbmx6dsi7cvzbf00d2nea1hk/%D0%BC%D0%BE%D0%B9%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%206.jpg",
       "https://lezgigazet.ru/wp-content/uploads/sites/12/sites/12/2026/02/i-1-copy-3-2048x1152.webp",
       "https://stolicaonego.ru/images/pics/eb/%D0%BC%D0%B0%D1%86%D0%BA%D0%B5%D0%B2%D0%B8%D1%87.jpg2_.jpg",
-      "https://sun9-82.vkuserphoto.ru/s/v1/ig2/pNhH01RmcB8SN_Drz9e0C28Ie6qsrySlG-Te-djVSsRxXt93xcGL0N661WAsuig4Dh61gUW4rNg9wmVxLT1JsFaZ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&from=bu"
+      "https://sun9-82.vkuserphoto.ru/s/v1/ig2/pNhH01RmcB8SN_Drz9e0C28Ie6qsrySlG-Te-djVSsRxXt93xcGL0N661WAsuig4Dh61gUW4rNg9wmVxLT1JsFaZ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&from=bu",
+      "https://aif-s3.aif.ru/images/036/265/5fa6e4aa311730df8d4784a2e09081b2.jpg"
     ],
     "hashes": [
-      "17b9c08994be7e0306b7fbd4e2b4bdeb14dd04de",
       "623ada163b238b27c2b460a77217302143eee5f3",
       "89b9af7635b766f23a09b104fcf35d99f48960c2",
       "4f44284ee0cc74dfff01d35a4cc54ad420e71adf",
@@ -609,7 +609,8 @@
       "53b706344d7f22993b54b8fb4895ecdd48e714ac",
       "dc88ed6e81491d94af19f04fad2d250d6e9976fa",
       "218c4de0ce5624e14fa1c272dc70096a2f144129",
-      "854199bcd4e0651205febae5d5463abc40d14fac"
+      "854199bcd4e0651205febae5d5463abc40d14fac",
+      "741e7b4355d2e2c79d40c59d22210470b2846fd0"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
