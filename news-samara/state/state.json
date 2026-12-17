@@ -1,34 +1,13 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "images": {
-    "5cce3974f9fbe4f6520b489b35361534": "AYCBlWa5ndxnd-fLLZ4ZJ5ObC7qhBmAToUg2L-Vu15ELMPHto00s5LHfmKKZMxIrz0fOiS45rKzmDg1JWjLcKf99bo4CACjvBA6eIevWLWc3kbh8AKlAqYxWinZcp0aOHmthJHx-od1GYWJt9Q28bi77xW3LVykXCrKNVIEPqknARPo",
-    "1f3a46a927c514632df204c121e8901d": "AYCBlWa5ndxnd-fLLZ4ZlX_otmzRV4gYoN7hELCO-xHyCW4dITZWPz6PleYQp8gdRfXJSs3I1aLbD8M_3x-TUmJxKnMie0EMTFltoatjdh1M5eju9CLlg9b1iiOQKd8ZXbE5fsDkFEFgg1itmdG018lE8gVP646JUQDw_c72BiyLgpE",
-    "22a08d62bb38de973c20a0210c446d85": "AXSVZrmd3Gd358stnhkjrIEiJo6YmtnblPn6NWSwP_nfteSxuNyNP8B_nIwsyIejMCQ5cDesk9MNuC6gh_qlGFb34jibiICLX622Xb-zoyNjHX6QDnLDCMBd5gg4NisN1zv7N0Q7OpdytTbBcFiy0XTbDi1P",
-    "327097a634ba81c7db277a58d655465f": "AYCBlWa5ndxnd-fLLZ4ZidvLqzhz47dEmhfOBqt9ponpRI2UnSgA0J9o4DgI0WugP6A10qDzrgdHICG84FNKcyQXgepzgyxKqAbA5VDMw4oNor3__0nytKrhM4K3bq6FawwjWaEsMWNDxXNb3kpmhw5xxMXYitERu-UWuzxEATPB1jY",
-    "b69119dadf4b29ffe1d04ece64cdffdc": "AYCBlWa5ndxnd-fLLZ4ZiDRNH0UOw6Vaak1-Boz7f5j85pJDjKjSs_E6c66M9KezoCOy5eE852KQFxtUuFJ0PScfvTTuYqebirq4AGIHtHxCJ9BGqvFD4DdoLGR3kfKYj5FlYJvqfT4sbvr1LCGmNrUHtXwBaf4Sz2H0Jc-9fF7UI9o",
-    "efef65feeddcad882895b95c029ce334": "AYCBlWa5ndxnd-fLLZ4ZtL3jl1Osd8MTB-uSKUXwO0BwkcAC7hLxCZ5iy2wh7qNZiawQhFSW-wiTcPtGekiQNOqpVjjtnu0Q-O7VKotBxqNwIKoe45dndlTl3bK3S54NmDjWvo6fkr9lhFGP8HAdvTnabeg381ziIas4At54-Pmg-fo",
-    "fc6a63fee9c65cef3fa25e127fd49942": "AXSVZrmd3Gd358stnhkKNShcnBYZR6DiNs1TpUAxTebupDbXcwT4fjTHbFxl6Ash4maewXdtOPwcWbGns8cp75xJ2gLdLWUFH6RicCdxT0W5F7Qfh0GKwQspQ6LP_ArO15Y_pnf_Ou6SffZK8saeLu3DF9gT",
-    "3d26ed23f9a43c9c14814241431dd9db": "AYCBlWa5ndxnd-fLLZ4ZUxVnH6V_paP3MJr7-ubqI5yDjRf6teL6Sd71lwXy-itcA_8XSTZLgjwAIPITfv80O-Go9RoAEmBs0bODOlfhZYoiXatt0rxRYWgCDcWF4Fnm46e6uW00EdvA8FXg82S9IsrZy-0DoI0e35mBXAj7u0PO4NU",
-    "5830fb2b0e6818996f78509adcf5a65d": "AYCJlWa5ndxnd-fLLZ4ZxsbN2cSd7vhyvGVNTiBiqUWdQAs1ZKjhbz7kvbngh9qIREnZIO9tA6NyISVd5rZqcksu6P6aTxCRDx7Fy1MoCQJDmLDH8yaTo45Df1z0NiU507PCM0-jvE2nOh5kcAQr1OL8C-t81D9y0Oa7k2mBDBUNawx0Ia5o5c73Vg",
-    "3ce30138b5d213fcee9568e078aa38de": "AYCBlWa5ndxnd-fLLZ4ZNDyvba2Ppnp0GW0X4ZBtQKoqsJ7_IGwiqjvEtjiIX8AZTJOpio6cnDT2J2PPoElimwI214mo-FVBEw0-NkCkBeaQZnzxin2TMi4oVfBHHUlv8d1nfQjcp2RXfm8zzKA4_3yNtaNoSubIWvPWtuHcp8vuLeE",
-    "3507eaac8cc3102a81b6b14057e88462": "AYCDlWa5ndxnd-fLLZ4ZMJQp0SrpxrJgtlmfn0NBEHHt2mr3tn-gYga_dwFme4u7ofkAbdHwc905NaWvO52-J1V3lOZuknrd0XHbjq4YZH8whnXhOEJg2aYV_tVVMtylY72CJr1UYSHO_FW3ECo8Fw0KzydJonEm6XdkDb-io4H6A1p7cA",
-    "45605ad704a960503030620ded94669e": "AYCBlWa5ndxnd-fLLZ4Zla-tR_QZaA-XL-NtEmoS4-gIJAVVhSbt5TY0oPd0oloGgWdZGbvRwnszlG_NApn7aF1vJWRx5xbRJ1jdsVwZkFUaquztyac4cpPoUtz6w_ZvmaqWhcb4HkoP4H-5hMW-iE4JjEEZujpNB2LKnML0qfE4Cgc",
-    "8798c6238b31ffef410f3fd6808fac30": "AXSVZrmd3Gd358stnhlFVA62RGaORGQBKWZCddSwQY4EQxcqHxT6oPy8d3QHunOf6nefLXt1DKnSIxVMfzncHUdootx8biZQH2Lgnatq9OMoVT2dtdtDlFo2UJI0EI2GsLDf-IfypdjLl3Cq6BLnFN8BgdMY",
-    "900950a612569293eefb3974908ea6c1": "AYCBlWa5ndxnd-fLLZ4ZjM2ZsESDO9UODgdEItaiYYA6lHON1dF_F6UmlNxDFRucexCTqwAHPiM7EhZiHf_3ym1o_BfDhr6OiK6ut6OvmE5lwklOgZeZw5ylR7G1djrHUE_KcZPDAmdjAWbB77e7jyAi9tDW7L9fxbX6lts6N3LZVp4",
-    "0e93b1168805e7641eebdb4854a3d9d7": "AYCJlWa5ndxnd-fLLZ4ZhO-L7FSAB3nI0cwtcwByZ4bzMSymahbtHhwgt3othQ3NwIocRtrwsRrBfGy3C1erGBXUmqgyX6S6B1Jk-6N_XSTq63EI7zbYGCBfcOjtj1NiQ9Bul1GeKZ8UVSdvEzIB1LF9EJAfU2Aak9SPBO4Sbga6SsCAjqt4TwahYQ",
-    "071eb1c6b55f08944f76039762c302c5": "AYCElWa5ndxnd-fLLZ4Z6RdwH_F1Q0MIILt8XDBjytrqxEZcd8DisN2iKgaTSySq3uYhGTY3N6_CwcrTu6EUOdtuEn8hA0zEy-_JzMSKwjxcwOJGtZfT6-h_nQ7ICx79oSxOTRz3XqMuuwJeKY1ftoOs-Nh1MRIfO6RBA6g8sOlquIsGD-w",
-    "671594f3fde19e6492dfb20a63d09586": "AYCBlWa5ndxnd-fLLZ4ZWslozvLYEHzymjH34sCKIa9iNi0HVA-5FgBmf8tJNBBV00mkXev1rDnpTtrYbXkP2oe05dYk7EBkUuLk4ZTLc2sG7hFgUxqEITWqTSxmvcKkalBbBqbEf-ajkygvdVKr20LGKQpLOXSk-JvkBwoGvbDhLlg",
-    "3acce5c30396c9400a4a2a6d249ee374": "AYCBlWa5ndxnd-fLLZ4Z6JNoFUnU-1DE3WxeFyhyBIllfy2HjRTJ5omVoj2avchO-4dXIKWjX5JoPkPcz8WO2HY3bwlnkveSHcjXxDWZdL0EXE9AWpnw-pFmbCGtuAc86H8hKTUnSYJI_lHz-XHeBuk1S1DedXzZOo56eb6oo68ULGs",
-    "5c138671e72a2c5e74c3585f554e96e1": "AYCBlWa5ndxnd-fLLZ4ZhP7AJvrq6nXCGs44Gvlnd86Q_YDgM2ETJ7wh9J_jdOfzIGoH9UOI3lvK9uejzrkwNR0PM92CpEfjh49AYDl7JVhWxbrmNUIdkSZ5OzuboyHQW02A3kfmBiG-pYZCLAMV2xhMt-tlPYrVKiWcU3bjHaZdlA0",
-    "e4f4496244d53398c22461f9636e74ea": "AX-VZrmd3Gd358stnhnxk0hgHSHvWLeepIwVUxVoxjvmjwbAdScEta0v9fciaxq-L5QIEacoDxrMNRuVfOlzCXIsAiy6E_qYFNFaNkty_Csh041HH5Fxuy_shOdrsv3xJb2yeTXqm7-mp3vAMbcaAMuRo3s_uexS2au21Myb2QI",
-    "8233e8d84dc8a2cd693bb03e100844cd": "AYCJlWa5ndxnd-fLLZ4ZgRq76hsZadzhurOg6KeOW3969oZY-VnolKTOSJEss_Glhev60jN4-7qio4MtZF-QUUwaLnkJtrzkMJiJRFEosinkbgPLnoWloWwjAyoZxM8UjEZaXuQL57Hky3EWYwF8qO9xx8uwFkZqZh4ILbkTyGUJnbd7ATt5jjPcSw"
+    "a9b992d3ae9c95a584bc4cd35eed39be": "AYCMlWa5ndxnd-fLLZ4ZBdA1i4pAseUSIRKmdax4LNM5KWds6mjabXRcIcM3UliYvq6sCqRguGvbg5mNbv2HNvgnNOL3xi2xnXmYwdSA1M6v5WArhg872_LEFx8pRMMXzeDOjiikF7K9vVYVmXlPkoXT3LrHTpbfzIWnhygd5RMgdQLL0uabiiZ6_Ppt0Q"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://static.life.ru/ip/unsafe/rs:fit:1200:/q:98/sh:0.5/czM6Ly9saWZlLXN0YXRpYy9wdWJsaWNhdGlvbnMvMjAyNC81LzE5LzgyNTEwOTQzNTAwNi43NjQud2VicA==.webp",
       "https://www.sec-company.ru/upload/iblock/676/6mx7lwcws0n24f5jieggjf37af223ha6.jpg",
       "https://progorod33.ru/userfiles/picmedia/image-1780615853_7826.jpeg.webp",
       "http://img-fotki.yandex.ru/get/5641/75065982.2a/0_7a5ff_116d0dab_XXL.jpg",
@@ -327,10 +306,10 @@
       "https://img.meddoclab.ru/img/e1/5e/900/e15e5e59e7e06eb69d394d0275021ac1.jpg",
       "https://isamara.ru/upload/medialibrary/733/jfrrmfj5fbmx6dsi7cvzbf00d2nea1hk/%D0%BC%D0%BE%D0%B9%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%206.jpg",
       "https://lezgigazet.ru/wp-content/uploads/sites/12/sites/12/2026/02/i-1-copy-3-2048x1152.webp",
-      "https://stolicaonego.ru/images/pics/eb/%D0%BC%D0%B0%D1%86%D0%BA%D0%B5%D0%B2%D0%B8%D1%87.jpg2_.jpg"
+      "https://stolicaonego.ru/images/pics/eb/%D0%BC%D0%B0%D1%86%D0%BA%D0%B5%D0%B2%D0%B8%D1%87.jpg2_.jpg",
+      "https://sun9-82.vkuserphoto.ru/s/v1/ig2/pNhH01RmcB8SN_Drz9e0C28Ie6qsrySlG-Te-djVSsRxXt93xcGL0N661WAsuig4Dh61gUW4rNg9wmVxLT1JsFaZ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&from=bu"
     ],
     "hashes": [
-      "fa87de7929b8e0da71d7203357a69fa695d6d4d6",
       "17b9c08994be7e0306b7fbd4e2b4bdeb14dd04de",
       "623ada163b238b27c2b460a77217302143eee5f3",
       "89b9af7635b766f23a09b104fcf35d99f48960c2",
@@ -629,7 +608,8 @@
       "d260314095989d2e0347dc9daed208f5b65f7dc9",
       "53b706344d7f22993b54b8fb4895ecdd48e714ac",
       "dc88ed6e81491d94af19f04fad2d250d6e9976fa",
-      "218c4de0ce5624e14fa1c272dc70096a2f144129"
+      "218c4de0ce5624e14fa1c272dc70096a2f144129",
+      "854199bcd4e0651205febae5d5463abc40d14fac"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
