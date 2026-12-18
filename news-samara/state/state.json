@@ -15,14 +15,14 @@
     "d6e05988fe16fc30fbe9d9f031ff4cd1": "AX-VZrmd3Gd358stnhmJ4XTEpwnoGV2yxpjfZDSk1sqRW7UMxRN3LEbCxVH-Uu5RiCTWBPyDJkBwEn6FG7nSraetOJ9tu7T0SyAWtln03IgA5sT29gx380hyqHKzRnkQCJN2uQPBvuxhYtihTmyXiLnIbPAPrJmr6XB8u8bDrk8",
     "38d434155a014cdb677693cad54e2989": "AYCBlWa5ndxnd-fLLZ4ZLru_NL0RlznwHpLQgeNq_t6NvdOKU3OSpbRaYIya8FcE6w28158uvISG1hiVas0NETZj5j6whVOTlLqZg7wwCrYAzHme9GYrjoj_uZ2L9XBM0j3fmB76EayuAq6bmrEtEyJbd-a7vUWWsazF6aZ8yFvlwJo",
     "0695b465cf95674284d36fa5d7a72337": "AYCBlWa5ndxnd-fLLZ4ZMpNhu5YdZS7MvtKO-gNfy17JrquUcpk2lukZWJXBmObqIiEofqgUFGAkV-PJHv_F3NLScaqjUe6gzRgMcu1UBQaiQ-8eEtqsngWcJNp4X9kXRpGODyuj1nmJW26HhGXteYb03GnxUjIYzdaD04cQ2A7Jw_Q",
-    "2daebb2c3d5edfb4b37d76d043f2a7a1": "AYCDlWa5ndxnd-fLLZ4ZRRw6xzGHe_6TT8a8QF2mVnHab7jH_d7AfIs9wnNCOBrlcax_tbmCFzjxid5jE3ZA0N17C0sMXWvoXjbrL4QqNjA21bmpOU0s3gw8oiF9QRDAkoRnqRsDqp8C7tfj2dINKefyenpTq5ET2WBxrecjvMKPfshlYA"
+    "2daebb2c3d5edfb4b37d76d043f2a7a1": "AYCDlWa5ndxnd-fLLZ4ZRRw6xzGHe_6TT8a8QF2mVnHab7jH_d7AfIs9wnNCOBrlcax_tbmCFzjxid5jE3ZA0N17C0sMXWvoXjbrL4QqNjA21bmpOU0s3gw8oiF9QRDAkoRnqRsDqp8C7tfj2dINKefyenpTq5ET2WBxrecjvMKPfshlYA",
+    "13d012ed0aaceca277a1210d88e1f744": "AYCBlWa5ndxnd-fLLZ4ZiPBexnn5pmkC6La9VSbg2_y4KU2rTwrylO8hgW5hcSqyxrIn1miX30GV0TknKsMUN6A790pI5T_gsYSWR1cl9u-aqvzz7A0an2YU-p0RsawKlhTR3OHLHSzybljpd0U24MIiN_4si_7e1rKTrCZmskBWh7Q"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-69.vkuserphoto.ru/s/v1/ig2/Erb0sfHa4LZF_5VTYNg_PSGSDSn57k5Vh7sfxiVQz-q96cyR-UJHsxGjpCW5Wg4ITRdB7rTVXl8I73v6zWZwVeOr.jpg?quality=96&as=32x23,48x34,72x51,108x76,160x113,240x169,360x254,480x338,540x380,640x451,720x507,1080x761,1100x775&from=bu&cs=640x0",
       "https://artprazdnikk.ru/files/min/croppedImg_1571982801.jpeg",
       "https://www.vzsar.ru/i/news/social/198957_1585721362.jpg",
       "https://sun9-4.vkuserphoto.ru/s/v1/ig2/Z8qeCuxXWpItvfab0O5qbTl5fOwlL4WwBVkjDowFX_SBDkxb2a2DS1aEhsqJiDM_8UwAIBVEuCw-crayiVSzbwvK.jpg?quality=96&as=32x26,48x38,72x58,108x86,160x128,240x192,360x288,480x384,540x432,640x512,720x576,1080x864,1280x1024,1400x1120&from=bu&cs=640x0",
@@ -321,10 +321,10 @@
       "https://cdn.iportal.ru/news/2017/preview/4ae6dbc7ad7d9300717aae74594544d407ecd28a_906_510_c.jpg",
       "https://sever-okrug.minobr63.ru/wp-content/uploads/2021/12/olimpiada-po-robototechnike-1.jpg",
       "https://tvsamara.ru/media/news/6996911-090611022025.jpg",
-      "http://www.nazarovo-online.ru/uploads/posts/2026-08/1786340512_moshennik.jpg"
+      "http://www.nazarovo-online.ru/uploads/posts/2026-08/1786340512_moshennik.jpg",
+      "https://www.niasam.ru/255083_i_w300.jpg"
     ],
     "hashes": [
-      "67967971835cfaa2ff092cf902f9ab953615e721",
       "5eea19c511b618ba4c0494f90e9461476d3f5c40",
       "a294e7e4eba06da13e9a88a454dcf4d54c0db245",
       "75b64c3ee5a86aebbfe6409f52841dde2a9c65c4",
@@ -623,7 +623,8 @@
       "d5494135869bcc8b35201b8f8e602d6f03a3e785",
       "d88a5750212cc94736773d46caff097ca15eba78",
       "44bf105c1fbbce7703c44a1c81545823064803be",
-      "a3fdf1b8adb191f40d781723401d392601c5e00c"
+      "a3fdf1b8adb191f40d781723401d392601c5e00c",
+      "7f26c70c80845155a2027633d35ab931d1381565"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
