@@ -16,14 +16,14 @@
     "4ba91caea6ec09ca80171bd4eca40ac0": "AYCBlWa5ndxnd-fLLZ4ZSaBWfrtQPW6FcE6UNeMqsMnXAyjWcD9al9Ia65EG9NSfhTLLZuS9AQvsDmZ2pd0R39tZCItfvLLha1GSBfllee9aEeggEC7K-WxAUmusrwtTdLDUlx_8ke-W5rgkzr1rCwhEG_wW4vrTYYkmlXN1i27mYVs",
     "61a3586d552692e612b3b3fd657b052d": "AYCBlWa5ndxnd-fLLZ4ZmbEYh0LdAsgyU252lXIDsVZ-_3-T0oJg0RY731Gs4SKZ3St-VU8ftdP0ngcaZ6J0awkAaWMpvSG0sh88XFwjDp8gYN5SotMzjk8LENZVubiJQPu8hR4jT0rvEL6hv8Z-6pouTLkoHw-Do4i3eJXWebV2upc",
     "e8adcf45945d0bfd4989dda3224c44c9": "AYCBlWa5ndxnd-fLLZ4ZTwWxhWPV2judA9TzWIOJX29XhAeM0v3HWupG6JZomO1aQhnL-OBAxpqKvB6ciQCcHNQv_JElOn1s_6AxGTdI8YDWduAZOuCThxHbuuVoeVemUoMQgRE1Nw8WMIOigNI-Iw9fXmhCV8Acxi5C6OTajXQ3oMw",
-    "70ec3064dd394edfe4533469f1f5d0a2": "AYCDlWa5ndxnd-fLLZ4ZAVCpQKBo0I3wnYYXeiOgBiAxYAVezXLje-DQIK9o2Y-VvIo_hQ-0hzTEYTreoBPrYYYQyS5pJ1wLGveCeo41MUEQbvdpRidLNpd2KiQDOab_M7tMduVvevHFAU3VQVhET40blYPQ0cASYsabLMWfZ2WSuM3iew"
+    "70ec3064dd394edfe4533469f1f5d0a2": "AYCDlWa5ndxnd-fLLZ4ZAVCpQKBo0I3wnYYXeiOgBiAxYAVezXLje-DQIK9o2Y-VvIo_hQ-0hzTEYTreoBPrYYYQyS5pJ1wLGveCeo41MUEQbvdpRidLNpd2KiQDOab_M7tMduVvevHFAU3VQVhET40blYPQ0cASYsabLMWfZ2WSuM3iew",
+    "c400fc62dbea4398e8ae1348838a7504": "AYCBlWa5ndxnd-fLLZ4ZgG1Yqd1LLWI15WBAb2RjOehKWUzWQikgPi4K1zJh63mxXXKiyHyHUK1M9sEmD5tXvjMzbOr3yy2ZZy-PnDpdO05yzNgRcjq2-0Q0OrKkvfOq0gmNZu57RgOSpiUhREAL-SC3iN7NQIqN9kcbTYSAtPCPS6c"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://st.rolld.ru/i/thumbnails/igor-sarukhanov-mahachkala.jpeg",
       "https://ichip.ru/images/cache/2021/1/19/q90_455412_3071dfd81e959e12554cf2641.jpeg",
       "https://tvsamara.ru/i/03/032818582b22ec7892b9914461688454.jpg",
       "https://63.ru/html-to-img/og/QbT7F2e6XfnfVKvyyECC-w/article-id2579777-16x9.jpg?1758465439",
@@ -322,10 +322,10 @@
       "https://aif-s3.aif.ru/images/019/843/a9952d6dc43648d16b19f43961726f23.jpg",
       "https://sun9-77.vkuserphoto.ru/s/v1/ig2/u9C_TOcR1ELLksHO4zIiODWQykd5GWnh06hjrt5U4CSE5sZ53PY372jTBeFYFY_Ig8ArIVbT5f1nLPPAyMZmPdBr21r3RQ.jpg?quality=95&as=32x22,48x32,72x48,108x73,160x108,240x162,360x242,480x323,540x363,640x431,720x485,896x603&from=bu&u=TK-33rtGZzFyBk7dLHIzZoT16-sTkzGeUz95uHa2tYU&cs=896x0",
       "https://mr-7.ru/static/records/3061943000e948ce80513c8fafa15c33.webp",
-      "https://img.goodfon.ru/original/1280x1024/6/81/gorod-metel-kareta-sneg.jpg"
+      "https://img.goodfon.ru/original/1280x1024/6/81/gorod-metel-kareta-sneg.jpg",
+      "https://turportal63.ru/upload/iblock/def/centre.jpg"
     ],
     "hashes": [
-      "9bf5373583c436f15d1097daaad8b8df7817a748",
       "4e5960c22129f9aa4f62c5a92ba7edabcff3bed5",
       "8964160ca6e6a357828ccc544f9baa6fb9aa3536",
       "3d0131966c5a186fde278cde46c526d0af29a768",
@@ -624,7 +624,8 @@
       "675bd39c5a8f3756f5360643fc17356f8871850c",
       "6ddd68c5ffdadd68b638f7013167e519b803d734",
       "bcc86c345059b4c8677651a9ac90a1aac0f64da6",
-      "af509c6507a2611dd5f6163716cbe6fa7de42547"
+      "af509c6507a2611dd5f6163716cbe6fa7de42547",
+      "8130010219e6137dedbe3dfb0495836f76a467c7"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
