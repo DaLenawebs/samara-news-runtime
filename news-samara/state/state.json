@@ -17,14 +17,14 @@
     "61a3586d552692e612b3b3fd657b052d": "AYCBlWa5ndxnd-fLLZ4ZmbEYh0LdAsgyU252lXIDsVZ-_3-T0oJg0RY731Gs4SKZ3St-VU8ftdP0ngcaZ6J0awkAaWMpvSG0sh88XFwjDp8gYN5SotMzjk8LENZVubiJQPu8hR4jT0rvEL6hv8Z-6pouTLkoHw-Do4i3eJXWebV2upc",
     "e8adcf45945d0bfd4989dda3224c44c9": "AYCBlWa5ndxnd-fLLZ4ZTwWxhWPV2judA9TzWIOJX29XhAeM0v3HWupG6JZomO1aQhnL-OBAxpqKvB6ciQCcHNQv_JElOn1s_6AxGTdI8YDWduAZOuCThxHbuuVoeVemUoMQgRE1Nw8WMIOigNI-Iw9fXmhCV8Acxi5C6OTajXQ3oMw",
     "70ec3064dd394edfe4533469f1f5d0a2": "AYCDlWa5ndxnd-fLLZ4ZAVCpQKBo0I3wnYYXeiOgBiAxYAVezXLje-DQIK9o2Y-VvIo_hQ-0hzTEYTreoBPrYYYQyS5pJ1wLGveCeo41MUEQbvdpRidLNpd2KiQDOab_M7tMduVvevHFAU3VQVhET40blYPQ0cASYsabLMWfZ2WSuM3iew",
-    "c400fc62dbea4398e8ae1348838a7504": "AYCBlWa5ndxnd-fLLZ4ZgG1Yqd1LLWI15WBAb2RjOehKWUzWQikgPi4K1zJh63mxXXKiyHyHUK1M9sEmD5tXvjMzbOr3yy2ZZy-PnDpdO05yzNgRcjq2-0Q0OrKkvfOq0gmNZu57RgOSpiUhREAL-SC3iN7NQIqN9kcbTYSAtPCPS6c"
+    "c400fc62dbea4398e8ae1348838a7504": "AYCBlWa5ndxnd-fLLZ4ZgG1Yqd1LLWI15WBAb2RjOehKWUzWQikgPi4K1zJh63mxXXKiyHyHUK1M9sEmD5tXvjMzbOr3yy2ZZy-PnDpdO05yzNgRcjq2-0Q0OrKkvfOq0gmNZu57RgOSpiUhREAL-SC3iN7NQIqN9kcbTYSAtPCPS6c",
+    "95022bfe2d05973ed2953c059992d056": "AYCJlWa5ndxnd-fLLZ4ZismhJM4fjy3iK4StYdjpFXy12eXz2CtGU_hzFa2nMxjXJADImFbrqES1FOi-FddnxPJMqIcob2XRAyfXjfDFX7FehVAEUAxN6XFYZm3A87laFUwE5L0I7MOUSa0QwTQ8FyjkVOdo6JC_5bdM8YkVdMPJ8Q15ojsN7XSkYQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://ichip.ru/images/cache/2021/1/19/q90_455412_3071dfd81e959e12554cf2641.jpeg",
       "https://tvsamara.ru/i/03/032818582b22ec7892b9914461688454.jpg",
       "https://63.ru/html-to-img/og/QbT7F2e6XfnfVKvyyECC-w/article-id2579777-16x9.jpg?1758465439",
       "https://suzory.ru/attachments/6f0a3154c11c3c6609f751c72572916a7b31b79c/store/crop/0/0/1024/1024/1600/0/0/5044403c09b3b83acead666edeadf4c5673f582a8b1d5aec98f68a46a565/8fcb143ee6c7e82c31b66da7b1c5e283.jpg",
@@ -323,10 +323,10 @@
       "https://sun9-77.vkuserphoto.ru/s/v1/ig2/u9C_TOcR1ELLksHO4zIiODWQykd5GWnh06hjrt5U4CSE5sZ53PY372jTBeFYFY_Ig8ArIVbT5f1nLPPAyMZmPdBr21r3RQ.jpg?quality=95&as=32x22,48x32,72x48,108x73,160x108,240x162,360x242,480x323,540x363,640x431,720x485,896x603&from=bu&u=TK-33rtGZzFyBk7dLHIzZoT16-sTkzGeUz95uHa2tYU&cs=896x0",
       "https://mr-7.ru/static/records/3061943000e948ce80513c8fafa15c33.webp",
       "https://img.goodfon.ru/original/1280x1024/6/81/gorod-metel-kareta-sneg.jpg",
-      "https://turportal63.ru/upload/iblock/def/centre.jpg"
+      "https://turportal63.ru/upload/iblock/def/centre.jpg",
+      "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261217_183951_276.jpg"
     ],
     "hashes": [
-      "4e5960c22129f9aa4f62c5a92ba7edabcff3bed5",
       "8964160ca6e6a357828ccc544f9baa6fb9aa3536",
       "3d0131966c5a186fde278cde46c526d0af29a768",
       "4efec6c93930801a1c180829f6602438c22337ee",
@@ -625,7 +625,8 @@
       "6ddd68c5ffdadd68b638f7013167e519b803d734",
       "bcc86c345059b4c8677651a9ac90a1aac0f64da6",
       "af509c6507a2611dd5f6163716cbe6fa7de42547",
-      "8130010219e6137dedbe3dfb0495836f76a467c7"
+      "8130010219e6137dedbe3dfb0495836f76a467c7",
+      "f733866cc5577043d24d57a015c8875fdfe67848"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
