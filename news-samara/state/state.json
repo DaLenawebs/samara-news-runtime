@@ -1,29 +1,13 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "images": {
-    "cbc4ec1e7119459d8b0bd187a2d1b53f": "AX-VZrmd3Gd358stnhknshshkVzIHuq-PKDf8IGcmrGNI5NsA_TWXF6kCDf-qbD522noqhrSlHl2OQFWj7Rh2JaEz-6wHvarffEDOLI3ru0glk7gzaoM04bnogpZfR88Nru9TjFuOzkK9JNDoGK6yvbq0lUNGxvIAzramxtDcas",
-    "ca5915e83a52289f7966c91d5c6b9de1": "AYCJlWa5ndxnd-fLLZ4ZftGBg8hdP_K1YuXl7GSYNuprHT4T-_d1Snw3-mOBe6DDdF2ylziPZHVeia_MTovYC8YFGoK_v_uf-CI09U72wWf0JQqhQvuZW7lh2UJclLDB3_Tp9z7fzfT2Bd3M2xyz41EmF_Rxy1p748mNbWgRRZx7PcpQ4zpSFRLYew",
-    "08f5ace3d7211f475383521aea883002": "AYCBlWa5ndxnd-fLLZ4Z_oftB6_qnj61K23w_Wey1oIP-hv5Dr_6xG0dK12cDMDr8DkdcGwcCOTzhJIaMbljMJhUSfmNeBCQzvZ6Ie8n9NfDkeFw1HynBRIXFQyxNSx2r3tZ-nV5lfsD3CGJ6qRHJgwt86qVT9QX2LQrSXvzA3rYnP8",
-    "91ea58015bd9f521d970bc07f6f5d0fa": "AYCBlWa5ndxnd-fLLZ4ZyQ5YEc94rB0A3kXce7aA3W3fuBuNhD83flFmjWAjgNQuZ29AjgDI0rV-r-T-TTe25Mt_QfgFY9jj1lxbiiviAoZsrosqu0A0GII3IS6wVbpHN6S71wbIorD9Gse-g7_7S44kGpDd8jZzDyNONPhtnibfUuM",
-    "b5f4c1af860e9fbb9a4f7b8eb186f3e7": "AYCLlWa5ndxnd-fLLZ4ZuVwlwtsEZK9PvNyJIwrjTJCqsBI0XqmUbcQm9wlaz95Fxhil-qa6hdJtMVV7qxNOrqpxbwHC6FZ81cFH3yYyVehswOcJ8laTVVL4-egJGaEF4eeqCQ9ySPP_tEXP3LAQEvyl1l0Bdle0NGgqpg2xipDpGZi3PdOEYHvISyr-",
-    "1dd484d5e41bb03897b80196eb465556": "AYCBlWa5ndxnd-fLLZ4ZeGPFLeZe9pgjL4sH0SiQ843YR8XiAkopFtkCt9Ht5Q5az1o1ma7030byPEhnl13tWTZciHX4i5beT4fqwqX6W8zdnewYPMU5TFB5v0S3Ex2193e2nvMUJDvItln4QxaOsahS-78jgsUmiH8tuFB5xGCqR5w",
-    "cfcde9647cd557e06c29805e04990f0b": "AYCMlWa5ndxnd-fLLZ4ZQIa7XVWSU2jsSw7A63TsqCxD5VerBg-T7_QBdpDDUqGZhIluNZ4Wc81cmGws5WyG96mGUX223tTXUeyFGdSVm3SUi_DcNeg2yftK3xtbOJWoI378in0SWrs92VNhRSGBVm_VkApd63StuwFELCHKAxZtuj2FZewKtJCR3wzhYA",
-    "adc158ddc064903c02ed29b11089845d": "AYCBlWa5ndxnd-fLLZ4ZwIv8BCiaBFbhoxflAWpkGv1XAVGVARZhCqn90AIsgM9lDw8yOjUPne1twVPikY07Jn4S0Ov_nCrZsv4hWJXLknJxQovdqFA1LooG7DXnKVzqM6060UJLs8rscp7yG1lwSXn0jWdyW70jUehqrqdTKLVyjrw",
-    "1fae2c375cf003dba0e885b67450ae06": "AYCBlWa5ndxnd-fLLZ4Z-CKU1UjWs01v7UI9DB9CZN6bPRJ_z5myLaR9EyM3_cL3B91AhZq19N1TCeEN2Bwhj3u9e7mgf0xpca-g0t1W-uc5zGk8ArMDAgtCICtwdSjvTMwYAg7tgTs_RvUMDhCwmOpfJ8QZ2slfbpFSbnHYo-c6c2o",
-    "53dc5e659bf5b28d07f83997878b586e": "AX-VZrmd3Gd358stnhmIuTknD_BbXkGvf6IBDM4tlmDg99MORNOujUziYvoEbWCht0JERjwtzq365_N1M7KjP1_n-x3oUlmj3OuLsmQ3jFKPjBC6C5KfrGlwMhgRSCg6IVeb_ekQwlvMp9eSIRty-QEBRvq8qYmlfSVcWJ6hJcA",
-    "12a26a56987ec25708753340de4df982": "AYCBlWa5ndxnd-fLLZ4ZpwR2XUxcV1I1UF9kqhl5GCIFhE93nQAe5c3BOY8ibC0jxAY2NwDQuzJBELibzqkVgd_PMQ9Wy0U4eG20KlucET42gg1Y_1v3wX01ei5jcOrDLUFj3_pW6tDMkToaErtzED8NJLKRQ4OMgbJy2p1sKgmWZ-Q",
-    "d6e05988fe16fc30fbe9d9f031ff4cd1": "AX-VZrmd3Gd358stnhmJ4XTEpwnoGV2yxpjfZDSk1sqRW7UMxRN3LEbCxVH-Uu5RiCTWBPyDJkBwEn6FG7nSraetOJ9tu7T0SyAWtln03IgA5sT29gx380hyqHKzRnkQCJN2uQPBvuxhYtihTmyXiLnIbPAPrJmr6XB8u8bDrk8",
-    "38d434155a014cdb677693cad54e2989": "AYCBlWa5ndxnd-fLLZ4ZLru_NL0RlznwHpLQgeNq_t6NvdOKU3OSpbRaYIya8FcE6w28158uvISG1hiVas0NETZj5j6whVOTlLqZg7wwCrYAzHme9GYrjoj_uZ2L9XBM0j3fmB76EayuAq6bmrEtEyJbd-a7vUWWsazF6aZ8yFvlwJo",
-    "0695b465cf95674284d36fa5d7a72337": "AYCBlWa5ndxnd-fLLZ4ZMpNhu5YdZS7MvtKO-gNfy17JrquUcpk2lukZWJXBmObqIiEofqgUFGAkV-PJHv_F3NLScaqjUe6gzRgMcu1UBQaiQ-8eEtqsngWcJNp4X9kXRpGODyuj1nmJW26HhGXteYb03GnxUjIYzdaD04cQ2A7Jw_Q",
-    "2daebb2c3d5edfb4b37d76d043f2a7a1": "AYCDlWa5ndxnd-fLLZ4ZRRw6xzGHe_6TT8a8QF2mVnHab7jH_d7AfIs9wnNCOBrlcax_tbmCFzjxid5jE3ZA0N17C0sMXWvoXjbrL4QqNjA21bmpOU0s3gw8oiF9QRDAkoRnqRsDqp8C7tfj2dINKefyenpTq5ET2WBxrecjvMKPfshlYA",
-    "13d012ed0aaceca277a1210d88e1f744": "AYCBlWa5ndxnd-fLLZ4ZiPBexnn5pmkC6La9VSbg2_y4KU2rTwrylO8hgW5hcSqyxrIn1miX30GV0TknKsMUN6A790pI5T_gsYSWR1cl9u-aqvzz7A0an2YU-p0RsawKlhTR3OHLHSzybljpd0U24MIiN_4si_7e1rKTrCZmskBWh7Q"
+    "a7acf65a579d48618763346207a5a2c5": "AXSVZrmd3Gd358stnhl5DAQavWoDfY8dMdSOWdb9CfIOP3aqOD-a0tjinyDYOYW31WYb-DxK2EZJfY38Tgve3Baj59udN5z6NYm36aLywrqKtLyYKYKvEmvUVJ8MHwELcujToMMzvg78A7h6hWt4a_QfHrQH"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://artprazdnikk.ru/files/min/croppedImg_1571982801.jpeg",
       "https://www.vzsar.ru/i/news/social/198957_1585721362.jpg",
       "https://sun9-4.vkuserphoto.ru/s/v1/ig2/Z8qeCuxXWpItvfab0O5qbTl5fOwlL4WwBVkjDowFX_SBDkxb2a2DS1aEhsqJiDM_8UwAIBVEuCw-crayiVSzbwvK.jpg?quality=96&as=32x26,48x38,72x58,108x86,160x128,240x192,360x288,480x384,540x432,640x512,720x576,1080x864,1280x1024,1400x1120&from=bu&cs=640x0",
       "https://sun9-11.vkuserphoto.ru/s/v1/ig2/efAoymoZ2Qb8ncJjZX-XXNEtQtLn0jFHo7d7ijPEjfZOvvSS9LEHzNU4sNW0rwXg9-BIGIvHt2vtWm2lJ0iCrOFV.jpg?quality=95&as=32x40,48x61,72x91,108x136,160x202,240x303,360x455,480x606,540x682,640x808,720x910,1080x1364,1170x1478&from=bu&cs=1170x0",
@@ -322,10 +306,10 @@
       "https://sever-okrug.minobr63.ru/wp-content/uploads/2021/12/olimpiada-po-robototechnike-1.jpg",
       "https://tvsamara.ru/media/news/6996911-090611022025.jpg",
       "http://www.nazarovo-online.ru/uploads/posts/2026-08/1786340512_moshennik.jpg",
-      "https://www.niasam.ru/255083_i_w300.jpg"
+      "https://www.niasam.ru/255083_i_w300.jpg",
+      "https://riadagestan.ru/upload/iblock/d74/d7464a4bafc0488acedecaea3d0ed66f.jpg"
     ],
     "hashes": [
-      "5eea19c511b618ba4c0494f90e9461476d3f5c40",
       "a294e7e4eba06da13e9a88a454dcf4d54c0db245",
       "75b64c3ee5a86aebbfe6409f52841dde2a9c65c4",
       "9000208858bead67fc1df96eba8ab332a2b62ea5",
@@ -624,7 +608,8 @@
       "d88a5750212cc94736773d46caff097ca15eba78",
       "44bf105c1fbbce7703c44a1c81545823064803be",
       "a3fdf1b8adb191f40d781723401d392601c5e00c",
-      "7f26c70c80845155a2027633d35ab931d1381565"
+      "7f26c70c80845155a2027633d35ab931d1381565",
+      "4e4284fbfe56017cc224775ca64e489b15617ca9"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
