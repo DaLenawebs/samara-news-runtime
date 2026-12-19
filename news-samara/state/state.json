@@ -14,14 +14,14 @@
     "07efe03af07dba352bb73ab09df4a42f": "AYCBlWa5ndxnd-fLLZ4Z3hYjaF54HGaDHlXEW24aqJYx-_f0_njEC_BhM6aXEHDtqJY2M2yrJCHLg-InU0V0R65uyIcJoissLBjWyPAxyqImUUprhZANh9qoinJXY6Xx3byU8_fcYeYQFnWugdeQdDTKOHcP_OcF0zciSQx-QJbbe5o",
     "d47a61428f6365afd0db7ab11cfe8965": "AYCElWa5ndxnd-fLLZ4ZWZmnFvu8ACmfJLJnotWHKiXlI8CxQsbVr5XbECz7y-RMkkb07TxK0SVw-vyTGp4BDY7mi9vmUrnJOuK0HQ8_DJh8c3qmgZxlL8OYHN8Wx_g-tGF5z_2z6R5ZbHd0BhGR3hGW0YvF-9EroATXx9Rcag13txinnr4",
     "4ba91caea6ec09ca80171bd4eca40ac0": "AYCBlWa5ndxnd-fLLZ4ZSaBWfrtQPW6FcE6UNeMqsMnXAyjWcD9al9Ia65EG9NSfhTLLZuS9AQvsDmZ2pd0R39tZCItfvLLha1GSBfllee9aEeggEC7K-WxAUmusrwtTdLDUlx_8ke-W5rgkzr1rCwhEG_wW4vrTYYkmlXN1i27mYVs",
-    "61a3586d552692e612b3b3fd657b052d": "AYCBlWa5ndxnd-fLLZ4ZmbEYh0LdAsgyU252lXIDsVZ-_3-T0oJg0RY731Gs4SKZ3St-VU8ftdP0ngcaZ6J0awkAaWMpvSG0sh88XFwjDp8gYN5SotMzjk8LENZVubiJQPu8hR4jT0rvEL6hv8Z-6pouTLkoHw-Do4i3eJXWebV2upc"
+    "61a3586d552692e612b3b3fd657b052d": "AYCBlWa5ndxnd-fLLZ4ZmbEYh0LdAsgyU252lXIDsVZ-_3-T0oJg0RY731Gs4SKZ3St-VU8ftdP0ngcaZ6J0awkAaWMpvSG0sh88XFwjDp8gYN5SotMzjk8LENZVubiJQPu8hR4jT0rvEL6hv8Z-6pouTLkoHw-Do4i3eJXWebV2upc",
+    "e8adcf45945d0bfd4989dda3224c44c9": "AYCBlWa5ndxnd-fLLZ4ZTwWxhWPV2judA9TzWIOJX29XhAeM0v3HWupG6JZomO1aQhnL-OBAxpqKvB6ciQCcHNQv_JElOn1s_6AxGTdI8YDWduAZOuCThxHbuuVoeVemUoMQgRE1Nw8WMIOigNI-Iw9fXmhCV8Acxi5C6OTajXQ3oMw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/026/058/c16e988e78fc5e05993c5614e21f494e.jpg",
       "https://rusbetonplus.ru/wp-content/uploads/2016/11/kak-opredelit-nuzhnyj-uklon-trub.jpg",
       "https://st.rolld.ru/i/thumbnails/igor-sarukhanov-mahachkala.jpeg",
       "https://ichip.ru/images/cache/2021/1/19/q90_455412_3071dfd81e959e12554cf2641.jpeg",
@@ -320,10 +320,10 @@
       "https://content-6.foto.my.mail.ru/community/nijnii_segodnia/_groupsphoto/h-125236.jpg",
       "https://tourlada.ru/wp-content/uploads/2025/11/hackh8i6.jpg",
       "https://aif-s3.aif.ru/images/019/843/a9952d6dc43648d16b19f43961726f23.jpg",
-      "https://sun9-77.vkuserphoto.ru/s/v1/ig2/u9C_TOcR1ELLksHO4zIiODWQykd5GWnh06hjrt5U4CSE5sZ53PY372jTBeFYFY_Ig8ArIVbT5f1nLPPAyMZmPdBr21r3RQ.jpg?quality=95&as=32x22,48x32,72x48,108x73,160x108,240x162,360x242,480x323,540x363,640x431,720x485,896x603&from=bu&u=TK-33rtGZzFyBk7dLHIzZoT16-sTkzGeUz95uHa2tYU&cs=896x0"
+      "https://sun9-77.vkuserphoto.ru/s/v1/ig2/u9C_TOcR1ELLksHO4zIiODWQykd5GWnh06hjrt5U4CSE5sZ53PY372jTBeFYFY_Ig8ArIVbT5f1nLPPAyMZmPdBr21r3RQ.jpg?quality=95&as=32x22,48x32,72x48,108x73,160x108,240x162,360x242,480x323,540x363,640x431,720x485,896x603&from=bu&u=TK-33rtGZzFyBk7dLHIzZoT16-sTkzGeUz95uHa2tYU&cs=896x0",
+      "https://mr-7.ru/static/records/3061943000e948ce80513c8fafa15c33.webp"
     ],
     "hashes": [
-      "3e058b7693dd27dd67a1383ff2c0eb3e8d09d36b",
       "a8f246ce0febc54ac5cbd78fa34440180fef337f",
       "9bf5373583c436f15d1097daaad8b8df7817a748",
       "4e5960c22129f9aa4f62c5a92ba7edabcff3bed5",
@@ -622,7 +622,8 @@
       "4ea48df4aa7c1322f77544ce2d77b9bf7386cf6e",
       "d6913b491a209f019432228e69559562d2e8790e",
       "675bd39c5a8f3756f5360643fc17356f8871850c",
-      "6ddd68c5ffdadd68b638f7013167e519b803d734"
+      "6ddd68c5ffdadd68b638f7013167e519b803d734",
+      "bcc86c345059b4c8677651a9ac90a1aac0f64da6"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
