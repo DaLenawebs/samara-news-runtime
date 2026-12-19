@@ -10,14 +10,14 @@
     "0e8f6c703eee80654c825f22edf479bc": "AXSVZrmd3Gd358stnhklopk1L72HTOAhy-ryASx5p4SPifJ96HKEWxZpVQGpzn7_OusQl0qkuRvzE-Bnk_J0iVLRYJrDxlJioR4we9D4rqINMAYfWCb1bAlvljwqHUabwFgLM4R_UwDfreT5NEjmHHPUkmd_",
     "014e78d3e3e1b70bbca9c40f442c844c": "AX-VZrmd3Gd358stnhlYLZ3rDNr0HLesQRBCaqtZQgNiXWdZZ5nkLWLNfxJOW71SMmvSwvqLosOnyjhk3irUCtdSu271mm-h4nlegaTxRxmWuHAwf7Sm7Bv6raflMBcjbgqCTUNzN9x-IRNmm3mwUO7diIwMYOb6MTAQGKBgcnQ",
     "2eeac3d02f8c338e87895b70275deacc": "AYCBlWa5ndxnd-fLLZ4ZCt824-sbS07049mImc1tC5mJ5dlSaKn3TS-rFxQYGVxtNfqGaV44zCShQlpy3g74umZTZQWo2zEVQ9sYxbGSZjECjCb80Myqz3SLvCO3OKKcG4rLQoOUogF3fFKw9Ex5w8n4Yu1LhLKTs_KIiDLd_bGWsy0",
-    "45f044e058ffe1f7308576abfab2b6e5": "AYCBlWa5ndxnd-fLLZ4ZO8OZGaCquGYdjPms1G4KjNjtOKgpSn8oLWJXx3UDZcbe8nXox6yM_9vzJDyK3ERj8z_Z8FdjuyOTTi5bRn1uAOSEc2xrF04Ouoxv8Vtht4xFbmNHry_PYI2kTlALjgkh7lWM4V98aKMj2BX1L8mdC-dlmsI"
+    "45f044e058ffe1f7308576abfab2b6e5": "AYCBlWa5ndxnd-fLLZ4ZO8OZGaCquGYdjPms1G4KjNjtOKgpSn8oLWJXx3UDZcbe8nXox6yM_9vzJDyK3ERj8z_Z8FdjuyOTTi5bRn1uAOSEc2xrF04Ouoxv8Vtht4xFbmNHry_PYI2kTlALjgkh7lWM4V98aKMj2BX1L8mdC-dlmsI",
+    "07efe03af07dba352bb73ab09df4a42f": "AYCBlWa5ndxnd-fLLZ4Z3hYjaF54HGaDHlXEW24aqJYx-_f0_njEC_BhM6aXEHDtqJY2M2yrJCHLg-InU0V0R65uyIcJoissLBjWyPAxyqImUUprhZANh9qoinJXY6Xx3byU8_fcYeYQFnWugdeQdDTKOHcP_OcF0zciSQx-QJbbe5o"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://teploluxe63.ru/files/pages/11/image/67eab43bf36b8.webp",
       "https://samara.spravedlivo.ru/depot/pict/382/38221029761984.jpg",
       "https://progorod43.ru/userfiles/picfullsize/img-78487-16166573151660.jpg",
       "https://aif-s3.aif.ru/images/035/161/8462e931ffacbbb1b310eca9c0680874.jpg",
@@ -316,10 +316,10 @@
       "https://gazeta.spb.ru/wp-content/uploads/2021/03/photo_2021-03-25_13-31-30-1024x684.jpg",
       "https://r3.mt.ru/r9/photo1E8C/20406465078-0/jpg/wnd.jpeg",
       "https://aif-s3.aif.ru/images/028/432/d4f1570fc753659e7e62b286fcaa3eba.jpg",
-      "https://sun9-49.vkuserphoto.ru/s/v1/ig2/gS3BcKnl3nAfR-rD7LtKXxjjOJPBj5o5recRaVbcAmnyr9EbBO142VyPCt87CPGdzx8XG58gKXCK2ZfqgYSVVkGP.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,746x559&from=bu&cs=640x0"
+      "https://sun9-49.vkuserphoto.ru/s/v1/ig2/gS3BcKnl3nAfR-rD7LtKXxjjOJPBj5o5recRaVbcAmnyr9EbBO142VyPCt87CPGdzx8XG58gKXCK2ZfqgYSVVkGP.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,746x559&from=bu&cs=640x0",
+      "https://content-6.foto.my.mail.ru/community/nijnii_segodnia/_groupsphoto/h-125236.jpg"
     ],
     "hashes": [
-      "8774f8a9f24f75a1e21fbfdd518c4a57b0d7637e",
       "535ef4210216fc3a5b02f6ef8a68ded1f8b4af0d",
       "b407335e1152acaf3537714ab3134a1abb0f0889",
       "e3efa5d226f3936aac829b60e4ccb21d8c6fa003",
@@ -618,7 +618,8 @@
       "f8b731414ff11908bf12f43185eb4bbc2d4df472",
       "4171689c1e15e274fb287145cab2c5d2ec1e4601",
       "a74289062a436631b2c7ea64647e3e6f7ad95f1c",
-      "841f56046e59480c26f2ff5b9e2b9a999bf85b4d"
+      "841f56046e59480c26f2ff5b9e2b9a999bf85b4d",
+      "4ea48df4aa7c1322f77544ce2d77b9bf7386cf6e"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
