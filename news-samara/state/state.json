@@ -12,14 +12,14 @@
     "2eeac3d02f8c338e87895b70275deacc": "AYCBlWa5ndxnd-fLLZ4ZCt824-sbS07049mImc1tC5mJ5dlSaKn3TS-rFxQYGVxtNfqGaV44zCShQlpy3g74umZTZQWo2zEVQ9sYxbGSZjECjCb80Myqz3SLvCO3OKKcG4rLQoOUogF3fFKw9Ex5w8n4Yu1LhLKTs_KIiDLd_bGWsy0",
     "45f044e058ffe1f7308576abfab2b6e5": "AYCBlWa5ndxnd-fLLZ4ZO8OZGaCquGYdjPms1G4KjNjtOKgpSn8oLWJXx3UDZcbe8nXox6yM_9vzJDyK3ERj8z_Z8FdjuyOTTi5bRn1uAOSEc2xrF04Ouoxv8Vtht4xFbmNHry_PYI2kTlALjgkh7lWM4V98aKMj2BX1L8mdC-dlmsI",
     "07efe03af07dba352bb73ab09df4a42f": "AYCBlWa5ndxnd-fLLZ4Z3hYjaF54HGaDHlXEW24aqJYx-_f0_njEC_BhM6aXEHDtqJY2M2yrJCHLg-InU0V0R65uyIcJoissLBjWyPAxyqImUUprhZANh9qoinJXY6Xx3byU8_fcYeYQFnWugdeQdDTKOHcP_OcF0zciSQx-QJbbe5o",
-    "d47a61428f6365afd0db7ab11cfe8965": "AYCElWa5ndxnd-fLLZ4ZWZmnFvu8ACmfJLJnotWHKiXlI8CxQsbVr5XbECz7y-RMkkb07TxK0SVw-vyTGp4BDY7mi9vmUrnJOuK0HQ8_DJh8c3qmgZxlL8OYHN8Wx_g-tGF5z_2z6R5ZbHd0BhGR3hGW0YvF-9EroATXx9Rcag13txinnr4"
+    "d47a61428f6365afd0db7ab11cfe8965": "AYCElWa5ndxnd-fLLZ4ZWZmnFvu8ACmfJLJnotWHKiXlI8CxQsbVr5XbECz7y-RMkkb07TxK0SVw-vyTGp4BDY7mi9vmUrnJOuK0HQ8_DJh8c3qmgZxlL8OYHN8Wx_g-tGF5z_2z6R5ZbHd0BhGR3hGW0YvF-9EroATXx9Rcag13txinnr4",
+    "4ba91caea6ec09ca80171bd4eca40ac0": "AYCBlWa5ndxnd-fLLZ4ZSaBWfrtQPW6FcE6UNeMqsMnXAyjWcD9al9Ia65EG9NSfhTLLZuS9AQvsDmZ2pd0R39tZCItfvLLha1GSBfllee9aEeggEC7K-WxAUmusrwtTdLDUlx_8ke-W5rgkzr1rCwhEG_wW4vrTYYkmlXN1i27mYVs"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://progorod43.ru/userfiles/picfullsize/img-78487-16166573151660.jpg",
       "https://aif-s3.aif.ru/images/035/161/8462e931ffacbbb1b310eca9c0680874.jpg",
       "https://aif-s3.aif.ru/images/026/058/c16e988e78fc5e05993c5614e21f494e.jpg",
       "https://rusbetonplus.ru/wp-content/uploads/2016/11/kak-opredelit-nuzhnyj-uklon-trub.jpg",
@@ -318,10 +318,10 @@
       "https://aif-s3.aif.ru/images/028/432/d4f1570fc753659e7e62b286fcaa3eba.jpg",
       "https://sun9-49.vkuserphoto.ru/s/v1/ig2/gS3BcKnl3nAfR-rD7LtKXxjjOJPBj5o5recRaVbcAmnyr9EbBO142VyPCt87CPGdzx8XG58gKXCK2ZfqgYSVVkGP.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,746x559&from=bu&cs=640x0",
       "https://content-6.foto.my.mail.ru/community/nijnii_segodnia/_groupsphoto/h-125236.jpg",
-      "https://tourlada.ru/wp-content/uploads/2025/11/hackh8i6.jpg"
+      "https://tourlada.ru/wp-content/uploads/2025/11/hackh8i6.jpg",
+      "https://aif-s3.aif.ru/images/019/843/a9952d6dc43648d16b19f43961726f23.jpg"
     ],
     "hashes": [
-      "b407335e1152acaf3537714ab3134a1abb0f0889",
       "e3efa5d226f3936aac829b60e4ccb21d8c6fa003",
       "3e058b7693dd27dd67a1383ff2c0eb3e8d09d36b",
       "a8f246ce0febc54ac5cbd78fa34440180fef337f",
@@ -620,7 +620,8 @@
       "a74289062a436631b2c7ea64647e3e6f7ad95f1c",
       "841f56046e59480c26f2ff5b9e2b9a999bf85b4d",
       "4ea48df4aa7c1322f77544ce2d77b9bf7386cf6e",
-      "d6913b491a209f019432228e69559562d2e8790e"
+      "d6913b491a209f019432228e69559562d2e8790e",
+      "675bd39c5a8f3756f5360643fc17356f8871850c"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
