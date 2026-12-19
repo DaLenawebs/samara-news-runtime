@@ -19,14 +19,14 @@
     "70ec3064dd394edfe4533469f1f5d0a2": "AYCDlWa5ndxnd-fLLZ4ZAVCpQKBo0I3wnYYXeiOgBiAxYAVezXLje-DQIK9o2Y-VvIo_hQ-0hzTEYTreoBPrYYYQyS5pJ1wLGveCeo41MUEQbvdpRidLNpd2KiQDOab_M7tMduVvevHFAU3VQVhET40blYPQ0cASYsabLMWfZ2WSuM3iew",
     "c400fc62dbea4398e8ae1348838a7504": "AYCBlWa5ndxnd-fLLZ4ZgG1Yqd1LLWI15WBAb2RjOehKWUzWQikgPi4K1zJh63mxXXKiyHyHUK1M9sEmD5tXvjMzbOr3yy2ZZy-PnDpdO05yzNgRcjq2-0Q0OrKkvfOq0gmNZu57RgOSpiUhREAL-SC3iN7NQIqN9kcbTYSAtPCPS6c",
     "95022bfe2d05973ed2953c059992d056": "AYCJlWa5ndxnd-fLLZ4ZismhJM4fjy3iK4StYdjpFXy12eXz2CtGU_hzFa2nMxjXJADImFbrqES1FOi-FddnxPJMqIcob2XRAyfXjfDFX7FehVAEUAxN6XFYZm3A87laFUwE5L0I7MOUSa0QwTQ8FyjkVOdo6JC_5bdM8YkVdMPJ8Q15ojsN7XSkYQ",
-    "db05135222d07dde91b7cda51f6da1f3": "AYCHlWa5ndxnd-fLLZ4Z2Gnse7LXbdXQCcZEtXln83Z-1wrGa4EVhxjmzDyoTK8e0w6VbXs2AyJcz1Jd1LKV4QQvB3AmRudKhUOn182sjVhwALWuqEdPjYg-KouZOtzscLrcOdvZEgCEbWsHGIG5hvsxUFhVpyRzFjekWmaUnShaJkKQxItBxQ8"
+    "db05135222d07dde91b7cda51f6da1f3": "AYCHlWa5ndxnd-fLLZ4Z2Gnse7LXbdXQCcZEtXln83Z-1wrGa4EVhxjmzDyoTK8e0w6VbXs2AyJcz1Jd1LKV4QQvB3AmRudKhUOn182sjVhwALWuqEdPjYg-KouZOtzscLrcOdvZEgCEbWsHGIG5hvsxUFhVpyRzFjekWmaUnShaJkKQxItBxQ8",
+    "d3f8a3952c93e77958621b5e48c7db8f": "AXSVZrmd3Gd358stnhkqhVzZjwd4-pV69Wx4f_ec57s9W2YBdrKgWkSMI8bN_fvIfuZaGJwUh-tXHQfGbqmC0DxxR-YuD0he9XQ5Wvlo-z_di5Q7KdKR-qJo2RFjDxAnvvDib1BbPHXcXgWdBtSFXkBNrj5_"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://63.ru/html-to-img/og/QbT7F2e6XfnfVKvyyECC-w/article-id2579777-16x9.jpg?1758465439",
       "https://suzory.ru/attachments/6f0a3154c11c3c6609f751c72572916a7b31b79c/store/crop/0/0/1024/1024/1600/0/0/5044403c09b3b83acead666edeadf4c5673f582a8b1d5aec98f68a46a565/8fcb143ee6c7e82c31b66da7b1c5e283.jpg",
       "https://ergoferon.ru/upload/iblock/097/0b5cgqs3b216j1ie2ozuctwcxnakstlo.jpg",
       "https://www.newsko.ru/media/8996254/tonkiy-led.jpg",
@@ -325,10 +325,10 @@
       "https://img.goodfon.ru/original/1280x1024/6/81/gorod-metel-kareta-sneg.jpg",
       "https://turportal63.ru/upload/iblock/def/centre.jpg",
       "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261217_183951_276.jpg",
-      "https://cdn.radiosputnik.ru/images/07e5/0c/03/1761987757_0:15:1497:857_1920x0_80_0_0_af022235ddf7ac3dd0a13ec5b3a51c22.jpg"
+      "https://cdn.radiosputnik.ru/images/07e5/0c/03/1761987757_0:15:1497:857_1920x0_80_0_0_af022235ddf7ac3dd0a13ec5b3a51c22.jpg",
+      "https://www.samru.ru/content/Image/News/samara_news/2019_new/novui_god_v_samare.jpg"
     ],
     "hashes": [
-      "3d0131966c5a186fde278cde46c526d0af29a768",
       "4efec6c93930801a1c180829f6602438c22337ee",
       "fddffe405cb3f9f255afcf11638a5557a1a2768b",
       "fad9648581c4999af2a9f7ad626319397ca3d18f",
@@ -627,7 +627,8 @@
       "af509c6507a2611dd5f6163716cbe6fa7de42547",
       "8130010219e6137dedbe3dfb0495836f76a467c7",
       "f733866cc5577043d24d57a015c8875fdfe67848",
-      "254881f90b6585ef5ce5907c66445a7f119a965b"
+      "254881f90b6585ef5ce5907c66445a7f119a965b",
+      "d135fb93ec0f0aa641e863fcf720e521fb3d3192"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
