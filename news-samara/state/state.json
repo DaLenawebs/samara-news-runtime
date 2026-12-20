@@ -13,14 +13,14 @@
     "3288e19f334f3cdea3e2ee4e37f3e0e2": "AYCBlWa5ndxnd-fLLZ4ZgRgg01ESLlVasHwB8GzNjD2ZL7b4UlWSI1qZ9b7Tfrrn7iKh8f4xJo-2Kj4jFY_vaT74Ky0Sr1Tx2fa0MWXNHsz8o2HiiBQHg2531_NtJtjcZQl9XHcakFsoczOzCIRwOxjeRmZpK1UEK8UjlrF92N0VLio",
     "cedcf1e3a77a52d83c0fefb774109e75": "AYCBlWa5ndxnd-fLLZ4ZGlN83cgrEMa2-lkN7oKwK2kkTllgpMHkJYiMeFCMsRLq9uWQaJegpMfLwF_9D3-UoeoEpR3IfsFxuS6iNwbiCRFS4xn2im_M565HZal9YsyJIoiwkG-aY7qOLfw-msmC_IqS0mcpNZnCccjOYwkHaZADDFo",
     "2d5e9923cf0af3cb7922c006df7d9c4f": "AXSVZrmd3Gd358stnhn4MuMjFwhcDMoH7fUaMJyj_fv7HtqJ3ypEKMRWgocWQTNI2aWVaAHOgOXvElAEgCjCEjjT8pqKg9tRtbHCEweDMpjQaybScByAF4Jgl45I5iMUAUHKijFLrpRcCMlAo3STTrQdsejz",
-    "ceddfabb99b74fd1d25c21ed49ab8491": "AYCBlWa5ndxnd-fLLZ4ZYkldz1nkzKgN3SLwQIOgpJMh397frmEwY1y5fn0CIJ9SwUAJLHvtKUxRdBvOksum_5XPzUjyNRe0Q-vJ1aEcEib5C9ynuPVlnsJR4zjTHytl7DgKJqAfDSzgc75h6T47Xg3C_iQvlYxZ1xbMKGVRqdFinB0"
+    "ceddfabb99b74fd1d25c21ed49ab8491": "AYCBlWa5ndxnd-fLLZ4ZYkldz1nkzKgN3SLwQIOgpJMh397frmEwY1y5fn0CIJ9SwUAJLHvtKUxRdBvOksum_5XPzUjyNRe0Q-vJ1aEcEib5C9ynuPVlnsJR4zjTHytl7DgKJqAfDSzgc75h6T47Xg3C_iQvlYxZ1xbMKGVRqdFinB0",
+    "7df622cc9975ec435a227a6cb406ceba": "AYCBlWa5ndxnd-fLLZ4ZCancCj3woyObPT9i_hPHVGOU9wi_8u62np5zY4uRD5VOZEPgn471EUqShSwIAFf0SqSqZw6WDbicu9H7AW1N8Vv-K-2-KuG1wBCJoN_m2jVpTToEpeL-r6AxgqWEg-hixoCGrnWcx0ov02Dz0W6NlQITFJA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://fintrends.ru/uploads/posts/2019-10/1570987726_alimenty.jpg",
       "https://regionsamara.ru/wp-content/uploads/2026/04/dc9e6251cfd6db2f9be4e46c1568e1b9.webp",
       "https://progorodsamara.ru/userfiles/images/image-10-2022/na_fone_rakety.jpg",
       "https://st.volga.news/image/w1300/h900/max/ed75e9a2-6b8c-4a58-8f2b-01967cf54d25.jpg",
@@ -319,10 +319,10 @@
       "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261216_182801_456.jpg",
       "https://tvsamara.ru/media/news/8151219-080218122026.jpg",
       "https://oboz.info/wp-content/uploads/2026/04/hokkej-press-sluzhba-HK-TSSK-VVS.jpg",
-      "https://img.goodfon.ru/wallpaper/original/3/c4/novyi-god-podarki-tsitrusy-el.jpg"
+      "https://img.goodfon.ru/wallpaper/original/3/c4/novyi-god-podarki-tsitrusy-el.jpg",
+      "https://aif-s3.aif.ru/images/028/376/d1d142109b2d39424f203e6c3b203539.jpeg"
     ],
     "hashes": [
-      "079a8ee4bc9bc79cdcb2e7d0a5319257a570aa7b",
       "5a439a580be92d604242eda90b3cbf424bf5f47e",
       "a69090d076fe891c98669207febc58509dadc4ba",
       "7f2d0c4a8ae3103b52ccaffbe59670f404070128",
@@ -621,7 +621,8 @@
       "b5a2676cb6ba3b580e43911f71b9e8eb145ddba9",
       "307b2b5e52c2619d88098e82f17a622be50c6b37",
       "a87742797169e00a4c97b7b744b44544ec909471",
-      "cf4c4c20b6980f4891952dcf3f13beeafd6ccb0b"
+      "cf4c4c20b6980f4891952dcf3f13beeafd6ccb0b",
+      "569b63865109fde24cae3c42476b5c8bcfe554f8"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
