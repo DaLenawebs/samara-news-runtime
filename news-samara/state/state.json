@@ -2,15 +2,15 @@
   "date": "2026-12-20",
   "images": {
     "b3d59ea7c95345bb167d3b60d8fb87a4": "AXSVZrmd3Gd358stnhl38Nfpy7ADedyoq4EQsN9-98CxNjaUfTS4Thv4GkMPnR4e1ddf1Ah3snvLyfjlQtaZHPZ7SlO-TRYMPPLNt6JbmfHGw0qO2-O3pkRgzubAMA1Pes2F0RIyalVoOL9GuRJsSPecRzPJ",
-    "ab034b2a21fade25dcb6063923ebdc84": "AXSVZrmd3Gd358stnhngna6i-J6V1OHo3vkY87N-BcW9A2pQRa5jAHqfJgdgM_R8qBd1AVt5oLRNo4GKuLeC68uV7rnqnedY4cWSapdSsgHaR-2Vr0yCtusWF0OnEfOMEHwct0Gd3ZqYTGY5Vy99Xtt0SZ_h"
+    "ab034b2a21fade25dcb6063923ebdc84": "AXSVZrmd3Gd358stnhngna6i-J6V1OHo3vkY87N-BcW9A2pQRa5jAHqfJgdgM_R8qBd1AVt5oLRNo4GKuLeC68uV7rnqnedY4cWSapdSsgHaR-2Vr0yCtusWF0OnEfOMEHwct0Gd3ZqYTGY5Vy99Xtt0SZ_h",
+    "348a40d13849d675881b0e34c044edbe": "AX-VZrmd3Gd358stnhlhDrcHU-r_F-AYR6gTLWuffHYIVde_EaWONIV2BaXxDWP0Tgq87HgQbc_OpjGYruH9q1Ey2gdGP2GhDKTvGSND8rmaji0taqK6x9yygN60IFqjLVlhNt3CIKtUtpMaXVK6qb6IMlPQ6G9CptYPHMi-HqM",
+    "cd19fc0d883150f9426c7e426d3e8112": "AYCBlWa5ndxnd-fLLZ4ZwAVAZZdVd-BEn4WkUYfPtr2e-atASq8ILtHU0isly8ShFZJOaiAFIXpCRxKuR3aEPxqMDbbe1587vR4IxVeVZ52IrQBt4CEz2ryNHRDv1sO89y2DY_MndKOua6eTceODEkcQLYjISBU3Wiq7ZVFw3XiHM98"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.newsko.ru/media/8996254/tonkiy-led.jpg",
-      "https://view-photo.ru/wp-content/uploads/2015/09/DSC01003.jpg",
       "https://samara-news.ru/img/20261204/ec5d242ef9133024a7c39cb087647d41_o.jpg",
       "https://samarasuper.ru/wp-content/uploads/2017/05/13-Dom-spetsialistov-skver.jpg",
       "https://vse-na-katok.ru/wp-content/uploads/2023/01/naberezhnaya-samara-5.jpg",
@@ -308,11 +308,11 @@
       "https://cdn.radiosputnik.ru/images/07e5/0c/03/1761987757_0:15:1497:857_1920x0_80_0_0_af022235ddf7ac3dd0a13ec5b3a51c22.jpg",
       "https://www.samru.ru/content/Image/News/samara_news/2019_new/novui_god_v_samare.jpg",
       "https://cbr.ru/common/images/share-1.jpg",
-      "https://tvsamara.ru/media/news/3031-08012024.jpg"
+      "https://tvsamara.ru/media/news/3031-08012024.jpg",
+      "https://progorod58.ru/userfiles/picfullsize/img-68996-16104499579427.jpg",
+      "https://aif-s3.aif.ru/images/030/535/141765a641183381289476bb47989dc7.jpg"
     ],
     "hashes": [
-      "fad9648581c4999af2a9f7ad626319397ca3d18f",
-      "838ce8dcf4909eb29dc55bc3b7e30fed198e0491",
       "19120b7cdc8eade6318c141af6a859fbfe3d25ce",
       "2d2e29b32c22e9153bf902fa2f0ced49049aac0a",
       "be5ae32fbe6e1b5daf826e11250160a809b085c5",
@@ -610,7 +610,9 @@
       "254881f90b6585ef5ce5907c66445a7f119a965b",
       "d135fb93ec0f0aa641e863fcf720e521fb3d3192",
       "87fb2b40e36e3eab56d1d4682321d2b62bfa7643",
-      "95d533b594457203dbfaf8ebeaac4a74f71f202c"
+      "95d533b594457203dbfaf8ebeaac4a74f71f202c",
+      "b0108fa2e45bb9fb74c9164cb19c1d3f2fe7f2b2",
+      "281c9c048f746748a8fc5ba14f4fb064d57d1446"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
