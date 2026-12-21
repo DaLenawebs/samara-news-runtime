@@ -8,14 +8,14 @@
     "b1f451ac0f7e924398cf3ec85dc5b576": "AYCBlWa5ndxnd-fLLZ4ZUMFpdv0Z-n6psmSlAbLaMvfLFmYOUS3WpQYnAqLGSFfbJjkpeAQuTA3MQNKtvDykNMNygI9aRWHv6MzUuNhDfx_gjgdex6gaq0V_SZtkflbhr0cMdBtgEUrOsqW_flm3pcpRJWeUe6mRRxrNiokl00N2SfQ",
     "2d84e56095ba53357993dc7d90028400": "AYCJlWa5ndxnd-fLLZ4ZDfjJ6wWjJUTvRtvu5CZPM29Rg1dPdQUGMCrABuzQ-KqUPsWAnlA_834yIltGxrN0Syq8dLYl9Ju4zkIp2ff4mR9rXW8K25R6EmmEmkEcWBZT67kNCHm10778Mt7eTbQ99lx-MHyhOJacdMJiak-rArasOKRZIbBs3TsJAg",
     "5a1d59060d08b4b24b8a0ac3ec2be2e6": "AYCHlWa5ndxnd-fLLZ4ZekhETPuyXL94feGvyIDjSLlIizkflgQxl4jdmGDL1Kh1ts9ceveouKoSWK8Q77aFbSIkQ82PyIe3hE5qgME7ffi_MTwbkcOlFKO1lN7uJoGNU_uTQ__taR50I3pBx4GEbW84Bil4LMQAa3iuDaGMi4lEwmNuSkixfeY",
-    "dfd31fe9512c425d6c114cccafc40058": "AXSVZrmd3Gd358stnhk1EdSJ3FwiIqqtGH-X1AuhoJPWrnWMSTa8fJTiumONdcqObe9liUBlh39l5wO8mkEFcxj43C-S_7KJodfPQlJg4jbf-wo1Tj8AYTFgS15uPOKEV65GvntTgPNa9JAZXviokAEAAV9g"
+    "dfd31fe9512c425d6c114cccafc40058": "AXSVZrmd3Gd358stnhk1EdSJ3FwiIqqtGH-X1AuhoJPWrnWMSTa8fJTiumONdcqObe9liUBlh39l5wO8mkEFcxj43C-S_7KJodfPQlJg4jbf-wo1Tj8AYTFgS15uPOKEV65GvntTgPNa9JAZXviokAEAAV9g",
+    "48c38f9d1b15e7b82420e5b58663fff6": "AX-VZrmd3Gd358stnhmdtvIH-aq335o2QywfdjpA6goSSZquNF9AapoHWw7fUGKIZzhML4ilzpIqyq-EzEdryaO8o-I68Qo4LXOMvN4B06TueWay1E-9fsKEFerbO6_KFusRNfZhgs3KntFmCj3J0HbRwWJ_vwrSkVtrER6bcFk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://stihi.ru/pics/2023/02/17/5774.jpg",
       "https://sun9-16.vkuserphoto.ru/s/v1/ig2/ivl5MCC4vKzCZfXOqdnTvDqd6VMzvZ3CmR2t34T_nlgtMldYP5ofiOH8PQFHBpYIgVXdiQhp4uQWYtd9gIA_8RXB.jpg?quality=95&crop=0,0,900,600&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,900x600&from=bu&cs=640x0",
       "https://tvsamara.ru/media/news/8690331-090306122026.jpg",
       "https://shpilenok.ru/images/photo/30-W2VZUXZ3VDZ5IN23EUAGCEY37OBPQTXH.jpg",
@@ -314,10 +314,10 @@
       "https://static16.tgcnt.ru/posts/_0/8b/8b6041e8acd0a0d3e1a20c36dee736ec.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Samara_city_administration.JPG/960px-Samara_city_administration.JPG",
       "https://sun9-12.vkuserphoto.ru/s/v1/ig2/TWddelWo3vNdFqtJgPYXq3Q06Mam27LBOhlImzyW_X6bistG6TtB04-PNIOjFI7-Oq_dgGuih-7qgilM0zIzqU6z.jpg?quality=95&crop=47,0,1156,650&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1156x650&from=bu&cs=1156x0",
-      "https://www.nashtransport.ru/uploads/1300633187/large.gallery_20024_36_50984.jpg.61cb4fb8c77a0eb7384e466b08063fe7.jpg"
+      "https://www.nashtransport.ru/uploads/1300633187/large.gallery_20024_36_50984.jpg.61cb4fb8c77a0eb7384e466b08063fe7.jpg",
+      "https://static17.tgcnt.ru/posts/_0/aa/aa0725f8741e7c36ca96418167db632a.jpg"
     ],
     "hashes": [
-      "990a3d21f600580cde921b050f2640bc9929d585",
       "e62aab446addba228290083c78d5491971bdbe5e",
       "d3432a224d10cdccaf75c223146af7fe212af5a9",
       "169e46ba476fadbb3e0aa8054193bd304666dd78",
@@ -616,7 +616,8 @@
       "eea8f69e917903f3ab75e04a906ca7f8bdd32f18",
       "10f8190ba3484b6a4737a546af0c1fdab3dd28a9",
       "c7da667dd345dc36f1878e1103c517dc61c7a582",
-      "48ad15a934f6698b0902b08c9212478b47419f5a"
+      "48ad15a934f6698b0902b08c9212478b47419f5a",
+      "46367d25b8c26a52d6858f6dcaafdb001230e510"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
