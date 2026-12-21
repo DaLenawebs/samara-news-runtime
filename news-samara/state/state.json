@@ -3,14 +3,14 @@
   "images": {
     "6878f9c54acf7a010993378262201d2c": "AYCBlWa5ndxnd-fLLZ4ZzdmsHZe296U5WFzocm7CoAgK4aQI_jkS9JQyNpHUtwahrp6RvWvpSsQTYF1qwXw-lV3O58tosDQOsli73vdSnDryMgVf6tHQr6gWAyQGGp0Hf0Kv0pKutdb6XSoVwaC-sRdopVwKEngf95m93qJu1nu_evQ",
     "681bb3381ca91bf04a253b2c13e65a79": "AYCBlWa5ndxnd-fLLZ4Zbd98IbAWev26TREzR1o1alSE5LFxBKjAqIAZPYsHVvwcjpuh_yafQ8JuHI1ygcGmNfUJ3G1Ra60RkSIKbtU8EHRFgEWWBh6MCfww7nglBHDPNbQdlurChp85miA5Am1o3jNm1hBZ9rchxuB0nVwGu2cjek8",
-    "3b4077274a0e528851d6e91cada5bd19": "AYCBlWa5ndxnd-fLLZ4ZNu3nNpWvhJCpvKQidzQt8AK1SMVlWRhqJy5O9bdAL6KBwUlgdiOgR6nNvT1wuwI1eBgEXz0TIgN3uS1R6uz5ZmkgD2_Aav5FZ6bhdV8QTD4k5o-pyO_9zv4MVDw_VMbh2gt0Tm4zJux4cyVFc-TQU5EL4eE"
+    "3b4077274a0e528851d6e91cada5bd19": "AYCBlWa5ndxnd-fLLZ4ZNu3nNpWvhJCpvKQidzQt8AK1SMVlWRhqJy5O9bdAL6KBwUlgdiOgR6nNvT1wuwI1eBgEXz0TIgN3uS1R6uz5ZmkgD2_Aav5FZ6bhdV8QTD4k5o-pyO_9zv4MVDw_VMbh2gt0Tm4zJux4cyVFc-TQU5EL4eE",
+    "af755a0d8c98713181ec4e6e23c7aa40": "AYCHlWa5ndxnd-fLLZ4ZziTK7Tow_ShzSNJ-v0y_mHrdJdeT-q2jkMwoiHyDQ72JMdL7OyIQAHXwy-LE7ZU9YzxPxUjC0jx0GUuV_cMlfUqlflxsx6fclAUGW48VapdnBSKj9w5bPAXdp27sFizntAyia2Ykwca38PQJJMZMHhDF3CvQtX44fzs"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.vest-news.ru/upload/iblock/ca1/z81uof7eeld2a4e0nktnj3ezuqamwrz5/1000044913.jpg",
       "https://s0.rbk.ru/v6_top_pics/resized/1200xH/media/img/5/27/347466208088275.jpeg",
       "https://testgkpsp.tw1.ru/upload/iblock/885/8856047687ee6fee7976c640a366546c.JPG",
       "https://sun9-22.vkuserphoto.ru/s/v1/ig2/_COrfJaIF1idZ-GGoQQquKxEyrgmgdp2CWD6E4Q-IoFSVCj5r_YUZR_tqWqlYRfYiw8vEXWOH2_lKcq0V0sjx3ex.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1080x1441,1280x1708,1440x1921,1919x2560&from=bu&cs=1280x0",
@@ -309,10 +309,10 @@
       "https://aif-s3.aif.ru/images/028/376/d1d142109b2d39424f203e6c3b203539.jpeg",
       "https://342031.selcdn.ru/rusplt/126/226/IMG_0010.JPG",
       "https://regionsamara.ru/wp-content/uploads/2026/01/179024d2268e6ffca643ae8bb1c419fa.webp",
-      "https://r2.mt.ru/r23/photo2F73/20880558452-0/jpeg/bp.jpeg"
+      "https://r2.mt.ru/r23/photo2F73/20880558452-0/jpeg/bp.jpeg",
+      "https://dubna.ru/sites/default/files/styles/large/public/images/article/2025/02/34170.jpg?itok=Q6k_xG4x"
     ],
     "hashes": [
-      "44dfc8544990d90611aa90f0f5f71c5917d0bc06",
       "321f71508b73bc574e7af85adb986736e2b54f76",
       "8f356047d38dd26fc9f00ea1a5fe1d28ccd9f4d4",
       "a253d8d333c8f01a046d0db8168f4613a9b8e0e6",
@@ -611,7 +611,8 @@
       "569b63865109fde24cae3c42476b5c8bcfe554f8",
       "a3a62ef53638d8e0409e5d43934f150f93189cc7",
       "b479b5416dc9348c3259e461eaea6dc01718a3b1",
-      "c57ad43e3e9f24624787fc1fe4998268a1ee1e9e"
+      "c57ad43e3e9f24624787fc1fe4998268a1ee1e9e",
+      "60d26be5d4893eb5f15f83321198277277f9a8f0"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
