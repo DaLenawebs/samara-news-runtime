@@ -1,12 +1,13 @@
 {
   "date": "2026-12-21",
-  "images": {},
+  "images": {
+    "6878f9c54acf7a010993378262201d2c": "AYCBlWa5ndxnd-fLLZ4ZzdmsHZe296U5WFzocm7CoAgK4aQI_jkS9JQyNpHUtwahrp6RvWvpSsQTYF1qwXw-lV3O58tosDQOsli73vdSnDryMgVf6tHQr6gWAyQGGp0Hf0Kv0pKutdb6XSoVwaC-sRdopVwKEngf95m93qJu1nu_evQ"
+  },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://regionsamara.ru/wp-content/uploads/2026/04/dc9e6251cfd6db2f9be4e46c1568e1b9.webp",
       "https://progorodsamara.ru/userfiles/images/image-10-2022/na_fone_rakety.jpg",
       "https://st.volga.news/image/w1300/h900/max/ed75e9a2-6b8c-4a58-8f2b-01967cf54d25.jpg",
       "https://www.vest-news.ru/upload/iblock/ca1/z81uof7eeld2a4e0nktnj3ezuqamwrz5/1000044913.jpg",
@@ -305,10 +306,10 @@
       "https://tvsamara.ru/media/news/8151219-080218122026.jpg",
       "https://oboz.info/wp-content/uploads/2026/04/hokkej-press-sluzhba-HK-TSSK-VVS.jpg",
       "https://img.goodfon.ru/wallpaper/original/3/c4/novyi-god-podarki-tsitrusy-el.jpg",
-      "https://aif-s3.aif.ru/images/028/376/d1d142109b2d39424f203e6c3b203539.jpeg"
+      "https://aif-s3.aif.ru/images/028/376/d1d142109b2d39424f203e6c3b203539.jpeg",
+      "https://342031.selcdn.ru/rusplt/126/226/IMG_0010.JPG"
     ],
     "hashes": [
-      "5a439a580be92d604242eda90b3cbf424bf5f47e",
       "a69090d076fe891c98669207febc58509dadc4ba",
       "7f2d0c4a8ae3103b52ccaffbe59670f404070128",
       "44dfc8544990d90611aa90f0f5f71c5917d0bc06",
@@ -607,7 +608,8 @@
       "307b2b5e52c2619d88098e82f17a622be50c6b37",
       "a87742797169e00a4c97b7b744b44544ec909471",
       "cf4c4c20b6980f4891952dcf3f13beeafd6ccb0b",
-      "569b63865109fde24cae3c42476b5c8bcfe554f8"
+      "569b63865109fde24cae3c42476b5c8bcfe554f8",
+      "a3a62ef53638d8e0409e5d43934f150f93189cc7"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
