@@ -12,14 +12,14 @@
     "48c38f9d1b15e7b82420e5b58663fff6": "AX-VZrmd3Gd358stnhmdtvIH-aq335o2QywfdjpA6goSSZquNF9AapoHWw7fUGKIZzhML4ilzpIqyq-EzEdryaO8o-I68Qo4LXOMvN4B06TueWay1E-9fsKEFerbO6_KFusRNfZhgs3KntFmCj3J0HbRwWJ_vwrSkVtrER6bcFk",
     "0bc9e739f203f32f8111031467cb2e6e": "AYCBlWa5ndxnd-fLLZ4ZsOlSbTMqsbIEL96vGwTDm5zpaQ4FvnWMqucWP5lQsaDAFcoZdgLj66rJ2rNgyu29OF7WYgr2ohn2b251X89YZMtBAgGYyBAMWmUErl8pbnQwyv4X3upKxhz4vkSAF4tYd0SRIFkv3wqftD6DUqcUUkbYtlQ",
     "286cabfd06a552aaa48167f4f7aa5394": "AYCBlWa5ndxnd-fLLZ4ZU6oWzHesmDCbcrQAEkQMkTfLujte1drBI7fnBz9raxqvLpC5U61UesndCOkTmBaIl7ABbmy2dSbI2QIxBAtyTGLq96kAU2HEA7WbjAmLCFLsgKWmProTtB1AzAFNkvilDpNlncvooNwHWtSD750J7YUggQw",
-    "241c3c98586bdb12e5b74fff23fcceab": "AYCLlWa5ndxnd-fLLZ4Z1IkQUYofYL8G7YyFEHXNqaQsiOnJYAXmqK7VitXKthoFp2l8kj9HYsqhT8bKHt6fRBFyppPS7BbWVpwWqHsrsy4Jdj2mcoV4W0js0TQISq3la9AxsEneBLyUHMyUBZkH8hgNWmOVM9yRw_GsFORQ3v5BSqJJ3sOyz_MKlT6h"
+    "241c3c98586bdb12e5b74fff23fcceab": "AYCLlWa5ndxnd-fLLZ4Z1IkQUYofYL8G7YyFEHXNqaQsiOnJYAXmqK7VitXKthoFp2l8kj9HYsqhT8bKHt6fRBFyppPS7BbWVpwWqHsrsy4Jdj2mcoV4W0js0TQISq3la9AxsEneBLyUHMyUBZkH8hgNWmOVM9yRw_GsFORQ3v5BSqJJ3sOyz_MKlT6h",
+    "d518f77fdbd38bd17920e39b80893e24": "AXSVZrmd3Gd358stnhkJgT1Bk0S7b9jWkQkf83P66E34nEe_zG6rPDBDQP9U-WII1OABH5ibv0kyZM46xs7wjrMUvJV7pxX5-DK3cZ9wrz-SiLq_574wqF96wfeqQ4Wixv0TctBCVc5elrlPfEvbkN7NWrOM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://meteo.visota63.ru/uploads/photo/link/2038/_K3A4733.JPG",
       "https://photocentra.ru/images/main74/742550_main.jpg",
       "https://olimpiada.ru/files/m_foto_vos/14514/NCFU3948.jpg",
       "https://aif-s3.aif.ru/images/025/505/9815c6a559a37cc83a4fdc7d67179490.jpg",
@@ -318,10 +318,10 @@
       "https://static17.tgcnt.ru/posts/_0/aa/aa0725f8741e7c36ca96418167db632a.jpg",
       "https://sun9-31.vkuserphoto.ru/s/v1/ig2/m4OW4iU0AGYm6Gxy99NzuhKkyN0N9R230ZxehhOWrIyzQjRonoguX-xuUOj5_GmpKCzuOmvwwS0BoZ4OHWzvsE4B.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,600x400&from=bu",
       "https://sun9-28.userapi.com/impg/auWvB1gHe1_EgyLL37PwXVQ_ictOw7NPWu1VMQ/b2RGO9aEvf0.jpg?size=807x538&quality=95&sign=4c7391d9c2a0622884d9c37ba89b66ec&c_uniq_tag=wbbjEAeBeSjJswYWbqn6h05Jbripj13FtSg-CRBAEQ8&type=album",
-      "https://e-kontur.ru/Files/userfiles/image/Articles/indeksacia-zp.jpg"
+      "https://e-kontur.ru/Files/userfiles/image/Articles/indeksacia-zp.jpg",
+      "https://komunavolge.ru/assets/uploads/gide/2024/February/dvoretsbrakosochetaniya/SVA00456.jpg"
     ],
     "hashes": [
-      "f7453d622e4db1796722bbe64daa57d1db0fa01f",
       "caf5864e909bd85bb7e7e5372d606e39d732e900",
       "dc348e8b8ba8d6c08015707f94057c8a6fe8b734",
       "c3bdec812bac0d9743eb11d7fba488dc8231e8d9",
@@ -620,7 +620,8 @@
       "46367d25b8c26a52d6858f6dcaafdb001230e510",
       "65dd117eef4dcedf541ee871f20371428f8b3795",
       "88f3d05895155e7f318fb1ba00871713eb9b22e4",
-      "0c14b4c70a2cb95717abafda747abf89e15ac8ec"
+      "0c14b4c70a2cb95717abafda747abf89e15ac8ec",
+      "cfb5e759867687513d5055c9f77db0b67009e47f"
     ]
   },
   "loggedEmptyDate": "2026-11-22"
