@@ -1,0 +1,75 @@
+name: Emergency alerts to MAX
+
+# Dispatched by Cloudflare once per minute.
+# This job checks only emergency status feeds; it does not generate news or call DeepSeek.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samara-emergency-alerts
+  cancel-in-progress: false
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install bot code (private repo)
+        uses: actions/checkout@v4
+        with:
+          repository: DaLenawebs/dsh-workspace
+          ref: main
+          token: ${{ secrets.CODE_TOKEN }}
+          path: _code
+
+      - name: Prepare working copy
+        run: |
+          mkdir -p news-samara/bot news-samara/state "$RUNNER_TEMP/max"
+          cp -R _code/news-samara/bot/. news-samara/bot/
+          cp -R _code/news-samara/certs news-samara/certs
+          rm -rf _code
+
+      - name: Prepare MAX config
+        run: |
+          echo "${{ secrets.MAX_BOT_TOKEN }}" > "$RUNNER_TEMP/max-bot-token.txt"
+          node -e "const fs=require('fs');const t=process.env.RUNNER_TEMP;const w=process.env.GITHUB_WORKSPACE;fs.writeFileSync(t+'/config.json',JSON.stringify({chatId:-80128864591927,tokenFile:t+'/max-bot-token.txt',caFile:w+'/news-samara/certs/russian_trusted_root_ca.pem',queueDir:w+'/news-samara/queue',stateFile:w+'/news-samara/state/state.json',hashFile:w+'/news-samara/state/sent-hashes.json',tickSeconds:15,catchUpMinutes:240,maxAttempts:3,withImages:true,signature:'',timeZone:'Europe/Samara',imageSearchProxy:'https://samara-news-cron.soft-field-7692.workers.dev/img'}))"
+
+      - name: Check and publish only new emergency statuses
+        env:
+          PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
+          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
+        run: node news-samara/bot/alerts.js --once
+
+      - name: Save emergency alert state
+        if: always()
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add news-samara/state/alerts-sent.json
+          if git diff --cached --quiet; then
+            echo "no alert state changes"
+            exit 0
+          fi
+          git commit -m "update emergency alert state"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort || true; }
+            if git push; then
+              echo "emergency alert state pushed"
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::could not save emergency alert state"
+          exit 1
