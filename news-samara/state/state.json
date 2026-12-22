@@ -5,14 +5,14 @@
     "0e99daa5c6ea7bc1a28509e48049f141": "AYCBlWa5ndxnd-fLLZ4Z32zGuh66_C6cJVJeT0uWVXAiEsQuRBMK9hjdhM6k17nN7DpL3fT_k9Hq5zraj5ktN2unZoGUCUSzu0qeYczNAQuvyHZlbY9PuV3pdMVt87gS55bLMA1YM4OH0_5t8tGRhM3qLZIODf9WWsbmB9gREN30tlk",
     "36ff29ceee10aa3980a95e25ab7c638f": "AYCBlWa5ndxnd-fLLZ4Z741pbsHbGxS3SkToYuSLnGo4f-Rh4jli4tnZHHndlNzO1M6oM4U_0LiPXD2_0ntbvYPy8sXPp6XFT5YqaHBP6Ng-nC9sqLFLcg_sTcbtIkCBBVEbVPzhw8eNxvOT5cY_6V2E0C3e0uK_3GEHdsP4xLyl0Ko",
     "532b25cfd652d8c6d8c34eefb3a8c090": "AYCJlWa5ndxnd-fLLZ4ZNTX3MXbORlJeaWW-lCb7YLclD2zgTcJsbfqTNW5eD4_kemsE4CC4Emiz52P0l1ovXbpbsXKkwxA_CcF-IhjuEDYT_SsZWKvwEAleLvNiOQ1d6FtwC8ufnXopTcUqQ4rHyCa1sV12CiJDbXpsPqoDnCF9GforjcdPIKrRBg",
-    "47192270a3ffca368009f7591dbf8fa7": "AYCBlWa5ndxnd-fLLZ4ZrRY_d_gcys10jBPZpahjbTM83LrHSo7-8ID4147vDXSEjCBSLMSQxLf8B1FG9G2uAEsB1NkuKygNrZ6Dat0pN3xmkYBnJoWEWv0rTh-kxcxuhP42pK98F8b5dtqlO3lhRUvvm7vSRAILMTWAyXHrqXQtRgQ"
+    "47192270a3ffca368009f7591dbf8fa7": "AYCBlWa5ndxnd-fLLZ4ZrRY_d_gcys10jBPZpahjbTM83LrHSo7-8ID4147vDXSEjCBSLMSQxLf8B1FG9G2uAEsB1NkuKygNrZ6Dat0pN3xmkYBnJoWEWv0rTh-kxcxuhP42pK98F8b5dtqlO3lhRUvvm7vSRAILMTWAyXHrqXQtRgQ",
+    "91482c309935b6af407a9e2677db3d50": "AYCElWa5ndxnd-fLLZ4Z9fjDyiO059r1IR-fuHSc2k77LHEz0PaeVfIKTkNms8kUCIbtwdsvg2jxDgrz_d7PT6bFQsve8G66lm_zwp5uz4griDZWWqld2jkH8c19_xjyPFjsSjD0TaQN8zwp4uuDpzvgZlSfer7pnYAOO85_yS8W4ryPbZI"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://vse-na-katok.ru/wp-content/uploads/2023/01/naberezhnaya-samara-2.webp",
       "http://volgafoto.ru/files/pages/14338/17636114820_20_november_2025_i14338_nurnbergskii_process.jpg",
       "https://www.ferra.ru/thumb/1720x0/filters:quality(75):no_upscale()/imgs/2025/04/18/10/6791215/ede833d76e091f24b8c45612ee48dc60b9cd7c7e.png",
       "https://school114don.gosuslugi.ru/netcat_files/193/4186/1692727274_pushinka_top_p_uchitel_s_detmi_kartinki_dlya_prezentatsii_65.jpg",
@@ -311,10 +311,10 @@
       "https://sovsakh.ru/wp-content/uploads/2025/08/kollazh.jpg",
       "https://st.volga.news/image/w1300/h900/max/fcaf9621-f736-4288-b248-014edbb99adf.jpg",
       "https://assistentus.ru/wp-content/uploads/files/licevaya-storona-bolnichnogo-lista-pustoj-blank.jpg",
-      "https://www.samru.ru/content/Image/News/samara_news/news2025/moroz_express.jpg"
+      "https://www.samru.ru/content/Image/News/samara_news/news2025/moroz_express.jpg",
+      "https://sun9-70.vkuserphoto.ru/s/v1/ig2/UTfMMcjXlGgQ2RhTjSeShtQR3wX4Zk2afFHmuReW72rKMsEGRylodJuF7eTNA7mAZFKwiX0HqxOogrxeoXi2qxCQ.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,807x807&from=bu&cs=640x0"
     ],
     "hashes": [
-      "692c0b123617ece0ac86c4d9aa580ae45c128313",
       "7de21d688745dfec843118e036e81504e64b58b5",
       "2fd7e652fa0e84a54f963a5a151718d9cc9f9895",
       "9dc2f0eb77c68fba3e8e76da27b77ad1d8bb3938",
@@ -613,7 +613,8 @@
       "5ee4b3bac04635e1417a4d69aa1cb493f04893b2",
       "ba26a79f4283a9486793fd76c6c29decf62e2cd8",
       "1889c9efb139b0765737e7c54f38503766d2a00e",
-      "bfef605cdff9b8f3755478fffeb7cf655d30ef0a"
+      "bfef605cdff9b8f3755478fffeb7cf655d30ef0a",
+      "14170ae09969da621fa92ef9ff8c685e84cdb90b"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -7911,8 +7912,16 @@
       "sources": [
         "https://progorodnsk.ru/news/view/pered-novym-godom-po-samare-zapustat-avtobus-moroz-ekspress"
       ]
+    },
+    {
+      "publishedAt": "2026-12-22T19:06:41.653Z",
+      "title": "Минздрав Самарской области: хорошее самочувствие не гарантирует отсутствие скрытых болезней",
+      "text": "🩺 Главный внештатный специалист по терапии минздрава Самарской области Анна Дзюбайло объяснила, почему хорошее самочувствие не гарантирует здоровья.\n\n💬 По её словам, многие патологии — начальные гормональные изменения, скрытые дефициты, ранние изменения в сосудах — протекают без явных симптомов. Показатель может укладываться в лабораторную норму, но быть на границе или ниже уровня, при котором человек чувствует себя хорошо.\n\n✅ Врач рекомендует регулярно проходить медосмотры и диспансеризацию, а не ориентироваться только на отсутствие жалоб.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/minzdrav63region/21870"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1797962539114
+  "lastOrdinarySentAt": 1797966401653
 }
