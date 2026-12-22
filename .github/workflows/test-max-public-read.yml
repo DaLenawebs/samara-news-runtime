@@ -1,0 +1,47 @@
+name: Test public MAX post reading
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  read-public-posts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read known public posts by message_ids (read-only)
+        env:
+          MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$MAX_BOT_TOKEN"
+          curl --fail-with-body --silent --show-error \
+            --cacert news-samara/certs/russian_trusted_root_ca.pem \
+            --get "https://platform-api2.max.ru/messages" \
+            --data-urlencode "message_ids=AaI0CFmoUpA,AaKRyA6FbXQ" \
+            --header "Authorization: $MAX_BOT_TOKEN" \
+            --header "Accept: application/json" \
+            --output /tmp/max-public-posts.json \
+            --write-out "HTTP_STATUS=%{http_code}\n"
+          node - <<'NODE'
+          const fs = require('fs');
+          const payload = JSON.parse(fs.readFileSync('/tmp/max-public-posts.json', 'utf8'));
+          const messages = Array.isArray(payload.messages) ? payload.messages : [];
+          console.log(JSON.stringify({
+            responseCode: payload.code || 'OK',
+            messagesReturned: messages.length,
+            messages: messages.map((message) => ({
+              mid: message.body?.mid || message.mid || message.id || null,
+              timestamp: message.timestamp || null,
+              text: message.body?.text || message.text || null,
+              url: message.url || null,
+            })),
+          }, null, 2));
+          if (messages.length === 0) {
+            console.error('No posts returned. MAX API does not expose these public posts to this bot token through message_ids.');
+            process.exitCode = 2;
+          }
+          NODE
