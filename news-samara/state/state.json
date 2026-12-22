@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
   "images": {
-    "9672bcdcc5317ffd3f211f0fe45d634c": "AYCElWa5ndxnd-fLLZ4Z5TKiPymMutnVYFtETUrZipcldtZw3lB_iltu_mce774nTz_OzGo6eS9iSLmPrpBDhSrFa-eE1VusAbpPquobsq-X9789Kt57bgxC1PLwrrmP0PVhaAazxMQ_YXTIAib_hZY81GnIjgMYxxFhUazKKORa7rV6VcY"
+    "9672bcdcc5317ffd3f211f0fe45d634c": "AYCElWa5ndxnd-fLLZ4Z5TKiPymMutnVYFtETUrZipcldtZw3lB_iltu_mce774nTz_OzGo6eS9iSLmPrpBDhSrFa-eE1VusAbpPquobsq-X9789Kt57bgxC1PLwrrmP0PVhaAazxMQ_YXTIAib_hZY81GnIjgMYxxFhUazKKORa7rV6VcY",
+    "0e99daa5c6ea7bc1a28509e48049f141": "AYCBlWa5ndxnd-fLLZ4Z32zGuh66_C6cJVJeT0uWVXAiEsQuRBMK9hjdhM6k17nN7DpL3fT_k9Hq5zraj5ktN2unZoGUCUSzu0qeYczNAQuvyHZlbY9PuV3pdMVt87gS55bLMA1YM4OH0_5t8tGRhM3qLZIODf9WWsbmB9gREN30tlk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://astravolga.ru/upload/iblock/570/c1zn40oppvll93j1b82lfiufwbbesv1m.jpg",
       "https://samara-news.ru/img/20261206/d396fc307b4ed315a5c4b943c1a319ef_o.jpg",
       "https://cdn.iportal.ru/news/99/preview/d7ac5e8fa4b4956c391102edec357dd703bdb7f4_1000.jpg",
       "https://sun9-25.vkuserphoto.ru/s/v1/ig2/oJ61osK6MzqhlseaYcw0_71RnsGOgfKjRyZs_eb1QwPsfXM5Old1X2CkP3j-npVCoHJZrhIe7Qa87dSVZZbe8GPt.jpg?quality=95&crop=0,0,640,570&as=32x28,48x43,72x64,108x96,160x142,240x214,360x321,480x427,540x481,640x570&from=bu",
@@ -307,10 +307,10 @@
       "https://www.samru.ru/content/Image/News/samara_news/news2021/shkola_mexzavod.jpg",
       "https://i.cdn01.ru/files/users/images/90/ae/90ae0072cd9ded1d8552043f9ec1a6be.jpg",
       "https://shel-vestnik.ru/wp-content/uploads/2026/02/lfhlptwujsq9cr6ivqb2irhsl7cvgawpokaahsxtlxrsv6m34hl0iwxozp_a_cqhl1vvd-rtn4cuzfknr4ocvf7r-e1771898415521.jpg",
-      "https://tvou-voleyball.ru/wp-content/uploads/2024/09/a13519fe3ef58723deaa0e3fb3eee73c.jpg"
+      "https://tvou-voleyball.ru/wp-content/uploads/2024/09/a13519fe3ef58723deaa0e3fb3eee73c.jpg",
+      "https://sovsakh.ru/wp-content/uploads/2025/08/kollazh.jpg"
     ],
     "hashes": [
-      "b43e3fe7c287223216393a10d80e9c90de7f2ecd",
       "ee5a6541ce153323f8705e3fff4df2f40fa5c9c6",
       "63df31c06442f092d9457096110c9f8e4f641706",
       "43c329afaa22c5cd00cf805bb2a33d095acedac2",
@@ -609,7 +609,8 @@
       "858c562bc3767f2e7418eb4bcc5b50f6698f3289",
       "c46b3b4e18a631366c43625f653b01d17184f7d2",
       "2cfbf94319cb898e36894da0177e2a3411f2f988",
-      "457629493da627e6b40792372ff48282a92043eb"
+      "457629493da627e6b40792372ff48282a92043eb",
+      "5ee4b3bac04635e1417a4d69aa1cb493f04893b2"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -7850,8 +7851,16 @@
         "https://t.me/truekpru63/49423",
         "https://max.ru/Fedorischev63/AaKXc3ZUOys"
       ]
+    },
+    {
+      "publishedAt": "2026-12-22T06:06:29.920Z",
+      "title": "В Самарской области выявили 52 нелегальных кредитора: ломбарды выдавали займы без разрешения ЦБ",
+      "text": "💳 В Самарской области выявили 52 нелегальных кредитора. Некоторые ломбарды и комиссионки выдавали займы без разрешения Банка России.\n\n⚠️ Кроме того, в регионе участились случаи кредитования под залог недвижимости. При просрочке жильё забирали через суд, а затем продавали по заниженной цене связанным с кредиторами людям.\n\n#Самара #Самарскаяобласть #новости #деньги",
+      "sources": [
+        "https://t.me/samara_max/23796"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1797915693951
+  "lastOrdinarySentAt": 1797919589919
 }
