@@ -72,7 +72,7 @@ jobs:
           echo "NODE_PATH=$RUNNER_TEMP/dzen-browser/node_modules" >> "$GITHUB_ENV"
           if node -e "const c=require('./news-samara/bot/source-catalog.json');process.exit((c.sources?.dzen||[]).some(s=>s.active===true&&s.url)?0:1)"; then
             echo "Dzen sources enabled; installing isolated Playwright Chromium runtime"
-            npm install --prefix "$RUNNER_TEMP/dzen-browser" --no-audit --no-fund --no-save playwright@1.57.0
+            npm install --prefix "$RUNNER_TEMP/dzen-browser" --no-audit --no-fund --no-save playwright@1.66.1
             "$RUNNER_TEMP/dzen-browser/node_modules/.bin/playwright" install --with-deps chromium
           else
             echo "No active Dzen source URLs; browser installation skipped"
