@@ -1,29 +1,13 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "images": {
-    "6878f9c54acf7a010993378262201d2c": "AYCBlWa5ndxnd-fLLZ4ZzdmsHZe296U5WFzocm7CoAgK4aQI_jkS9JQyNpHUtwahrp6RvWvpSsQTYF1qwXw-lV3O58tosDQOsli73vdSnDryMgVf6tHQr6gWAyQGGp0Hf0Kv0pKutdb6XSoVwaC-sRdopVwKEngf95m93qJu1nu_evQ",
-    "681bb3381ca91bf04a253b2c13e65a79": "AYCBlWa5ndxnd-fLLZ4Zbd98IbAWev26TREzR1o1alSE5LFxBKjAqIAZPYsHVvwcjpuh_yafQ8JuHI1ygcGmNfUJ3G1Ra60RkSIKbtU8EHRFgEWWBh6MCfww7nglBHDPNbQdlurChp85miA5Am1o3jNm1hBZ9rchxuB0nVwGu2cjek8",
-    "3b4077274a0e528851d6e91cada5bd19": "AYCBlWa5ndxnd-fLLZ4ZNu3nNpWvhJCpvKQidzQt8AK1SMVlWRhqJy5O9bdAL6KBwUlgdiOgR6nNvT1wuwI1eBgEXz0TIgN3uS1R6uz5ZmkgD2_Aav5FZ6bhdV8QTD4k5o-pyO_9zv4MVDw_VMbh2gt0Tm4zJux4cyVFc-TQU5EL4eE",
-    "af755a0d8c98713181ec4e6e23c7aa40": "AYCHlWa5ndxnd-fLLZ4ZziTK7Tow_ShzSNJ-v0y_mHrdJdeT-q2jkMwoiHyDQ72JMdL7OyIQAHXwy-LE7ZU9YzxPxUjC0jx0GUuV_cMlfUqlflxsx6fclAUGW48VapdnBSKj9w5bPAXdp27sFizntAyia2Ykwca38PQJJMZMHhDF3CvQtX44fzs",
-    "b1f451ac0f7e924398cf3ec85dc5b576": "AYCBlWa5ndxnd-fLLZ4ZUMFpdv0Z-n6psmSlAbLaMvfLFmYOUS3WpQYnAqLGSFfbJjkpeAQuTA3MQNKtvDykNMNygI9aRWHv6MzUuNhDfx_gjgdex6gaq0V_SZtkflbhr0cMdBtgEUrOsqW_flm3pcpRJWeUe6mRRxrNiokl00N2SfQ",
-    "2d84e56095ba53357993dc7d90028400": "AYCJlWa5ndxnd-fLLZ4ZDfjJ6wWjJUTvRtvu5CZPM29Rg1dPdQUGMCrABuzQ-KqUPsWAnlA_834yIltGxrN0Syq8dLYl9Ju4zkIp2ff4mR9rXW8K25R6EmmEmkEcWBZT67kNCHm10778Mt7eTbQ99lx-MHyhOJacdMJiak-rArasOKRZIbBs3TsJAg",
-    "5a1d59060d08b4b24b8a0ac3ec2be2e6": "AYCHlWa5ndxnd-fLLZ4ZekhETPuyXL94feGvyIDjSLlIizkflgQxl4jdmGDL1Kh1ts9ceveouKoSWK8Q77aFbSIkQ82PyIe3hE5qgME7ffi_MTwbkcOlFKO1lN7uJoGNU_uTQ__taR50I3pBx4GEbW84Bil4LMQAa3iuDaGMi4lEwmNuSkixfeY",
-    "dfd31fe9512c425d6c114cccafc40058": "AXSVZrmd3Gd358stnhk1EdSJ3FwiIqqtGH-X1AuhoJPWrnWMSTa8fJTiumONdcqObe9liUBlh39l5wO8mkEFcxj43C-S_7KJodfPQlJg4jbf-wo1Tj8AYTFgS15uPOKEV65GvntTgPNa9JAZXviokAEAAV9g",
-    "48c38f9d1b15e7b82420e5b58663fff6": "AX-VZrmd3Gd358stnhmdtvIH-aq335o2QywfdjpA6goSSZquNF9AapoHWw7fUGKIZzhML4ilzpIqyq-EzEdryaO8o-I68Qo4LXOMvN4B06TueWay1E-9fsKEFerbO6_KFusRNfZhgs3KntFmCj3J0HbRwWJ_vwrSkVtrER6bcFk",
-    "0bc9e739f203f32f8111031467cb2e6e": "AYCBlWa5ndxnd-fLLZ4ZsOlSbTMqsbIEL96vGwTDm5zpaQ4FvnWMqucWP5lQsaDAFcoZdgLj66rJ2rNgyu29OF7WYgr2ohn2b251X89YZMtBAgGYyBAMWmUErl8pbnQwyv4X3upKxhz4vkSAF4tYd0SRIFkv3wqftD6DUqcUUkbYtlQ",
-    "286cabfd06a552aaa48167f4f7aa5394": "AYCBlWa5ndxnd-fLLZ4ZU6oWzHesmDCbcrQAEkQMkTfLujte1drBI7fnBz9raxqvLpC5U61UesndCOkTmBaIl7ABbmy2dSbI2QIxBAtyTGLq96kAU2HEA7WbjAmLCFLsgKWmProTtB1AzAFNkvilDpNlncvooNwHWtSD750J7YUggQw",
-    "241c3c98586bdb12e5b74fff23fcceab": "AYCLlWa5ndxnd-fLLZ4Z1IkQUYofYL8G7YyFEHXNqaQsiOnJYAXmqK7VitXKthoFp2l8kj9HYsqhT8bKHt6fRBFyppPS7BbWVpwWqHsrsy4Jdj2mcoV4W0js0TQISq3la9AxsEneBLyUHMyUBZkH8hgNWmOVM9yRw_GsFORQ3v5BSqJJ3sOyz_MKlT6h",
-    "d518f77fdbd38bd17920e39b80893e24": "AXSVZrmd3Gd358stnhkJgT1Bk0S7b9jWkQkf83P66E34nEe_zG6rPDBDQP9U-WII1OABH5ibv0kyZM46xs7wjrMUvJV7pxX5-DK3cZ9wrz-SiLq_574wqF96wfeqQ4Wixv0TctBCVc5elrlPfEvbkN7NWrOM",
-    "0854f9dbde76948cf2c25fdbd40328cc": "AYCBlWa5ndxnd-fLLZ4Zv9TrgRZhx29nRaqahFcQdHEZzdyD2b5CXAm4_GFP0r82uzAkBP_jzG6fvdY16ABBXFrj6rqk4ReHL9AuVLDVj44CDucLjUs9ai9qep2-VF79CAQYGXdHFhdVfnXv9D4pvndqfgIaiT5fptQfibm_GItghPg",
-    "9873fcc43e8cf32f9538dfccb1beb075": "AYCBlWa5ndxnd-fLLZ4Zbvc_8m-b_f_2BcaE2aXW4iLcbQNg2bkyCWhSEITfc1ws5Jl3CV0Qai4zSB0PHK7vW8BzIDTowwgablpNNLH9CQfWX9q_3SEY_uTEC2v-mbrhmVFQTA0ZDA4-SI3eSUj0SiKoQUIgEhVpCoFFpw19gFEPoNE",
-    "06d073550ae6e2a7606d37c5bee4fedb": "AX-VZrmd3Gd358stnhlRMtYR3jBWxxnZMofQWQ0cLPdFtvD16Qv_GKJUXkxwR1Qs3sy5WAlPHMUpd1ypxvelD98vFQrKM3U97Xt4XonqqbMBZasUpzbeUwTrPXEOY6xtuEGSqJ2UfgUtuK1mVhlkm39R2zvAcpgrpp65QoHRI6g"
+    "9672bcdcc5317ffd3f211f0fe45d634c": "AYCElWa5ndxnd-fLLZ4Z5TKiPymMutnVYFtETUrZipcldtZw3lB_iltu_mce774nTz_OzGo6eS9iSLmPrpBDhSrFa-eE1VusAbpPquobsq-X9789Kt57bgxC1PLwrrmP0PVhaAazxMQ_YXTIAib_hZY81GnIjgMYxxFhUazKKORa7rV6VcY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/025/894/c4f69bb8b58215c87ce32fac31a635e9.jpg",
       "https://astravolga.ru/upload/iblock/570/c1zn40oppvll93j1b82lfiufwbbesv1m.jpg",
       "https://samara-news.ru/img/20261206/d396fc307b4ed315a5c4b943c1a319ef_o.jpg",
       "https://cdn.iportal.ru/news/99/preview/d7ac5e8fa4b4956c391102edec357dd703bdb7f4_1000.jpg",
@@ -322,10 +306,10 @@
       "https://komunavolge.ru/assets/uploads/gide/2024/February/dvoretsbrakosochetaniya/SVA00456.jpg",
       "https://www.samru.ru/content/Image/News/samara_news/news2021/shkola_mexzavod.jpg",
       "https://i.cdn01.ru/files/users/images/90/ae/90ae0072cd9ded1d8552043f9ec1a6be.jpg",
-      "https://shel-vestnik.ru/wp-content/uploads/2026/02/lfhlptwujsq9cr6ivqb2irhsl7cvgawpokaahsxtlxrsv6m34hl0iwxozp_a_cqhl1vvd-rtn4cuzfknr4ocvf7r-e1771898415521.jpg"
+      "https://shel-vestnik.ru/wp-content/uploads/2026/02/lfhlptwujsq9cr6ivqb2irhsl7cvgawpokaahsxtlxrsv6m34hl0iwxozp_a_cqhl1vvd-rtn4cuzfknr4ocvf7r-e1771898415521.jpg",
+      "https://tvou-voleyball.ru/wp-content/uploads/2024/09/a13519fe3ef58723deaa0e3fb3eee73c.jpg"
     ],
     "hashes": [
-      "7b06df4d05affb83b7b44a8a893c20b54778b20c",
       "b43e3fe7c287223216393a10d80e9c90de7f2ecd",
       "ee5a6541ce153323f8705e3fff4df2f40fa5c9c6",
       "63df31c06442f092d9457096110c9f8e4f641706",
@@ -624,7 +608,8 @@
       "cfb5e759867687513d5055c9f77db0b67009e47f",
       "858c562bc3767f2e7418eb4bcc5b50f6698f3289",
       "c46b3b4e18a631366c43625f653b01d17184f7d2",
-      "2cfbf94319cb898e36894da0177e2a3411f2f988"
+      "2cfbf94319cb898e36894da0177e2a3411f2f988",
+      "457629493da627e6b40792372ff48282a92043eb"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -7856,7 +7841,17 @@
       "sources": [
         "https://t.me/samminobr/3749"
       ]
+    },
+    {
+      "publishedAt": "2026-12-22T05:01:33.951Z",
+      "title": "В Самарской области четыре крупных спортобъекта достроят в 2027 году",
+      "text": "🏟 В Самарской области планируют ввести в эксплуатацию четыре крупных спортивных объекта в 2027 году. Об этом 21 декабря сообщил губернатор Вячеслав Федорищев.\n\n📍 В Суходоле реконструируют спорткомплекс «Олимп», в Тольятти и Красном Яре строят физкультурно-оздоровительные комплексы, а в Самаре — баскетбольный комплекс.\n\n💬 Губернатор отметил, что работы продолжаются; отдельное внимание уделяют доступности объектов для людей с ограниченными возможностями здоровья.\n\n#Самара #Самарскаяобласть #новости #спорт",
+      "sources": [
+        "https://t.me/truekpru63/49423",
+        "https://max.ru/Fedorischev63/AaKXc3ZUOys"
+      ]
     }
   ],
-  "publishedStoriesBackfilled": true
+  "publishedStoriesBackfilled": true,
+  "lastOrdinarySentAt": 1797915693951
 }
