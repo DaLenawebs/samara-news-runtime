@@ -12,12 +12,6 @@ jobs:
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch official MAX trust certificate
-        uses: actions/checkout@v4
-        with:
-          repository: DaLenawebs/dsh-workspace
-          token: ${{ secrets.CODE_TOKEN }}
-          path: _code
       - name: Read known public posts by message_ids (read-only)
         env:
           MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
@@ -25,7 +19,7 @@ jobs:
           set -euo pipefail
           test -n "$MAX_BOT_TOKEN"
           curl --fail-with-body --silent --show-error \
-            --cacert _code/news-samara/certs/russian_trusted_root_ca.pem \
+            --cacert news-samara/certs/russian_trusted_root_ca.pem \
             --get "https://platform-api2.max.ru/messages" \
             --data-urlencode "message_ids=AaI0CFmoUpA,AaKRyA6FbXQ" \
             --header "Authorization: $MAX_BOT_TOKEN" \
