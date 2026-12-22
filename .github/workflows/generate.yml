@@ -83,8 +83,8 @@ jobs:
             if [ "$PART" = "evening" ]; then DATE="$TOMORROW"; else DATE="$TODAY"; fi
           fi
           if [ "$PART" = "morning" ]; then
-            CNT=$(node -e "try{const q=require('./news-samara/queue/$DATE.json');console.log((q.posts||[]).length)}catch(e){console.log(0)}")
-            if [ "$CNT" -lt 10 ]; then PART=full; fi
+            CNT=$(node -e "const c=require('./news-samara/bot/edition-check.js');const r=c.readQueueDir('./news-samara/queue','$DATE.json');if(r.state==='error')process.exit(1);console.log(r.posts)")
+            PART=$(node -e "console.log(require('./news-samara/bot/edition-check.js').planMorningPart('$DATE', Number('$CNT')))")
           fi
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
           echo "part=$PART" >> "$GITHUB_OUTPUT"
