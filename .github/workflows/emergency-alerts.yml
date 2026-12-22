@@ -49,6 +49,7 @@ jobs:
       - name: Check and publish only new emergency statuses
         env:
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
+          MAX_PUBLIC_API_KEY: ${{ secrets.MAX_PUBLIC_API_KEY }}
           NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
         run: node news-samara/bot/alerts.js --once
 

@@ -66,6 +66,19 @@ jobs:
           echo "${{ secrets.MAX_BOT_TOKEN }}" > "$RUNNER_TEMP/max-bot-token.txt"
           node -e "const fs=require('fs');const t=process.env.RUNNER_TEMP;const w=process.env.GITHUB_WORKSPACE;fs.writeFileSync(t+'/config.json',JSON.stringify({chatId:-80128864591927,tokenFile:t+'/max-bot-token.txt',caFile:w+'/news-samara/certs/russian_trusted_root_ca.pem',queueDir:w+'/news-samara/queue',stateFile:w+'/news-samara/state/state.json',hashFile:w+'/news-samara/state/sent-hashes.json',tickSeconds:15,catchUpMinutes:240,maxAttempts:3,withImages:true,signature:'',timeZone:'Europe/Samara',imageSearchProxy:'https://samara-news-cron.soft-field-7692.workers.dev/img'}))"
 
+      - name: Install browser dependencies for enabled Dzen sources
+        shell: bash
+        run: |
+          echo "NODE_PATH=$RUNNER_TEMP/dzen-browser/node_modules" >> "$GITHUB_ENV"
+          if node -e "const c=require('./news-samara/bot/source-catalog.json');process.exit((c.sources?.dzen||[]).some(s=>s.active===true&&s.url)?0:1)"; then
+            echo "Dzen sources enabled; installing isolated Playwright Chromium runtime"
+            npm install --prefix "$RUNNER_TEMP/dzen-browser" --no-audit --no-fund --no-save playwright@1.66.1
+            "$RUNNER_TEMP/dzen-browser/node_modules/.bin/playwright" install --with-deps chromium
+          else
+            echo "No active Dzen source URLs; browser installation skipped"
+          fi
+
+
       - name: Decide date and part
         id: plan
         env:
@@ -98,6 +111,7 @@ jobs:
         continue-on-error: true
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          MAX_PUBLIC_API_KEY: ${{ secrets.MAX_PUBLIC_API_KEY }}
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
           NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
