@@ -1,0 +1,41 @@
+name: MAX editorial commands
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'news-samara/editorial/request.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: max-editorial-command
+  cancel-in-progress: false
+
+jobs:
+  command:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Checkout pinned editor code from private repository
+        uses: actions/checkout@v4
+        with:
+          repository: DaLenawebs/dsh-workspace
+          ref: f6f4ef409ca685d87cf863a88724c05607aacd92
+          token: ${{ secrets.CODE_TOKEN }}
+          path: _editor_code
+          persist-credentials: false
+      - name: Validate script syntax
+        run: node --check _editor_code/news-samara/bot/max-editorial.mjs
+      - name: Execute only the specified editorial request
+        env:
+          MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
+          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
+        run: node _editor_code/news-samara/bot/max-editorial.mjs news-samara/editorial/request.json
