@@ -1,0 +1,67 @@
+name: MAX editorial access — read only
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/max-editorial-read.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: max-editorial-read
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify existing news bot channel read and permissions
+        env:
+          MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$MAX_BOT_TOKEN"
+          tmp=$(mktemp -d)
+          trap 'rm -rf -- "$tmp"' EXIT
+          base=https://platform-api2.max.ru
+          chat=-80128864591927
+          ca=news-samara/certs/russian_trusted_root_ca.pem
+          test -s "$ca"
+          get_json() {
+            local path="$1" out="$2"
+            local status
+            status=$(curl --silent --show-error --proto '=https' --connect-timeout 10 --max-time 25 \
+              --cacert "$ca" --header "Authorization: $MAX_BOT_TOKEN" \
+              --header "Accept: application/json" --output "$out" --write-out '%{http_code}' "$base$path")
+            if [ "$status" != 200 ]; then printf 'HTTP %s\n' "$status"; return 1; fi
+          }
+          get_json "/chats/$chat/members/me" "$tmp/member.json"
+          get_json "/messages?chat_id=$chat&count=15" "$tmp/posts.json"
+          python3 - "$tmp" "$chat" <<'PY'
+          import json, pathlib, sys
+          root = pathlib.Path(sys.argv[1])
+          channel = sys.argv[2]
+          member = json.loads((root / "member.json").read_text())
+          posts = json.loads((root / "posts.json").read_text())
+          if not isinstance(member, dict) or not isinstance(posts.get("messages"), list):
+              raise SystemExit("Unexpected API response")
+          allowed = {"read_all_messages", "delete", "delete_message", "write", "edit", "edit_message", "edit_link", "pin_message", "add_remove_members", "add_admins", "change_chat_info", "can_call"}
+          perms = sorted(x for x in (member.get("permissions") or []) if isinstance(x, str) and x in allowed)
+          print(json.dumps({"admin": bool(member.get("is_admin")), "owner":bool(member.get("is_owner")), "permissions": perms}, ensure_ascii=False))
+          visible = []
+          for m in posts["messages"]:
+              if str((m.get("recipient") or {}).get("chat_id")) != channel:
+                  continue
+              b = m.get("body") or {}
+              title = str(b.get("text") or "").splitlines()
+              visible.append({"mid": b.get("mid"), "timestamp": m.get("timestamp"), "title": (title[0][:180] if title else ""), "photo": any(a.get("type") == "image" for a in b.get("attachments") or [] if isinstance(a, dict)), "own": str((m.get("sender") or {}).get("user_id")) == str(member.get("user_id"))})
+          print(json.dumps({"channel_verified": channel, "count":len(visible), "posts":visible}, ensure_ascii=False))
+          if not visible: raise SystemExit("No matching channel posts verified")
+          PY
