@@ -4,14 +4,14 @@
     "58b075554fa3a8877ccb60c6c5d979c4": "AYCDlWa5ndxnd-fLLZ4Zj7PfRkxjx_cxewaN_XN-L73jXN_Cu-bM0Qk63gI0HaXdZtW5uBWD9y7gj9Yd_05ovQ-y8IJ3dUYfHl3WqGkkz1nk_gGK2hCOllH8dq50Ro5KLrtBvBr7CudRASNt46AM-m0J70cMcG_WntiEvyKaBObKZhrXIw",
     "d3154056787f77b6a4854c3e96a83d06": "AYCBlWa5ndxnd-fLLZ4ZQIc8UOBFaNBVyyaS3OIEOnT6BXlAcLRkvKpwvt-aRbdPaWNOkvkRmq6tYQ28hyvw4GfZGVjpiYUYjWq3WT-1po7VV6zF4Mrc_QG9f-ZfVLsaaolpjOSNxY0skNOcSa0abzYqNVFPgncpZXciHlZNphAE4AM",
     "d3ab0d47328d86c83852c378cedd969b": "AYCJlWa5ndxnd-fLLZ4ZEeHSjecIZRt_zUk0acX2Oyq597YE_icMd78i7HhBP0tZ69RbWiqGi1Dfdie1CrMJYgsRvigK3Fp4mX66urzP1PDGgiWf7sb5N6-erXg_iaXF0fS8Deu8fSh2KBkLaqBgdExG48ntXI23tU1xp5nHCdjhTeqNvOQ7atQKDQ",
-    "068c6312ad5b238ad97bbea5c1bb1724": "AYCBlWa5ndxnd-fLLZ4Z9BPhJDLwfZNKfB1n-r61K2DenK4I8asgBIwtweWZ57teanTT0s4i_Q9ycQ0zHAFn0EpmE2RkgvRbPZUdxY7T60tdJ3EP-R1jisb-fGBrEaSXJOGyTd9UKhBwTgzg8yp_wQiDQLQq_7uERgDfU_zE943iTLc"
+    "068c6312ad5b238ad97bbea5c1bb1724": "AYCBlWa5ndxnd-fLLZ4Z9BPhJDLwfZNKfB1n-r61K2DenK4I8asgBIwtweWZ57teanTT0s4i_Q9ycQ0zHAFn0EpmE2RkgvRbPZUdxY7T60tdJ3EP-R1jisb-fGBrEaSXJOGyTd9UKhBwTgzg8yp_wQiDQLQq_7uERgDfU_zE943iTLc",
+    "6549ec0047b9202a6bdc098b3a4c2632": "AYCBlWa5ndxnd-fLLZ4Z__RGLNevklZxBxxaScpt9J2zTM-MJs-c4q1ImLjHz3yb2c-5WOAmKW0qp3eUpWU16OViJ5N4EMivYo5zXig5OVftNcRekMLO5jKONq-vuKnoDmtrYy8aMkauWrcmhrRbTFwd-A-ZQtZdyO2Nz2JCEY9cWA4"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://i.artfile.ru/5350x3657_619785_[www.ArtFile.ru].jpg",
       "https://korusconsulting.ru/upload/resize_cache/webp/sprint.editor/8f5/e8o1wv756s8gae98u0sca05z01g2tf9o/risunok-2.webp",
       "https://god-krolika.ru/wp-content/uploads/2022/02/img-20211216102824-757-scaled.jpg",
       "https://andrey-eltsov.ru/wp-content/uploads/2020/08/samara-h7d3-vg_fs-dt6f2b8f5c2-njr_g-jf_5-8_bgf_j-g62-ddd-a-volga-v-samare-zimoj3r.jpg",
@@ -310,10 +310,10 @@
       "https://sputnik.kz/img/342/48/3424886_456:0:2104:1813_1920x0_80_0_0_333ee3436db2a37b549ae5d1587bd664.jpg",
       "https://sun9-3.vkuserphoto.ru/s/v1/ig1/3jEuvEjooZefYDBqKQjkOUmDbcXSqANHQ2qZGgSDOk5MiOgSTdS7p7qDO5Dq1x5tyAOeeQV9.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1024x768&from=bu&cs=1024x0",
       "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261221_114346.jpg",
-      "https://aif-s3.aif.ru/images/024/717/187d3a785cd4d7164d35a62ed1ad08ff.jpg"
+      "https://aif-s3.aif.ru/images/024/717/187d3a785cd4d7164d35a62ed1ad08ff.jpg",
+      "https://www.samru.ru/content/Image/News/samara_news/news2026/kupel.jpg"
     ],
     "hashes": [
-      "9e5742123e11c59ace709a21a976ee9211a52b21",
       "cc81894930af85a13c2799a3e4949304fb91b7da",
       "e88941a3052d66d333fe0c26ca00d26579945f37",
       "4dae16203c61ac861e09ae1d611b693a9e398879",
@@ -612,7 +612,8 @@
       "5bae12eefdade57d2dea7566ea236c93923c5931",
       "3d21a656b23d2999b945f5798521ca0579b62121",
       "c491316723873b6cce84b64910bb2d6f32fac212",
-      "6b943893882085efcca7e650d0503d83a2d00c87"
+      "6b943893882085efcca7e650d0503d83a2d00c87",
+      "7d00ae106c62f23d54a711f23ac41db75ed36701"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -7961,8 +7962,17 @@
         "https://tvsamara.ru/news/samarskie-kardiokhirurgi-ustranili-vrozhdyonnyi-porok-serdca-u-rebyonka-vesom-1600-grammov/",
         "https://450media.ru/rubric/obshchestvo/samarskie-kardiohirurgi-spasli-rebenka-vesom-1-6-kg-s-porokom-serdca.html"
       ]
+    },
+    {
+      "publishedAt": "2026-12-23T15:01:36.483Z",
+      "title": "На Крещение в Самаре планируют одну купель на Полевом спуске",
+      "text": "❄️ В Самаре на Крещение планируют оборудовать одну открытую купель на Волге — на набережной у Полевого спуска. Об этом 22 декабря сообщили на совещании в правительстве области.\n\nРядом хотят установить тёплые палатки для переодевания. Рождественские и крещенские службы запланированы в 85 храмах города. Точное расписание купаний пока не объявлено.\n\nФото архивное.\n\n#Самара #новости #Крещение",
+      "sources": [
+        "https://samara-news.ru/society/2026/12/22/157586.html",
+        "https://max.ru/samara24onl/AaKezZIpZy0"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798016803967
+  "lastOrdinarySentAt": 1798038096482
 }
