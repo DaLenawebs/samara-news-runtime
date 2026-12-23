@@ -1,4 +1,5 @@
 name: Test Cloudflare Worker schedule and safe health routes
+# Retests private main deploy metadata, binding preservation settings, and health-only root.
 
 on:
   pull_request:
