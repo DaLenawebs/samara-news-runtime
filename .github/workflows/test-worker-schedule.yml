@@ -30,7 +30,12 @@ jobs:
           mkdir -p news-samara/bot
           cp _code/news-samara/bot/worker.mjs news-samara/bot/
           cp _code/news-samara/bot/worker-schedule.test.mjs news-samara/bot/
-      - name: Syntax check
-        run: node --check news-samara/bot/worker.mjs
+          cp _code/news-samara/bot/_cf-deploy.js news-samara/bot/
+          cp _code/news-samara/bot/_cf-deploy3.js news-samara/bot/
+      - name: Syntax check Worker and deployment entrypoints (does not execute deploy scripts)
+        run: |
+          node --check news-samara/bot/worker.mjs
+          node --check news-samara/bot/_cf-deploy.js
+          node --check news-samara/bot/_cf-deploy3.js
       - name: Test schedule and side-effect-free health routes
         run: node --test news-samara/bot/worker-schedule.test.mjs
