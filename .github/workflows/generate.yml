@@ -136,50 +136,8 @@ jobs:
           echo "ok=$OK" >> "$GITHUB_OUTPUT"
           echo "none=$NONE" >> "$GITHUB_OUTPUT"
 
-      # Automatic image sheets are off by default. Request them manually with /review in the Telegram pult.
-      - name: Send image review to Telegram
-        if: always() && vars.TG_AUTO_IMAGE_REVIEW == 'true' && steps.preflight.outputs.status == 'built'
-        continue-on-error: true
-        env:
-          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
-          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
-        run: |
-          node news-samara/bot/review-to-tg.js "${{ steps.plan.outputs.date }}" --part "${{ steps.plan.outputs.part }}" || true
-
-      # Routine build reports are off by default. Enable only with repository variable TG_AUTO_REPORTS=true.
-      - name: Notify result
-        if: always() && vars.TG_AUTO_REPORTS == 'true'
-        continue-on-error: true
-        env:
-          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
-          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
-          STATUS: ${{ steps.preflight.outputs.status }}
-          POSTS: ${{ steps.preflight.outputs.posts }}
-          REQUESTS: ${{ steps.preflight.outputs.requests }}
-          COST: ${{ steps.preflight.outputs.cost_rub }}
-          REASON: ${{ steps.preflight.outputs.reason }}
-          IMG_OK: ${{ steps.images.outputs.ok }}
-          IMG_NONE: ${{ steps.images.outputs.none }}
-        run: |
-          node -e '
-            const s = process.env.STATUS || "unknown";
-            const posts = process.env.POSTS || "0";
-            const req = process.env.REQUESTS || "0";
-            const cost = process.env.COST || "0";
-            let text;
-            if (s === "ready") {
-              text = "☁️ Выпуск уже готов (" + posts + " постов). Повторная сборка не запускалась, 0 платных запросов.";
-            } else if (s === "built") {
-              text = "✅ Выпуск собран: " + posts + " постов, платных запросов: " + req + ", ~" + cost + " ₽." +
-                (process.env.IMG_OK ? " С картинками: " + process.env.IMG_OK + ", без картинки: " + (process.env.IMG_NONE || 0) + "." : "");
-            } else if (s === "budget") {
-              text = "⛔ Суточный лимит платной генерации исчерпан — сборка не запускалась. " + (process.env.REASON || "");
-            } else {
-              text = "⚠️ Сборка выпуска не выполнена (статус: " + s + "). " + (process.env.REASON || "") +
-                " Проверьте логи GitHub Actions.";
-            }
-            require("child_process").execFileSync(process.execPath, ["news-samara/bot/tg.js", "send", text], { stdio: "ignore" });
-          ' || true
+      # Telegram reports and image sheets are on-demand only via the Telegram pult.
+      # Do not send automatic summaries or image batches to the user's control chat.
 
       - name: Commit and push queue
         if: always()
