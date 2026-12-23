@@ -114,8 +114,7 @@ jobs:
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
           NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
-          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
-          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
+          NEWS_TG_NOTIFICATIONS: '0'
         run: |
           node news-samara/bot/run-edition.js "${{ steps.plan.outputs.date }}" \
             --part "${{ steps.plan.outputs.part }}" \
@@ -137,8 +136,9 @@ jobs:
           echo "ok=$OK" >> "$GITHUB_OUTPUT"
           echo "none=$NONE" >> "$GITHUB_OUTPUT"
 
+      # Automatic image sheets are off by default. Request them manually with /review in the Telegram pult.
       - name: Send image review to Telegram
-        if: always() && steps.preflight.outputs.status == 'built'
+        if: always() && vars.TG_AUTO_IMAGE_REVIEW == 'true' && steps.preflight.outputs.status == 'built'
         continue-on-error: true
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
@@ -146,8 +146,9 @@ jobs:
         run: |
           node news-samara/bot/review-to-tg.js "${{ steps.plan.outputs.date }}" --part "${{ steps.plan.outputs.part }}" || true
 
+      # Routine build reports are off by default. Enable only with repository variable TG_AUTO_REPORTS=true.
       - name: Notify result
-        if: always()
+        if: always() && vars.TG_AUTO_REPORTS == 'true'
         continue-on-error: true
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
