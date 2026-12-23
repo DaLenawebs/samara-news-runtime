@@ -3,14 +3,14 @@
   "images": {
     "58b075554fa3a8877ccb60c6c5d979c4": "AYCDlWa5ndxnd-fLLZ4Zj7PfRkxjx_cxewaN_XN-L73jXN_Cu-bM0Qk63gI0HaXdZtW5uBWD9y7gj9Yd_05ovQ-y8IJ3dUYfHl3WqGkkz1nk_gGK2hCOllH8dq50Ro5KLrtBvBr7CudRASNt46AM-m0J70cMcG_WntiEvyKaBObKZhrXIw",
     "d3154056787f77b6a4854c3e96a83d06": "AYCBlWa5ndxnd-fLLZ4ZQIc8UOBFaNBVyyaS3OIEOnT6BXlAcLRkvKpwvt-aRbdPaWNOkvkRmq6tYQ28hyvw4GfZGVjpiYUYjWq3WT-1po7VV6zF4Mrc_QG9f-ZfVLsaaolpjOSNxY0skNOcSa0abzYqNVFPgncpZXciHlZNphAE4AM",
-    "d3ab0d47328d86c83852c378cedd969b": "AYCJlWa5ndxnd-fLLZ4ZEeHSjecIZRt_zUk0acX2Oyq597YE_icMd78i7HhBP0tZ69RbWiqGi1Dfdie1CrMJYgsRvigK3Fp4mX66urzP1PDGgiWf7sb5N6-erXg_iaXF0fS8Deu8fSh2KBkLaqBgdExG48ntXI23tU1xp5nHCdjhTeqNvOQ7atQKDQ"
+    "d3ab0d47328d86c83852c378cedd969b": "AYCJlWa5ndxnd-fLLZ4ZEeHSjecIZRt_zUk0acX2Oyq597YE_icMd78i7HhBP0tZ69RbWiqGi1Dfdie1CrMJYgsRvigK3Fp4mX66urzP1PDGgiWf7sb5N6-erXg_iaXF0fS8Deu8fSh2KBkLaqBgdExG48ntXI23tU1xp5nHCdjhTeqNvOQ7atQKDQ",
+    "068c6312ad5b238ad97bbea5c1bb1724": "AYCBlWa5ndxnd-fLLZ4Z9BPhJDLwfZNKfB1n-r61K2DenK4I8asgBIwtweWZ57teanTT0s4i_Q9ycQ0zHAFn0EpmE2RkgvRbPZUdxY7T60tdJ3EP-R1jisb-fGBrEaSXJOGyTd9UKhBwTgzg8yp_wQiDQLQq_7uERgDfU_zE943iTLc"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://tvsamara.ru/media/news/3205-12012024.jpg",
       "https://i.artfile.ru/5350x3657_619785_[www.ArtFile.ru].jpg",
       "https://korusconsulting.ru/upload/resize_cache/webp/sprint.editor/8f5/e8o1wv756s8gae98u0sca05z01g2tf9o/risunok-2.webp",
       "https://god-krolika.ru/wp-content/uploads/2022/02/img-20211216102824-757-scaled.jpg",
@@ -309,10 +309,10 @@
       "https://sun9-70.vkuserphoto.ru/s/v1/ig2/UTfMMcjXlGgQ2RhTjSeShtQR3wX4Zk2afFHmuReW72rKMsEGRylodJuF7eTNA7mAZFKwiX0HqxOogrxeoXi2qxCQ.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,807x807&from=bu&cs=640x0",
       "https://sputnik.kz/img/342/48/3424886_456:0:2104:1813_1920x0_80_0_0_333ee3436db2a37b549ae5d1587bd664.jpg",
       "https://sun9-3.vkuserphoto.ru/s/v1/ig1/3jEuvEjooZefYDBqKQjkOUmDbcXSqANHQ2qZGgSDOk5MiOgSTdS7p7qDO5Dq1x5tyAOeeQV9.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1024x768&from=bu&cs=1024x0",
-      "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261221_114346.jpg"
+      "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261221_114346.jpg",
+      "https://aif-s3.aif.ru/images/024/717/187d3a785cd4d7164d35a62ed1ad08ff.jpg"
     ],
     "hashes": [
-      "2ba366bd568c0b2e26f464bde7564cb28d76ed3d",
       "9e5742123e11c59ace709a21a976ee9211a52b21",
       "cc81894930af85a13c2799a3e4949304fb91b7da",
       "e88941a3052d66d333fe0c26ca00d26579945f37",
@@ -611,7 +611,8 @@
       "14170ae09969da621fa92ef9ff8c685e84cdb90b",
       "5bae12eefdade57d2dea7566ea236c93923c5931",
       "3d21a656b23d2999b945f5798521ca0579b62121",
-      "c491316723873b6cce84b64910bb2d6f32fac212"
+      "c491316723873b6cce84b64910bb2d6f32fac212",
+      "6b943893882085efcca7e650d0503d83a2d00c87"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -7951,8 +7952,17 @@
         "https://tvsamara.ru/news/v-samare-v-novogodnyuyu-noch-obshestvennyi-transport-budet-rabotat-do-02-00/",
         "https://t.me/chp_samara/52839"
       ]
+    },
+    {
+      "publishedAt": "2026-12-23T09:06:43.967Z",
+      "title": "Самарские кардиохирурги помогли малышу весом 1600 граммов",
+      "text": "🩺 22 декабря стало известно об успешной операции в Самарском областном кардиодиспансере имени Полякова.\n\nРебёнок родился в ноябре с весом 1505 граммов. У него выявили врождённое сужение аорты. На 19-е сутки жизни хирурги провели операцию, не дожидаясь, пока малыш наберёт вес. Осложнений не было; затем его перевели в детскую больницу для дальнейшего выхаживания.\n\nФото тематическое.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://tvsamara.ru/news/samarskie-kardiokhirurgi-ustranili-vrozhdyonnyi-porok-serdca-u-rebyonka-vesom-1600-grammov/",
+        "https://450media.ru/rubric/obshchestvo/samarskie-kardiohirurgi-spasli-rebenka-vesom-1-6-kg-s-porokom-serdca.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798012906083
+  "lastOrdinarySentAt": 1798016803967
 }
