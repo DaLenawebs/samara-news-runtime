@@ -1,0 +1,44 @@
+name: Test Telegram pult state
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish.yml"
+      - ".github/workflows/generate.yml"
+      - ".github/workflows/test-telegram-pult.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  telegram-pult:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: DaLenawebs/dsh-workspace
+          ref: main
+          token: ${{ secrets.CODE_TOKEN }}
+          path: _code
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Copy pult code and tests
+        run: |
+          mkdir -p news-samara/bot
+          cp _code/news-samara/bot/tg.js news-samara/bot/
+          cp _code/news-samara/bot/tg.test.js news-samara/bot/
+          cp _code/news-samara/bot/journal.js news-samara/bot/
+
+      - name: Syntax check
+        run: node --check news-samara/bot/tg.js
+
+      - name: Test persistent state and quiet-mode defaults
+        run: node --test news-samara/bot/tg.test.js
