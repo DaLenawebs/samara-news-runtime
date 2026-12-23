@@ -1,0 +1,36 @@
+name: Test Cloudflare Worker schedule and safe health routes
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/test-worker-schedule.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: DaLenawebs/dsh-workspace
+          ref: main
+          token: ${{ secrets.CODE_TOKEN }}
+          path: _code
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Copy reviewed Worker source and tests
+        run: |
+          mkdir -p news-samara/bot
+          cp _code/news-samara/bot/worker.mjs news-samara/bot/
+          cp _code/news-samara/bot/worker-schedule.test.mjs news-samara/bot/
+      - name: Syntax check
+        run: node --check news-samara/bot/worker.mjs
+      - name: Test schedule and side-effect-free health routes
+        run: node --test news-samara/bot/worker-schedule.test.mjs

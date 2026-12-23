@@ -36,9 +36,16 @@ jobs:
           cp _code/news-samara/bot/tg.js news-samara/bot/
           cp _code/news-samara/bot/tg.test.js news-samara/bot/
           cp _code/news-samara/bot/journal.js news-samara/bot/
+          cp _code/news-samara/bot/worker.mjs news-samara/bot/
+          cp _code/news-samara/bot/worker-schedule.test.mjs news-samara/bot/
 
-      - name: Syntax check
-        run: node --check news-samara/bot/tg.js
+      - name: Syntax checks
+        run: |
+          node --check news-samara/bot/tg.js
+          node --check news-samara/bot/worker.mjs
 
-      - name: Test persistent state and quiet-mode defaults
+      - name: Test persistent Telegram state and quiet-mode defaults
         run: node --test news-samara/bot/tg.test.js
+
+      - name: Test Worker schedule and side-effect-free health routes
+        run: node --test news-samara/bot/worker-schedule.test.mjs
