@@ -9,14 +9,14 @@
     "549cf74dac21250ced5e49f6e2610102": "AX-VZrmd3Gd358stnhmdBzSJyZjzn-sOtqMcw1Jy_sD4RfTtm7EceDTyup77E3gX3qFGR1B9ns7I7fg_5hxRmaWZPmiB1X1Ajgz2749VILwGvU7l2wdzgCgljSsh6v4WugT2lDLvFeZ3kdwVqa5d7LXdHk42_75fK24IEjUeVvY",
     "3b3033df9291b2de44b0d262f0615930": "AYCBlWa5ndxnd-fLLZ4Zu8VqqGBkNX07iQJ_Y0TvLtKalLGEgasd6twN52hjH9N1WSl1my0W-DFjqgFGUNmquEZsm_vTlaEE-pOb7v0WFvXTRQXsXjAAz9EBU9be48Tb53OAI0kgVxinjTWo5oYgr08Ikr-WpoGsJAJvQj_UPavOc9g",
     "f4472a8a7ef0acb9ea7b394c9d94093f": "AYCHlWa5ndxnd-fLLZ4Z5UecuMTU41UpE-fe4km3OSX5pTrlvud0Vie837246hhF9Ydt5RjgmpinpbK2rcnv2nyxV7c6PxFXW0L5WSykozJJ7pfzg0VICkIL9-cgDF2MDwAz-kwl60eHi57PoG9qICVh_nTCiNz3kcVg8FkAek2Sac7E-q0rMxM",
-    "e0a0733b2cb46834c339886055773eac": "AYCBlWa5ndxnd-fLLZ4Z6Bx1x9rwYVFhZDOfOWPEQAyjEMRrtXfTRt66jher3RUryKTtTvML3g9jdGyaQS7-A3x3P4BmO1waFl-KBWjmldmrdQr8gdLtDxj8pezshHjPN6jLqWMad8jWFyVFcX6X-2fcbJxwAw9mVlW74QFqXM9-NMs"
+    "e0a0733b2cb46834c339886055773eac": "AYCBlWa5ndxnd-fLLZ4Z6Bx1x9rwYVFhZDOfOWPEQAyjEMRrtXfTRt66jher3RUryKTtTvML3g9jdGyaQS7-A3x3P4BmO1waFl-KBWjmldmrdQr8gdLtDxj8pezshHjPN6jLqWMad8jWFyVFcX6X-2fcbJxwAw9mVlW74QFqXM9-NMs",
+    "825a74e64e695f80f6c6834445aff009": "AX-VZrmd3Gd358stnhkGKb1qNfJHB7eYR8TeqmHnZd1KlJHZ7CklejatYYf1ykLPPcS2Pnb5T6MB-4GsnBBPCFyr532APGzdHgglHA_u1OqArK0YFyFRTk0xlHX-_9iFJs01bBLAkvLAsEy41nTqfGUjGgyPr-5di1LhCzMALnE"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdnn11.img.sputnik.by/img/102619/64/1026196409_294:0:2383:2089_1920x0_80_0_0_0c08648ff2a2ff96ea14ede32cba5c35.jpg",
       "https://progorodsamara.ru/userfiles/picoriginal/img-20221025142005-954.jpg",
       "https://ed-ts.ru/wp-content/uploads/2023/11/zimnij-dizel-scaled-1.jpg",
       "https://progorod76.ru/userfiles/picmedia/image-1773750084_0958.png.webp",
@@ -315,10 +315,10 @@
       "https://63.ru/html-to-img/og/L3hgydkT6fxA4fiXTH9TPw/article-id6361534-16x9.jpg?1760683878",
       "https://images.unsplash.com/photo-1757135622507-b8acba6e3d09?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
       "https://alaniatv.ru/wp-content/uploads/2026/11/photo_2022-05-18_12-28-20-2-1-1.jpg",
-      "https://unsplash.com/photos/film-reel-on-a-vintage-projector-close-up-projector-7BsVs1WozGw"
+      "https://unsplash.com/photos/film-reel-on-a-vintage-projector-close-up-projector-7BsVs1WozGw",
+      "https://63.ru/html-to-img/og/o3JUNpxtRSkTiQJKtJoqdQ/article-id5706611-16x9.jpg?1788748616"
     ],
     "hashes": [
-      "67e1e3d6e83eb9de5ae8d3a03414f63ba0cdb200",
       "873a6068b768f88bbb8b6244c1126492b3c3f1ec",
       "223df839e161e6b00bdc09029e1ff7e14bab13a9",
       "a56c75541cfbc626814d949d6bd1f5fa49b5b78b",
@@ -617,7 +617,8 @@
       "3a2a02829adf0e1747a8b4ea8969b056bc62ebfb",
       "799d603024d7e6faeaf29f1acd5e4e282dcb123b",
       "713d0237eb6c4ecf5c3d7a3392c956ecdeff7111",
-      "893b39c4aa3dac78406a94a536dfbf1c0b972450"
+      "893b39c4aa3dac78406a94a536dfbf1c0b972450",
+      "ed7627c741047c1ad82d7068705a3892d95c0b4e"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8071,8 +8072,16 @@
         "https://volga.news/article/814127.html",
         "https://samara-news.ru/other/2026/12/23/157783.html"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T14:21:24.750Z",
+      "title": "Самарские офтальмологи вернули зрение мужчине из Бразилии",
+      "text": "🩺 В областной больнице Ерошевского прооперировали пациента из Бразилии Артура Мораеса, который начал терять зрение.\n\n📄 Обследование показало катаракту, дальнозоркость и дистрофию роговицы. Сопутствующая патология роговицы повышала риск послеоперационного отёка и других осложнений.\n\n✅ Операция прошла успешно. Теперь пациент хорошо видит без очков и благодарит врачей, особенно хирурга Степана Туровского.\n\n💬 «Я теперь вижу мир совершенно в других цветах, как будто заново родился на свет», — сказал Артур Мораес.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/truekpru63/49502"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798118183756
+  "lastOrdinarySentAt": 1798122084750
 }
