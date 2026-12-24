@@ -1,14 +1,14 @@
 {
   "date": "2026-12-24",
   "images": {
-    "1849344ad601ef75d409ac546608ab55": "AYCJlWa5ndxnd-fLLZ4ZHpM7KaozP7aNqi2eCxJdlnGTBf79nAzFRd2JdKD2tMvm9jNiqBjSHKE_CfcLHDNQFX4qaPE5DT-pUUSZgJPCCCCp7ov8aJsAOLCA9Hg8MZBv_R79QbFTg5tkbucxa8KCeE6-IdpZFnROM5xb-sTZCClrjOA8d6ZW-6aFyA"
+    "1849344ad601ef75d409ac546608ab55": "AYCJlWa5ndxnd-fLLZ4ZHpM7KaozP7aNqi2eCxJdlnGTBf79nAzFRd2JdKD2tMvm9jNiqBjSHKE_CfcLHDNQFX4qaPE5DT-pUUSZgJPCCCCp7ov8aJsAOLCA9Hg8MZBv_R79QbFTg5tkbucxa8KCeE6-IdpZFnROM5xb-sTZCClrjOA8d6ZW-6aFyA",
+    "c0abb291a2b0fb0f9d8d433cf6c47503": "AYCDlWa5ndxnd-fLLZ4Z1aK7o4mHs0fBGf56miU8XeYcfiJUOrpOUCUhEcR3du5Fv2bytP2Q4Y1fmMCmu7yBRAHqNCYQMp6a1Ht4LMgmIh73-Y-y6VwQBfWHLu5_6ch1hvVFw9_4elN7aPDccAzaMsKaMtDGuPQcnWC_jQ6ndu2T37NVWg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://god-krolika.ru/wp-content/uploads/2022/02/img-20211216102824-757-scaled.jpg",
       "https://andrey-eltsov.ru/wp-content/uploads/2020/08/samara-h7d3-vg_fs-dt6f2b8f5c2-njr_g-jf_5-8_bgf_j-g62-ddd-a-volga-v-samare-zimoj3r.jpg",
       "https://cdn5.vedomosti.ru/image/2024/5x/tymgb/original-12tw.jpg",
       "https://sun9-76.vkuserphoto.ru/s/v1/ig2/3dcyb0-NAhKKRAyZNtB6Dc1ko0eY40snfUu2BpdxQZNsuk7oXDxu1PC-jddy-SaSts4jUqQI-Anv8PEuROUeuFCf.jpg?quality=95&as=32x41,48x62,72x93,108x139,160x206,240x309,360x464,480x618,540x695,640x824,720x927,1080x1391&from=bu&cs=640x0",
@@ -307,10 +307,10 @@
       "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261221_114346.jpg",
       "https://aif-s3.aif.ru/images/024/717/187d3a785cd4d7164d35a62ed1ad08ff.jpg",
       "https://www.samru.ru/content/Image/News/samara_news/news2026/kupel.jpg",
-      "https://news-samara.ru/img/20261223/f7d2e3fb6c61eccdef4d7d9022be8814_o.jpg"
+      "https://news-samara.ru/img/20261223/f7d2e3fb6c61eccdef4d7d9022be8814_o.jpg",
+      "https://sun9-44.vkuserphoto.ru/s/v1/ig2/qvKQhAwXE2s5iGv-JSvFuUfztOTJEFnSWX7m1uBUG7p5tVVCviZwoj1DeHmsG19Bt4BC69Ae1kAeTli79Y_tzJPK.jpg?quality=96&as=32x38,48x57,72x86,108x129,160x191,240x287,360x431,480x574,540x646,640x766,720x861,1080x1292,1248x1493&from=bu&cs=640x0"
     ],
     "hashes": [
-      "e88941a3052d66d333fe0c26ca00d26579945f37",
       "4dae16203c61ac861e09ae1d611b693a9e398879",
       "29b698e41a5621ec60667f3b5aed3104eccabde0",
       "94e856111b935a5efae11193464bd0d8717734f2",
@@ -609,7 +609,8 @@
       "c491316723873b6cce84b64910bb2d6f32fac212",
       "6b943893882085efcca7e650d0503d83a2d00c87",
       "7d00ae106c62f23d54a711f23ac41db75ed36701",
-      "4ebd4b737f39a9564e3c3445f816106b302303c0"
+      "4ebd4b737f39a9564e3c3445f816106b302303c0",
+      "4b5bae9fdac79147db6d1db3ba83727f7e31a796"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -7993,8 +7994,18 @@
       "sources": [
         "https://vk.com/wall-29721010_1152330"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T05:11:50.267Z",
+      "title": "Госдума одобрила увеличение лимита больничных по уходу за детьми на 30 дней",
+      "text": "🩺 23 декабря Госдума приняла в третьем чтении поправки об увеличении годового лимита оплачиваемых дней больничного по уходу за больным ребёнком на 30 дней.\n\n📄 Для детей младше 7 лет лимит составит 90 дней, при заболеваниях из специального перечня — 120 дней; от 7 до 15 лет — 75 дней; для детей с инвалидностью до 18 лет — 150 дней.\n\n📅 В документе предусмотрено вступление в силу с 1 января 2027 года. Для этого поправки ещё должны пройти оставшиеся этапы принятия закона.\n\n#Самара #новости #семья",
+      "sources": [
+        "https://m.interfax.ru/1138432",
+        "https://www.kommersant.ru/doc/9206952",
+        "https://t-j.ru/news/deti-bolnichniy-plus-30-days/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798085484322
+  "lastOrdinarySentAt": 1798089110266
 }
