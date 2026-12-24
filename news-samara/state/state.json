@@ -8,14 +8,14 @@
     "d91aa738b6c6edf10e98d68d591332bf": "AX-VZrmd3Gd358stnhkoIGZyID5CNz4zepYOq_JZs2MNv45z5f9dGCec25BYJTq847e8-owtLEVv7VOUPJvw4ima-cyHErQyDmlhMNW5QxfjPjX2PIWAJtztTETnceVgUnv3rGD2IqQ3tOVbcdZ8uXju--d0e2kuUGIVBmrZ7mM",
     "549cf74dac21250ced5e49f6e2610102": "AX-VZrmd3Gd358stnhmdBzSJyZjzn-sOtqMcw1Jy_sD4RfTtm7EceDTyup77E3gX3qFGR1B9ns7I7fg_5hxRmaWZPmiB1X1Ajgz2749VILwGvU7l2wdzgCgljSsh6v4WugT2lDLvFeZ3kdwVqa5d7LXdHk42_75fK24IEjUeVvY",
     "3b3033df9291b2de44b0d262f0615930": "AYCBlWa5ndxnd-fLLZ4Zu8VqqGBkNX07iQJ_Y0TvLtKalLGEgasd6twN52hjH9N1WSl1my0W-DFjqgFGUNmquEZsm_vTlaEE-pOb7v0WFvXTRQXsXjAAz9EBU9be48Tb53OAI0kgVxinjTWo5oYgr08Ikr-WpoGsJAJvQj_UPavOc9g",
-    "f4472a8a7ef0acb9ea7b394c9d94093f": "AYCHlWa5ndxnd-fLLZ4Z5UecuMTU41UpE-fe4km3OSX5pTrlvud0Vie837246hhF9Ydt5RjgmpinpbK2rcnv2nyxV7c6PxFXW0L5WSykozJJ7pfzg0VICkIL9-cgDF2MDwAz-kwl60eHi57PoG9qICVh_nTCiNz3kcVg8FkAek2Sac7E-q0rMxM"
+    "f4472a8a7ef0acb9ea7b394c9d94093f": "AYCHlWa5ndxnd-fLLZ4Z5UecuMTU41UpE-fe4km3OSX5pTrlvud0Vie837246hhF9Ydt5RjgmpinpbK2rcnv2nyxV7c6PxFXW0L5WSykozJJ7pfzg0VICkIL9-cgDF2MDwAz-kwl60eHi57PoG9qICVh_nTCiNz3kcVg8FkAek2Sac7E-q0rMxM",
+    "e0a0733b2cb46834c339886055773eac": "AYCBlWa5ndxnd-fLLZ4Z6Bx1x9rwYVFhZDOfOWPEQAyjEMRrtXfTRt66jher3RUryKTtTvML3g9jdGyaQS7-A3x3P4BmO1waFl-KBWjmldmrdQr8gdLtDxj8pezshHjPN6jLqWMad8jWFyVFcX6X-2fcbJxwAw9mVlW74QFqXM9-NMs"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://rsk-piter.ru/upload/filemanager/1(5).jpg",
       "https://cdnn11.img.sputnik.by/img/102619/64/1026196409_294:0:2383:2089_1920x0_80_0_0_0c08648ff2a2ff96ea14ede32cba5c35.jpg",
       "https://progorodsamara.ru/userfiles/picoriginal/img-20221025142005-954.jpg",
       "https://ed-ts.ru/wp-content/uploads/2023/11/zimnij-dizel-scaled-1.jpg",
@@ -314,10 +314,10 @@
       "https://cdn.iz.ru/sites/default/files/styles/900x506/public/news-2025-04/TASS_69140088.jpg?itok=s5aiCx_N",
       "https://63.ru/html-to-img/og/L3hgydkT6fxA4fiXTH9TPw/article-id6361534-16x9.jpg?1760683878",
       "https://images.unsplash.com/photo-1757135622507-b8acba6e3d09?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
-      "https://alaniatv.ru/wp-content/uploads/2026/11/photo_2022-05-18_12-28-20-2-1-1.jpg"
+      "https://alaniatv.ru/wp-content/uploads/2026/11/photo_2022-05-18_12-28-20-2-1-1.jpg",
+      "https://unsplash.com/photos/film-reel-on-a-vintage-projector-close-up-projector-7BsVs1WozGw"
     ],
     "hashes": [
-      "de3a2e1c7644853c159a1a499accfd612922f7ae",
       "67e1e3d6e83eb9de5ae8d3a03414f63ba0cdb200",
       "873a6068b768f88bbb8b6244c1126492b3c3f1ec",
       "223df839e161e6b00bdc09029e1ff7e14bab13a9",
@@ -616,7 +616,8 @@
       "adea1ccde88f20671a8ad24f164d64d9c3493c4e",
       "3a2a02829adf0e1747a8b4ea8969b056bc62ebfb",
       "799d603024d7e6faeaf29f1acd5e4e282dcb123b",
-      "713d0237eb6c4ecf5c3d7a3392c956ecdeff7111"
+      "713d0237eb6c4ecf5c3d7a3392c956ecdeff7111",
+      "893b39c4aa3dac78406a94a536dfbf1c0b972450"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8061,8 +8062,17 @@
         "https://t.me/news63ru/97278",
         "https://t.me/news63ru/97280"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T13:16:23.757Z",
+      "title": "В Самаре в сквере Рязанова устроят бесплатные новогодние кинопоказы",
+      "text": "🎬 В новогоднюю ночь и 1 января в сквере Эльдара Рязанова в Самаре покажут три любимые комедии режиссёра.\n\n📍 Сквер рядом с музеем Рязанова, ул. Фрунзе, 120.\n\n31 декабря, 18:00 — «Зигзаг удачи» (6+).\n1 января, 01:00 — «Карнавальная ночь» (0+).\n1 января, 18:00 — «Ирония судьбы, или С лёгким паром!» (6+).\n\nВход свободный, записываться не нужно. Фото тематическое: киноплёнка.\n\n#Самара #афиша #Новыйгод",
+      "sources": [
+        "https://volga.news/article/814127.html",
+        "https://samara-news.ru/other/2026/12/23/157783.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798114316425
+  "lastOrdinarySentAt": 1798118183756
 }
