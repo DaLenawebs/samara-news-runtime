@@ -1,12 +1,6 @@
 {
-  "date": "2026-12-23",
-  "images": {
-    "58b075554fa3a8877ccb60c6c5d979c4": "AYCDlWa5ndxnd-fLLZ4Zj7PfRkxjx_cxewaN_XN-L73jXN_Cu-bM0Qk63gI0HaXdZtW5uBWD9y7gj9Yd_05ovQ-y8IJ3dUYfHl3WqGkkz1nk_gGK2hCOllH8dq50Ro5KLrtBvBr7CudRASNt46AM-m0J70cMcG_WntiEvyKaBObKZhrXIw",
-    "d3154056787f77b6a4854c3e96a83d06": "AYCBlWa5ndxnd-fLLZ4ZQIc8UOBFaNBVyyaS3OIEOnT6BXlAcLRkvKpwvt-aRbdPaWNOkvkRmq6tYQ28hyvw4GfZGVjpiYUYjWq3WT-1po7VV6zF4Mrc_QG9f-ZfVLsaaolpjOSNxY0skNOcSa0abzYqNVFPgncpZXciHlZNphAE4AM",
-    "d3ab0d47328d86c83852c378cedd969b": "AYCJlWa5ndxnd-fLLZ4ZEeHSjecIZRt_zUk0acX2Oyq597YE_icMd78i7HhBP0tZ69RbWiqGi1Dfdie1CrMJYgsRvigK3Fp4mX66urzP1PDGgiWf7sb5N6-erXg_iaXF0fS8Deu8fSh2KBkLaqBgdExG48ntXI23tU1xp5nHCdjhTeqNvOQ7atQKDQ",
-    "068c6312ad5b238ad97bbea5c1bb1724": "AYCBlWa5ndxnd-fLLZ4Z9BPhJDLwfZNKfB1n-r61K2DenK4I8asgBIwtweWZ57teanTT0s4i_Q9ycQ0zHAFn0EpmE2RkgvRbPZUdxY7T60tdJ3EP-R1jisb-fGBrEaSXJOGyTd9UKhBwTgzg8yp_wQiDQLQq_7uERgDfU_zE943iTLc",
-    "6549ec0047b9202a6bdc098b3a4c2632": "AYCBlWa5ndxnd-fLLZ4Z__RGLNevklZxBxxaScpt9J2zTM-MJs-c4q1ImLjHz3yb2c-5WOAmKW0qp3eUpWU16OViJ5N4EMivYo5zXig5OVftNcRekMLO5jKONq-vuKnoDmtrYy8aMkauWrcmhrRbTFwd-A-ZQtZdyO2Nz2JCEY9cWA4"
-  },
+  "date": "2026-12-24",
+  "images": {},
   "noImage": {},
   "attempts": {},
   "failed": {},
@@ -7971,8 +7965,17 @@
         "https://samara-news.ru/society/2026/12/22/157586.html",
         "https://max.ru/samara24onl/AaKezZIpZy0"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T02:01:29.516Z",
+      "title": "В Утёвке возбудили дела о захвате заложников и посягательстве на жизнь силовиков: двое бойцов СОБРа ранены",
+      "text": "🔥 В Нефтегорском районе после ЧП в селе Утёвка возбудили уголовные дела о захвате заложников, посягательстве на жизнь правоохранителей и незаконном хранении взрывчатых веществ. Об этом сообщил «Ъ-Волга».\n\n📍 40-летний мужчина забаррикадировался в доме с тремя детьми и женщиной. При попытке штурма он бросил в сотрудников СОБРа предмет, похожий на гранату: двое бойцов получили осколочные ранения и были госпитализированы, один из них находился в реанимации в тяжёлом состоянии.\n\n💬 По данным SHOT, у мужчины может быть автомат. Он вышел на связь с журналистами и заявил, что дети смотрят мультфильмы и воспринимают происходящее как игру.\n\n🚒 По информации Mash, до этого мужчина дважды приходил с кувалдой к главе Утёвки и угрожал ему; по данным Baza, он работал в пожарно-спасательной части и был фигурантом уголовного дела о самовольном оставлении места службы.\n\n⚠️ Спецслужбы продолжают работать на месте, территория оцеплена. К переговорам планируют привлечь бывшую жену мужчины — она направляется в Утёвку из Самары.\n\n#Самара #Самарскаяобласть #новости #происшествия",
+      "sources": [
+        "https://max.ru/samara24onl/AaKj2H_EW6w",
+        "https://t.me/zasekinru/10558"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798038096482
+  "lastOrdinarySentAt": 1798077689516
 }
