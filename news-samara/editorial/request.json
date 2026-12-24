@@ -1,7 +1,14 @@
 {
   "version": 1,
   "chatId": "-80128864591927",
-  "mode": "read",
-  "count": 12,
-  "expiresAt": "2026-12-24T04:35:12.786Z"
+  "mode": "apply",
+  "expiresAt": "2026-12-24T04:36:36.784Z",
+  "actions": [
+    {
+      "kind": "delete",
+      "mid": "mid.ffffb71f8b7d5fc901a2a603e29b5f61",
+      "timestamp": 1798081602203,
+      "expectedPrefix": "🚒 Ранним утром 23 декабря на седьмом километре автодороги Волжский — Курумоч — «Урал» в Волжском районе столкнулись Lada ВИС-2349, Mitsubishi Lancer и Toyota RAV4."
+    }
+  ]
 }
