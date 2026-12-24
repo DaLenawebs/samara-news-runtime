@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "time": "15:00",
+      "title": "В Самаре открывается выставка «Разыскивается чудо» для детей и взрослых",
+      "eventDate": "2026-12-24",
+      "text": "✨ Куда сходить с детьми: в Самарской детской картинной галерее открывается выставка «Разыскивается чудо» (6+).\n\nВ залах особняка появится сказочный город. Здесь можно познакомиться с героями мифов, увидеть фантазийных кукол и прикоснуться к каменным грифонам и драконам.\n\n📍 Куйбышева, 139. Открытие 24 декабря в 16:30. Выставка продлится до 14 марта 2027 года. Музей сегодня работает до 20:00, касса до 19:30.\n\nСтоимость билета уточняйте в музее. Фото тематическое, не экспонат выставки.\n\n#Самара #афиша #кудасходить #дети",
+      "sources": [
+        "https://childgal.ru/",
+        "https://www.niasam.ru/obschestvo/vystavka-razyskivaetsya-chudo-otkroetsya-v-samarskom-muzee-detskaya-kartinnaya-galereya-287882.html"
+      ],
+      "imageType": "object",
+      "imageQuery": "фея сказочная фигурка тематическое фото",
+      "imageSite": "unsplash.com",
+      "imageUrl": "https://images.unsplash.com/photo-1757135622507-b8acba6e3d09?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
+      "imageFile": "news-samara/output/2026-12-24/img/2026-12-24-1500-afisha.jpg",
+      "editorialReviewed": true,
+      "skipImage": false
+    },
+    {
       "time": "16:00",
       "title": "Утевка: мать девочек едет на переговоры к захватившему заложников отцу",
       "eventDate": "2026-12-23",
