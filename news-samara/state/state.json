@@ -1,12 +1,13 @@
 {
   "date": "2026-12-24",
-  "images": {},
+  "images": {
+    "1849344ad601ef75d409ac546608ab55": "AYCJlWa5ndxnd-fLLZ4ZHpM7KaozP7aNqi2eCxJdlnGTBf79nAzFRd2JdKD2tMvm9jNiqBjSHKE_CfcLHDNQFX4qaPE5DT-pUUSZgJPCCCCp7ov8aJsAOLCA9Hg8MZBv_R79QbFTg5tkbucxa8KCeE6-IdpZFnROM5xb-sTZCClrjOA8d6ZW-6aFyA"
+  },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://korusconsulting.ru/upload/resize_cache/webp/sprint.editor/8f5/e8o1wv756s8gae98u0sca05z01g2tf9o/risunok-2.webp",
       "https://god-krolika.ru/wp-content/uploads/2022/02/img-20211216102824-757-scaled.jpg",
       "https://andrey-eltsov.ru/wp-content/uploads/2020/08/samara-h7d3-vg_fs-dt6f2b8f5c2-njr_g-jf_5-8_bgf_j-g62-ddd-a-volga-v-samare-zimoj3r.jpg",
       "https://cdn5.vedomosti.ru/image/2024/5x/tymgb/original-12tw.jpg",
@@ -305,10 +306,10 @@
       "https://sun9-3.vkuserphoto.ru/s/v1/ig1/3jEuvEjooZefYDBqKQjkOUmDbcXSqANHQ2qZGgSDOk5MiOgSTdS7p7qDO5Dq1x5tyAOeeQV9.jpg?quality=96&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1024x768&from=bu&cs=1024x0",
       "https://samaragis.ru/wp-content/uploads/2026/12/IMG_20261221_114346.jpg",
       "https://aif-s3.aif.ru/images/024/717/187d3a785cd4d7164d35a62ed1ad08ff.jpg",
-      "https://www.samru.ru/content/Image/News/samara_news/news2026/kupel.jpg"
+      "https://www.samru.ru/content/Image/News/samara_news/news2026/kupel.jpg",
+      "https://news-samara.ru/img/20261223/f7d2e3fb6c61eccdef4d7d9022be8814_o.jpg"
     ],
     "hashes": [
-      "cc81894930af85a13c2799a3e4949304fb91b7da",
       "e88941a3052d66d333fe0c26ca00d26579945f37",
       "4dae16203c61ac861e09ae1d611b693a9e398879",
       "29b698e41a5621ec60667f3b5aed3104eccabde0",
@@ -607,7 +608,8 @@
       "3d21a656b23d2999b945f5798521ca0579b62121",
       "c491316723873b6cce84b64910bb2d6f32fac212",
       "6b943893882085efcca7e650d0503d83a2d00c87",
-      "7d00ae106c62f23d54a711f23ac41db75ed36701"
+      "7d00ae106c62f23d54a711f23ac41db75ed36701",
+      "4ebd4b737f39a9564e3c3445f816106b302303c0"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -7983,8 +7985,16 @@
         "https://t.me/chp_samara/52887",
         "https://t.me/truekpru63/49499"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T04:11:24.323Z",
+      "title": "С 25 декабря на Московском шоссе откроют дублёр: 960 метров от ТЦ Metro до Северного переулка",
+      "text": "🚌 25 декабря в Самаре откроют движение по новому дублёру Московского шоссе. Дорога протяжённостью 960 метров соединит район ТЦ Metro и Северный переулок, сообщили в региональном Минтрансе.\n\n📍 Вместе с открытием изменится схема движения: заехать на дублёр можно будет с крайней правой полосы в районе Metro и поворота к ЖК «Кислород», выехать на Московское шоссе — с двух крайних левых полос, а повернуть на Северный переулок — только с крайней правой полосы дублёра.\n\n✅ В Минтрансе рассчитывают, что новая дорога поможет разгрузить Московское шоссе в часы пик и улучшит подъезд к строящемуся микрорайону на месте бывшей 94-й воинской части.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://vk.com/wall-29721010_1152330"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798081602360
+  "lastOrdinarySentAt": 1798085484322
 }
