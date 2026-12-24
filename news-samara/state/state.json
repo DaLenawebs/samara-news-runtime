@@ -6,14 +6,14 @@
     "f3241002d020a029401062e1355695a0": "AYCBlWa5ndxnd-fLLZ4ZhZj6vsT5u5sSPhhm4e8Bj73ZXDbSA4azpLggXqSd4oyjRbTTpz0cIwbKfoksbm02P1Oo0HI9T1RHZHCz71UTlvha6Eu601WcDliI3PcN6Iss3wrBWDJgL3p0_tqdM0xhqxDIRyrymBV2P32uVqVV9Ez0j10",
     "438aaa9404ee1665802780709a9d5d82": "AYCElWa5ndxnd-fLLZ4Zrt7ZA_Ihncd9JuB96rTwGygnijRcijKtrDrrcAAu1lJ2bjeFwADs0VMEGudYiGkLdtirWNXbN4jEkpgElFbtK-pmDY0tHaWMn3lolF15KcmcpctZMdsCgisDm0Z62l0Szx0YQWnS-JrwfFpyN3igaOv58vl6nJc",
     "d91aa738b6c6edf10e98d68d591332bf": "AX-VZrmd3Gd358stnhkoIGZyID5CNz4zepYOq_JZs2MNv45z5f9dGCec25BYJTq847e8-owtLEVv7VOUPJvw4ima-cyHErQyDmlhMNW5QxfjPjX2PIWAJtztTETnceVgUnv3rGD2IqQ3tOVbcdZ8uXju--d0e2kuUGIVBmrZ7mM",
-    "549cf74dac21250ced5e49f6e2610102": "AX-VZrmd3Gd358stnhmdBzSJyZjzn-sOtqMcw1Jy_sD4RfTtm7EceDTyup77E3gX3qFGR1B9ns7I7fg_5hxRmaWZPmiB1X1Ajgz2749VILwGvU7l2wdzgCgljSsh6v4WugT2lDLvFeZ3kdwVqa5d7LXdHk42_75fK24IEjUeVvY"
+    "549cf74dac21250ced5e49f6e2610102": "AX-VZrmd3Gd358stnhmdBzSJyZjzn-sOtqMcw1Jy_sD4RfTtm7EceDTyup77E3gX3qFGR1B9ns7I7fg_5hxRmaWZPmiB1X1Ajgz2749VILwGvU7l2wdzgCgljSsh6v4WugT2lDLvFeZ3kdwVqa5d7LXdHk42_75fK24IEjUeVvY",
+    "3b3033df9291b2de44b0d262f0615930": "AYCBlWa5ndxnd-fLLZ4Zu8VqqGBkNX07iQJ_Y0TvLtKalLGEgasd6twN52hjH9N1WSl1my0W-DFjqgFGUNmquEZsm_vTlaEE-pOb7v0WFvXTRQXsXjAAz9EBU9be48Tb53OAI0kgVxinjTWo5oYgr08Ikr-WpoGsJAJvQj_UPavOc9g"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://pic.rtbcdn.ru/video/2026-08-31/0b/4c/0b4c0b81d6839da1f45d84e6a82d2ee4.jpg",
       "https://musor-msk.ru/upload/iblock/a45/sneg-pridomovoy-territorii-3.jpg",
       "https://rsk-piter.ru/upload/filemanager/1(5).jpg",
       "https://cdnn11.img.sputnik.by/img/102619/64/1026196409_294:0:2383:2089_1920x0_80_0_0_0c08648ff2a2ff96ea14ede32cba5c35.jpg",
@@ -312,10 +312,10 @@
       "https://im2.kommersant.ru/Issues.photo2/REGIONS/SAMARA_News/2026/12/23/KSA_003529_00001_1_t254_123701.jpg",
       "https://sun9-64.vkuserphoto.ru/s/v1/ig2/sChKx6XepPiKbFUqJRLt6JiiwAhvC6vu1hXxnbOhcnuMA6kXXZapavCTclHogjFz3FiwboqCCB1LIyij6Grs-TWN.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,700x700&from=bu&cs=640x0",
       "https://cdn.iz.ru/sites/default/files/styles/900x506/public/news-2025-04/TASS_69140088.jpg?itok=s5aiCx_N",
-      "https://63.ru/html-to-img/og/L3hgydkT6fxA4fiXTH9TPw/article-id6361534-16x9.jpg?1760683878"
+      "https://63.ru/html-to-img/og/L3hgydkT6fxA4fiXTH9TPw/article-id6361534-16x9.jpg?1760683878",
+      "https://images.unsplash.com/photo-1757135622507-b8acba6e3d09?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000"
     ],
     "hashes": [
-      "66d214d92bd01ec5765de089d94dd77127676a56",
       "09ca285b37864fa10b345eb362a34e9894ffd92e",
       "de3a2e1c7644853c159a1a499accfd612922f7ae",
       "67e1e3d6e83eb9de5ae8d3a03414f63ba0cdb200",
@@ -614,7 +614,8 @@
       "15b017a3fa42e4e0921b3b4721843d0badac46f0",
       "35011680a2db740559b9cfcd655f23a31317cd86",
       "adea1ccde88f20671a8ad24f164d64d9c3493c4e",
-      "3a2a02829adf0e1747a8b4ea8969b056bc62ebfb"
+      "3a2a02829adf0e1747a8b4ea8969b056bc62ebfb",
+      "799d603024d7e6faeaf29f1acd5e4e282dcb123b"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8041,8 +8042,17 @@
       "sources": [
         "https://max.ru/samara24onl/AaKjoYB6Upw"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T11:06:41.886Z",
+      "title": "В Самаре открывается выставка «Разыскивается чудо» для детей и взрослых",
+      "text": "✨ Куда сходить с детьми: в Самарской детской картинной галерее открывается выставка «Разыскивается чудо» (6+).\n\nВ залах особняка появится сказочный город. Здесь можно познакомиться с героями мифов, увидеть фантазийных кукол и прикоснуться к каменным грифонам и драконам.\n\n📍 Куйбышева, 139. Открытие 24 декабря в 16:30. Выставка продлится до 14 марта 2027 года. Музей сегодня работает до 20:00, касса до 19:30.\n\nСтоимость билета уточняйте в музее. Фото тематическое, не экспонат выставки.\n\n#Самара #афиша #кудасходить #дети",
+      "sources": [
+        "https://childgal.ru/",
+        "https://www.niasam.ru/obschestvo/vystavka-razyskivaetsya-chudo-otkroetsya-v-samarskom-muzee-detskaya-kartinnaya-galereya-287882.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798106501026
+  "lastOrdinarySentAt": 1798110401885
 }
