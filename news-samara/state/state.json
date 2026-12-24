@@ -2,14 +2,14 @@
   "date": "2026-12-24",
   "images": {
     "1849344ad601ef75d409ac546608ab55": "AYCJlWa5ndxnd-fLLZ4ZHpM7KaozP7aNqi2eCxJdlnGTBf79nAzFRd2JdKD2tMvm9jNiqBjSHKE_CfcLHDNQFX4qaPE5DT-pUUSZgJPCCCCp7ov8aJsAOLCA9Hg8MZBv_R79QbFTg5tkbucxa8KCeE6-IdpZFnROM5xb-sTZCClrjOA8d6ZW-6aFyA",
-    "c0abb291a2b0fb0f9d8d433cf6c47503": "AYCDlWa5ndxnd-fLLZ4Z1aK7o4mHs0fBGf56miU8XeYcfiJUOrpOUCUhEcR3du5Fv2bytP2Q4Y1fmMCmu7yBRAHqNCYQMp6a1Ht4LMgmIh73-Y-y6VwQBfWHLu5_6ch1hvVFw9_4elN7aPDccAzaMsKaMtDGuPQcnWC_jQ6ndu2T37NVWg"
+    "c0abb291a2b0fb0f9d8d433cf6c47503": "AYCDlWa5ndxnd-fLLZ4Z1aK7o4mHs0fBGf56miU8XeYcfiJUOrpOUCUhEcR3du5Fv2bytP2Q4Y1fmMCmu7yBRAHqNCYQMp6a1Ht4LMgmIh73-Y-y6VwQBfWHLu5_6ch1hvVFw9_4elN7aPDccAzaMsKaMtDGuPQcnWC_jQ6ndu2T37NVWg",
+    "f3241002d020a029401062e1355695a0": "AYCBlWa5ndxnd-fLLZ4ZhZj6vsT5u5sSPhhm4e8Bj73ZXDbSA4azpLggXqSd4oyjRbTTpz0cIwbKfoksbm02P1Oo0HI9T1RHZHCz71UTlvha6Eu601WcDliI3PcN6Iss3wrBWDJgL3p0_tqdM0xhqxDIRyrymBV2P32uVqVV9Ez0j10"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://andrey-eltsov.ru/wp-content/uploads/2020/08/samara-h7d3-vg_fs-dt6f2b8f5c2-njr_g-jf_5-8_bgf_j-g62-ddd-a-volga-v-samare-zimoj3r.jpg",
       "https://cdn5.vedomosti.ru/image/2024/5x/tymgb/original-12tw.jpg",
       "https://sun9-76.vkuserphoto.ru/s/v1/ig2/3dcyb0-NAhKKRAyZNtB6Dc1ko0eY40snfUu2BpdxQZNsuk7oXDxu1PC-jddy-SaSts4jUqQI-Anv8PEuROUeuFCf.jpg?quality=95&as=32x41,48x62,72x93,108x139,160x206,240x309,360x464,480x618,540x695,640x824,720x927,1080x1391&from=bu&cs=640x0",
       "https://sun9-43.vkuserphoto.ru/Sr88FIUQoxvaqHoWYtAfvMYypyjXdD6rNPmHYA/AHlVfdpWdVs.jpg",
@@ -308,10 +308,10 @@
       "https://aif-s3.aif.ru/images/024/717/187d3a785cd4d7164d35a62ed1ad08ff.jpg",
       "https://www.samru.ru/content/Image/News/samara_news/news2026/kupel.jpg",
       "https://news-samara.ru/img/20261223/f7d2e3fb6c61eccdef4d7d9022be8814_o.jpg",
-      "https://sun9-44.vkuserphoto.ru/s/v1/ig2/qvKQhAwXE2s5iGv-JSvFuUfztOTJEFnSWX7m1uBUG7p5tVVCviZwoj1DeHmsG19Bt4BC69Ae1kAeTli79Y_tzJPK.jpg?quality=96&as=32x38,48x57,72x86,108x129,160x191,240x287,360x431,480x574,540x646,640x766,720x861,1080x1292,1248x1493&from=bu&cs=640x0"
+      "https://sun9-44.vkuserphoto.ru/s/v1/ig2/qvKQhAwXE2s5iGv-JSvFuUfztOTJEFnSWX7m1uBUG7p5tVVCviZwoj1DeHmsG19Bt4BC69Ae1kAeTli79Y_tzJPK.jpg?quality=96&as=32x38,48x57,72x86,108x129,160x191,240x287,360x431,480x574,540x646,640x766,720x861,1080x1292,1248x1493&from=bu&cs=640x0",
+      "https://im2.kommersant.ru/Issues.photo2/REGIONS/SAMARA_News/2026/12/23/KSA_003529_00001_1_t254_123701.jpg"
     ],
     "hashes": [
-      "4dae16203c61ac861e09ae1d611b693a9e398879",
       "29b698e41a5621ec60667f3b5aed3104eccabde0",
       "94e856111b935a5efae11193464bd0d8717734f2",
       "883002233edfab2963b38787dcf950e9d33755ce",
@@ -610,7 +610,8 @@
       "6b943893882085efcca7e650d0503d83a2d00c87",
       "7d00ae106c62f23d54a711f23ac41db75ed36701",
       "4ebd4b737f39a9564e3c3445f816106b302303c0",
-      "4b5bae9fdac79147db6d1db3ba83727f7e31a796"
+      "4b5bae9fdac79147db6d1db3ba83727f7e31a796",
+      "15b017a3fa42e4e0921b3b4721843d0badac46f0"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8004,8 +8005,16 @@
         "https://www.kommersant.ru/doc/9206952",
         "https://t-j.ru/news/deti-bolnichniy-plus-30-days/"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T06:16:22.288Z",
+      "title": "На Московском шоссе 24 декабря перекроют две полосы у Луначарского: ремонт по направлению «в город",
+      "text": "🚧 В Самаре ограничат движение на пересечении Московского шоссе и улицы Луначарского. По направлению «в город» перекроют две правые полосы — на участке будут проводить ремонтные работы.\n\n⚠️ Ограничение вводится 24 декабря. О возобновлении движения в штатном режиме сообщат дополнительно, отметили в региональном Минтрансе.\n\n🚌 Водителям стоит заранее планировать маршрут: Московское шоссе — одна из главных магистралей города, и перекрытие полос может осложнить движение в часы пик.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://max.ru/eshcho/AaKjWwRhRtk"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798089110266
+  "lastOrdinarySentAt": 1798092982287
 }
