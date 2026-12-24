@@ -10,14 +10,14 @@
     "3b3033df9291b2de44b0d262f0615930": "AYCBlWa5ndxnd-fLLZ4Zu8VqqGBkNX07iQJ_Y0TvLtKalLGEgasd6twN52hjH9N1WSl1my0W-DFjqgFGUNmquEZsm_vTlaEE-pOb7v0WFvXTRQXsXjAAz9EBU9be48Tb53OAI0kgVxinjTWo5oYgr08Ikr-WpoGsJAJvQj_UPavOc9g",
     "f4472a8a7ef0acb9ea7b394c9d94093f": "AYCHlWa5ndxnd-fLLZ4Z5UecuMTU41UpE-fe4km3OSX5pTrlvud0Vie837246hhF9Ydt5RjgmpinpbK2rcnv2nyxV7c6PxFXW0L5WSykozJJ7pfzg0VICkIL9-cgDF2MDwAz-kwl60eHi57PoG9qICVh_nTCiNz3kcVg8FkAek2Sac7E-q0rMxM",
     "e0a0733b2cb46834c339886055773eac": "AYCBlWa5ndxnd-fLLZ4Z6Bx1x9rwYVFhZDOfOWPEQAyjEMRrtXfTRt66jher3RUryKTtTvML3g9jdGyaQS7-A3x3P4BmO1waFl-KBWjmldmrdQr8gdLtDxj8pezshHjPN6jLqWMad8jWFyVFcX6X-2fcbJxwAw9mVlW74QFqXM9-NMs",
-    "825a74e64e695f80f6c6834445aff009": "AX-VZrmd3Gd358stnhkGKb1qNfJHB7eYR8TeqmHnZd1KlJHZ7CklejatYYf1ykLPPcS2Pnb5T6MB-4GsnBBPCFyr532APGzdHgglHA_u1OqArK0YFyFRTk0xlHX-_9iFJs01bBLAkvLAsEy41nTqfGUjGgyPr-5di1LhCzMALnE"
+    "825a74e64e695f80f6c6834445aff009": "AX-VZrmd3Gd358stnhkGKb1qNfJHB7eYR8TeqmHnZd1KlJHZ7CklejatYYf1ykLPPcS2Pnb5T6MB-4GsnBBPCFyr532APGzdHgglHA_u1OqArK0YFyFRTk0xlHX-_9iFJs01bBLAkvLAsEy41nTqfGUjGgyPr-5di1LhCzMALnE",
+    "2c1a0113a4a19a9d26b8ae9b8ae9e005": "AXSVZrmd3Gd358stnhnuinIpkQfotmS2rTt-ta1UMfAfGSO5MLHhEEJOUyGq7eO1gnSEsolnmpwYyCFdfBIJcovpul3h3y37ASSfWW-q9THtIPyVVToND9ZuUk1-IsGDjqX4JwFva1NUft4fsNQ3Rz4re8ww"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://progorodsamara.ru/userfiles/picoriginal/img-20221025142005-954.jpg",
       "https://ed-ts.ru/wp-content/uploads/2023/11/zimnij-dizel-scaled-1.jpg",
       "https://progorod76.ru/userfiles/picmedia/image-1773750084_0958.png.webp",
       "https://progorod58.ru/userfiles/picfullsize/img-63953-15825402249411.jpg",
@@ -316,10 +316,10 @@
       "https://images.unsplash.com/photo-1757135622507-b8acba6e3d09?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
       "https://alaniatv.ru/wp-content/uploads/2026/11/photo_2022-05-18_12-28-20-2-1-1.jpg",
       "https://unsplash.com/photos/film-reel-on-a-vintage-projector-close-up-projector-7BsVs1WozGw",
-      "https://63.ru/html-to-img/og/o3JUNpxtRSkTiQJKtJoqdQ/article-id5706611-16x9.jpg?1788748616"
+      "https://63.ru/html-to-img/og/o3JUNpxtRSkTiQJKtJoqdQ/article-id5706611-16x9.jpg?1788748616",
+      "https://63.ru/html-to-img/og/wA3fskmUKq81izwiEgyznw/article-id6842749-16x9.jpg?1771399380"
     ],
     "hashes": [
-      "873a6068b768f88bbb8b6244c1126492b3c3f1ec",
       "223df839e161e6b00bdc09029e1ff7e14bab13a9",
       "a56c75541cfbc626814d949d6bd1f5fa49b5b78b",
       "b99328627b6755a3e6678afdd05258c07bcbde63",
@@ -618,7 +618,8 @@
       "799d603024d7e6faeaf29f1acd5e4e282dcb123b",
       "713d0237eb6c4ecf5c3d7a3392c956ecdeff7111",
       "893b39c4aa3dac78406a94a536dfbf1c0b972450",
-      "ed7627c741047c1ad82d7068705a3892d95c0b4e"
+      "ed7627c741047c1ad82d7068705a3892d95c0b4e",
+      "e4d7d3b6fb7dada457993060d7d5ed55193b18be"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8080,8 +8081,16 @@
       "sources": [
         "https://t.me/truekpru63/49502"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T15:21:58.799Z",
+      "title": "В Самарской области впервые прооперировали сердце недоношенного малыша весом 1,5 кг",
+      "text": "🩺 Кардиохирурги областного кардиоцентра устранили недоношенному ребёнку врождённое сужение аорты.\n\n📍 Малыш родился на 32-й неделе беременности с весом 1505 граммов. Операцию провели на 19-е сутки жизни.\n\n✅ По данным врачей, ребёнок стал одним из самых маловесных пациентов, которым здесь оперировали магистральные сосуды.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/samara_max/23841"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798122084750
+  "lastOrdinarySentAt": 1798125718798
 }
