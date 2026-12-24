@@ -7,14 +7,14 @@
     "438aaa9404ee1665802780709a9d5d82": "AYCElWa5ndxnd-fLLZ4Zrt7ZA_Ihncd9JuB96rTwGygnijRcijKtrDrrcAAu1lJ2bjeFwADs0VMEGudYiGkLdtirWNXbN4jEkpgElFbtK-pmDY0tHaWMn3lolF15KcmcpctZMdsCgisDm0Z62l0Szx0YQWnS-JrwfFpyN3igaOv58vl6nJc",
     "d91aa738b6c6edf10e98d68d591332bf": "AX-VZrmd3Gd358stnhkoIGZyID5CNz4zepYOq_JZs2MNv45z5f9dGCec25BYJTq847e8-owtLEVv7VOUPJvw4ima-cyHErQyDmlhMNW5QxfjPjX2PIWAJtztTETnceVgUnv3rGD2IqQ3tOVbcdZ8uXju--d0e2kuUGIVBmrZ7mM",
     "549cf74dac21250ced5e49f6e2610102": "AX-VZrmd3Gd358stnhmdBzSJyZjzn-sOtqMcw1Jy_sD4RfTtm7EceDTyup77E3gX3qFGR1B9ns7I7fg_5hxRmaWZPmiB1X1Ajgz2749VILwGvU7l2wdzgCgljSsh6v4WugT2lDLvFeZ3kdwVqa5d7LXdHk42_75fK24IEjUeVvY",
-    "3b3033df9291b2de44b0d262f0615930": "AYCBlWa5ndxnd-fLLZ4Zu8VqqGBkNX07iQJ_Y0TvLtKalLGEgasd6twN52hjH9N1WSl1my0W-DFjqgFGUNmquEZsm_vTlaEE-pOb7v0WFvXTRQXsXjAAz9EBU9be48Tb53OAI0kgVxinjTWo5oYgr08Ikr-WpoGsJAJvQj_UPavOc9g"
+    "3b3033df9291b2de44b0d262f0615930": "AYCBlWa5ndxnd-fLLZ4Zu8VqqGBkNX07iQJ_Y0TvLtKalLGEgasd6twN52hjH9N1WSl1my0W-DFjqgFGUNmquEZsm_vTlaEE-pOb7v0WFvXTRQXsXjAAz9EBU9be48Tb53OAI0kgVxinjTWo5oYgr08Ikr-WpoGsJAJvQj_UPavOc9g",
+    "f4472a8a7ef0acb9ea7b394c9d94093f": "AYCHlWa5ndxnd-fLLZ4Z5UecuMTU41UpE-fe4km3OSX5pTrlvud0Vie837246hhF9Ydt5RjgmpinpbK2rcnv2nyxV7c6PxFXW0L5WSykozJJ7pfzg0VICkIL9-cgDF2MDwAz-kwl60eHi57PoG9qICVh_nTCiNz3kcVg8FkAek2Sac7E-q0rMxM"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://musor-msk.ru/upload/iblock/a45/sneg-pridomovoy-territorii-3.jpg",
       "https://rsk-piter.ru/upload/filemanager/1(5).jpg",
       "https://cdnn11.img.sputnik.by/img/102619/64/1026196409_294:0:2383:2089_1920x0_80_0_0_0c08648ff2a2ff96ea14ede32cba5c35.jpg",
       "https://progorodsamara.ru/userfiles/picoriginal/img-20221025142005-954.jpg",
@@ -313,10 +313,10 @@
       "https://sun9-64.vkuserphoto.ru/s/v1/ig2/sChKx6XepPiKbFUqJRLt6JiiwAhvC6vu1hXxnbOhcnuMA6kXXZapavCTclHogjFz3FiwboqCCB1LIyij6Grs-TWN.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,700x700&from=bu&cs=640x0",
       "https://cdn.iz.ru/sites/default/files/styles/900x506/public/news-2025-04/TASS_69140088.jpg?itok=s5aiCx_N",
       "https://63.ru/html-to-img/og/L3hgydkT6fxA4fiXTH9TPw/article-id6361534-16x9.jpg?1760683878",
-      "https://images.unsplash.com/photo-1757135622507-b8acba6e3d09?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000"
+      "https://images.unsplash.com/photo-1757135622507-b8acba6e3d09?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
+      "https://alaniatv.ru/wp-content/uploads/2026/11/photo_2022-05-18_12-28-20-2-1-1.jpg"
     ],
     "hashes": [
-      "09ca285b37864fa10b345eb362a34e9894ffd92e",
       "de3a2e1c7644853c159a1a499accfd612922f7ae",
       "67e1e3d6e83eb9de5ae8d3a03414f63ba0cdb200",
       "873a6068b768f88bbb8b6244c1126492b3c3f1ec",
@@ -615,7 +615,8 @@
       "35011680a2db740559b9cfcd655f23a31317cd86",
       "adea1ccde88f20671a8ad24f164d64d9c3493c4e",
       "3a2a02829adf0e1747a8b4ea8969b056bc62ebfb",
-      "799d603024d7e6faeaf29f1acd5e4e282dcb123b"
+      "799d603024d7e6faeaf29f1acd5e4e282dcb123b",
+      "713d0237eb6c4ecf5c3d7a3392c956ecdeff7111"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8051,8 +8052,17 @@
         "https://childgal.ru/",
         "https://www.niasam.ru/obschestvo/vystavka-razyskivaetsya-chudo-otkroetsya-v-samarskom-muzee-detskaya-kartinnaya-galereya-287882.html"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T12:11:56.426Z",
+      "title": "Утевка: мать девочек едет на переговоры к захватившему заложников отцу",
+      "text": "🚨 Мать двух девочек, которых больше суток удерживает в заложниках собственный отец в Утёвке, едет на переговоры.\n\n👨‍👧‍👧 У бывших супругов две общие дочери — 4 и 7 лет. После развода в 2024 году Владимир забрал детей к себе.\n\n💬 По данным Mash, мужчина вышел на связь с журналистами: по его словам, дети смотрят мультфильмы и воспринимают происходящее как игру. В доме также находится женщина.\n\n🔫 Ранее сообщалось, что при попытке штурма 40-летний мужчина ранил двух бойцов СОБРа; возбуждены уголовные дела о захвате заложников и посягательстве на жизнь правоохранителей.\n\n#Самара #Самарскаяобласть #новости #происшествия",
+      "sources": [
+        "https://t.me/news63ru/97278",
+        "https://t.me/news63ru/97280"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798110401885
+  "lastOrdinarySentAt": 1798114316425
 }
