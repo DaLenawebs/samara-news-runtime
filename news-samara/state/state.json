@@ -14,14 +14,14 @@
     "2c1a0113a4a19a9d26b8ae9b8ae9e005": "AXSVZrmd3Gd358stnhnuinIpkQfotmS2rTt-ta1UMfAfGSO5MLHhEEJOUyGq7eO1gnSEsolnmpwYyCFdfBIJcovpul3h3y37ASSfWW-q9THtIPyVVToND9ZuUk1-IsGDjqX4JwFva1NUft4fsNQ3Rz4re8ww",
     "c56923fefc97cb009ab2ee9ffe7ed005": "AXSVZrmd3Gd358stnhm5AR715CqqBsS523f6rF8kgAcGT56LbG4_r9N9ZZpm-Q8_kxA6ehP7du3aKnHoDqenXLXmQRFnssi4lksWnYdLw1Lp6yJq8C6qq5UgGtP9QOkzk1diU460JC2R9pSa0jhFCcpmXsT_",
     "4c6d79e8af5bb39460b0bb3e373fedc9": "AXSVZrmd3Gd358stnhnA40PrdrW5Jij6XjhvvvpKctCFAHza8pEJSm_ZRlKxImPN4d608uj4Rcmj5kU-1ozKgBynYQav3t7C0A9vTOBBect3JKEfmPd3onykR1RaCxXHCJ5GJ5UZnP0Pzbiu4e_thCOAd-Td",
-    "afce51559c17ba9a0e74a690c72d749b": "AYCDlWa5ndxnd-fLLZ4ZqDQV7tPJzvJtVxAOZLqNw9Pn1ML7zmvYT_jBzd_9T3q3ux1NmPpMJXmCUgYqGXEq5HWETbXBbluPYxtl4iBL0xJ9solIM0ilYIeGXd38gslGvtpE8k1iQ6OVme_UtQgZWeuVyUP7Uj7UMKklEGJztHO1dgcFCQ"
+    "afce51559c17ba9a0e74a690c72d749b": "AYCDlWa5ndxnd-fLLZ4ZqDQV7tPJzvJtVxAOZLqNw9Pn1ML7zmvYT_jBzd_9T3q3ux1NmPpMJXmCUgYqGXEq5HWETbXBbluPYxtl4iBL0xJ9solIM0ilYIeGXd38gslGvtpE8k1iQ6OVme_UtQgZWeuVyUP7Uj7UMKklEGJztHO1dgcFCQ",
+    "0dc88edaba60494b9aafb3745f8d3647": "AYCBlWa5ndxnd-fLLZ4ZL_9aZ0sSfuy_GlgjTY1KmYnBd30UUbfwCGUqzjDWvbFEA-68CX6vL4Ojv730axWb_-CshHUAfrA_POAD622OdO4OcljskseWMaFgwC0fKlxVL-g0dwysMYIOqTGu91RW1UD-mUa7zuliIQgPFBcTVci90WI"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.gov.spb.ru/static/writable/mediact/photo/2021/08/07/A54I7773.jpg",
       "https://aif-s3.aif.ru/images/031/636/179fbda01acb5147696b6ad6d7973afb.JPG",
       "https://radiokp.ru/sites/default/files/2020-02/2833152oxxh.jpg",
       "https://aif-s3.aif.ru/images/048/933/3af4bc05d7b36f55646454aaeae1f2b9.webp",
@@ -320,10 +320,10 @@
       "https://63.ru/html-to-img/og/wA3fskmUKq81izwiEgyznw/article-id6842749-16x9.jpg?1771399380",
       "https://vesti-yamal.ru/i/92/92f6762a8a15c35033b2df343d37fb59.jpeg",
       "https://63.ru/html-to-img/og/76d6feJRBuAwTWYhAiU04A/article-id2594788-16x9.jpg?1730456022",
-      "https://unsplash.com/photos/a-person-holding-a-car-key-in-their-hand-RL5ThSy5LR0"
+      "https://unsplash.com/photos/a-person-holding-a-car-key-in-their-hand-RL5ThSy5LR0",
+      "https://toggazeta.ru/wp-content/uploads/2022/11/photo_2022-11-10_15-42-21.jpg"
     ],
     "hashes": [
-      "f5c9adf3490181d4e3aff95cabf0c9e6d0b4adfc",
       "49b1335ccb7c925afc26be7e8a014680d428ab80",
       "613485f5067c09b196b4d401b364dc5f1e9b8746",
       "d4d38576e20faefaf376300613cc1e8470252fda",
@@ -622,7 +622,8 @@
       "e4d7d3b6fb7dada457993060d7d5ed55193b18be",
       "3c744f2e493f9f497c56b7e8c39f11a8d4cb2653",
       "72d156106ee272df8c75096b3be2ee991e1f9982",
-      "aadf77de823c44bf8741f454e686da3f0b20ed62"
+      "aadf77de823c44bf8741f454e686da3f0b20ed62",
+      "7c3e3bf5dc8f1bbe83fde17273605bf13af4d162"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8118,8 +8119,16 @@
         "https://tvsamara.ru/news/v-samarskoi-oblasti-reo-gosavtoinspekcii-na-prazdnikakh-budut-rabotat-tolko-5-i-9-yanvarya/",
         "https://samara-news.ru/incident/2026/12/23/157811.html"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T19:36:44.483Z",
+      "title": "В Самарской области за 2026 год высадили более 5 миллионов сеянцев на площади почти 940 гектаров",
+      "text": "🌲 В 2026 году по нацпроекту «Экологическое благополучие» самарские лесоводы высадили в лес более 5 миллионов сеянцев. Площадь лесовосстановления — почти 940 гектаров.\n\n📄 Более 20 тонн семян, заготовленных в этом году, направили на лесосеменную станцию. В лаборатории проверили каждую партию: проращивали на аппарате, тестировали на грибы и паразитов, определяли жизнеспособность и класс качества.\n\n✅ После экспертизы семена получают «паспорт» — документ с результатами проверки. В питомники попадают только проверенные семена, из которых вырастут крепкие сеянцы для высадки в лесной фонд.\n\n#Самара #Самарскаяобласть #новости #экология",
+      "sources": [
+        "https://vk.com/wall-168134633_10366"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798137385100
+  "lastOrdinarySentAt": 1798141004482
 }
