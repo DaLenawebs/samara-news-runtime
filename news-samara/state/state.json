@@ -5,14 +5,14 @@
     "c0abb291a2b0fb0f9d8d433cf6c47503": "AYCDlWa5ndxnd-fLLZ4Z1aK7o4mHs0fBGf56miU8XeYcfiJUOrpOUCUhEcR3du5Fv2bytP2Q4Y1fmMCmu7yBRAHqNCYQMp6a1Ht4LMgmIh73-Y-y6VwQBfWHLu5_6ch1hvVFw9_4elN7aPDccAzaMsKaMtDGuPQcnWC_jQ6ndu2T37NVWg",
     "f3241002d020a029401062e1355695a0": "AYCBlWa5ndxnd-fLLZ4ZhZj6vsT5u5sSPhhm4e8Bj73ZXDbSA4azpLggXqSd4oyjRbTTpz0cIwbKfoksbm02P1Oo0HI9T1RHZHCz71UTlvha6Eu601WcDliI3PcN6Iss3wrBWDJgL3p0_tqdM0xhqxDIRyrymBV2P32uVqVV9Ez0j10",
     "438aaa9404ee1665802780709a9d5d82": "AYCElWa5ndxnd-fLLZ4Zrt7ZA_Ihncd9JuB96rTwGygnijRcijKtrDrrcAAu1lJ2bjeFwADs0VMEGudYiGkLdtirWNXbN4jEkpgElFbtK-pmDY0tHaWMn3lolF15KcmcpctZMdsCgisDm0Z62l0Szx0YQWnS-JrwfFpyN3igaOv58vl6nJc",
-    "d91aa738b6c6edf10e98d68d591332bf": "AX-VZrmd3Gd358stnhkoIGZyID5CNz4zepYOq_JZs2MNv45z5f9dGCec25BYJTq847e8-owtLEVv7VOUPJvw4ima-cyHErQyDmlhMNW5QxfjPjX2PIWAJtztTETnceVgUnv3rGD2IqQ3tOVbcdZ8uXju--d0e2kuUGIVBmrZ7mM"
+    "d91aa738b6c6edf10e98d68d591332bf": "AX-VZrmd3Gd358stnhkoIGZyID5CNz4zepYOq_JZs2MNv45z5f9dGCec25BYJTq847e8-owtLEVv7VOUPJvw4ima-cyHErQyDmlhMNW5QxfjPjX2PIWAJtztTETnceVgUnv3rGD2IqQ3tOVbcdZ8uXju--d0e2kuUGIVBmrZ7mM",
+    "549cf74dac21250ced5e49f6e2610102": "AX-VZrmd3Gd358stnhmdBzSJyZjzn-sOtqMcw1Jy_sD4RfTtm7EceDTyup77E3gX3qFGR1B9ns7I7fg_5hxRmaWZPmiB1X1Ajgz2749VILwGvU7l2wdzgCgljSsh6v4WugT2lDLvFeZ3kdwVqa5d7LXdHk42_75fK24IEjUeVvY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-43.vkuserphoto.ru/Sr88FIUQoxvaqHoWYtAfvMYypyjXdD6rNPmHYA/AHlVfdpWdVs.jpg",
       "https://pic.rtbcdn.ru/video/2026-08-31/0b/4c/0b4c0b81d6839da1f45d84e6a82d2ee4.jpg",
       "https://musor-msk.ru/upload/iblock/a45/sneg-pridomovoy-territorii-3.jpg",
       "https://rsk-piter.ru/upload/filemanager/1(5).jpg",
@@ -311,10 +311,10 @@
       "https://sun9-44.vkuserphoto.ru/s/v1/ig2/qvKQhAwXE2s5iGv-JSvFuUfztOTJEFnSWX7m1uBUG7p5tVVCviZwoj1DeHmsG19Bt4BC69Ae1kAeTli79Y_tzJPK.jpg?quality=96&as=32x38,48x57,72x86,108x129,160x191,240x287,360x431,480x574,540x646,640x766,720x861,1080x1292,1248x1493&from=bu&cs=640x0",
       "https://im2.kommersant.ru/Issues.photo2/REGIONS/SAMARA_News/2026/12/23/KSA_003529_00001_1_t254_123701.jpg",
       "https://sun9-64.vkuserphoto.ru/s/v1/ig2/sChKx6XepPiKbFUqJRLt6JiiwAhvC6vu1hXxnbOhcnuMA6kXXZapavCTclHogjFz3FiwboqCCB1LIyij6Grs-TWN.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,700x700&from=bu&cs=640x0",
-      "https://cdn.iz.ru/sites/default/files/styles/900x506/public/news-2025-04/TASS_69140088.jpg?itok=s5aiCx_N"
+      "https://cdn.iz.ru/sites/default/files/styles/900x506/public/news-2025-04/TASS_69140088.jpg?itok=s5aiCx_N",
+      "https://63.ru/html-to-img/og/L3hgydkT6fxA4fiXTH9TPw/article-id6361534-16x9.jpg?1760683878"
     ],
     "hashes": [
-      "883002233edfab2963b38787dcf950e9d33755ce",
       "66d214d92bd01ec5765de089d94dd77127676a56",
       "09ca285b37864fa10b345eb362a34e9894ffd92e",
       "de3a2e1c7644853c159a1a499accfd612922f7ae",
@@ -613,7 +613,8 @@
       "4b5bae9fdac79147db6d1db3ba83727f7e31a796",
       "15b017a3fa42e4e0921b3b4721843d0badac46f0",
       "35011680a2db740559b9cfcd655f23a31317cd86",
-      "adea1ccde88f20671a8ad24f164d64d9c3493c4e"
+      "adea1ccde88f20671a8ad24f164d64d9c3493c4e",
+      "3a2a02829adf0e1747a8b4ea8969b056bc62ebfb"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8032,8 +8033,16 @@
       "sources": [
         "https://vk.com/wall-40227415_102921"
       ]
+    },
+    {
+      "publishedAt": "2026-12-24T10:01:41.026Z",
+      "title": "В Чапаевске женщина получила 14 лет колонии за убийство отца и нападение на мать",
+      "text": "⚖️ В Чапаевске 44-летнюю местную жительницу приговорили к 14 годам колонии общего режима за убийство отца и нападение на мать. Преступление произошло в ноябре 2025 года.\n\n📄 Женщина напала с ножом на родителей. Она нанесла пожилой матери не менее шести ударов.\n\n😔 Отец попытался защитить жену, но получил два ножевых ранения в живот и скончался на месте. Пенсионерка выжила, несмотря на полученные травмы.\n\n✅ Чапаевский городской суд признал женщину виновной и назначил наказание.\n\n#Самара #Самарскаяобласть #новости #криминал",
+      "sources": [
+        "https://max.ru/samara24onl/AaKjoYB6Upw"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798102886612
+  "lastOrdinarySentAt": 1798106501026
 }
