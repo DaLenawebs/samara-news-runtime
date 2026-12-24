@@ -31,6 +31,23 @@
       "imageSite": ""
     },
     {
+      "time": "17:00",
+      "title": "В Самаре в сквере Рязанова устроят бесплатные новогодние кинопоказы",
+      "eventDate": "2026-12-23",
+      "text": "🎬 В новогоднюю ночь и 1 января в сквере Эльдара Рязанова в Самаре покажут три любимые комедии режиссёра.\n\n📍 Сквер рядом с музеем Рязанова, ул. Фрунзе, 120.\n\n31 декабря, 18:00 — «Зигзаг удачи» (6+).\n1 января, 01:00 — «Карнавальная ночь» (0+).\n1 января, 18:00 — «Ирония судьбы, или С лёгким паром!» (6+).\n\nВход свободный, записываться не нужно. Фото тематическое: киноплёнка.\n\n#Самара #афиша #Новыйгод",
+      "sources": [
+        "https://volga.news/article/814127.html",
+        "https://samara-news.ru/other/2026/12/23/157783.html"
+      ],
+      "imageType": "object",
+      "imageQuery": "кинопленка старый кинопроектор",
+      "imageSite": "unsplash.com",
+      "imageUrl": "https://unsplash.com/photos/film-reel-on-a-vintage-projector-close-up-projector-7BsVs1WozGw",
+      "imageFile": "news-samara/output/2026-12-24/img/2026-12-24-1700-cinema.jpg",
+      "editorialReviewed": true,
+      "skipImage": false
+    },
+    {
       "time": "18:00",
       "title": "Самарские офтальмологи вернули зрение мужчине из Бразилии",
       "eventDate": "2026-12-23",
@@ -86,6 +103,23 @@
       "imageSite": "",
       "imageUrl": "https://63.ru/html-to-img/og/76d6feJRBuAwTWYhAiU04A/article-id2594788-16x9.jpg?1730456022",
       "imageFile": "news-samara/output/2026-12-24/img/2026-12-24-2100.jpg"
+    },
+    {
+      "time": "22:00",
+      "title": "В новогодние каникулы регистрационно-экзаменационные отделения ГАИ примут самарцев только 5 и 9 января",
+      "eventDate": "2026-12-23",
+      "text": "🚘 Если планируете оформить машину или заменить водительское удостоверение на каникулах, учтите праздничный график РЭО Госавтоинспекции Самарской области.\n\n📅 5 января — с 09:00 до 18:00.\n📅 9 января — с 08:00 до 17:00.\n\nС 11 января отделения возвращаются к обычному режиму. Визит лучше запланировать заранее.\n\nФото тематическое.\n\n#Самара #Новости #Авто",
+      "sources": [
+        "https://tvsamara.ru/news/v-samarskoi-oblasti-reo-gosavtoinspekcii-na-prazdnikakh-budut-rabotat-tolko-5-i-9-yanvarya/",
+        "https://samara-news.ru/incident/2026/12/23/157811.html"
+      ],
+      "imageType": "object",
+      "imageQuery": "ключ от автомобиля в руке",
+      "imageSite": "unsplash.com",
+      "imageUrl": "https://unsplash.com/photos/a-person-holding-a-car-key-in-their-hand-RL5ThSy5LR0",
+      "imageFile": "news-samara/output/2026-12-24/img/2026-12-24-2200-reo.jpg",
+      "editorialReviewed": true,
+      "skipImage": false
     },
     {
       "time": "23:00",
