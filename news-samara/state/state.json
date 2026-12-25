@@ -6,14 +6,14 @@
     "88da68a80df437dfd7316f00e2b26841": "AYCBlWa5ndxnd-fLLZ4ZS9yC0yd987efyevEonzrvnUrm6S1R5OX92G2U01NdOfNTqOhynaMkpQkB7GFv3DhYJ_MFPEwuASK2id9b3eb-O8tDnPkht2PCFiD5C3QKl3myGBR0_kwSDwR3ECdg0bvcLa22bnUWPxZfspn5sGovOU0Fag",
     "195ff8d717dda1c5a29ed41e3d15b4e8": "AYCBlWa5ndxnd-fLLZ4ZJ3zrc76278GFUKdaRjEF1oCYMvJVLaSMPi5Xxc1_vzYrllDazLny4M8BVa4Gw4JJmCMR8o5NuzSSU07WWY4Ul5I6dTgmTYvNO9fS0Si0h7jCY0vmWKzbyUJvd3PYS2p6lNvZf874VWjiL3WKM23vMp8s2l0",
     "8700bef19774b6db615ec67d1af75f7b": "AYCBlWa5ndxnd-fLLZ4Z7B4s3SS46VNATzlPEvYhzx0Znif-FDoLIbZC4jTl0EMqRSgXACrQDx6h7SZ0SFi6qTZe-bKB22K4jq3ktBh0-BcGrWbrQ09BUYFCfvgRLB3MtrRerO_NtnjXecA8jSiEWYuSL1TKT2vke0NO30Cpw9m3g-U",
-    "683e7d376af60a845853365b02dabdca": "AYCBlWa5ndxnd-fLLZ4ZGtMFv7eeo7gdw7dMN7R5YRPVz9mVTgxv_YVhFpnZWayArKnaUQJ14S3Of3ISW-lNviTEJGIqyzKSg2g0bZj7arHU-qhi1QG08Y46ZBcRT2M4Q1sf4hvAsO8r92hlmvjMI70z6XeZK3xrAacsWBT35Krsh6o"
+    "683e7d376af60a845853365b02dabdca": "AYCBlWa5ndxnd-fLLZ4ZGtMFv7eeo7gdw7dMN7R5YRPVz9mVTgxv_YVhFpnZWayArKnaUQJ14S3Of3ISW-lNviTEJGIqyzKSg2g0bZj7arHU-qhi1QG08Y46ZBcRT2M4Q1sf4hvAsO8r92hlmvjMI70z6XeZK3xrAacsWBT35Krsh6o",
+    "857150900fedcfeb8f6c5631079aa89b": "AYCBlWa5ndxnd-fLLZ4ZBSIM2f4k9KV1Dr0jU-ZrQZZe0gLcBNTeI0U6bP44ur3Mp5cHxalbnhOjYwQ0v790K-Ud-rh9uyY4AGfJnSyXiKQe5kfvmJ6-WK4D1VLD9J7KgqxZS0doL8wb9uz5lvAGgfbSU5WhPoVjjw-IA9TMttrDvhA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://gorodovoy.ru/upload/upload/news/455588827404.jpg",
       "https://icdn.lenta.ru/images/2025/12/24/19/20251224193956859/original_6732d37da1e11a3c7ae9bbdd690ee05d.jpg",
       "https://files.pravda-nn.ru/2023/07/volgaenergo_remont-_13.07.23.jpg",
       "https://static.life.ru/posts/2017/06/1020837/227320a08df7d3ae5096b7bf8a734eb6.jpg",
@@ -312,10 +312,10 @@
       "https://img-fotki.yandex.ru/get/167717/7882684.41/0_ae5d0_c3168896_orig.jpg",
       "https://sgpress.ru/wp-content/uploads/2024/11/5309940893966525172-1024x682.jpg",
       "https://st.volga.news/image/w1300/h900/max/5ecd04c2-9b71-45eb-ae81-018cb82c9391.jpg",
-      "https://r4.mt.ru/r2/photo2014/20031900111-0/jpg/bp.jpeg"
+      "https://r4.mt.ru/r2/photo2014/20031900111-0/jpg/bp.jpeg",
+      "https://progorodsamara.ru/userfiles/picoriginal/img-20221010153605-865.jpg"
     ],
     "hashes": [
-      "c2c4574ae5a50876ba006b5878fde52cfdfd6c9b",
       "4f8375daf1f60be01ddb7aebef5a6c8c6e4a71c2",
       "3d6f3062fa8feb9c994e825d3e62ceba81bbc5d1",
       "dd4020f4584bf2dcd8878630238387659398676b",
@@ -614,7 +614,8 @@
       "75eafb82e796f5dfe1bff8de5201c96fc8ca033a",
       "f0c02566b407de1fd1058c29702bc3b6287d04a5",
       "121c442ca481d39aae7e94384ddc8a1fbc2c7cdd",
-      "c2857da5ccb7ce76aeda8392d97dbd198be549a3"
+      "c2857da5ccb7ce76aeda8392d97dbd198be549a3",
+      "fbff9c2b3f8fc523022d507a24af9ffc93c9bf3a"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8171,8 +8172,16 @@
         "https://t.me/news63ru/97332",
         "https://t.me/truekpru63/49545"
       ]
+    },
+    {
+      "publishedAt": "2026-12-25T09:16:44.272Z",
+      "title": "В Самарской кирхе прошла рождественская служба с органом и хором",
+      "text": "✨ В Евангелическо-лютеранской церкви Святого Георга в Самаре состоялось праздничное богослужение сочельника. В программе — орган и хор, дети и подростки показали традиционную рождественскую сценку, читались библейские тексты.\n\n📍 Перед началом службы зачитали обращение губернатора Самарской области Вячеслава Федорищева.\n\n🕯 В финале каждый присутствующий мог зажечь свою свечу и вместе со всеми спеть «Тихую ночь».\n\n#Самара #Самарскаяобласть #новости #афиша",
+      "sources": [
+        "https://t.me/gtrksamara/77599"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798186308253
+  "lastOrdinarySentAt": 1798190204272
 }
