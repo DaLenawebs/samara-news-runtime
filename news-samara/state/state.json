@@ -2,14 +2,14 @@
   "date": "2026-12-25",
   "images": {
     "3f1473034ff2f3ac9df4917a3acb6485": "AYCBlWa5ndxnd-fLLZ4Z3xYkM4hYh6j6kIOg6tdeZoZGsROnCI297xdc92DEHhU7nEAhfnxY_mpHQhH6tSyUjQcBeLka8MuJ5E-5Ruba9HSJeNHlPdte6s7jQq727soZ8cn6w5cF1LWhG8s9_2vg_98koDJT4cfQfUjLiFZsHAClckY",
-    "5cc5b670bc81d764e5de0e824d235da3": "AYCJlWa5ndxnd-fLLZ4Z2Cj8t_4I5846WX2ycBX7ciz1JWtcRkZXJf54ifGHhAS3SVAchECRKuZLy5DIu7xs3y7cVja6RZs5rUfCt9cJK6v74PWiaQozvUQAYvEz-FbA-0JOO4fO_XWn89W331WI9HadeS1wCGCa7eTZzKyW2PfIQ9tVNfmKQy4New"
+    "5cc5b670bc81d764e5de0e824d235da3": "AYCJlWa5ndxnd-fLLZ4Z2Cj8t_4I5846WX2ycBX7ciz1JWtcRkZXJf54ifGHhAS3SVAchECRKuZLy5DIu7xs3y7cVja6RZs5rUfCt9cJK6v74PWiaQozvUQAYvEz-FbA-0JOO4fO_XWn89W331WI9HadeS1wCGCa7eTZzKyW2PfIQ9tVNfmKQy4New",
+    "88da68a80df437dfd7316f00e2b26841": "AYCBlWa5ndxnd-fLLZ4ZS9yC0yd987efyevEonzrvnUrm6S1R5OX92G2U01NdOfNTqOhynaMkpQkB7GFv3DhYJ_MFPEwuASK2id9b3eb-O8tDnPkht2PCFiD5C3QKl3myGBR0_kwSDwR3ECdg0bvcLa22bnUWPxZfspn5sGovOU0Fag"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/048/933/3af4bc05d7b36f55646454aaeae1f2b9.webp",
       "https://cdn.radiosputnik.ru/images/154824/09/1548240978_0:161:3070:1888_1920x0_80_0_0_a1f6f0a7fbbeec9c42b820b4b404bf88.jpg",
       "https://aif-s3.aif.ru/images/026/804/381599c9a10d5c89d95df843292e2f28.jpg",
       "https://senatinform.ru/upload/sprint.editor/705/qil3smzl33249d5jlowvygn8wboxblpv.jpg",
@@ -308,10 +308,10 @@
       "https://unsplash.com/photos/a-person-holding-a-car-key-in-their-hand-RL5ThSy5LR0",
       "https://toggazeta.ru/wp-content/uploads/2022/11/photo_2022-11-10_15-42-21.jpg",
       "https://news-samara.ru/img/20261224/570a30b0323f0f18606b34ae2610de74_o.jpg",
-      "https://api.cdn.sgpress.ru/sgpress/2026/12/15-1.jpg"
+      "https://api.cdn.sgpress.ru/sgpress/2026/12/15-1.jpg",
+      "https://img-fotki.yandex.ru/get/167717/7882684.41/0_ae5d0_c3168896_orig.jpg"
     ],
     "hashes": [
-      "d4d38576e20faefaf376300613cc1e8470252fda",
       "5fe18dc07b35369346d96a5b07c8698696306013",
       "c7d891a434d2d140eeee7b59ed553c06e05c24f3",
       "c4155ad207e881122d6d82bc138c88593419d4e8",
@@ -610,7 +610,8 @@
       "aadf77de823c44bf8741f454e686da3f0b20ed62",
       "7c3e3bf5dc8f1bbe83fde17273605bf13af4d162",
       "755f83e3b215dde08b2403bc164ae8d44a6762e1",
-      "cf3758a036cf8f878f48d554c49e06a85d624c74"
+      "cf3758a036cf8f878f48d554c49e06a85d624c74",
+      "75eafb82e796f5dfe1bff8de5201c96fc8ca033a"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8132,8 +8133,16 @@
         "https://t.me/gtrksamara/77589",
         "https://max.ru/id6315800812_gos/AaKn4XdYGhk"
       ]
+    },
+    {
+      "publishedAt": "2026-12-25T04:11:52.476Z",
+      "title": "Волжский Утёс в Шигонском районе подключили к 4G: связь для двух тысяч жителей",
+      "text": "📡 В поселке Волжский Утёс Шигонского района запустили новую отечественную базовую станцию «ИРТЕЯ». Она накрывает сетью LTE южную часть поселка и подъездные дороги к нему.\n\n✅ Улучшение качества связи затронет около двух тысяч местных жителей и гостей населенного пункта. Теперь здесь можно пользоваться цифровыми услугами, строить маршруты в навигаторе и оставаться на связи.\n\n💬 «В прошлом году мы вывели в эфир в Шигонском районе несколько новых базовых станций. Сейчас мы добавили наше телеком-оборудование там, где это востребовано как у жителей, так и гостей района», — сказал директор МТС в Самарской области Александр Меламед.\n\n#Самара #Самарскаяобласть #новости #связь",
+      "sources": [
+        "https://t.me/truekpru63/49536"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798168049070
+  "lastOrdinarySentAt": 1798171912475
 }
