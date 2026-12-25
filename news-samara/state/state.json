@@ -11,14 +11,14 @@
     "ee3873584a15be1da12a0bcefbc91158": "AYCBlWa5ndxnd-fLLZ4ZIMAoPtLs0xFofKjYwEWOnUhsAUCikLGVzdyGdC6ztGmy9r7CFIlHQfJymDvoyoqhYvVFW-woarJ3t-QPGziQAy20JWpb7wJ6Vt8nCtRvjDC6bk9tRkOW9pMHGozLJDMcD9nsDeP0Z2IVkjb-fTJhDraDem8",
     "f60a255b0a044b734ef64586914d45a6": "AYCBlWa5ndxnd-fLLZ4Zt6o0p2KlnVJXPLM-Sc_xWN_uY8s77JWq_RzsaV1PDFUFvcpG6AVBlpYs4EtXB3EYN8N7DpHPAe5tYxDhKGnkJjIGXZqyfQ24DHgfssgdupb8cR-adDN3c-ERVK5vli2zMO9enQhJ1qnwAGwIcA_3aGWOP58",
     "520e5e155ad5279392eacab44c9980cd": "AYCBlWa5ndxnd-fLLZ4ZKa0rZdDXiAhOQBy3Gp7pEhniZpviKHgxudWiczkoP7LCDmE3xaLrHD0JxgnezNBsP869nQ5LwJ1-IudDoOpUVtJmmPsh8CkGOfPr18xX7-ZdYXyNDl9XcTuLkbA3AojROqrE4EuDSfMdkijvzm-qV0ddWgI",
-    "e4258c2bcc7dfec44659572b88d8aa19": "AYCBlWa5ndxnd-fLLZ4ZLZh_mXwmHtf8orDkYf9u_b502UudShOdAIQtb2eUPb8NjWYN7x-pdkflesGnyKcZx2lnhpH7yM6Gkkm5n7JnEhNJy-dHnlGREU6md6x0MpwCGl8VHoNh2piuSdbBpFfFgulK3SwbG9HWR0kZYvf5wZwPO5w"
+    "e4258c2bcc7dfec44659572b88d8aa19": "AYCBlWa5ndxnd-fLLZ4ZLZh_mXwmHtf8orDkYf9u_b502UudShOdAIQtb2eUPb8NjWYN7x-pdkflesGnyKcZx2lnhpH7yM6Gkkm5n7JnEhNJy-dHnlGREU6md6x0MpwCGl8VHoNh2piuSdbBpFfFgulK3SwbG9HWR0kZYvf5wZwPO5w",
+    "28d663307b9e33cf57098cd54a94ff25": "AYCBlWa5ndxnd-fLLZ4ZzcN9Ab5O4cuWeE0r2PUXgucCgAy0q7zaiRdvoap_t8aNVP6g3m7HwBJhHiUOFzgEUk07VvEuJTGijW7KAhYvkM_4aFUTkbCRSoOvAz9mnFILEaCu3qRhlcXNElx3f1kigeQVHktG-UTjMzOOgcvgHgaTuAw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdnn1.lt.sputniknews.com/img/456/67/4566763_0:85:999:650_2072x0_60_0_0_49fd35d591ee1d6515edf7a894f88c54.jpg",
       "https://aif-s3.aif.ru/images/031/770/1f99131faabc7e48fb83dad275526aa9.jpg",
       "https://demosite.mz63.ru/upload/tg_bot/1710507602_AQADqNUxG61TqUt-.jpg",
       "https://tvsamara.ru/media/news/5088945-182225122025.jpg",
@@ -317,10 +317,10 @@
       "https://upload.wikimedia.org/wikipedia/commons/4/4d/%D0%A4%D0%B0%D1%81%D0%B0%D0%B4._%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%9A%D1%83%D1%80%D0%BB%D0%B8%D0%BD%D0%BE%D0%B9._%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0.jpg",
       "https://sun9-12.vkuserphoto.ru/s/v1/ig2/siCt_XdoM1e6wumMZ9FqfNJB7PHakrcX1fYX6C8M29TS9YhGYlGhoXsIfbL5XtWZES5bk_DepzrSEjcbKA0lKf4B.jpg?quality=95&crop=0,0,740,493&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,740x493&from=bu&u=CXWazrDFUFK5tMIJZwdnQn8FzGe7dR100AZW3CFgGtA&cs=740x0",
       "https://samara-news.ru/img/20261224/004a4fc4c6e18f9a03d38d88ba69ca6f_o.jpg",
-      "https://tulapressa.ru/wp-content/uploads/2022/10/13/594a3c31031ab108a842a9dd2baf35101.jpg"
+      "https://tulapressa.ru/wp-content/uploads/2022/10/13/594a3c31031ab108a842a9dd2baf35101.jpg",
+      "https://nne.ru/wp-content/uploads/2020/11/IMG_0357.jpg"
     ],
     "hashes": [
-      "d1b982af98bf670371675aea3c34883b84d0c366",
       "68fb445e41e2cda4e967de4ce24fd87a71fb4bc2",
       "99bc52e95d48ad87e472b180e28cd915680fb732",
       "6dcedbdb38914b7a4840c400682858127b26f5c7",
@@ -619,7 +619,8 @@
       "a0a3e9761b86ec17cd8fb37181f2a129f833d37d",
       "36c1b7b1e8d657a52409b45d14ea0af144987043",
       "87ddc90a6de077769ee0b902e554050dabba0b81",
-      "aa35d0cc5ca390acc79b497feb651f6259530f5a"
+      "aa35d0cc5ca390acc79b497feb651f6259530f5a",
+      "a6a3191958588d07996c84f245080a40d9ae9a4e"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8219,10 +8220,18 @@
         "https://max.ru/samaraadm/AaKpelRoKmE",
         "https://max.ru/samaradtp/AaKpKNiFXFI"
       ]
+    },
+    {
+      "publishedAt": "2026-12-25T18:01:29.288Z",
+      "title": "В Борском районе открыли новый модульный корпус фтизиатрического отделения ЦРБ",
+      "text": "🏥 В Борском районе для фтизиатрического отделения Борской центральной районной больницы возвели новый модульный корпус. Ранее служба работала в старом помещении, которое эксплуатировалось около 100 лет и не отвечало современным нормам.\n\n🩺 Отделение рассчитано на профилактические обследования, в том числе детей с положительной реакцией Манту, приём пациентов с туберкулёзом и людей из контактных групп. В штате — врач и две медсестры.\n\n🛠 Новое здание оснащено холодильниками для диагностического материала и медикаментов, медицинскими шкафами, рециркуляторами для обеззараживания воздуха и микротоскопом для изучения рентгеновских снимков.\n\n✅ По словам главного врача Борской ЦРБ Николая Пастухова, обновление особенно важно для сельской медицины: отделение переехало в современный корпус и получило новое оборудование.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/minzdrav63region/21915"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798210920118,
+  "lastOrdinarySentAt": 1798221689287,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true
   }
