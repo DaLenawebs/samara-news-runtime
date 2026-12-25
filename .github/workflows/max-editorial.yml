@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: f6f4ef409ca685d87cf863a88724c05607aacd92
+          ref: f229f9834e8333428050db8249740bc69329b6ce
           token: ${{ secrets.CODE_TOKEN }}
           path: _editor_code
           persist-credentials: false
