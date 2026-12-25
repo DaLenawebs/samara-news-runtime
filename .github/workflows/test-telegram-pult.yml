@@ -34,6 +34,8 @@ jobs:
         run: |
           mkdir -p news-samara/bot
           cp _code/news-samara/bot/tg.js news-samara/bot/
+          cp _code/news-samara/bot/publish-guard.js news-samara/bot/
+          cp _code/news-samara/bot/news-quality.js news-samara/bot/
           if [ -f _code/news-samara/bot/tg-intents.js ]; then
             cp _code/news-samara/bot/tg-intents.js news-samara/bot/
           fi
@@ -45,6 +47,8 @@ jobs:
       - name: Syntax checks
         run: |
           node --check news-samara/bot/tg.js
+          node --check news-samara/bot/publish-guard.js
+          node --check news-samara/bot/news-quality.js
           if [ -f news-samara/bot/tg-intents.js ]; then
             node --check news-samara/bot/tg-intents.js
           fi
