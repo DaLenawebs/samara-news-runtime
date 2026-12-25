@@ -34,6 +34,7 @@ jobs:
         run: |
           mkdir -p news-samara/bot
           cp _code/news-samara/bot/tg.js news-samara/bot/
+          cp _code/news-samara/bot/tg-intents.js news-samara/bot/
           cp _code/news-samara/bot/tg.test.js news-samara/bot/
           cp _code/news-samara/bot/journal.js news-samara/bot/
           cp _code/news-samara/bot/worker.mjs news-samara/bot/
@@ -42,6 +43,7 @@ jobs:
       - name: Syntax checks
         run: |
           node --check news-samara/bot/tg.js
+          node --check news-samara/bot/tg-intents.js
           node --check news-samara/bot/worker.mjs
 
       - name: Test persistent Telegram state and quiet-mode defaults
