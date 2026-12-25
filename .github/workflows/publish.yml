@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: publish-news
@@ -69,6 +70,7 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
           TG_STATE_FILE: ${{ github.workspace }}/news-samara/state/tg-state.json
+          GITHUB_TOKEN: ${{ github.token }}
           # Let the Telegram pult reuse the publisher's already prepared MAX credentials.
           # The secret itself remains in the runner temp directory and is never committed.
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
