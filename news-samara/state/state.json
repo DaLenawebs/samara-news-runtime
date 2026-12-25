@@ -1,28 +1,13 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "images": {
-    "1849344ad601ef75d409ac546608ab55": "AYCJlWa5ndxnd-fLLZ4ZHpM7KaozP7aNqi2eCxJdlnGTBf79nAzFRd2JdKD2tMvm9jNiqBjSHKE_CfcLHDNQFX4qaPE5DT-pUUSZgJPCCCCp7ov8aJsAOLCA9Hg8MZBv_R79QbFTg5tkbucxa8KCeE6-IdpZFnROM5xb-sTZCClrjOA8d6ZW-6aFyA",
-    "c0abb291a2b0fb0f9d8d433cf6c47503": "AYCDlWa5ndxnd-fLLZ4Z1aK7o4mHs0fBGf56miU8XeYcfiJUOrpOUCUhEcR3du5Fv2bytP2Q4Y1fmMCmu7yBRAHqNCYQMp6a1Ht4LMgmIh73-Y-y6VwQBfWHLu5_6ch1hvVFw9_4elN7aPDccAzaMsKaMtDGuPQcnWC_jQ6ndu2T37NVWg",
-    "f3241002d020a029401062e1355695a0": "AYCBlWa5ndxnd-fLLZ4ZhZj6vsT5u5sSPhhm4e8Bj73ZXDbSA4azpLggXqSd4oyjRbTTpz0cIwbKfoksbm02P1Oo0HI9T1RHZHCz71UTlvha6Eu601WcDliI3PcN6Iss3wrBWDJgL3p0_tqdM0xhqxDIRyrymBV2P32uVqVV9Ez0j10",
-    "438aaa9404ee1665802780709a9d5d82": "AYCElWa5ndxnd-fLLZ4Zrt7ZA_Ihncd9JuB96rTwGygnijRcijKtrDrrcAAu1lJ2bjeFwADs0VMEGudYiGkLdtirWNXbN4jEkpgElFbtK-pmDY0tHaWMn3lolF15KcmcpctZMdsCgisDm0Z62l0Szx0YQWnS-JrwfFpyN3igaOv58vl6nJc",
-    "d91aa738b6c6edf10e98d68d591332bf": "AX-VZrmd3Gd358stnhkoIGZyID5CNz4zepYOq_JZs2MNv45z5f9dGCec25BYJTq847e8-owtLEVv7VOUPJvw4ima-cyHErQyDmlhMNW5QxfjPjX2PIWAJtztTETnceVgUnv3rGD2IqQ3tOVbcdZ8uXju--d0e2kuUGIVBmrZ7mM",
-    "549cf74dac21250ced5e49f6e2610102": "AX-VZrmd3Gd358stnhmdBzSJyZjzn-sOtqMcw1Jy_sD4RfTtm7EceDTyup77E3gX3qFGR1B9ns7I7fg_5hxRmaWZPmiB1X1Ajgz2749VILwGvU7l2wdzgCgljSsh6v4WugT2lDLvFeZ3kdwVqa5d7LXdHk42_75fK24IEjUeVvY",
-    "3b3033df9291b2de44b0d262f0615930": "AYCBlWa5ndxnd-fLLZ4Zu8VqqGBkNX07iQJ_Y0TvLtKalLGEgasd6twN52hjH9N1WSl1my0W-DFjqgFGUNmquEZsm_vTlaEE-pOb7v0WFvXTRQXsXjAAz9EBU9be48Tb53OAI0kgVxinjTWo5oYgr08Ikr-WpoGsJAJvQj_UPavOc9g",
-    "f4472a8a7ef0acb9ea7b394c9d94093f": "AYCHlWa5ndxnd-fLLZ4Z5UecuMTU41UpE-fe4km3OSX5pTrlvud0Vie837246hhF9Ydt5RjgmpinpbK2rcnv2nyxV7c6PxFXW0L5WSykozJJ7pfzg0VICkIL9-cgDF2MDwAz-kwl60eHi57PoG9qICVh_nTCiNz3kcVg8FkAek2Sac7E-q0rMxM",
-    "e0a0733b2cb46834c339886055773eac": "AYCBlWa5ndxnd-fLLZ4Z6Bx1x9rwYVFhZDOfOWPEQAyjEMRrtXfTRt66jher3RUryKTtTvML3g9jdGyaQS7-A3x3P4BmO1waFl-KBWjmldmrdQr8gdLtDxj8pezshHjPN6jLqWMad8jWFyVFcX6X-2fcbJxwAw9mVlW74QFqXM9-NMs",
-    "825a74e64e695f80f6c6834445aff009": "AX-VZrmd3Gd358stnhkGKb1qNfJHB7eYR8TeqmHnZd1KlJHZ7CklejatYYf1ykLPPcS2Pnb5T6MB-4GsnBBPCFyr532APGzdHgglHA_u1OqArK0YFyFRTk0xlHX-_9iFJs01bBLAkvLAsEy41nTqfGUjGgyPr-5di1LhCzMALnE",
-    "2c1a0113a4a19a9d26b8ae9b8ae9e005": "AXSVZrmd3Gd358stnhnuinIpkQfotmS2rTt-ta1UMfAfGSO5MLHhEEJOUyGq7eO1gnSEsolnmpwYyCFdfBIJcovpul3h3y37ASSfWW-q9THtIPyVVToND9ZuUk1-IsGDjqX4JwFva1NUft4fsNQ3Rz4re8ww",
-    "c56923fefc97cb009ab2ee9ffe7ed005": "AXSVZrmd3Gd358stnhm5AR715CqqBsS523f6rF8kgAcGT56LbG4_r9N9ZZpm-Q8_kxA6ehP7du3aKnHoDqenXLXmQRFnssi4lksWnYdLw1Lp6yJq8C6qq5UgGtP9QOkzk1diU460JC2R9pSa0jhFCcpmXsT_",
-    "4c6d79e8af5bb39460b0bb3e373fedc9": "AXSVZrmd3Gd358stnhnA40PrdrW5Jij6XjhvvvpKctCFAHza8pEJSm_ZRlKxImPN4d608uj4Rcmj5kU-1ozKgBynYQav3t7C0A9vTOBBect3JKEfmPd3onykR1RaCxXHCJ5GJ5UZnP0Pzbiu4e_thCOAd-Td",
-    "afce51559c17ba9a0e74a690c72d749b": "AYCDlWa5ndxnd-fLLZ4ZqDQV7tPJzvJtVxAOZLqNw9Pn1ML7zmvYT_jBzd_9T3q3ux1NmPpMJXmCUgYqGXEq5HWETbXBbluPYxtl4iBL0xJ9solIM0ilYIeGXd38gslGvtpE8k1iQ6OVme_UtQgZWeuVyUP7Uj7UMKklEGJztHO1dgcFCQ",
-    "0dc88edaba60494b9aafb3745f8d3647": "AYCBlWa5ndxnd-fLLZ4ZL_9aZ0sSfuy_GlgjTY1KmYnBd30UUbfwCGUqzjDWvbFEA-68CX6vL4Ojv730axWb_-CshHUAfrA_POAD622OdO4OcljskseWMaFgwC0fKlxVL-g0dwysMYIOqTGu91RW1UD-mUa7zuliIQgPFBcTVci90WI"
+    "3f1473034ff2f3ac9df4917a3acb6485": "AYCBlWa5ndxnd-fLLZ4Z3xYkM4hYh6j6kIOg6tdeZoZGsROnCI297xdc92DEHhU7nEAhfnxY_mpHQhH6tSyUjQcBeLka8MuJ5E-5Ruba9HSJeNHlPdte6s7jQq727soZ8cn6w5cF1LWhG8s9_2vg_98koDJT4cfQfUjLiFZsHAClckY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/031/636/179fbda01acb5147696b6ad6d7973afb.JPG",
       "https://radiokp.ru/sites/default/files/2020-02/2833152oxxh.jpg",
       "https://aif-s3.aif.ru/images/048/933/3af4bc05d7b36f55646454aaeae1f2b9.webp",
       "https://cdn.radiosputnik.ru/images/154824/09/1548240978_0:161:3070:1888_1920x0_80_0_0_a1f6f0a7fbbeec9c42b820b4b404bf88.jpg",
@@ -321,10 +306,10 @@
       "https://vesti-yamal.ru/i/92/92f6762a8a15c35033b2df343d37fb59.jpeg",
       "https://63.ru/html-to-img/og/76d6feJRBuAwTWYhAiU04A/article-id2594788-16x9.jpg?1730456022",
       "https://unsplash.com/photos/a-person-holding-a-car-key-in-their-hand-RL5ThSy5LR0",
-      "https://toggazeta.ru/wp-content/uploads/2022/11/photo_2022-11-10_15-42-21.jpg"
+      "https://toggazeta.ru/wp-content/uploads/2022/11/photo_2022-11-10_15-42-21.jpg",
+      "https://news-samara.ru/img/20261224/570a30b0323f0f18606b34ae2610de74_o.jpg"
     ],
     "hashes": [
-      "49b1335ccb7c925afc26be7e8a014680d428ab80",
       "613485f5067c09b196b4d401b364dc5f1e9b8746",
       "d4d38576e20faefaf376300613cc1e8470252fda",
       "5fe18dc07b35369346d96a5b07c8698696306013",
@@ -623,7 +608,8 @@
       "3c744f2e493f9f497c56b7e8c39f11a8d4cb2653",
       "72d156106ee272df8c75096b3be2ee991e1f9982",
       "aadf77de823c44bf8741f454e686da3f0b20ed62",
-      "7c3e3bf5dc8f1bbe83fde17273605bf13af4d162"
+      "7c3e3bf5dc8f1bbe83fde17273605bf13af4d162",
+      "755f83e3b215dde08b2403bc164ae8d44a6762e1"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8127,8 +8113,17 @@
       "sources": [
         "https://vk.com/wall-168134633_10366"
       ]
+    },
+    {
+      "publishedAt": "2026-12-25T02:02:02.108Z",
+      "title": "Экс-министра здравоохранения Армена Беняна приговорили к 3,5 года колонии",
+      "text": "⚖️ Советский районный суд Самары 24 декабря вынес приговор бывшему министру здравоохранения Самарской области Армену Беняну. Его признали виновным в злоупотреблении должностными полномочиями и назначили 3 года 6 месяцев лишения свободы в колонии общего режима.\n\n📄 Вторая фигурантка дела — бывшая руководительница ГКУ «Самарафармация» Алевтина Игнатова — получила 2 года колонии-поселения.\n\n🔥 По версии следствия, с 2021 по 2024 год чиновники содействовали получению госконтрактов компаниями местного бизнесмена. Закупки медоборудования и расходных материалов шли по завышенным ценам, а конкуренция на торгах была формальной. Ущерб региональному бюджету оценили в 53,1 млн рублей.\n\n🚔 После оглашения приговора Беняна взяли под стражу прямо в зале суда и вывели в сопровождении конвоя.\n\n#Самара #Самарскаяобласть #новости #политика",
+      "sources": [
+        "https://t.me/news63ru/97329",
+        "https://t.me/chp_samara/52952"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798141004482
+  "lastOrdinarySentAt": 1798164122108
 }
