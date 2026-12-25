@@ -3,14 +3,14 @@
   "images": {
     "3f1473034ff2f3ac9df4917a3acb6485": "AYCBlWa5ndxnd-fLLZ4Z3xYkM4hYh6j6kIOg6tdeZoZGsROnCI297xdc92DEHhU7nEAhfnxY_mpHQhH6tSyUjQcBeLka8MuJ5E-5Ruba9HSJeNHlPdte6s7jQq727soZ8cn6w5cF1LWhG8s9_2vg_98koDJT4cfQfUjLiFZsHAClckY",
     "5cc5b670bc81d764e5de0e824d235da3": "AYCJlWa5ndxnd-fLLZ4Z2Cj8t_4I5846WX2ycBX7ciz1JWtcRkZXJf54ifGHhAS3SVAchECRKuZLy5DIu7xs3y7cVja6RZs5rUfCt9cJK6v74PWiaQozvUQAYvEz-FbA-0JOO4fO_XWn89W331WI9HadeS1wCGCa7eTZzKyW2PfIQ9tVNfmKQy4New",
-    "88da68a80df437dfd7316f00e2b26841": "AYCBlWa5ndxnd-fLLZ4ZS9yC0yd987efyevEonzrvnUrm6S1R5OX92G2U01NdOfNTqOhynaMkpQkB7GFv3DhYJ_MFPEwuASK2id9b3eb-O8tDnPkht2PCFiD5C3QKl3myGBR0_kwSDwR3ECdg0bvcLa22bnUWPxZfspn5sGovOU0Fag"
+    "88da68a80df437dfd7316f00e2b26841": "AYCBlWa5ndxnd-fLLZ4ZS9yC0yd987efyevEonzrvnUrm6S1R5OX92G2U01NdOfNTqOhynaMkpQkB7GFv3DhYJ_MFPEwuASK2id9b3eb-O8tDnPkht2PCFiD5C3QKl3myGBR0_kwSDwR3ECdg0bvcLa22bnUWPxZfspn5sGovOU0Fag",
+    "195ff8d717dda1c5a29ed41e3d15b4e8": "AYCBlWa5ndxnd-fLLZ4ZJ3zrc76278GFUKdaRjEF1oCYMvJVLaSMPi5Xxc1_vzYrllDazLny4M8BVa4Gw4JJmCMR8o5NuzSSU07WWY4Ul5I6dTgmTYvNO9fS0Si0h7jCY0vmWKzbyUJvd3PYS2p6lNvZf874VWjiL3WKM23vMp8s2l0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn.radiosputnik.ru/images/154824/09/1548240978_0:161:3070:1888_1920x0_80_0_0_a1f6f0a7fbbeec9c42b820b4b404bf88.jpg",
       "https://aif-s3.aif.ru/images/026/804/381599c9a10d5c89d95df843292e2f28.jpg",
       "https://senatinform.ru/upload/sprint.editor/705/qil3smzl33249d5jlowvygn8wboxblpv.jpg",
       "https://gorodovoy.ru/upload/upload/news/455588827404.jpg",
@@ -309,10 +309,10 @@
       "https://toggazeta.ru/wp-content/uploads/2022/11/photo_2022-11-10_15-42-21.jpg",
       "https://news-samara.ru/img/20261224/570a30b0323f0f18606b34ae2610de74_o.jpg",
       "https://api.cdn.sgpress.ru/sgpress/2026/12/15-1.jpg",
-      "https://img-fotki.yandex.ru/get/167717/7882684.41/0_ae5d0_c3168896_orig.jpg"
+      "https://img-fotki.yandex.ru/get/167717/7882684.41/0_ae5d0_c3168896_orig.jpg",
+      "https://sgpress.ru/wp-content/uploads/2024/11/5309940893966525172-1024x682.jpg"
     ],
     "hashes": [
-      "5fe18dc07b35369346d96a5b07c8698696306013",
       "c7d891a434d2d140eeee7b59ed553c06e05c24f3",
       "c4155ad207e881122d6d82bc138c88593419d4e8",
       "c2c4574ae5a50876ba006b5878fde52cfdfd6c9b",
@@ -611,7 +611,8 @@
       "7c3e3bf5dc8f1bbe83fde17273605bf13af4d162",
       "755f83e3b215dde08b2403bc164ae8d44a6762e1",
       "cf3758a036cf8f878f48d554c49e06a85d624c74",
-      "75eafb82e796f5dfe1bff8de5201c96fc8ca033a"
+      "75eafb82e796f5dfe1bff8de5201c96fc8ca033a",
+      "f0c02566b407de1fd1058c29702bc3b6287d04a5"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8141,8 +8142,16 @@
       "sources": [
         "https://t.me/truekpru63/49536"
       ]
+    },
+    {
+      "publishedAt": "2026-12-25T06:01:32.595Z",
+      "title": "В Самарской области благоустроили 104 двора — на 14 больше плана",
+      "text": "🏡 В 2026 году в Самарской области благоустроили 104 двора. Это на 14 объектов больше запланированного, сообщил губернатор Вячеслав Федорищев.\n\n🛠 Работы провели в рамках нацпроекта «Инфраструктура для жизни». Во дворах отремонтировали проезды и тротуары, обустроили парковки, установили скамейки и уличное освещение.\n\n✅ Обновление дворов — часть комплексной работы по улучшению городской среды в регионе.\n\n#Самара #Самарскаяобласть #новости #благоустройство",
+      "sources": [
+        "https://max.ru/samara24onl/AaKo41_BPQA"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798171912475
+  "lastOrdinarySentAt": 1798178492595
 }
