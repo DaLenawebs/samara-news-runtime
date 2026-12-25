@@ -2,7 +2,7 @@ name: Generate news queue
 
 # ПУБЛИЧНЫЙ репозиторий: только очередь, картинки, state и журнал. Код берётся из
 # приватного DaLenawebs/dsh-workspace по секрету CODE_TOKEN во временный news-samara/bot
-# (.gitignore). Запускается Cloudflare-воркером в 21:00 и 07:00 по Самаре.
+# (.gitignore). Запускается Cloudflare-воркером в 21:00 и 08:00 по Самаре.
 #
 # ЗАЩИТА ОТ ЛИШНИХ РАСХОДОВ (см. news-samara/COST-GUARD.md):
 #   • шаг Preflight сначала проверяет готовность очереди БЕЗ модели; если выпуск уже
@@ -21,7 +21,7 @@ on:
         description: 'Дата выпуска (ГГГГ-ММ-ДД), пусто = вычислить по времени'
         required: false
       part:
-        description: 'Часть: evening (на завтра), morning (сегодня 14:30–23:30), full (весь день)'
+        description: 'Часть: evening (на завтра 06:00–14:00), morning (сегодня 15:00–23:00), full (доступные часы дня)'
         type: choice
         options: [evening, morning, full, auto]
         default: auto
@@ -124,7 +124,7 @@ jobs:
 
       - name: Fill images
         id: images
-        if: steps.preflight.outputs.status == 'built'
+        if: steps.preflight.outputs.status == 'built' || steps.preflight.outputs.status == 'partial'
         continue-on-error: true
         env:
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
