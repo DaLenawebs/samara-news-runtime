@@ -13,14 +13,14 @@
     "b8aaa4bf0ca6dded628aa1cca579c85c": "AYCBlWa5ndxnd-fLLZ4ZQft2EgLzhYadWXw-ITI2lfgJDtJcEBuLFXVeC0mK159dXhSdJ553Z_rAxDNjbX7MIXg8Ivk5kKVzq07hfjDabQZps-x7jMmJBQeXeGywRZWlPZdA6RRYLq3CBI3s_8W1FoJzjeOeuuorO-7zaX9GDAFI02w",
     "63269347eca4855fb08fa2abe4ab2632": "AYCJlWa5ndxnd-fLLZ4ZCHvTvIVUBo7cm9_vgRBIylpL2exd_nxdxHOziSfxDvZkULXAeoRRhJJUa9DlTr-ekCvegoB64Bb2sm4tO1Wn7CBaPOwBQvQOTxDOAAH6rpPW-vaCex3j5-JtR2R6BKEVfATqCggQ4JnRcQh_T4MTs5n8j7OTh1eejoK7Xw",
     "cd12ce5292de799d1b9771667fa7b3cf": "AYCBlWa5ndxnd-fLLZ4Zpcjz5CmmV6EBi05jidG-_XYOUDgf5a3e6_eLW8S7WVsqe36BB06iL2SZMOjEaM_et8QMnqsw0BzwGx_qF4X1B5uueocMNoueMgVbgXJ7y-lwXpaKjj75JY6o5_C-ouYbQnP_K091qR_L2sr0AwgjMvNIN7s",
-    "1d75e2506687a1bf1e0e3e0c80515ffb": "AYCBlWa5ndxnd-fLLZ4ZskC3F7hdpjnfmwp3fZ5DsRdjb43PhgGXpn4H4x-l-C4jHwbdC2TmLHFXbmwXkmF85G2HoV1C3IFEyQLmizjhhnuWXBMx-MPwQq98ff2mnbJgedxCp3AHZm2-PFFnyXdxgz3R6DW4fpe3VIVLf1lW-xX0fbs"
+    "1d75e2506687a1bf1e0e3e0c80515ffb": "AYCBlWa5ndxnd-fLLZ4ZskC3F7hdpjnfmwp3fZ5DsRdjb43PhgGXpn4H4x-l-C4jHwbdC2TmLHFXbmwXkmF85G2HoV1C3IFEyQLmizjhhnuWXBMx-MPwQq98ff2mnbJgedxCp3AHZm2-PFFnyXdxgz3R6DW4fpe3VIVLf1lW-xX0fbs",
+    "2d0ebdc4f8ba4f7fa005c0c4acd231ec": "AYCBlWa5ndxnd-fLLZ4ZDxWB9ivHrJiSYHqlG9v_jqf7CVVhdF8qWEoGN_dojfrqg8I4XL313G3zXvMpw5HpEFpng900Rj4ubK8vTIOFVgjsL1Md8g3q--PC-hjZfBIjZVKsVJDuTm4gxZ286736kmZ2luHgWmhvPVC5bgmZB0Vttu0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/046/162/98f105eb0d2eb3afabf0c05255e8bf4f.webp",
       "https://uc-professiya.ru/wp-content/uploads/0-138-1536x819.jpg",
       "https://images.wallpaperscraft.ru/image/single/most_reka_sneg_543019_3415x3415.jpg",
       "https://kadrovest.ru/wp-content/uploads/2021/10/k5b1ivcq.jpg",
@@ -319,10 +319,10 @@
       "https://img.meddoclab.ru/img/c0/10/900/c010f585f43dda07adab8163a37ccbef.jpg",
       "https://citytraffic.ru/Files/2026/01/20260109-1005-13415-poezd_zima.jpg",
       "https://temryuk.ru/upload/iblock/99e/99eb94e215463092b4b610fcd78b2c1f.jpg",
-      "http://iwphoto.ru/wp-content/uploads/2019/06/ng_samara_10.jpg"
+      "http://iwphoto.ru/wp-content/uploads/2019/06/ng_samara_10.jpg",
+      "https://www.samaratrans.info/wiki/images/0/01/Platforma_1987.JPG"
     ],
     "hashes": [
-      "8f245a70b8d17e0fec4083a92760e8ca67d06a5d",
       "9a6a7ae945abc5e306b0c25ebd91f495384d5454",
       "520bbc03f802479ab942f6615d005448548f14db",
       "621b5a74974f8ecfcb5023d0af72a205a5a0b9e4",
@@ -621,7 +621,8 @@
       "7f400d14147e7959d539137c9c2a7dd49ffdfb7e",
       "ed98b1c6ba61f99df09e3cfededd9f72fbde940b",
       "c3ccbb2a64e0694e1be35a0b7cda29157c4e3935",
-      "2cca5e5c9da836e9cdf7396eb23fd1da7aa1fa0c"
+      "2cca5e5c9da836e9cdf7396eb23fd1da7aa1fa0c",
+      "9f3d3c8eafe5da513503dec65bc6608a007b6411"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8336,10 +8337,19 @@
       "sources": [
         "https://vk.com/wall-139177113_1768703"
       ]
+    },
+    {
+      "publishedAt": "2026-12-26T19:06:53.679Z",
+      "title": "Самарский метрополитен отмечает 39 лет: первая очередь открылась 26 декабря 1987 года",
+      "text": "🚇 Самарскому метрополитену исполняется 39 лет. Первую очередь подземки ввели в эксплуатацию 25 декабря 1987 года, а пассажиры начали пользоваться ей 26 декабря.\n\n📍 В первый участок вошли четыре станции — «Юнгородок», «Кировская», «Безымянка» и «Победа», а также электродепо «Кировское». Протяжённость линии составила 4,5 км.\n\n📄 Самарская подземка стала двенадцатой в СССР и пятой в РСФСР. Сегодня в метро 10 станций и 50 вагонов, а в 2027 году ожидается открытие станции «Театральная».\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://vk.com/wall-6597738_129019",
+        "https://t.me/starasamara/1943"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798308392983,
+  "lastOrdinarySentAt": 1798312013679,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
