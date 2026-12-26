@@ -1,12 +1,13 @@
 {
   "date": "2026-12-26",
-  "images": {},
+  "images": {
+    "4ae169cda1391ab1fb35d84018c5d337": "AYCDlWa5ndxnd-fLLZ4Z8Udt4JnCnE5PDMgv9NyJzOl03PJluyxxnoS-p17wFiGRBC52jW9bNQ5n5YnhaSW1uD4cR6fBnp7P0zIsfVVHlTuyyXLCbGT2i_Lw5RIhY5MBYMx6EfGXRQqIFf1tMPGTETkn139GSmfERzpulm-e-GYe0AKsuA"
+  },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/031/770/1f99131faabc7e48fb83dad275526aa9.jpg",
       "https://demosite.mz63.ru/upload/tg_bot/1710507602_AQADqNUxG61TqUt-.jpg",
       "https://tvsamara.ru/media/news/5088945-182225122025.jpg",
       "https://n1s1.hsmedia.ru/fb/98/0a/fb980af4b6184454236eed62f3862eca/2999x1875_0xzZA9LLDG_2775160388791421963.jpg",
@@ -305,10 +306,10 @@
       "https://sun9-12.vkuserphoto.ru/s/v1/ig2/siCt_XdoM1e6wumMZ9FqfNJB7PHakrcX1fYX6C8M29TS9YhGYlGhoXsIfbL5XtWZES5bk_DepzrSEjcbKA0lKf4B.jpg?quality=95&crop=0,0,740,493&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,740x493&from=bu&u=CXWazrDFUFK5tMIJZwdnQn8FzGe7dR100AZW3CFgGtA&cs=740x0",
       "https://samara-news.ru/img/20261224/004a4fc4c6e18f9a03d38d88ba69ca6f_o.jpg",
       "https://tulapressa.ru/wp-content/uploads/2022/10/13/594a3c31031ab108a842a9dd2baf35101.jpg",
-      "https://nne.ru/wp-content/uploads/2020/11/IMG_0357.jpg"
+      "https://nne.ru/wp-content/uploads/2020/11/IMG_0357.jpg",
+      "https://n1s1.hsmedia.ru/ee/61/37/ee6137f8fb7740f98ed8936979ecfc95/655x537_1_a953cc940451cc52d650f86a5ad010d5@655x537_0xfx78T8PU_7280893078041453104.jpg.webp"
     ],
     "hashes": [
-      "68fb445e41e2cda4e967de4ce24fd87a71fb4bc2",
       "99bc52e95d48ad87e472b180e28cd915680fb732",
       "6dcedbdb38914b7a4840c400682858127b26f5c7",
       "441d68679e8a62e4cf16f236790ee0c989525dbe",
@@ -607,7 +608,8 @@
       "36c1b7b1e8d657a52409b45d14ea0af144987043",
       "87ddc90a6de077769ee0b902e554050dabba0b81",
       "aa35d0cc5ca390acc79b497feb651f6259530f5a",
-      "a6a3191958588d07996c84f245080a40d9ae9a4e"
+      "a6a3191958588d07996c84f245080a40d9ae9a4e",
+      "fd0af2a3ab6a2c4f7b5d5ae29f253a7554711106"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8215,10 +8217,18 @@
       "sources": [
         "https://t.me/minzdrav63region/21915"
       ]
+    },
+    {
+      "publishedAt": "2026-12-26T03:01:41.097Z",
+      "title": "Самарцы задолжали за воду и канализацию 151,5 млн рублей",
+      "text": "💧 Жители Самары накопили долг за воду и канализацию в размере 151,5 млн рублей. Сейчас у приставов находится 11,3 тысячи исполнительных документов.\n\n⚠️ Неплательщикам могут заблокировать счета, арестовать имущество и ограничить выезд из страны — в том числе на праздники.\n\n#Самара #Самарскаяобласть #новости #жкх #деньги",
+      "sources": [
+        "https://t.me/samara_max/23887"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798221689287,
+  "lastOrdinarySentAt": 1798254101097,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
