@@ -12,14 +12,14 @@
     "883beed7c17cd81d35cbbb243660d4f7": "AYCBlWa5ndxnd-fLLZ4ZqPLQZ_YC4AppjsOfg-hRQDNWxNHoWRvsRHp8tOzpAY-zq8dOzBVAZM08GUc9rYTjQqqxWkc7-7HTDE7XBVfyY-2wVEZdxE41p1_BW1STtmY1r5cc_u11rgqvpaql7f7aSeDEGn5oeXHwm04vEhxlvn6V2fw",
     "b8aaa4bf0ca6dded628aa1cca579c85c": "AYCBlWa5ndxnd-fLLZ4ZQft2EgLzhYadWXw-ITI2lfgJDtJcEBuLFXVeC0mK159dXhSdJ553Z_rAxDNjbX7MIXg8Ivk5kKVzq07hfjDabQZps-x7jMmJBQeXeGywRZWlPZdA6RRYLq3CBI3s_8W1FoJzjeOeuuorO-7zaX9GDAFI02w",
     "63269347eca4855fb08fa2abe4ab2632": "AYCJlWa5ndxnd-fLLZ4ZCHvTvIVUBo7cm9_vgRBIylpL2exd_nxdxHOziSfxDvZkULXAeoRRhJJUa9DlTr-ekCvegoB64Bb2sm4tO1Wn7CBaPOwBQvQOTxDOAAH6rpPW-vaCex3j5-JtR2R6BKEVfATqCggQ4JnRcQh_T4MTs5n8j7OTh1eejoK7Xw",
-    "cd12ce5292de799d1b9771667fa7b3cf": "AYCBlWa5ndxnd-fLLZ4Zpcjz5CmmV6EBi05jidG-_XYOUDgf5a3e6_eLW8S7WVsqe36BB06iL2SZMOjEaM_et8QMnqsw0BzwGx_qF4X1B5uueocMNoueMgVbgXJ7y-lwXpaKjj75JY6o5_C-ouYbQnP_K091qR_L2sr0AwgjMvNIN7s"
+    "cd12ce5292de799d1b9771667fa7b3cf": "AYCBlWa5ndxnd-fLLZ4Zpcjz5CmmV6EBi05jidG-_XYOUDgf5a3e6_eLW8S7WVsqe36BB06iL2SZMOjEaM_et8QMnqsw0BzwGx_qF4X1B5uueocMNoueMgVbgXJ7y-lwXpaKjj75JY6o5_C-ouYbQnP_K091qR_L2sr0AwgjMvNIN7s",
+    "1d75e2506687a1bf1e0e3e0c80515ffb": "AYCBlWa5ndxnd-fLLZ4ZskC3F7hdpjnfmwp3fZ5DsRdjb43PhgGXpn4H4x-l-C4jHwbdC2TmLHFXbmwXkmF85G2HoV1C3IFEyQLmizjhhnuWXBMx-MPwQq98ff2mnbJgedxCp3AHZm2-PFFnyXdxgz3R6DW4fpe3VIVLf1lW-xX0fbs"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://rpn.gov.ru/upload/iblock/fed/y16wqo8d85l8cgsnq5ouhg898zf4yilu/Kartinka.jpg",
       "https://aif-s3.aif.ru/images/046/162/98f105eb0d2eb3afabf0c05255e8bf4f.webp",
       "https://uc-professiya.ru/wp-content/uploads/0-138-1536x819.jpg",
       "https://images.wallpaperscraft.ru/image/single/most_reka_sneg_543019_3415x3415.jpg",
@@ -318,10 +318,10 @@
       "https://regions.kidsreview.ru/sites/default/files/styles/oww/public/05/28/2013_-_2155/dom_kultury_chayka_samara.jpg",
       "https://img.meddoclab.ru/img/c0/10/900/c010f585f43dda07adab8163a37ccbef.jpg",
       "https://citytraffic.ru/Files/2026/01/20260109-1005-13415-poezd_zima.jpg",
-      "https://temryuk.ru/upload/iblock/99e/99eb94e215463092b4b610fcd78b2c1f.jpg"
+      "https://temryuk.ru/upload/iblock/99e/99eb94e215463092b4b610fcd78b2c1f.jpg",
+      "http://iwphoto.ru/wp-content/uploads/2019/06/ng_samara_10.jpg"
     ],
     "hashes": [
-      "1da309a7564e49840f8240d531e762025eb9ae49",
       "8f245a70b8d17e0fec4083a92760e8ca67d06a5d",
       "9a6a7ae945abc5e306b0c25ebd91f495384d5454",
       "520bbc03f802479ab942f6615d005448548f14db",
@@ -620,7 +620,8 @@
       "dfa274fe974ee3ddb7eeb74fbfffa830f7ca1b6c",
       "7f400d14147e7959d539137c9c2a7dd49ffdfb7e",
       "ed98b1c6ba61f99df09e3cfededd9f72fbde940b",
-      "c3ccbb2a64e0694e1be35a0b7cda29157c4e3935"
+      "c3ccbb2a64e0694e1be35a0b7cda29157c4e3935",
+      "2cca5e5c9da836e9cdf7396eb23fd1da7aa1fa0c"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8327,10 +8328,18 @@
         "https://t.me/samara/19039",
         "https://t.me/samara_max/23896"
       ]
+    },
+    {
+      "publishedAt": "2026-12-26T18:06:32.984Z",
+      "title": "Самарцы жалуются на неработающую иллюминацию на Московском шоссе",
+      "text": "⚠️ Житель Самары пожаловался на состояние праздничного оформления Московского шоссе: по его словам, часть элементов иллюминации не включается, хотя в прошлом году жалобы касались лишь полурабочих конструкций.\n\n🏛 В Минтрансе Самарской области ответили, что элементы иллюминации на Московском шоссе работают в тёмное время суток. Там пояснили, что часть конструкций имеет ограниченный срок эксплуатации и изнашивается из-за перепадов температур, осадков и ветра.\n\n🛠 Вопрос о плановом обновлении и закупке новых световых конструкций, по данным министерства, будет рассматриваться при формировании бюджетных планов на следующие периоды.\n\n#Самара #Самарскаяобласть #новости #благоустройство",
+      "sources": [
+        "https://vk.com/wall-139177113_1768703"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798304786744,
+  "lastOrdinarySentAt": 1798308392983,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
