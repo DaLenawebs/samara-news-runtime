@@ -9,14 +9,14 @@
     "8f994f38d0f222b6b0cbb11ce4e613f2": "AYCJlWa5ndxnd-fLLZ4ZhXbz4jc6W5uT5YXyDHv8oFW3V2sVcS5Y7sY1AGFSlcXtt4k0eZ0i1SJ3wxAtLKqurgDg0eawYNOnR9Kc_zVTKGfzXGTieOTwIo2J-gtp2IO5f_T8zxxSQFPUfRTO0MHUf20cP2ycm5smuE-N_DhcmayKPp5CLYgBPiAc0A",
     "75302276202a5e9a543abd8d10f13f4b": "AYCBlWa5ndxnd-fLLZ4ZIXE01q_GkkQa3PiLz3jQfbexUEOsASv9V-Ru-46wJ_4AxFWVTo_Rite-Co_LvtCboHtU-vvpM1fC6FWRpSulPWmEv3C9LTU_35gS_04Is03ANg8fm_YMxJSxDZ4Lv6yqrzVLv3rvRsBUHeNh0d557dH-pTk",
     "bb4dcb6f10ef0718e483fbe86d17b33d": "AYCBlWa5ndxnd-fLLZ4Z98gjIMa9iSFb_kFeEbGxQYygQkF-oBPI0cFu6lP2NmmymMbEROYvJWG3PB4KH06D2N8gCyDlZpvVHlQChqISyz0NWhxtgqqFZ1AlZ7zHSpHepumdicf2AFudeHzLADP65YZYgWnN5ajaDkDNWBZ0jPk5d0o",
-    "883beed7c17cd81d35cbbb243660d4f7": "AYCBlWa5ndxnd-fLLZ4ZqPLQZ_YC4AppjsOfg-hRQDNWxNHoWRvsRHp8tOzpAY-zq8dOzBVAZM08GUc9rYTjQqqxWkc7-7HTDE7XBVfyY-2wVEZdxE41p1_BW1STtmY1r5cc_u11rgqvpaql7f7aSeDEGn5oeXHwm04vEhxlvn6V2fw"
+    "883beed7c17cd81d35cbbb243660d4f7": "AYCBlWa5ndxnd-fLLZ4ZqPLQZ_YC4AppjsOfg-hRQDNWxNHoWRvsRHp8tOzpAY-zq8dOzBVAZM08GUc9rYTjQqqxWkc7-7HTDE7XBVfyY-2wVEZdxE41p1_BW1STtmY1r5cc_u11rgqvpaql7f7aSeDEGn5oeXHwm04vEhxlvn6V2fw",
+    "b8aaa4bf0ca6dded628aa1cca579c85c": "AYCBlWa5ndxnd-fLLZ4ZQft2EgLzhYadWXw-ITI2lfgJDtJcEBuLFXVeC0mK159dXhSdJ553Z_rAxDNjbX7MIXg8Ivk5kKVzq07hfjDabQZps-x7jMmJBQeXeGywRZWlPZdA6RRYLq3CBI3s_8W1FoJzjeOeuuorO-7zaX9GDAFI02w"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.irk.kp.ru/share/i/12/11014336/inx960x640.jpg",
       "https://volgasib.ru/wp-content/uploads/2020/02/Zimnee-soderzhanie-avtomobilnyh-dorog.jpg",
       "https://cdn34.region29.ru/67ce86975aa2bd5ac5052ad5/67ce87890de35.jpg",
       "https://rpn.gov.ru/upload/iblock/fed/y16wqo8d85l8cgsnq5ouhg898zf4yilu/Kartinka.jpg",
@@ -315,10 +315,10 @@
       "https://dai-zharu.ru/samara/sites/default/files/dopphoto/xxxl_2_2.jpg",
       "https://images.spasibovsem.ru/catalog/original/park-imeni-schorsa-samara-otzyvy-1370887293.jpg",
       "https://n1s1.hsmedia.ru/a1/e5/b6/a1e5b6b425470384ffffa9cd70fb2f1e/656x438_1:5703_692066a275a1e104875f5df8b9ba361f@5000x3333_0xB1U3YBtD_1744292572096617065.jpg.webp",
-      "https://regions.kidsreview.ru/sites/default/files/styles/oww/public/05/28/2013_-_2155/dom_kultury_chayka_samara.jpg"
+      "https://regions.kidsreview.ru/sites/default/files/styles/oww/public/05/28/2013_-_2155/dom_kultury_chayka_samara.jpg",
+      "https://img.meddoclab.ru/img/c0/10/900/c010f585f43dda07adab8163a37ccbef.jpg"
     ],
     "hashes": [
-      "8df25489e50f0e8251a86b0b299cb2853db9c3fe",
       "7fcb4efb83d6442816ce9c25593b01f185051d5e",
       "191e99dfe565bd19fbe88327c6119bbef6d49796",
       "1da309a7564e49840f8240d531e762025eb9ae49",
@@ -617,7 +617,8 @@
       "c6363a471e39d51286f329c8652f96edbef2805d",
       "a87fd4789dc8851d69e7f587746435134fe69446",
       "e9dd43e67c83e227a2da614314a5332268b776ba",
-      "dfa274fe974ee3ddb7eeb74fbfffa830f7ca1b6c"
+      "dfa274fe974ee3ddb7eeb74fbfffa830f7ca1b6c",
+      "7f400d14147e7959d539137c9c2a7dd49ffdfb7e"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8299,10 +8300,18 @@
       "sources": [
         "https://max.ru/smrgrad/AaKt7TSnR_g"
       ]
+    },
+    {
+      "publishedAt": "2026-12-26T15:01:22.753Z",
+      "title": "Самарская областная стоматологическая поликлиника получила сертификат Росздравнадзора",
+      "text": "🩺 Самарской областной клинической стоматологической поликлинике вручён сертификат «Качество и безопасность медицинской деятельности» Росздравнадзора.\n\n📄 Аудит провёл Национальный институт качества в октябре. Эксперты оценивали безопасность обращения лекарств и медизделий, идентификацию пациентов, организацию экстренной и неотложной помощи.\n\n✅ По итогам проверки поликлиника показала высокий уровень соответствия практическим рекомендациям ведомства.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/minzdrav63region/21934"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798290098069,
+  "lastOrdinarySentAt": 1798297282752,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
