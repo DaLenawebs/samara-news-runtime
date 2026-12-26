@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
   "images": {
-    "4ae169cda1391ab1fb35d84018c5d337": "AYCDlWa5ndxnd-fLLZ4Z8Udt4JnCnE5PDMgv9NyJzOl03PJluyxxnoS-p17wFiGRBC52jW9bNQ5n5YnhaSW1uD4cR6fBnp7P0zIsfVVHlTuyyXLCbGT2i_Lw5RIhY5MBYMx6EfGXRQqIFf1tMPGTETkn139GSmfERzpulm-e-GYe0AKsuA"
+    "4ae169cda1391ab1fb35d84018c5d337": "AYCDlWa5ndxnd-fLLZ4Z8Udt4JnCnE5PDMgv9NyJzOl03PJluyxxnoS-p17wFiGRBC52jW9bNQ5n5YnhaSW1uD4cR6fBnp7P0zIsfVVHlTuyyXLCbGT2i_Lw5RIhY5MBYMx6EfGXRQqIFf1tMPGTETkn139GSmfERzpulm-e-GYe0AKsuA",
+    "a3c0ffc0d8a06074af0b7eff01e7f86b": "AXSVZrmd3Gd358stnhl-hIGQVyTXvJBYUol2jREWdacZ1bHyET8vmybDCiHnizo5CLbPnFuQ9n9OVA0poDLf5AVID1hAxdoYj-aBm7v_B7FVBRJJ21jye4yKZDktJNk0D--XtwTI-wqNMs126exyVH5bxReL"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://demosite.mz63.ru/upload/tg_bot/1710507602_AQADqNUxG61TqUt-.jpg",
       "https://tvsamara.ru/media/news/5088945-182225122025.jpg",
       "https://n1s1.hsmedia.ru/fb/98/0a/fb980af4b6184454236eed62f3862eca/2999x1875_0xzZA9LLDG_2775160388791421963.jpg",
       "https://www.sportbeach.ru/netcat_files/multifile/390/599/FoU5lTjZz4k.jpg",
@@ -307,10 +307,10 @@
       "https://samara-news.ru/img/20261224/004a4fc4c6e18f9a03d38d88ba69ca6f_o.jpg",
       "https://tulapressa.ru/wp-content/uploads/2022/10/13/594a3c31031ab108a842a9dd2baf35101.jpg",
       "https://nne.ru/wp-content/uploads/2020/11/IMG_0357.jpg",
-      "https://n1s1.hsmedia.ru/ee/61/37/ee6137f8fb7740f98ed8936979ecfc95/655x537_1_a953cc940451cc52d650f86a5ad010d5@655x537_0xfx78T8PU_7280893078041453104.jpg.webp"
+      "https://n1s1.hsmedia.ru/ee/61/37/ee6137f8fb7740f98ed8936979ecfc95/655x537_1_a953cc940451cc52d650f86a5ad010d5@655x537_0xfx78T8PU_7280893078041453104.jpg.webp",
+      "https://gpvn.ru/files/2026/01/2ae212f1beb2c09d2ce30ddcd6f85026a87fe3d4-large.jpg"
     ],
     "hashes": [
-      "99bc52e95d48ad87e472b180e28cd915680fb732",
       "6dcedbdb38914b7a4840c400682858127b26f5c7",
       "441d68679e8a62e4cf16f236790ee0c989525dbe",
       "029c09aca3e7d544edec739725223236dc55ac53",
@@ -609,7 +609,8 @@
       "87ddc90a6de077769ee0b902e554050dabba0b81",
       "aa35d0cc5ca390acc79b497feb651f6259530f5a",
       "a6a3191958588d07996c84f245080a40d9ae9a4e",
-      "fd0af2a3ab6a2c4f7b5d5ae29f253a7554711106"
+      "fd0af2a3ab6a2c4f7b5d5ae29f253a7554711106",
+      "58c7801fe139fb090f9d31ca115efe58d2d9be3e"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8225,10 +8226,19 @@
       "sources": [
         "https://t.me/samara_max/23887"
       ]
+    },
+    {
+      "publishedAt": "2026-12-26T04:06:39.692Z",
+      "title": "С 1 июля рост платы за коммунальные услуги в Самарской области ограничен 18,4%",
+      "text": "🏛 Предельный рост совокупной платы за коммунальные услуги в Самарской области с 1 июля составит 18,4%. Об этом сообщили в региональных каналах со ссылкой на установленный показатель.\n\n📄 Ограничение касается суммарного платежа за коммунальные услуги: выше этой планки рост с середины года не должен идти. Пока речь идёт именно о предельном значении, а не о том, что платёжки вырастут ровно на эту величину.\n\n💬 Для жителей это ориентир, по которому можно сверять квитанции после июльского пересчёта. Детали по отдельным услугам и муниципалитетам в сообщении не приводятся.\n\n#Самара #Самарскаяобласть #новости #жкх #деньги",
+      "sources": [
+        "https://max.ru/samara_nov/AaKtbVLQBPw",
+        "https://max.ru/samartop/AaKtbfsfW10"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798254101097,
+  "lastOrdinarySentAt": 1798257999691,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
