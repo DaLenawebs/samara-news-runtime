@@ -4,14 +4,14 @@
     "4ae169cda1391ab1fb35d84018c5d337": "AYCDlWa5ndxnd-fLLZ4Z8Udt4JnCnE5PDMgv9NyJzOl03PJluyxxnoS-p17wFiGRBC52jW9bNQ5n5YnhaSW1uD4cR6fBnp7P0zIsfVVHlTuyyXLCbGT2i_Lw5RIhY5MBYMx6EfGXRQqIFf1tMPGTETkn139GSmfERzpulm-e-GYe0AKsuA",
     "a3c0ffc0d8a06074af0b7eff01e7f86b": "AXSVZrmd3Gd358stnhl-hIGQVyTXvJBYUol2jREWdacZ1bHyET8vmybDCiHnizo5CLbPnFuQ9n9OVA0poDLf5AVID1hAxdoYj-aBm7v_B7FVBRJJ21jye4yKZDktJNk0D--XtwTI-wqNMs126exyVH5bxReL",
     "459ca14cc9c6f9c3bb2450e5c71b0102": "AXSVZrmd3Gd358stnhne_Vwdjtu7AEapjEBp5Ml1lErD4Bh-2_Y_BheYZkNOuTIE1f8GVQCL9yZrfD05s4AEkhiOsX3C6YLYTretA2wizn-mZZvlJHpll4OZVFzZtqkPutQwVaNfbmk4E2MrzFTw752ANDHw",
-    "c79779205895abf0d76ad544539a68c6": "AYCBlWa5ndxnd-fLLZ4ZhF85-OrHYi96phvEYApFjmpQCEo7M2ByM9MnuMRLGAIWE5txsEYUTJ97vCqDpH-Gnqf1FYQ3J4UHg_ZxCM5fauU58q514n8fxaRxsEmrl2ikp81cDjrgMe76NC1iMjfgLu0LLSPoJUn-xZUiGt3eIM8ti-A"
+    "c79779205895abf0d76ad544539a68c6": "AYCBlWa5ndxnd-fLLZ4ZhF85-OrHYi96phvEYApFjmpQCEo7M2ByM9MnuMRLGAIWE5txsEYUTJ97vCqDpH-Gnqf1FYQ3J4UHg_ZxCM5fauU58q514n8fxaRxsEmrl2ikp81cDjrgMe76NC1iMjfgLu0LLSPoJUn-xZUiGt3eIM8ti-A",
+    "224731cc3977547fc0acb985a2d135f2": "AYCBlWa5ndxnd-fLLZ4Zq8yDKlC7PSm8S90HTkftVn3KStKyurM--A8Fipdmt9APH0__QJFCwKwwJvW_pTzIKBwijYszR36nhjj8vZhyeg9StLqLrwWMLhY-OyVm0WqSI5xRygWFAIpkWvQWBRr_HDG7UIHlnqlZBuEZ7-FdJt6qfUc"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://www.sportbeach.ru/netcat_files/multifile/390/599/FoU5lTjZz4k.jpg",
       "https://sun1-23.vkuserphoto.ru/s/v1/ig2/QSubkKZf_ldXahn5r2DiU8Pdz0QomV7TKUBTW2I1YjLqLbVwFC3oIQ27exLIBcug0J81jXY-qG7GEnDT2bTxh7EG.jpg?quality=96&as=32x14,48x21,72x31,108x46,160x69,240x103,360x154,480x206,540x231,640x274,720x308,1080x463,1280x548,1440x617,1800x771&from=bu&cs=1280x0",
       "https://cdn1.img.sputniknews.africa/img/07e8/0c/1a/1069906075_722:0:2770:2048_1920x0_80_0_0_884d72ab2c910cce4705b2bc02041fa7.jpg",
       "https://tvsamara.ru/media/news/3824707-142430122024.jpg",
@@ -310,10 +310,10 @@
       "https://n1s1.hsmedia.ru/ee/61/37/ee6137f8fb7740f98ed8936979ecfc95/655x537_1_a953cc940451cc52d650f86a5ad010d5@655x537_0xfx78T8PU_7280893078041453104.jpg.webp",
       "https://gpvn.ru/files/2026/01/2ae212f1beb2c09d2ce30ddcd6f85026a87fe3d4-large.jpg",
       "http://skate63.ru/upload/iblock/66d/66de1b4aae494c1da1d6376f15c3e6a4.jpg",
-      "https://samara-news.ru/img/20261223/a3f693c8dccebe8a1868487f71e92af2.jpg"
+      "https://samara-news.ru/img/20261223/a3f693c8dccebe8a1868487f71e92af2.jpg",
+      "https://ecostr.ru/wp-content/uploads/2021/09/photo_2021-09-24_14-57-48.jpg"
     ],
     "hashes": [
-      "029c09aca3e7d544edec739725223236dc55ac53",
       "a9345718ecfeb7c539b4ff2e9d4372e399459062",
       "c39a437c892b6cdaec7b26b1c92410160a62f07e",
       "c2f2ea4b0f9b7320b600b0ed5e106fb2026aa95c",
@@ -612,7 +612,8 @@
       "fd0af2a3ab6a2c4f7b5d5ae29f253a7554711106",
       "58c7801fe139fb090f9d31ca115efe58d2d9be3e",
       "93f82d7397e5e27ad8db434d1ac7efdf42551894",
-      "da39c65be3ef521b6d98532eef5e91e2cdb17fec"
+      "da39c65be3ef521b6d98532eef5e91e2cdb17fec",
+      "b7a3c4134b5b368e6192fe89f3f6bdb7fee29c1e"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8253,10 +8254,18 @@
       "sources": [
         "https://vk.com/wall-139177113_1768392"
       ]
+    },
+    {
+      "publishedAt": "2026-12-26T07:16:38.513Z",
+      "title": "В Самарской области открылся шестой «Экопункт» по сбору вторсырья",
+      "text": "♻️ Новая площадка по сбору вторсырья заработала в Самаре на пересечении проспекта Карла Маркса и улицы Советской Армии. Сеть «Экопунктов» развивают ГК «Акрон Холдинг» в партнёрстве с минприроды региона.\n\n📄 Пункты принимают бытовую технику и электронику, макулатуру, пластик, стекло, автомобильные шины, текстиль, бамперы, чёрный и цветной металл. Главное требование к сырью — чистота. Собранные отходы отправляют переработчикам.\n\n✅ Сеть работает с октября 2025 года. За это время жители сдали более 3000 тонн вторсырья и получили за него свыше 74 млн рублей.\n\n#Самара #Самарскаяобласть #новости #экология",
+      "sources": [
+        "https://vk.com/wall-168134633_10374"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798265784867,
+  "lastOrdinarySentAt": 1798269398512,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
