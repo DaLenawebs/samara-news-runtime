@@ -6,14 +6,14 @@
     "459ca14cc9c6f9c3bb2450e5c71b0102": "AXSVZrmd3Gd358stnhne_Vwdjtu7AEapjEBp5Ml1lErD4Bh-2_Y_BheYZkNOuTIE1f8GVQCL9yZrfD05s4AEkhiOsX3C6YLYTretA2wizn-mZZvlJHpll4OZVFzZtqkPutQwVaNfbmk4E2MrzFTw752ANDHw",
     "c79779205895abf0d76ad544539a68c6": "AYCBlWa5ndxnd-fLLZ4ZhF85-OrHYi96phvEYApFjmpQCEo7M2ByM9MnuMRLGAIWE5txsEYUTJ97vCqDpH-Gnqf1FYQ3J4UHg_ZxCM5fauU58q514n8fxaRxsEmrl2ikp81cDjrgMe76NC1iMjfgLu0LLSPoJUn-xZUiGt3eIM8ti-A",
     "224731cc3977547fc0acb985a2d135f2": "AYCBlWa5ndxnd-fLLZ4Zq8yDKlC7PSm8S90HTkftVn3KStKyurM--A8Fipdmt9APH0__QJFCwKwwJvW_pTzIKBwijYszR36nhjj8vZhyeg9StLqLrwWMLhY-OyVm0WqSI5xRygWFAIpkWvQWBRr_HDG7UIHlnqlZBuEZ7-FdJt6qfUc",
-    "8f994f38d0f222b6b0cbb11ce4e613f2": "AYCJlWa5ndxnd-fLLZ4ZhXbz4jc6W5uT5YXyDHv8oFW3V2sVcS5Y7sY1AGFSlcXtt4k0eZ0i1SJ3wxAtLKqurgDg0eawYNOnR9Kc_zVTKGfzXGTieOTwIo2J-gtp2IO5f_T8zxxSQFPUfRTO0MHUf20cP2ycm5smuE-N_DhcmayKPp5CLYgBPiAc0A"
+    "8f994f38d0f222b6b0cbb11ce4e613f2": "AYCJlWa5ndxnd-fLLZ4ZhXbz4jc6W5uT5YXyDHv8oFW3V2sVcS5Y7sY1AGFSlcXtt4k0eZ0i1SJ3wxAtLKqurgDg0eawYNOnR9Kc_zVTKGfzXGTieOTwIo2J-gtp2IO5f_T8zxxSQFPUfRTO0MHUf20cP2ycm5smuE-N_DhcmayKPp5CLYgBPiAc0A",
+    "75302276202a5e9a543abd8d10f13f4b": "AYCBlWa5ndxnd-fLLZ4ZIXE01q_GkkQa3PiLz3jQfbexUEOsASv9V-Ru-46wJ_4AxFWVTo_Rite-Co_LvtCboHtU-vvpM1fC6FWRpSulPWmEv3C9LTU_35gS_04Is03ANg8fm_YMxJSxDZ4Lv6yqrzVLv3rvRsBUHeNh0d557dH-pTk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn1.img.sputniknews.africa/img/07e8/0c/1a/1069906075_722:0:2770:2048_1920x0_80_0_0_884d72ab2c910cce4705b2bc02041fa7.jpg",
       "https://tvsamara.ru/media/news/3824707-142430122024.jpg",
       "https://aif-s3.aif.ru/images/026/455/73b00cd9e8531c648b9802cc5443e05c.JPG",
       "https://www.irk.kp.ru/share/i/12/11014336/inx960x640.jpg",
@@ -312,10 +312,10 @@
       "http://skate63.ru/upload/iblock/66d/66de1b4aae494c1da1d6376f15c3e6a4.jpg",
       "https://samara-news.ru/img/20261223/a3f693c8dccebe8a1868487f71e92af2.jpg",
       "https://ecostr.ru/wp-content/uploads/2021/09/photo_2021-09-24_14-57-48.jpg",
-      "https://dai-zharu.ru/samara/sites/default/files/dopphoto/xxxl_2_2.jpg"
+      "https://dai-zharu.ru/samara/sites/default/files/dopphoto/xxxl_2_2.jpg",
+      "https://images.spasibovsem.ru/catalog/original/park-imeni-schorsa-samara-otzyvy-1370887293.jpg"
     ],
     "hashes": [
-      "c39a437c892b6cdaec7b26b1c92410160a62f07e",
       "c2f2ea4b0f9b7320b600b0ed5e106fb2026aa95c",
       "fae7dd32bfc4a1bfc86c90c849ece9c3c7920a84",
       "8df25489e50f0e8251a86b0b299cb2853db9c3fe",
@@ -614,7 +614,8 @@
       "93f82d7397e5e27ad8db434d1ac7efdf42551894",
       "da39c65be3ef521b6d98532eef5e91e2cdb17fec",
       "b7a3c4134b5b368e6192fe89f3f6bdb7fee29c1e",
-      "c6363a471e39d51286f329c8652f96edbef2805d"
+      "c6363a471e39d51286f329c8652f96edbef2805d",
+      "a87fd4789dc8851d69e7f587746435134fe69446"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8271,10 +8272,19 @@
       "sources": [
         "https://max.ru/samara_life63/AaKtosCwRuM"
       ]
+    },
+    {
+      "publishedAt": "2026-12-26T09:26:54.784Z",
+      "title": "В парке имени Щорса завершили строительство входной группы с сухим фонтаном",
+      "text": "📍 В парке имени Щорса завершили строительство входной группы с сухим фонтаном. Об этом сообщили городские каналы, опубликовавшие кадры обновлённого пространства.\n\n🛠 Работы на входе в парк, судя по публикациям, подошли к концу: новая входная группа и сухой фонтан уже видны на месте. Других подробностей — сроков открытия, режима работы фонтана и стоимости работ — в сообщениях не приводится.\n\n#Самара #Самарскаяобласть #новости #благоустройство",
+      "sources": [
+        "https://max.ru/eshcho/AaKt348MJI8",
+        "https://max.ru/samartop/AaKuEXt3AqU"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798273295064,
+  "lastOrdinarySentAt": 1798277214783,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
