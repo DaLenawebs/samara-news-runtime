@@ -1,4 +1,5 @@
 name: Editorial visual pipeline tests
+# Always checks out the latest feat/ai-editorial-visuals revision from the private code repository.
 
 on:
   pull_request:
