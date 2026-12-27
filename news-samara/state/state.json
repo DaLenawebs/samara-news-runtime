@@ -3,14 +3,14 @@
   "images": {
     "d8a43d3c37fd68971c048acdbc8ff8fe": "AYCHlWa5ndxnd-fLLZ4ZlFvxQUzKSvlbj6n7AWFCjdQmK8aK4n0QQpFfc0DwAb-Agw4cDVdevzYNcxQo-STWk5Okkwlg9GbNPdIP9aTSrADY4rWIWm_r9ExTlXTgyivajHaGqfzhwZ2k-1WcCGppNa7knibuS9CeTkQyv1ICo3x2YG1kqKhEPCU",
     "ea90b3dc375f8756f371e07f0e0f1ba0": "AYCBlWa5ndxnd-fLLZ4Zn0ZeM_MleceqcOy1eqEyFYJRGeBy1A-9BnW_IH6EYVTwJ4nZz6R1M29laZc-PdiXX9-mbeBYoIj3OZYV78yoUtRJ0QQJeMPn3HNQtbari07AnFiXWv4r2pXFWWXe011Su0XLXNtStJSD3SjU2T_ycnYfQdU",
-    "13023db5777be472048f4dca6bc5add7": "AYCJlWa5ndxnd-fLLZ4ZWYhvifeMrSU9_k3125gyK3Z1WAslRANC_gHjg_TFJwitMtmUdcoAxYBllE_ZA8fB8gSfVdRsEyjpKYt41n_C7nPOMqHBnkdceh6PgjILzmZ7m4Fb0XJ9kEHc5R0NFXJh0GGRC3CO5N6kSq0DEFLldqrAxSBQQhvlsy_VUw"
+    "13023db5777be472048f4dca6bc5add7": "AYCJlWa5ndxnd-fLLZ4ZWYhvifeMrSU9_k3125gyK3Z1WAslRANC_gHjg_TFJwitMtmUdcoAxYBllE_ZA8fB8gSfVdRsEyjpKYt41n_C7nPOMqHBnkdceh6PgjILzmZ7m4Fb0XJ9kEHc5R0NFXJh0GGRC3CO5N6kSq0DEFLldqrAxSBQQhvlsy_VUw",
+    "bdc0b4ee07140e3147d4a41d66e92d6f": "AX-VZrmd3Gd358stnhlbe_boQCUP0dBLncG7hFaZsYMeBPQvnEjOalVPWtiGcpjzyW8tz9gH_6C4MQr9mkUuV2BjGzeT_Kz0OdYrNsFpxni6gwK8g85rxfcbBOD-HRK2R0nOd-GETBE_n7o7fUdYHxKicDa_jbxsGlh9nrre8-U"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://flash-imperia.ru/wp-content/uploads/2024/09/perevozki-pb-ap-1-1.webp",
       "https://aif-s3.aif.ru/images/028/502/ceaf4dfd4fcdce681a0c864da74c0f97.jpg",
       "https://m.findesk.ru/upload/iblock/dce/dce9bd74d6c1556895b5ac11bae1c779.jpg",
       "https://aif-s3.aif.ru/images/027/439/0e1425835706ce538baf6baca63095a1.jpg",
@@ -309,10 +309,10 @@
       "https://www.samaratrans.info/wiki/images/0/01/Platforma_1987.JPG",
       "https://samara-news.ru/img/20261224/e3f71759347a1ebd6c71df3b85053ac6_o.jpg",
       "https://aif-s3.aif.ru/images/022/360/f0a36ef8e89208f11a96fcb0f46b8ad7.jpg",
-      "https://samara-news.ru/img/20261226/af0c6a17b43a499e8e5dcab0ef3a8713_o.jpg"
+      "https://samara-news.ru/img/20261226/af0c6a17b43a499e8e5dcab0ef3a8713_o.jpg",
+      "https://sun9-44.vkuserphoto.ru/kwYSTOKb5SUHwwU4fNZ9b9TBXJl7WJ37mL4sHg/tCZs9_sgv9Q.jpg"
     ],
     "hashes": [
-      "179d15a6dfd7bdaae02f456d4e837023c048f62c",
       "c9d9178d870063079703a229da254bcd921a3453",
       "f8eeecdef2bc3a6cf55e1b12a6233e6dc41c2d7e",
       "f1500984ab0b09e27c73b21a2e0a0c204b36675c",
@@ -611,7 +611,8 @@
       "9f3d3c8eafe5da513503dec65bc6608a007b6411",
       "db103b41f5b57ae714236e1764a7f596d6fc6ac5",
       "704586653ed91159b7688ee08e7929d64a4a7865",
-      "e6e36335cb28907b9d70f027ba825716d6eeff5f"
+      "e6e36335cb28907b9d70f027ba825716d6eeff5f",
+      "3576c3d7b438bcc9ef5e0f0f6f6494ef85cb0333"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8362,10 +8363,18 @@
         "https://max.ru/samara_life63/AaKy5s6FUu8",
         "https://dzen.ru/a/ay_rIBU2Vkj6QKyD"
       ]
+    },
+    {
+      "publishedAt": "2026-12-27T08:01:26.243Z",
+      "title": "В Самарском художественном музее открылась выставка русского авангарда 1910–1920-х годов",
+      "text": "🖼️ С 25 декабря в Самарском областном художественном музее работает выставка русского авангарда. В экспозиции представлены работы 1910–1920-х годов — коллекция, которую музей называет одним из своих главных достояний.\n\n🎨 Среди экспонатов — произведения П. П. Кончаловского, А. В. Лентулова, Г. Б. Якулова, М. В. Ле Дантю, К. С. Малевича, О. Розановой и других мастеров. Благодаря нацпроекту «Семья» в 2026 году в музее установили новое световое оборудование, которое помогает картинам раскрываться тоньше и глубже.\n\n#Самара #Самарскаяобласть #новости #афиша",
+      "sources": [
+        "https://max.ru/smrgrad/AaKy3paqUpc"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798351288394,
+  "lastOrdinarySentAt": 1798358486242,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
