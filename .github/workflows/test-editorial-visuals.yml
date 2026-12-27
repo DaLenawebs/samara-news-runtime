@@ -1,5 +1,5 @@
-name: Editorial visual pipeline tests
-# Validates manual rights evidence, incident prompts, inference quota guards, syntax, and no-inference deploy checks.
+name: Story-specific editorial visual tests
+# Checks the production publisher cannot emit placeholders and the private Worker uses the isolated visual endpoint.
 
 on:
   pull_request:
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: feat/ai-editorial-visuals
+          ref: main
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
@@ -34,6 +34,21 @@ jobs:
           node --check _private/news-samara/bot/publisher.js
           node --check _private/news-samara/bot/worker.mjs
           node --check _private/news-samara/bot/_cf-deploy.js
+          node - <<'NODE'
+          const fs = require('fs');
+          const source = fs.readFileSync('_private/news-samara/bot/publisher.js', 'utf8');
+          const start = source.indexOf('async function resolvePublicationVisual(');
+          const end = source.indexOf('async function uploadImageToMax', start);
+          if (start < 0 || end < 0) throw new Error('visual resolver not found');
+          const resolver = source.slice(start, end);
+          if (resolver.includes('makeFallbackEditorialImage(') || resolver.includes("kind: 'fallback'")) {
+            throw new Error('generic fallback image is still publishable');
+          }
+          if (!source.includes("if (kind === 'fallback')")) {
+            throw new Error('cached fallback-token purge is missing');
+          }
+          console.log('No-placeholder publication guard verified.');
+          NODE
           node --check _private/news-samara/bot/fill-images.js
           node --check _private/news-samara/bot/image-rights.js
           node --check _private/news-samara/bot/editorial-visuals.js
