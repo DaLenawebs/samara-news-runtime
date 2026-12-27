@@ -1,0 +1,42 @@
+name: Editorial visual pipeline tests
+# Validates manual rights evidence, incident prompts, inference quota guards, syntax, and no-inference deploy checks.
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/test-editorial-visuals.yml'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: DaLenawebs/dsh-workspace
+          ref: feat/ai-editorial-visuals
+          token: ${{ secrets.CODE_TOKEN }}
+          path: _private
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check _private/news-samara/bot/publisher.js
+          node --check _private/news-samara/bot/worker.mjs
+          node --check _private/news-samara/bot/_cf-deploy.js
+          node --check _private/news-samara/bot/fill-images.js
+          node --check _private/news-samara/bot/image-rights.js
+          node --check _private/news-samara/bot/editorial-visuals.js
+
+      - name: Run editorial visual policy tests
+        run: node --test _private/news-samara/bot/image-rights.test.js
