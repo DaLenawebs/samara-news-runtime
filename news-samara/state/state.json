@@ -1,14 +1,14 @@
 {
   "date": "2026-12-27",
   "images": {
-    "d8a43d3c37fd68971c048acdbc8ff8fe": "AYCHlWa5ndxnd-fLLZ4ZlFvxQUzKSvlbj6n7AWFCjdQmK8aK4n0QQpFfc0DwAb-Agw4cDVdevzYNcxQo-STWk5Okkwlg9GbNPdIP9aTSrADY4rWIWm_r9ExTlXTgyivajHaGqfzhwZ2k-1WcCGppNa7knibuS9CeTkQyv1ICo3x2YG1kqKhEPCU"
+    "d8a43d3c37fd68971c048acdbc8ff8fe": "AYCHlWa5ndxnd-fLLZ4ZlFvxQUzKSvlbj6n7AWFCjdQmK8aK4n0QQpFfc0DwAb-Agw4cDVdevzYNcxQo-STWk5Okkwlg9GbNPdIP9aTSrADY4rWIWm_r9ExTlXTgyivajHaGqfzhwZ2k-1WcCGppNa7knibuS9CeTkQyv1ICo3x2YG1kqKhEPCU",
+    "ea90b3dc375f8756f371e07f0e0f1ba0": "AYCBlWa5ndxnd-fLLZ4Zn0ZeM_MleceqcOy1eqEyFYJRGeBy1A-9BnW_IH6EYVTwJ4nZz6R1M29laZc-PdiXX9-mbeBYoIj3OZYV78yoUtRJ0QQJeMPn3HNQtbari07AnFiXWv4r2pXFWWXe011Su0XLXNtStJSD3SjU2T_ycnYfQdU"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://images.wallpaperscraft.ru/image/single/most_reka_sneg_543019_3415x3415.jpg",
       "https://kadrovest.ru/wp-content/uploads/2021/10/k5b1ivcq.jpg",
       "https://flash-imperia.ru/wp-content/uploads/2024/09/perevozki-pb-ap-1-1.webp",
       "https://aif-s3.aif.ru/images/028/502/ceaf4dfd4fcdce681a0c864da74c0f97.jpg",
@@ -307,10 +307,10 @@
       "https://temryuk.ru/upload/iblock/99e/99eb94e215463092b4b610fcd78b2c1f.jpg",
       "http://iwphoto.ru/wp-content/uploads/2019/06/ng_samara_10.jpg",
       "https://www.samaratrans.info/wiki/images/0/01/Platforma_1987.JPG",
-      "https://samara-news.ru/img/20261224/e3f71759347a1ebd6c71df3b85053ac6_o.jpg"
+      "https://samara-news.ru/img/20261224/e3f71759347a1ebd6c71df3b85053ac6_o.jpg",
+      "https://aif-s3.aif.ru/images/022/360/f0a36ef8e89208f11a96fcb0f46b8ad7.jpg"
     ],
     "hashes": [
-      "520bbc03f802479ab942f6615d005448548f14db",
       "621b5a74974f8ecfcb5023d0af72a205a5a0b9e4",
       "179d15a6dfd7bdaae02f456d4e837023c048f62c",
       "c9d9178d870063079703a229da254bcd921a3453",
@@ -609,7 +609,8 @@
       "c3ccbb2a64e0694e1be35a0b7cda29157c4e3935",
       "2cca5e5c9da836e9cdf7396eb23fd1da7aa1fa0c",
       "9f3d3c8eafe5da513503dec65bc6608a007b6411",
-      "db103b41f5b57ae714236e1764a7f596d6fc6ac5"
+      "db103b41f5b57ae714236e1764a7f596d6fc6ac5",
+      "704586653ed91159b7688ee08e7929d64a4a7865"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8342,10 +8343,19 @@
         "https://t.me/news63ru/97424",
         "https://dzen.ru/a/ay_h7N9wAQzKBC_v"
       ]
+    },
+    {
+      "publishedAt": "2026-12-27T05:01:22.443Z",
+      "title": "Прокуратура проверит уборку снега в Самаре: главе города вынесли предостережение",
+      "text": "🏛 Прокуратура организовала проверку уборки снега и наледи в Самаре. Поводом стали завалы, которые мешают автомобилистам и пешеходам.\n\n📍 Временному главе города Михаилу Малыхину вынесли предостережение. Проверки проходят на дорогах, во дворах и внутриквартальных проездах.\n\n⚠️ О результатах проверки и принятых мерах пока не сообщается.\n\n#Самара #Самарскаяобласть #новости #жкх #благоустройство",
+      "sources": [
+        "https://max.ru/samara_life63/AaKyfphGVFo",
+        "https://max.ru/podslushano_volgar/AaKyfvG8Lgk"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798336896580,
+  "lastOrdinarySentAt": 1798347682442,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
