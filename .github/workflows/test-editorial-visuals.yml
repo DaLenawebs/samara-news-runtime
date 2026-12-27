@@ -1,5 +1,5 @@
 name: Story-specific editorial visual tests
-# Validates manual rights evidence, incident prompts, inference quota guards, syntax, and no-inference deploy checks.
+# Validates manual rights evidence, Russian venue recognition, event-specific illustrations, incident prompts, inference quota guards and no-inference deploy checks.
 
 on:
   pull_request:
