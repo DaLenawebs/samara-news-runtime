@@ -131,10 +131,12 @@ jobs:
           NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
         run: |
           node news-samara/bot/fill-images.js "${{ steps.plan.outputs.date }}" 2>&1 | tee images.log
-          OK=$(grep -c ' OK ' images.log || true)
-          NONE=$(grep -c ' NONE ' images.log || true)
-          echo "ok=$OK" >> "$GITHUB_OUTPUT"
-          echo "none=$NONE" >> "$GITHUB_OUTPUT"
+          VERIFIED=$(grep -c 'VERIFIED_PHOTO' images.log || true)
+          AI_REQUIRED=$(grep -c 'AI_ILLUSTRATION_REQUIRED' images.log || true)
+          TEXT_ONLY=$(grep -c 'TEXT_ONLY' images.log || true)
+          echo "verified=$VERIFIED" >> "$GITHUB_OUTPUT"
+          echo "ai_required=$AI_REQUIRED" >> "$GITHUB_OUTPUT"
+          echo "text_only=$TEXT_ONLY" >> "$GITHUB_OUTPUT"
 
       # Telegram reports and image sheets are on-demand only via the Telegram pult.
       # Do not send automatic summaries or image batches to the user's control chat.
