@@ -1,24 +1,6 @@
 {
   "posts": [
     {
-      "time": "06:00",
-      "title": "В Самарской области завершилась навигация: теплоходы ушли на зимовку, переправа в Рождествено не работает",
-      "eventDate": "2026-12-26",
-      "sourcePublishedAt": "2026-12-26T16:01:52.316Z",
-      "sourcePublishedUrl": "https://dzen.ru/a/ay_h7N9wAQzKBC_v",
-      "sourceCheckedAt": "2026-12-26T17:01:27.162Z",
-      "text": "🚢 В Самарской области 26 декабря завершилась пассажирская навигация водоизмещающего флота. Теплоходы «Гавриил Романович Державин» и «МПКС-02» отправились к месту зимовки на стрелке Волги и Самары в сопровождении буксира «Портовый-13».\n\n❄️ Суда на воздушной подушке пока не вышли на линию «Самара — Рождествено»: движению мешают крупные торосы на Волге. Перевозки пассажиров через Волгу в районе Самары временно остановлены.\n\n📍 Информация о возобновлении переправы появится после улучшения ледовой обстановки.\n\n#Самара #Самарскаяобласть #новости #транспорт",
-      "sources": [
-        "https://t.me/news63ru/97424",
-        "https://dzen.ru/a/ay_h7N9wAQzKBC_v"
-      ],
-      "imageType": "object",
-      "imageQuery": "переправа Самара Рождествено судно на воздушной подушке зима декабрь",
-      "imageSite": "",
-      "imageUrl": "https://samara-news.ru/img/20261224/e3f71759347a1ebd6c71df3b85053ac6_o.jpg",
-      "imageFile": "news-samara/output/2026-12-27/img/2026-12-27-0600.jpg"
-    },
-    {
       "time": "07:00",
       "title": "В Тольятти водитель «Нивы» погиб при столкновении с «Ласточкой» на переезде",
       "eventDate": "2026-12-26",
@@ -142,21 +124,22 @@
     },
     {
       "time": "13:00",
-      "title": "На площади Славы в Самаре официально открылся каток",
-      "eventDate": "2026-12-26",
-      "sourcePublishedAt": "2026-12-26T15:54:01.406Z",
-      "sourcePublishedUrl": "https://max.ru/eshcho/AaKzDxs-bkw",
-      "sourceCheckedAt": "2026-12-26T17:01:27.162Z",
-      "text": "🎉 На площади Славы в Самаре начал работу каток. Официальное открытие состоялось 26 декабря.\n\n📍 Ледовая площадка расположена у главной городской ёлки. Время работы и стоимость посещения в сообщении не указаны.\n\n✅ Каток на площади Славы — одна из новогодних локаций, которые этой зимой доступны жителям и гостям города.\n\n#Самара #Самарскаяобласть #новости #афиша #зима",
+      "title": "На площади Славы в Самаре можно бесплатно отправить новогоднюю открытку",
+      "eventDate": "2026-12-27",
+      "sourcePublishedAt": "2026-12-27T04:45:00.000Z",
+      "sourcePublishedUrl": "https://samaraonline24.ru/samara/view/na-plosadi-slavy-v-samare-otkrylsa-mobilnyj-turistskij-infocentr",
+      "sourceCheckedAt": "2026-12-27T06:31:39.647Z",
+      "text": "💌 На площади Славы в Самаре заработала праздничная почта: можно бесплатно отправить новогоднюю открытку родным и друзьям в любой регион России.\n\n📍 Почтовая точка расположена в мобильном туристическом инфоцентре, который открыт до 10 января включительно. Сам инфоцентр работает с 11:00 до 20:00. Здесь также подскажут, куда сходить и съездить на каникулах по Самарской области.\n\n🎄 Хорошая идея для семейной прогулки: заглянуть на площадь и вместе с детьми отправить бумажный привет бабушке или друзьям.\n\nФото: площадь Славы, апрель 2026 г., Vyacheslav Bukharov / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), уменьшено.\n\n#Самара #Самарскаяобласть #новости #афиша #Новыйгод",
       "sources": [
-        "https://max.ru/eshcho/AaKzDxs-bkw",
-        "https://max.ru/samara_life63/AaKyXIkHNEU"
+        "https://samaraonline24.ru/samara/view/na-plosadi-slavy-v-samare-otkrylsa-mobilnyj-turistskij-infocentr",
+        "https://news-samara.ru/society/2026/12/26/64928.html",
+        "https://telemetr.me/content/samaravisit"
       ],
       "imageType": "object",
-      "imageQuery": "каток площадь Славы Самара зима",
-      "imageSite": "",
-      "imageUrl": "https://fpso63.ru/upload/resize_cache/iblock/cec/koizevjagy3n0eizm13di14wzrx10gb4/1300_800_2/BKGfgVURbog.jpg",
-      "imageFile": "news-samara/output/2026-12-27/img/2026-12-27-1300.jpg"
+      "imageQuery": "Площадь Славы Самара архивная фотография апрель 2026",
+      "imageSite": "https://commons.wikimedia.org/wiki/File:Square_of_Glory_in_Samara_(2026-04-23)_-_0.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Square_of_Glory_in_Samara_%282026-04-23%29_-_0.jpg/1280px-Square_of_Glory_in_Samara_%282026-04-23%29_-_0.jpg",
+      "imageFile": "news-samara/output/2026-12-27/img/2026-12-27-1300-postcards.jpg"
     },
     {
       "time": "14:00",
