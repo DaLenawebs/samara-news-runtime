@@ -1,27 +1,13 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "images": {
-    "4ae169cda1391ab1fb35d84018c5d337": "AYCDlWa5ndxnd-fLLZ4Z8Udt4JnCnE5PDMgv9NyJzOl03PJluyxxnoS-p17wFiGRBC52jW9bNQ5n5YnhaSW1uD4cR6fBnp7P0zIsfVVHlTuyyXLCbGT2i_Lw5RIhY5MBYMx6EfGXRQqIFf1tMPGTETkn139GSmfERzpulm-e-GYe0AKsuA",
-    "a3c0ffc0d8a06074af0b7eff01e7f86b": "AXSVZrmd3Gd358stnhl-hIGQVyTXvJBYUol2jREWdacZ1bHyET8vmybDCiHnizo5CLbPnFuQ9n9OVA0poDLf5AVID1hAxdoYj-aBm7v_B7FVBRJJ21jye4yKZDktJNk0D--XtwTI-wqNMs126exyVH5bxReL",
-    "459ca14cc9c6f9c3bb2450e5c71b0102": "AXSVZrmd3Gd358stnhne_Vwdjtu7AEapjEBp5Ml1lErD4Bh-2_Y_BheYZkNOuTIE1f8GVQCL9yZrfD05s4AEkhiOsX3C6YLYTretA2wizn-mZZvlJHpll4OZVFzZtqkPutQwVaNfbmk4E2MrzFTw752ANDHw",
-    "c79779205895abf0d76ad544539a68c6": "AYCBlWa5ndxnd-fLLZ4ZhF85-OrHYi96phvEYApFjmpQCEo7M2ByM9MnuMRLGAIWE5txsEYUTJ97vCqDpH-Gnqf1FYQ3J4UHg_ZxCM5fauU58q514n8fxaRxsEmrl2ikp81cDjrgMe76NC1iMjfgLu0LLSPoJUn-xZUiGt3eIM8ti-A",
-    "224731cc3977547fc0acb985a2d135f2": "AYCBlWa5ndxnd-fLLZ4Zq8yDKlC7PSm8S90HTkftVn3KStKyurM--A8Fipdmt9APH0__QJFCwKwwJvW_pTzIKBwijYszR36nhjj8vZhyeg9StLqLrwWMLhY-OyVm0WqSI5xRygWFAIpkWvQWBRr_HDG7UIHlnqlZBuEZ7-FdJt6qfUc",
-    "8f994f38d0f222b6b0cbb11ce4e613f2": "AYCJlWa5ndxnd-fLLZ4ZhXbz4jc6W5uT5YXyDHv8oFW3V2sVcS5Y7sY1AGFSlcXtt4k0eZ0i1SJ3wxAtLKqurgDg0eawYNOnR9Kc_zVTKGfzXGTieOTwIo2J-gtp2IO5f_T8zxxSQFPUfRTO0MHUf20cP2ycm5smuE-N_DhcmayKPp5CLYgBPiAc0A",
-    "75302276202a5e9a543abd8d10f13f4b": "AYCBlWa5ndxnd-fLLZ4ZIXE01q_GkkQa3PiLz3jQfbexUEOsASv9V-Ru-46wJ_4AxFWVTo_Rite-Co_LvtCboHtU-vvpM1fC6FWRpSulPWmEv3C9LTU_35gS_04Is03ANg8fm_YMxJSxDZ4Lv6yqrzVLv3rvRsBUHeNh0d557dH-pTk",
-    "bb4dcb6f10ef0718e483fbe86d17b33d": "AYCBlWa5ndxnd-fLLZ4Z98gjIMa9iSFb_kFeEbGxQYygQkF-oBPI0cFu6lP2NmmymMbEROYvJWG3PB4KH06D2N8gCyDlZpvVHlQChqISyz0NWhxtgqqFZ1AlZ7zHSpHepumdicf2AFudeHzLADP65YZYgWnN5ajaDkDNWBZ0jPk5d0o",
-    "883beed7c17cd81d35cbbb243660d4f7": "AYCBlWa5ndxnd-fLLZ4ZqPLQZ_YC4AppjsOfg-hRQDNWxNHoWRvsRHp8tOzpAY-zq8dOzBVAZM08GUc9rYTjQqqxWkc7-7HTDE7XBVfyY-2wVEZdxE41p1_BW1STtmY1r5cc_u11rgqvpaql7f7aSeDEGn5oeXHwm04vEhxlvn6V2fw",
-    "b8aaa4bf0ca6dded628aa1cca579c85c": "AYCBlWa5ndxnd-fLLZ4ZQft2EgLzhYadWXw-ITI2lfgJDtJcEBuLFXVeC0mK159dXhSdJ553Z_rAxDNjbX7MIXg8Ivk5kKVzq07hfjDabQZps-x7jMmJBQeXeGywRZWlPZdA6RRYLq3CBI3s_8W1FoJzjeOeuuorO-7zaX9GDAFI02w",
-    "63269347eca4855fb08fa2abe4ab2632": "AYCJlWa5ndxnd-fLLZ4ZCHvTvIVUBo7cm9_vgRBIylpL2exd_nxdxHOziSfxDvZkULXAeoRRhJJUa9DlTr-ekCvegoB64Bb2sm4tO1Wn7CBaPOwBQvQOTxDOAAH6rpPW-vaCex3j5-JtR2R6BKEVfATqCggQ4JnRcQh_T4MTs5n8j7OTh1eejoK7Xw",
-    "cd12ce5292de799d1b9771667fa7b3cf": "AYCBlWa5ndxnd-fLLZ4Zpcjz5CmmV6EBi05jidG-_XYOUDgf5a3e6_eLW8S7WVsqe36BB06iL2SZMOjEaM_et8QMnqsw0BzwGx_qF4X1B5uueocMNoueMgVbgXJ7y-lwXpaKjj75JY6o5_C-ouYbQnP_K091qR_L2sr0AwgjMvNIN7s",
-    "1d75e2506687a1bf1e0e3e0c80515ffb": "AYCBlWa5ndxnd-fLLZ4ZskC3F7hdpjnfmwp3fZ5DsRdjb43PhgGXpn4H4x-l-C4jHwbdC2TmLHFXbmwXkmF85G2HoV1C3IFEyQLmizjhhnuWXBMx-MPwQq98ff2mnbJgedxCp3AHZm2-PFFnyXdxgz3R6DW4fpe3VIVLf1lW-xX0fbs",
-    "2d0ebdc4f8ba4f7fa005c0c4acd231ec": "AYCBlWa5ndxnd-fLLZ4ZDxWB9ivHrJiSYHqlG9v_jqf7CVVhdF8qWEoGN_dojfrqg8I4XL313G3zXvMpw5HpEFpng900Rj4ubK8vTIOFVgjsL1Md8g3q--PC-hjZfBIjZVKsVJDuTm4gxZ286736kmZ2luHgWmhvPVC5bgmZB0Vttu0"
+    "d8a43d3c37fd68971c048acdbc8ff8fe": "AYCHlWa5ndxnd-fLLZ4ZlFvxQUzKSvlbj6n7AWFCjdQmK8aK4n0QQpFfc0DwAb-Agw4cDVdevzYNcxQo-STWk5Okkwlg9GbNPdIP9aTSrADY4rWIWm_r9ExTlXTgyivajHaGqfzhwZ2k-1WcCGppNa7knibuS9CeTkQyv1ICo3x2YG1kqKhEPCU"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://uc-professiya.ru/wp-content/uploads/0-138-1536x819.jpg",
       "https://images.wallpaperscraft.ru/image/single/most_reka_sneg_543019_3415x3415.jpg",
       "https://kadrovest.ru/wp-content/uploads/2021/10/k5b1ivcq.jpg",
       "https://flash-imperia.ru/wp-content/uploads/2024/09/perevozki-pb-ap-1-1.webp",
@@ -320,10 +306,10 @@
       "https://citytraffic.ru/Files/2026/01/20260109-1005-13415-poezd_zima.jpg",
       "https://temryuk.ru/upload/iblock/99e/99eb94e215463092b4b610fcd78b2c1f.jpg",
       "http://iwphoto.ru/wp-content/uploads/2019/06/ng_samara_10.jpg",
-      "https://www.samaratrans.info/wiki/images/0/01/Platforma_1987.JPG"
+      "https://www.samaratrans.info/wiki/images/0/01/Platforma_1987.JPG",
+      "https://samara-news.ru/img/20261224/e3f71759347a1ebd6c71df3b85053ac6_o.jpg"
     ],
     "hashes": [
-      "9a6a7ae945abc5e306b0c25ebd91f495384d5454",
       "520bbc03f802479ab942f6615d005448548f14db",
       "621b5a74974f8ecfcb5023d0af72a205a5a0b9e4",
       "179d15a6dfd7bdaae02f456d4e837023c048f62c",
@@ -622,7 +608,8 @@
       "ed98b1c6ba61f99df09e3cfededd9f72fbde940b",
       "c3ccbb2a64e0694e1be35a0b7cda29157c4e3935",
       "2cca5e5c9da836e9cdf7396eb23fd1da7aa1fa0c",
-      "9f3d3c8eafe5da513503dec65bc6608a007b6411"
+      "9f3d3c8eafe5da513503dec65bc6608a007b6411",
+      "db103b41f5b57ae714236e1764a7f596d6fc6ac5"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8346,10 +8333,19 @@
         "https://vk.com/wall-6597738_129019",
         "https://t.me/starasamara/1943"
       ]
+    },
+    {
+      "publishedAt": "2026-12-27T02:01:36.581Z",
+      "title": "В Самарской области завершилась навигация: теплоходы ушли на зимовку, переправа в Рождествено не работает",
+      "text": "🚢 В Самарской области 26 декабря завершилась пассажирская навигация водоизмещающего флота. Теплоходы «Гавриил Романович Державин» и «МПКС-02» отправились к месту зимовки на стрелке Волги и Самары в сопровождении буксира «Портовый-13».\n\n❄️ Суда на воздушной подушке пока не вышли на линию «Самара — Рождествено»: движению мешают крупные торосы на Волге. Перевозки пассажиров через Волгу в районе Самары временно остановлены.\n\n📍 Информация о возобновлении переправы появится после улучшения ледовой обстановки.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://t.me/news63ru/97424",
+        "https://dzen.ru/a/ay_h7N9wAQzKBC_v"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798312013679,
+  "lastOrdinarySentAt": 1798336896580,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true
