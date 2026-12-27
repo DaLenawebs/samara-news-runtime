@@ -1,0 +1,66 @@
+name: Test Workers AI editorial image generation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/test-workers-ai-image.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate one test image (no MAX publishing, no file storage)
+        env:
+          CODE_TOKEN: ${{ secrets.CODE_TOKEN }}
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+
+          const endpoint = 'https://samara-news-cron.soft-field-7692.workers.dev/editorial-visual';
+          const prompt = [
+            'Create a bespoke, polished 4:3 editorial illustration for a Samara city news item.',
+            'Scene: a family cartoon marathon at a cultural centre in winter.',
+            'Show a real-feeling auditorium, a large cinema screen with three original New Year fairy-tale scenes,',
+            'and a small family audience from behind. Warm festive cinematic lighting, beautiful detailed composition.',
+            'This must clearly depict a family animated-film screening, not abstract columns or geometric placeholders.',
+            'No readable text, logos, copyrighted cartoon characters, watermark, border or decorative marks.'
+          ].join(' ');
+
+          const response = await fetch(endpoint, {
+            method: 'POST',
+            headers: {
+              Authorization: 'Bearer ' + process.env.CODE_TOKEN,
+              'Content-Type': 'application/json',
+              Accept: 'image/png'
+            },
+            body: JSON.stringify({ prompt, width: 1024, height: 768 })
+          });
+
+          const bytes = Buffer.from(await response.arrayBuffer());
+          const type = (response.headers.get('content-type') || '').toLowerCase();
+          const responseText = type.startsWith('image/') ? '' : bytes.toString('utf8').slice(0, 200);
+          const isPng = bytes.length >= 8 && bytes.subarray(0, 8).equals(Buffer.from([137,80,78,71,13,10,26,10]));
+          const isJpeg = bytes.length >= 3 && bytes[0] === 255 && bytes[1] === 216 && bytes[2] === 255;
+          const isWebp = bytes.length >= 12 && bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP';
+
+          console.log(JSON.stringify({
+            status: response.status,
+            contentType: type,
+            bytes: bytes.length,
+            signature: isPng ? 'PNG' : isJpeg ? 'JPEG' : isWebp ? 'WEBP' : 'unknown',
+            responseText
+          }));
+
+          assert.equal(response.status, 200, 'Workers AI endpoint did not return HTTP 200');
+          assert.ok(type.startsWith('image/'), 'endpoint did not return an image MIME type');
+          assert.ok(isPng || isJpeg || isWebp, 'response bytes are not a valid raster image');
+          console.log('Workers AI test image generated in memory; no image was saved or sent to MAX.');
+          NODE
