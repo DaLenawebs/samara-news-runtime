@@ -7,9 +7,7 @@
     "bdc0b4ee07140e3147d4a41d66e92d6f": "AX-VZrmd3Gd358stnhlbe_boQCUP0dBLncG7hFaZsYMeBPQvnEjOalVPWtiGcpjzyW8tz9gH_6C4MQr9mkUuV2BjGzeT_Kz0OdYrNsFpxni6gwK8g85rxfcbBOD-HRK2R0nOd-GETBE_n7o7fUdYHxKicDa_jbxsGlh9nrre8-U",
     "e1f333132b10c3e67c899d66e1f0076a": "AX-VZrmd3Gd358stnhknbNlkZr7j7heMCS8OvYGjpINAOmKpZSt2ZeUkSbuioYqdbGDVdQ5CRLh928jR45Mx8Tyz-PPPvb7Kz3pf-50PRpgKxtjoesZksQU3jqmOXO4c2xbteisPyuFRCmWV4DPmGJbq83mAS1RVVMSkYw8xuAA",
     "81cf458af39f54fab19ba6e2b6b0b069": "AXSVZrmd3Gd358stnhlbs9frXjk_D9jwNY8rRhs7EPPAN4Ye5lyduCLvFII17Z069eRtRazWRcazwWq07z7Xb3s1KDVR0DMguR-Af_vV5LDsKpCMmmkdAfzYbZ7LCqKMpKJrYtDPsiVx1-4tsG3k0kKiJWis",
-    "7fa724efbbd1ed1643beaf5ce2b031af": "AYCBlWa5ndxnd-fLLZ4ZwDji6vuCQcuP1cjhky5qps3u9NI4GglnL7PDakX3JAjD3DH4NXCHynSzwMRA3KOUNZcfRrik38fw6FAFsZoWNGBOHtKTA1uEJ2gweRRwwqnFy007E91lRKnlbiav2cuZNy2u5GR_2B56OM8qkjbNyX0OQ9Q",
-    "db3c4100af46c4c3b80bcce8741f4020": "AYCBlWa5ndxnd-fLLZ4Z75gSMESY6nPxkldy5efOuWXkWyTxsaKVpVGsnTuLqMxr2TE4pRzS9BnoZ0A_-N1WN2mRKMY6LFDW-Zo_5MSLR-ICBEZXEp3wceWISVKfmiZwePlCxEpmL8DQnWd5vbCf_WphCV4DP8GrP5b6IYwiJwI8C6c",
-    "0f084e2b49a353041310177d5e5a08df": "AYCJlWa5ndxnd-fLLZ4Zmoh5ZRWnzRv5mUcBuAiX1PCSjCbhu6RaEawqmpRN3tDdQSjZtwGne5XmCFJfKUzj-exgdzbNHeDfJBKA3Nj-EDG7oOGUh9pezaF-zRj7pk5LRt1JW1zo2vc31boohsQz02_35I2zFU6Qrc48HBYf3tv0r-Lo_dky773VBQ"
+    "7fa724efbbd1ed1643beaf5ce2b031af": "AYCBlWa5ndxnd-fLLZ4ZwDji6vuCQcuP1cjhky5qps3u9NI4GglnL7PDakX3JAjD3DH4NXCHynSzwMRA3KOUNZcfRrik38fw6FAFsZoWNGBOHtKTA1uEJ2gweRRwwqnFy007E91lRKnlbiav2cuZNy2u5GR_2B56OM8qkjbNyX0OQ9Q"
   },
   "noImage": {},
   "attempts": {},
@@ -8428,9 +8426,6 @@
     "8440f5af275f6f24eb563c742dd226a5": true,
     "276a40b160420a86121ef875744afb7c": true
   },
-  "visualKinds": {
-    "db3c4100af46c4c3b80bcce8741f4020": "fallback",
-    "0f084e2b49a353041310177d5e5a08df": "fallback"
-  },
+  "visualKinds": {},
   "aiImageRequests": 2
 }
