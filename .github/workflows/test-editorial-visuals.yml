@@ -1,5 +1,5 @@
 name: Story-specific editorial visual tests
-# Checks the live publisher has no generic fallback and validates image signatures from the Workers AI generator.
+# Runs regression tests for exact venue recognition and story-specific visual prompts.
 
 on:
   pull_request:
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: main
+          ref: fix/specific-editorial-visuals
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
