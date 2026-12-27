@@ -1,5 +1,5 @@
 name: Editorial visual pipeline tests
-# Also validates the no-inference deployment smoke test in the latest private-code revision.
+# Validates manual image-rights evidence, incident prompt routing, syntax, and the no-inference deploy smoke test.
 
 on:
   pull_request:
