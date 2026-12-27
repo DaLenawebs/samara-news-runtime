@@ -1,5 +1,5 @@
 name: Story-specific editorial visual tests
-# Runs regression tests for exact venue recognition and story-specific visual prompts.
+# Checks the production publisher cannot emit placeholders and the private Worker uses the isolated visual endpoint.
 
 on:
   pull_request:
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: fix/specific-editorial-visuals
+          ref: main
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
