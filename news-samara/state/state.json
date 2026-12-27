@@ -4,14 +4,14 @@
     "d8a43d3c37fd68971c048acdbc8ff8fe": "AYCHlWa5ndxnd-fLLZ4ZlFvxQUzKSvlbj6n7AWFCjdQmK8aK4n0QQpFfc0DwAb-Agw4cDVdevzYNcxQo-STWk5Okkwlg9GbNPdIP9aTSrADY4rWIWm_r9ExTlXTgyivajHaGqfzhwZ2k-1WcCGppNa7knibuS9CeTkQyv1ICo3x2YG1kqKhEPCU",
     "ea90b3dc375f8756f371e07f0e0f1ba0": "AYCBlWa5ndxnd-fLLZ4Zn0ZeM_MleceqcOy1eqEyFYJRGeBy1A-9BnW_IH6EYVTwJ4nZz6R1M29laZc-PdiXX9-mbeBYoIj3OZYV78yoUtRJ0QQJeMPn3HNQtbari07AnFiXWv4r2pXFWWXe011Su0XLXNtStJSD3SjU2T_ycnYfQdU",
     "13023db5777be472048f4dca6bc5add7": "AYCJlWa5ndxnd-fLLZ4ZWYhvifeMrSU9_k3125gyK3Z1WAslRANC_gHjg_TFJwitMtmUdcoAxYBllE_ZA8fB8gSfVdRsEyjpKYt41n_C7nPOMqHBnkdceh6PgjILzmZ7m4Fb0XJ9kEHc5R0NFXJh0GGRC3CO5N6kSq0DEFLldqrAxSBQQhvlsy_VUw",
-    "bdc0b4ee07140e3147d4a41d66e92d6f": "AX-VZrmd3Gd358stnhlbe_boQCUP0dBLncG7hFaZsYMeBPQvnEjOalVPWtiGcpjzyW8tz9gH_6C4MQr9mkUuV2BjGzeT_Kz0OdYrNsFpxni6gwK8g85rxfcbBOD-HRK2R0nOd-GETBE_n7o7fUdYHxKicDa_jbxsGlh9nrre8-U"
+    "bdc0b4ee07140e3147d4a41d66e92d6f": "AX-VZrmd3Gd358stnhlbe_boQCUP0dBLncG7hFaZsYMeBPQvnEjOalVPWtiGcpjzyW8tz9gH_6C4MQr9mkUuV2BjGzeT_Kz0OdYrNsFpxni6gwK8g85rxfcbBOD-HRK2R0nOd-GETBE_n7o7fUdYHxKicDa_jbxsGlh9nrre8-U",
+    "e1f333132b10c3e67c899d66e1f0076a": "AX-VZrmd3Gd358stnhknbNlkZr7j7heMCS8OvYGjpINAOmKpZSt2ZeUkSbuioYqdbGDVdQ5CRLh928jR45Mx8Tyz-PPPvb7Kz3pf-50PRpgKxtjoesZksQU3jqmOXO4c2xbteisPyuFRCmWV4DPmGJbq83mAS1RVVMSkYw8xuAA"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/028/502/ceaf4dfd4fcdce681a0c864da74c0f97.jpg",
       "https://m.findesk.ru/upload/iblock/dce/dce9bd74d6c1556895b5ac11bae1c779.jpg",
       "https://aif-s3.aif.ru/images/027/439/0e1425835706ce538baf6baca63095a1.jpg",
       "https://liczejluxovskij-r13.gosweb.gosuslugi.ru/netcat_files/121/2060/1_AdobeStock_419992428_scaled.jpeg",
@@ -310,10 +310,10 @@
       "https://samara-news.ru/img/20261224/e3f71759347a1ebd6c71df3b85053ac6_o.jpg",
       "https://aif-s3.aif.ru/images/022/360/f0a36ef8e89208f11a96fcb0f46b8ad7.jpg",
       "https://samara-news.ru/img/20261226/af0c6a17b43a499e8e5dcab0ef3a8713_o.jpg",
-      "https://sun9-44.vkuserphoto.ru/kwYSTOKb5SUHwwU4fNZ9b9TBXJl7WJ37mL4sHg/tCZs9_sgv9Q.jpg"
+      "https://sun9-44.vkuserphoto.ru/kwYSTOKb5SUHwwU4fNZ9b9TBXJl7WJ37mL4sHg/tCZs9_sgv9Q.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Square_of_Glory_in_Samara_%282026-04-23%29_-_0.jpg/1280px-Square_of_Glory_in_Samara_%282026-04-23%29_-_0.jpg"
     ],
     "hashes": [
-      "c9d9178d870063079703a229da254bcd921a3453",
       "f8eeecdef2bc3a6cf55e1b12a6233e6dc41c2d7e",
       "f1500984ab0b09e27c73b21a2e0a0c204b36675c",
       "b4c60f0e37d46025e6e2b30ca52405d9f8b26e3e",
@@ -612,7 +612,8 @@
       "db103b41f5b57ae714236e1764a7f596d6fc6ac5",
       "704586653ed91159b7688ee08e7929d64a4a7865",
       "e6e36335cb28907b9d70f027ba825716d6eeff5f",
-      "3576c3d7b438bcc9ef5e0f0f6f6494ef85cb0333"
+      "3576c3d7b438bcc9ef5e0f0f6f6494ef85cb0333",
+      "28ce8b75161a084a3a89f1368a3b47326dd43eeb"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8371,10 +8372,20 @@
       "sources": [
         "https://max.ru/smrgrad/AaKy3paqUpc"
       ]
+    },
+    {
+      "publishedAt": "2026-12-27T09:01:55.255Z",
+      "title": "На площади Славы в Самаре можно бесплатно отправить новогоднюю открытку",
+      "text": "💌 На площади Славы в Самаре заработала праздничная почта: можно бесплатно отправить новогоднюю открытку родным и друзьям в любой регион России.\n\n📍 Почтовая точка расположена в мобильном туристическом инфоцентре, который открыт до 10 января включительно. Сам инфоцентр работает с 11:00 до 20:00. Здесь также подскажут, куда сходить и съездить на каникулах по Самарской области.\n\n🎄 Хорошая идея для семейной прогулки: заглянуть на площадь и вместе с детьми отправить бумажный привет бабушке или друзьям.\n\nФото: площадь Славы, апрель 2026 г., Vyacheslav Bukharov / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), уменьшено.\n\n#Самара #Самарскаяобласть #новости #афиша #Новыйгод",
+      "sources": [
+        "https://samaraonline24.ru/samara/view/na-plosadi-slavy-v-samare-otkrylsa-mobilnyj-turistskij-infocentr",
+        "https://news-samara.ru/society/2026/12/26/64928.html",
+        "https://telemetr.me/content/samaravisit"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798358486242,
+  "lastOrdinarySentAt": 1798362115254,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
