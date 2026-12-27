@@ -7,14 +7,14 @@
     "bdc0b4ee07140e3147d4a41d66e92d6f": "AX-VZrmd3Gd358stnhlbe_boQCUP0dBLncG7hFaZsYMeBPQvnEjOalVPWtiGcpjzyW8tz9gH_6C4MQr9mkUuV2BjGzeT_Kz0OdYrNsFpxni6gwK8g85rxfcbBOD-HRK2R0nOd-GETBE_n7o7fUdYHxKicDa_jbxsGlh9nrre8-U",
     "e1f333132b10c3e67c899d66e1f0076a": "AX-VZrmd3Gd358stnhknbNlkZr7j7heMCS8OvYGjpINAOmKpZSt2ZeUkSbuioYqdbGDVdQ5CRLh928jR45Mx8Tyz-PPPvb7Kz3pf-50PRpgKxtjoesZksQU3jqmOXO4c2xbteisPyuFRCmWV4DPmGJbq83mAS1RVVMSkYw8xuAA",
     "81cf458af39f54fab19ba6e2b6b0b069": "AXSVZrmd3Gd358stnhlbs9frXjk_D9jwNY8rRhs7EPPAN4Ye5lyduCLvFII17Z069eRtRazWRcazwWq07z7Xb3s1KDVR0DMguR-Af_vV5LDsKpCMmmkdAfzYbZ7LCqKMpKJrYtDPsiVx1-4tsG3k0kKiJWis",
-    "7fa724efbbd1ed1643beaf5ce2b031af": "AYCBlWa5ndxnd-fLLZ4ZwDji6vuCQcuP1cjhky5qps3u9NI4GglnL7PDakX3JAjD3DH4NXCHynSzwMRA3KOUNZcfRrik38fw6FAFsZoWNGBOHtKTA1uEJ2gweRRwwqnFy007E91lRKnlbiav2cuZNy2u5GR_2B56OM8qkjbNyX0OQ9Q"
+    "7fa724efbbd1ed1643beaf5ce2b031af": "AYCBlWa5ndxnd-fLLZ4ZwDji6vuCQcuP1cjhky5qps3u9NI4GglnL7PDakX3JAjD3DH4NXCHynSzwMRA3KOUNZcfRrik38fw6FAFsZoWNGBOHtKTA1uEJ2gweRRwwqnFy007E91lRKnlbiav2cuZNy2u5GR_2B56OM8qkjbNyX0OQ9Q",
+    "db3c4100af46c4c3b80bcce8741f4020": "AYCBlWa5ndxnd-fLLZ4Z75gSMESY6nPxkldy5efOuWXkWyTxsaKVpVGsnTuLqMxr2TE4pRzS9BnoZ0A_-N1WN2mRKMY6LFDW-Zo_5MSLR-ICBEZXEp3wceWISVKfmiZwePlCxEpmL8DQnWd5vbCf_WphCV4DP8GrP5b6IYwiJwI8C6c"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://liczejluxovskij-r13.gosweb.gosuslugi.ru/netcat_files/121/2060/1_AdobeStock_419992428_scaled.jpeg",
       "https://ngnovoros.ru/userfiles/picmedia/image-1774265474_607.jpg.webp",
       "http://auto-babilon.roscontent.ru/uploads/news/image/65406/7897e08be383a34d7686ae5d136afcc3_14e36d53a1b49f62f8931d41f17e339d.jpg",
       "https://vse-na-katok.ru/wp-content/uploads/2023/01/kujbysheva-samara-2.jpg",
@@ -313,10 +313,10 @@
       "https://sun9-44.vkuserphoto.ru/kwYSTOKb5SUHwwU4fNZ9b9TBXJl7WJ37mL4sHg/tCZs9_sgv9Q.jpg",
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Square_of_Glory_in_Samara_%282026-04-23%29_-_0.jpg/1280px-Square_of_Glory_in_Samara_%282026-04-23%29_-_0.jpg",
       "https://irecommend.ru/sites/default/files/imagecache/copyright1/user-images/946715/p4k2nHVoH9cYjXWSjEBa3Q.jpg",
-      "http://sjrs.ru/wp/wp-content/uploads/2015/03/Samara-v-otkrytkah2.jpg"
+      "http://sjrs.ru/wp/wp-content/uploads/2015/03/Samara-v-otkrytkah2.jpg",
+      "editorial-svg-fallback://local"
     ],
     "hashes": [
-      "b4c60f0e37d46025e6e2b30ca52405d9f8b26e3e",
       "0561eb517f319f4b803959bc205242c7a5529834",
       "4cf1edc2416d6d043655642b63fdcca3727fd590",
       "bb9a6bd9e3c106d7c5c2a3e119a493be81c6b1da",
@@ -615,7 +615,8 @@
       "3576c3d7b438bcc9ef5e0f0f6f6494ef85cb0333",
       "28ce8b75161a084a3a89f1368a3b47326dd43eeb",
       "ac4beb9219c161a434e8fc58ab0282608d5a38dc",
-      "d89e9291e2ee51cae44f376be8a3ac16fb7135df"
+      "d89e9291e2ee51cae44f376be8a3ac16fb7135df",
+      "716facef7994a59af68fa15642fe254945311c09"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8400,14 +8401,26 @@
       "sources": [
         "https://t.me/news63ru/97417"
       ]
+    },
+    {
+      "publishedAt": "2026-12-27T16:06:34.272Z",
+      "title": "В Самаре 2 января в ДК «Октябрь» на Мехзаводе покажут мультмарафон «Три новогодних чуда",
+      "text": "🎉 В ДК «Октябрь» на Мехзаводе 2 января состоится мультмарафон «Три новогодних чуда». Начало в 14:00, вход свободный.\n\n📍 Показ пройдёт в большом зале ДК по адресу: посёлок Мехзавод, квартал 4, дом 9. Программа рассчитана на 60 минут, возрастная маркировка — 0+.\n\n✅ Организаторы приглашают прийти всей семьёй, в том числе с малышами.\n\n#Самара #Самарскаяобласть #новости #афиша",
+      "sources": [
+        "https://max.ru/smrgrad/AaKyAtm4KN0"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798383689523,
+  "lastOrdinarySentAt": 1798387594272,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
     "8440f5af275f6f24eb563c742dd226a5": true,
     "276a40b160420a86121ef875744afb7c": true
-  }
+  },
+  "visualKinds": {
+    "db3c4100af46c4c3b80bcce8741f4020": "fallback"
+  },
+  "aiImageRequests": 1
 }
