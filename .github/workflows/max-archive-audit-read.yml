@@ -83,7 +83,7 @@ jobs:
           if [ -n "${AUDIT_TO:-}" ]; then args+=(--to "$AUDIT_TO"); fi
           node news-samara/bot/archive-audit.js "${args[@]}" 2>&1 | tee "$RUNNER_TEMP/archive-audit-console.log"
 
-      - name: Upload private working package for review
+      - name: Upload temporary audit package for review
         uses: actions/upload-artifact@v4
         with:
           name: max-archive-audit-${{ github.run_id }}
