@@ -2,14 +2,14 @@
   "date": "2026-12-27",
   "images": {
     "d8a43d3c37fd68971c048acdbc8ff8fe": "AYCHlWa5ndxnd-fLLZ4ZlFvxQUzKSvlbj6n7AWFCjdQmK8aK4n0QQpFfc0DwAb-Agw4cDVdevzYNcxQo-STWk5Okkwlg9GbNPdIP9aTSrADY4rWIWm_r9ExTlXTgyivajHaGqfzhwZ2k-1WcCGppNa7knibuS9CeTkQyv1ICo3x2YG1kqKhEPCU",
-    "ea90b3dc375f8756f371e07f0e0f1ba0": "AYCBlWa5ndxnd-fLLZ4Zn0ZeM_MleceqcOy1eqEyFYJRGeBy1A-9BnW_IH6EYVTwJ4nZz6R1M29laZc-PdiXX9-mbeBYoIj3OZYV78yoUtRJ0QQJeMPn3HNQtbari07AnFiXWv4r2pXFWWXe011Su0XLXNtStJSD3SjU2T_ycnYfQdU"
+    "ea90b3dc375f8756f371e07f0e0f1ba0": "AYCBlWa5ndxnd-fLLZ4Zn0ZeM_MleceqcOy1eqEyFYJRGeBy1A-9BnW_IH6EYVTwJ4nZz6R1M29laZc-PdiXX9-mbeBYoIj3OZYV78yoUtRJ0QQJeMPn3HNQtbari07AnFiXWv4r2pXFWWXe011Su0XLXNtStJSD3SjU2T_ycnYfQdU",
+    "13023db5777be472048f4dca6bc5add7": "AYCJlWa5ndxnd-fLLZ4ZWYhvifeMrSU9_k3125gyK3Z1WAslRANC_gHjg_TFJwitMtmUdcoAxYBllE_ZA8fB8gSfVdRsEyjpKYt41n_C7nPOMqHBnkdceh6PgjILzmZ7m4Fb0XJ9kEHc5R0NFXJh0GGRC3CO5N6kSq0DEFLldqrAxSBQQhvlsy_VUw"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://kadrovest.ru/wp-content/uploads/2021/10/k5b1ivcq.jpg",
       "https://flash-imperia.ru/wp-content/uploads/2024/09/perevozki-pb-ap-1-1.webp",
       "https://aif-s3.aif.ru/images/028/502/ceaf4dfd4fcdce681a0c864da74c0f97.jpg",
       "https://m.findesk.ru/upload/iblock/dce/dce9bd74d6c1556895b5ac11bae1c779.jpg",
@@ -308,10 +308,10 @@
       "http://iwphoto.ru/wp-content/uploads/2019/06/ng_samara_10.jpg",
       "https://www.samaratrans.info/wiki/images/0/01/Platforma_1987.JPG",
       "https://samara-news.ru/img/20261224/e3f71759347a1ebd6c71df3b85053ac6_o.jpg",
-      "https://aif-s3.aif.ru/images/022/360/f0a36ef8e89208f11a96fcb0f46b8ad7.jpg"
+      "https://aif-s3.aif.ru/images/022/360/f0a36ef8e89208f11a96fcb0f46b8ad7.jpg",
+      "https://samara-news.ru/img/20261226/af0c6a17b43a499e8e5dcab0ef3a8713_o.jpg"
     ],
     "hashes": [
-      "621b5a74974f8ecfcb5023d0af72a205a5a0b9e4",
       "179d15a6dfd7bdaae02f456d4e837023c048f62c",
       "c9d9178d870063079703a229da254bcd921a3453",
       "f8eeecdef2bc3a6cf55e1b12a6233e6dc41c2d7e",
@@ -610,7 +610,8 @@
       "2cca5e5c9da836e9cdf7396eb23fd1da7aa1fa0c",
       "9f3d3c8eafe5da513503dec65bc6608a007b6411",
       "db103b41f5b57ae714236e1764a7f596d6fc6ac5",
-      "704586653ed91159b7688ee08e7929d64a4a7865"
+      "704586653ed91159b7688ee08e7929d64a4a7865",
+      "e6e36335cb28907b9d70f027ba825716d6eeff5f"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8352,10 +8353,19 @@
         "https://max.ru/samara_life63/AaKyfphGVFo",
         "https://max.ru/podslushano_volgar/AaKyfvG8Lgk"
       ]
+    },
+    {
+      "publishedAt": "2026-12-27T06:01:28.395Z",
+      "title": "В Самарской области 140 пар заключили брак в зеркальную дату 26.12.26",
+      "text": "💍 В Самарской области 26 декабря 2026 года более 140 пар связали себя узами брака. Торжественные церемонии прошли в отделах ЗАГС по всему региону.\n\n📄 В комитете ЗАГС Самарской области отметили, что для каждой пары этот день стал началом собственной семейной истории. Дата 26.12.26 привлекла молодожёнов своей зеркальной комбинацией цифр.\n\n#Самара #Самарскаяобласть #новости #деньги",
+      "sources": [
+        "https://max.ru/samara_life63/AaKy5s6FUu8",
+        "https://dzen.ru/a/ay_rIBU2Vkj6QKyD"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798347682442,
+  "lastOrdinarySentAt": 1798351288394,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
