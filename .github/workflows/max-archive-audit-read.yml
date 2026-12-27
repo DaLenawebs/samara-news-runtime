@@ -1,0 +1,94 @@
+name: MAX archive audit — read only
+
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: 'Начало периода YYYY-MM-DD (пусто = последние 90 дней)'
+        required: false
+        type: string
+      to:
+        description: 'Конец периода YYYY-MM-DD (пусто = сегодня)'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: max-archive-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout runtime
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Checkout private bot code
+        uses: actions/checkout@v4
+        with:
+          repository: DaLenawebs/dsh-workspace
+          ref: main
+          token: ${{ secrets.CODE_TOKEN }}
+          path: _archive_audit_code
+          persist-credentials: false
+
+      - name: Prepare temporary MAX config
+        env:
+          MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$MAX_BOT_TOKEN"
+          mkdir -p news-samara/bot news-samara/certs
+          cp -R _archive_audit_code/news-samara/bot/. news-samara/bot/
+          cp -R _archive_audit_code/news-samara/certs/. news-samara/certs/
+          rm -rf _archive_audit_code
+          printf '%s' "$MAX_BOT_TOKEN" > "$RUNNER_TEMP/max-bot-token.txt"
+          node - "$RUNNER_TEMP" "$GITHUB_WORKSPACE" <<'NODE'
+          const fs = require('fs');
+          const [temp, workspace] = process.argv.slice(2);
+          const config = {
+            chatId: -80128864591927,
+            tokenFile: temp + '/max-bot-token.txt',
+            caFile: workspace + '/news-samara/certs/russian_trusted_root_ca.pem',
+            timeZone: 'Europe/Samara'
+          };
+          fs.writeFileSync(temp + '/archive-audit-config.json', JSON.stringify(config));
+          NODE
+          test -s news-samara/bot/archive-audit.js
+          test -s news-samara/certs/russian_trusted_root_ca.pem
+
+      - name: Read and archive the last 90 days
+        env:
+          AUDIT_FROM: ${{ inputs.from }}
+          AUDIT_TO: ${{ inputs.to }}
+          PUBLISHER_CONFIG: ${{ runner.temp }}/archive-audit-config.json
+          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=()
+          if [ -n "${AUDIT_FROM:-}" ]; then args+=(--from "$AUDIT_FROM"); fi
+          if [ -n "${AUDIT_TO:-}" ]; then args+=(--to "$AUDIT_TO"); fi
+          node news-samara/bot/archive-audit.js "${args[@]}" 2>&1 | tee "$RUNNER_TEMP/archive-audit-console.log"
+
+      - name: Upload private working package for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: max-archive-audit-${{ github.run_id }}
+          path: |
+            news-samara/bot/archive-audit/reports/**
+            news-samara/bot/archive-audit/originals/**
+          if-no-files-found: error
+          retention-days: 1
