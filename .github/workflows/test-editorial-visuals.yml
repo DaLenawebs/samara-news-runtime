@@ -1,5 +1,5 @@
 name: Story-specific editorial visual tests
-# Re-runs the full visual suite against the newest private visual-policy commit, including exact DK venue extraction.
+# Checks the live publisher has no generic fallback and validates image signatures from the Workers AI generator.
 
 on:
   pull_request:
