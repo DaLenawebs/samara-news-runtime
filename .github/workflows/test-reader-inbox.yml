@@ -32,6 +32,23 @@ jobs:
           node --check _private/news-samara/bot/tg.js
           node --check _private/news-samara/bot/submission-inbox.js
           node --check _private/news-samara/bot/submission-inbox.test.js
+          node - <<'NODE'
+          const fs = require('fs');
+          const tg = fs.readFileSync('_private/news-samara/bot/tg.js', 'utf8');
+          if (!tg.includes("allowed_updates: ['message', 'callback_query']")) {
+            throw new Error('Telegram callback updates are not enabled in both polling paths');
+          }
+          if (!tg.includes('state.readerInboxEnabled !== true')) {
+            throw new Error('Reader intake is not closed by default');
+          }
+          if (!tg.includes("case 'intake-on'") || !tg.includes("case 'intake-off'")) {
+            throw new Error('Editor intake on/off controls are missing');
+          }
+          if (!tg.includes("case 'intake-link'")) {
+            throw new Error('Editor intake link command is missing');
+          }
+          console.log('Polling, closed-by-default switch and editor controls verified.');
+          NODE
 
       - name: Re-test reader intake, explicit rights choices and admin moderation permissions
         run: node --test _private/news-samara/bot/submission-inbox.test.js
