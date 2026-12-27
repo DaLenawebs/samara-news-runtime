@@ -33,6 +33,7 @@ jobs:
         run: |
           node --check _private/news-samara/bot/publisher.js
           node --check _private/news-samara/bot/worker.mjs
+          node --check _private/news-samara/bot/_cf-deploy.js
           node --check _private/news-samara/bot/fill-images.js
           node --check _private/news-samara/bot/image-rights.js
           node --check _private/news-samara/bot/editorial-visuals.js
