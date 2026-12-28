@@ -1,14 +1,6 @@
 {
-  "date": "2026-12-27",
-  "images": {
-    "d8a43d3c37fd68971c048acdbc8ff8fe": "AYCHlWa5ndxnd-fLLZ4ZlFvxQUzKSvlbj6n7AWFCjdQmK8aK4n0QQpFfc0DwAb-Agw4cDVdevzYNcxQo-STWk5Okkwlg9GbNPdIP9aTSrADY4rWIWm_r9ExTlXTgyivajHaGqfzhwZ2k-1WcCGppNa7knibuS9CeTkQyv1ICo3x2YG1kqKhEPCU",
-    "ea90b3dc375f8756f371e07f0e0f1ba0": "AYCBlWa5ndxnd-fLLZ4Zn0ZeM_MleceqcOy1eqEyFYJRGeBy1A-9BnW_IH6EYVTwJ4nZz6R1M29laZc-PdiXX9-mbeBYoIj3OZYV78yoUtRJ0QQJeMPn3HNQtbari07AnFiXWv4r2pXFWWXe011Su0XLXNtStJSD3SjU2T_ycnYfQdU",
-    "13023db5777be472048f4dca6bc5add7": "AYCJlWa5ndxnd-fLLZ4ZWYhvifeMrSU9_k3125gyK3Z1WAslRANC_gHjg_TFJwitMtmUdcoAxYBllE_ZA8fB8gSfVdRsEyjpKYt41n_C7nPOMqHBnkdceh6PgjILzmZ7m4Fb0XJ9kEHc5R0NFXJh0GGRC3CO5N6kSq0DEFLldqrAxSBQQhvlsy_VUw",
-    "bdc0b4ee07140e3147d4a41d66e92d6f": "AX-VZrmd3Gd358stnhlbe_boQCUP0dBLncG7hFaZsYMeBPQvnEjOalVPWtiGcpjzyW8tz9gH_6C4MQr9mkUuV2BjGzeT_Kz0OdYrNsFpxni6gwK8g85rxfcbBOD-HRK2R0nOd-GETBE_n7o7fUdYHxKicDa_jbxsGlh9nrre8-U",
-    "e1f333132b10c3e67c899d66e1f0076a": "AX-VZrmd3Gd358stnhknbNlkZr7j7heMCS8OvYGjpINAOmKpZSt2ZeUkSbuioYqdbGDVdQ5CRLh928jR45Mx8Tyz-PPPvb7Kz3pf-50PRpgKxtjoesZksQU3jqmOXO4c2xbteisPyuFRCmWV4DPmGJbq83mAS1RVVMSkYw8xuAA",
-    "81cf458af39f54fab19ba6e2b6b0b069": "AXSVZrmd3Gd358stnhlbs9frXjk_D9jwNY8rRhs7EPPAN4Ye5lyduCLvFII17Z069eRtRazWRcazwWq07z7Xb3s1KDVR0DMguR-Af_vV5LDsKpCMmmkdAfzYbZ7LCqKMpKJrYtDPsiVx1-4tsG3k0kKiJWis",
-    "7fa724efbbd1ed1643beaf5ce2b031af": "AYCBlWa5ndxnd-fLLZ4ZwDji6vuCQcuP1cjhky5qps3u9NI4GglnL7PDakX3JAjD3DH4NXCHynSzwMRA3KOUNZcfRrik38fw6FAFsZoWNGBOHtKTA1uEJ2gweRRwwqnFy007E91lRKnlbiav2cuZNy2u5GR_2B56OM8qkjbNyX0OQ9Q"
-  },
+  "date": "2026-12-28",
+  "images": {},
   "noImage": {},
   "attempts": {},
   "failed": {},
@@ -8424,10 +8416,18 @@
       "sources": [
         "https://max.ru/samara24onl/AaKzgo6WIdA"
       ]
+    },
+    {
+      "publishedAt": "2026-12-28T04:01:18.346Z",
+      "title": "Спасатели запретили выход на лёд Волги: покров остаётся тонким и неоднородным",
+      "text": "⚠️ Поисково-спасательная служба Самарской области опубликовала свежие данные о толщине льда на Волге и предупредила: выходить на лёд запрещено.\n\n📍 Из-за нестабильной погоды и перепадов температуры ледовый покров остаётся тонким и неоднородным. Спасатели призывают не рисковать ради рыбалки или прогулок, особенно вблизи промоин и трещин, и объяснить опасность детям.\n\n#Самара #Самарскаяобласть #новости #происшествия",
+      "sources": [
+        "https://max.ru/samarap/AaK4OwOTJW4"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798395080667,
+  "lastOrdinarySentAt": 1798430478345,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8435,5 +8435,5 @@
     "276a40b160420a86121ef875744afb7c": true
   },
   "visualKinds": {},
-  "aiImageRequests": 2
+  "aiImageRequests": 0
 }
