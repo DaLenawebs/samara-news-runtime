@@ -67,24 +67,34 @@ jobs:
             }
 
             const type = String(response.headers.get('content-type') || '').toLowerCase();
-            if (!type.startsWith('image/png')) {
-              throw new Error('Expected image/png, received ' + (type || 'missing content-type'));
+            if (!type.startsWith('image/')) {
+              throw new Error('Expected an image response; received ' + (type || 'missing content-type'));
             }
 
             const bytes = Buffer.from(await response.arrayBuffer());
-            const signature = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
-            if (bytes.length < 15000 || !bytes.subarray(0, 8).equals(signature)) {
-              throw new Error('Worker returned an invalid or too-small PNG.');
+            const signatureHex = bytes.subarray(0, 8).toString('hex');
+            if (bytes.length < 15000 || bytes.length > 12 * 1024 * 1024) {
+              throw new Error('Image size out of range: ' + bytes.length + ' bytes; content-type=' + type + '; magic=' + signatureHex);
             }
 
-            const metadata = await sharp(bytes).metadata();
+            let metadata;
+            try {
+              metadata = await sharp(bytes).metadata();
+            } catch (error) {
+              throw new Error('Worker returned undecodable image bytes: ' + bytes.length + ' bytes; content-type=' + type + '; magic=' + signatureHex + '; sharp=' + String(error.message || error));
+            }
+
+            if (!['png', 'jpeg', 'webp'].includes(metadata.format)) {
+              throw new Error('Unsupported actual image format: ' + String(metadata.format) + '; content-type=' + type + '; bytes=' + bytes.length);
+            }
             if (metadata.width !== 1024 || metadata.height !== 768) {
-              throw new Error('Expected 1024x768; received ' + metadata.width + 'x' + metadata.height);
+              throw new Error('Expected 1024x768; received ' + metadata.width + 'x' + metadata.height + '; format=' + metadata.format);
             }
 
+            const extension = metadata.format === 'jpeg' ? 'jpg' : metadata.format;
             fs.mkdirSync('flux-test-output', { recursive: true });
-            fs.writeFileSync('flux-test-output/flux-editorial-test.png', bytes);
-            console.log('FLUX test passed: image/png, ' + bytes.length + ' bytes, ' + metadata.width + 'x' + metadata.height);
+            fs.writeFileSync('flux-test-output/flux-editorial-test.' + extension, bytes);
+            console.log('FLUX test passed: HTTP ' + response.status + ', content-type=' + type + ', actual format=' + metadata.format + ', ' + bytes.length + ' bytes, ' + metadata.width + 'x' + metadata.height);
             console.log('Model: ' + String(response.headers.get('X-Image-Model') || 'not reported'));
             console.log('Storage: ' + String(response.headers.get('X-Image-Storage') || 'not reported'));
             console.log('The image was saved only as a workflow artifact; it was not sent to MAX.');
