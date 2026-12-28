@@ -1,19 +1,22 @@
-name: Test FLUX editorial image (no MAX publication)
+name: Test FLUX editorial routes A and B (no MAX publication)
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/test-editorial-visual.yml'
 
 permissions:
   contents: read
 
 concurrency:
-  group: flux-editorial-image-test
+  group: flux-editorial-routes-ab-test
   cancel-in-progress: false
 
 jobs:
-  generate-test-image:
+  generate-test-images:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
@@ -24,7 +27,7 @@ jobs:
       - name: Install image metadata checker
         run: npm install --prefix "$RUNNER_TEMP/flux-test" --no-audit --no-fund sharp@0.34.5
 
-      - name: Generate one test illustration through the existing Worker
+      - name: Generate one test image for each editorial route
         env:
           CODE_TOKEN: ${{ secrets.CODE_TOKEN }}
           NODE_PATH: ${{ runner.temp }}/flux-test/node_modules
@@ -33,69 +36,106 @@ jobs:
           const fs = require('node:fs');
           const sharp = require('sharp');
 
-          (async () => {
+          const tests = [
+            {
+              route: 'A',
+              file: 'route-a',
+              prompt: [
+                'EDITORIAL ROUTE A TEST. A topical visual example could exist, but its reuse rights are not confirmed.',
+                'The original source image is deliberately excluded: it is not supplied as an input or reference; do not use image-to-image, masks or visual conditioning.',
+                'Create an independent photorealistic editorial photograph using only the general subject category and atmosphere.',
+                'Subject: a quiet winter public park path in Samara, snow along the path, bare trees, a simple bench and soft overcast daylight.',
+                'Use a fresh camera angle and original composition. Do not imitate any particular photograph or recognizable location.',
+                'Horizontal 4:3, exactly 1024x768. Natural camera optics, realistic materials, balanced restrained editorial colour.',
+                'No people, readable text, numbers, logos, signs, watermarks, borders, random strokes, scratches or decorative marks.',
+                'This is a neutral thematic illustration, not a record of a specific current event.'
+              ].join(' '),
+            },
+            {
+              route: 'B',
+              file: 'route-b',
+              prompt: [
+                'EDITORIAL ROUTE B TEST. No suitable reusable photograph is available.',
+                'Create a standalone photorealistic editorial photograph directly from the general news topic, with no source image or reference.',
+                'Subject: an inviting modern public library reading room, bookshelves, reading tables, warm natural daylight through large windows, a few plants and realistic everyday details.',
+                'Do not depict a named real library, identifiable people, logos, readable book titles, signs or invented factual details.',
+                'Horizontal 4:3, exactly 1024x768. Real camera optics, authentic materials, restrained editorial colour, natural depth of field.',
+                'No text, numbers, logos, watermarks, borders, captions, random strokes, scratches or decorative marks.',
+                'This is a neutral thematic illustration, not a documentary photograph of a particular event.'
+              ].join(' '),
+            },
+          ];
+
+          async function generate(item) {
             const token = String(process.env.CODE_TOKEN || '');
-            if (!token) throw new Error('CODE_TOKEN secret is not available; no request was sent.');
+            if (!token) throw new Error('CODE_TOKEN is not available; no request sent.');
 
             const response = await fetch('https://samara-news-cron.soft-field-7692.workers.dev/editorial-visual', {
               method: 'POST',
               headers: {
                 Authorization: 'Bearer ' + token,
                 'Content-Type': 'application/json',
-                Accept: 'image/png',
+                Accept: 'image/*',
               },
-              body: JSON.stringify({
-                width: 1024,
-                height: 768,
-                prompt: [
-                  'Create one original, polished editorial illustration for a Samara city news channel.',
-                  'Horizontal landscape 4:3, exactly 1024x768 pixels.',
-                  'A quiet winter view of the Volga river embankment in Samara, distant city skyline, snow-covered riverbank, muted winter daylight.',
-                  'This is a general seasonal city-life illustration, not a depiction of a real news event.',
-                  'Premium editorial illustration with realistic materials, balanced composition and one clear focal point.',
-                  'No people, no readable text, numbers, letters, logos, signs, watermarks, borders, captions, stray marks, scratches or decorative strokes.'
-                ].join(' '),
-              }),
+              body: JSON.stringify({ width: 1024, height: 768, prompt: item.prompt }),
             });
 
             if (!response.ok) {
-              const detail = (await response.text()).slice(0, 400);
-              throw new Error('FLUX Worker returned HTTP ' + response.status + ': ' + detail);
+              throw new Error('Route ' + item.route + ': Worker HTTP ' + response.status + ': ' + (await response.text()).slice(0, 300));
             }
 
-            const type = String(response.headers.get('content-type') || '').toLowerCase();
-            if (!type.startsWith('image/png')) {
-              throw new Error('Expected image/png, received ' + (type || 'missing content-type'));
+            const contentType = String(response.headers.get('content-type') || '').toLowerCase();
+            if (!contentType.startsWith('image/')) {
+              throw new Error('Route ' + item.route + ': non-image Content-Type ' + contentType);
             }
 
             const bytes = Buffer.from(await response.arrayBuffer());
-            const signature = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
-            if (bytes.length < 15000 || !bytes.subarray(0, 8).equals(signature)) {
-              throw new Error('Worker returned an invalid or too-small PNG.');
+            if (bytes.length < 15000 || bytes.length > 12 * 1024 * 1024) {
+              throw new Error('Route ' + item.route + ': image byte length out of range: ' + bytes.length);
             }
 
             const metadata = await sharp(bytes).metadata();
+            if (!['png', 'jpeg', 'webp'].includes(metadata.format)) {
+              throw new Error('Route ' + item.route + ': unsupported actual format ' + metadata.format);
+            }
             if (metadata.width !== 1024 || metadata.height !== 768) {
-              throw new Error('Expected 1024x768; received ' + metadata.width + 'x' + metadata.height);
+              throw new Error('Route ' + item.route + ': expected 1024x768, received ' + metadata.width + 'x' + metadata.height);
             }
 
+            const extension = metadata.format === 'jpeg' ? 'jpg' : metadata.format;
             fs.mkdirSync('flux-test-output', { recursive: true });
-            fs.writeFileSync('flux-test-output/flux-editorial-test.png', bytes);
-            console.log('FLUX test passed: image/png, ' + bytes.length + ' bytes, ' + metadata.width + 'x' + metadata.height);
-            console.log('Model: ' + String(response.headers.get('X-Image-Model') || 'not reported'));
-            console.log('Storage: ' + String(response.headers.get('X-Image-Storage') || 'not reported'));
-            console.log('The image was saved only as a workflow artifact; it was not sent to MAX.');
+            fs.writeFileSync('flux-test-output/' + item.file + '.' + extension, bytes);
+
+            const expectedType = metadata.format === 'jpeg' ? 'image/jpeg' : 'image/' + metadata.format;
+            console.log(JSON.stringify({
+              route: item.route,
+              http: response.status,
+              contentType,
+              actualFormat: metadata.format,
+              contentTypeMatches: contentType === expectedType,
+              bytes: bytes.length,
+              width: metadata.width,
+              height: metadata.height,
+              model: response.headers.get('X-Image-Model') || 'not reported',
+              storage: response.headers.get('X-Image-Storage') || 'not reported',
+              publishedToMax: false,
+            }));
+          }
+
+          (async () => {
+            for (const item of tests) await generate(item);
+            console.log('Both editorial routes generated and passed technical image QA. No MAX publication was performed.');
           })().catch((error) => {
             console.error(error.message || String(error));
             process.exitCode = 1;
           });
           NODE
 
-      - name: Upload test image artifact
+      - name: Upload route A and B test images
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: flux-editorial-test
-          path: flux-test-output/flux-editorial-test.png
+          name: flux-editorial-routes-a-b
+          path: flux-test-output/*
           if-no-files-found: error
           retention-days: 1
