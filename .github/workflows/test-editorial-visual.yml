@@ -109,6 +109,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: flux-editorial-test
-          path: flux-test-output/flux-editorial-test.png
+          path: flux-test-output/*
           if-no-files-found: error
           retention-days: 1
