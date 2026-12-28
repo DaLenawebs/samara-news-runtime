@@ -31,7 +31,8 @@
     "https://t.me/s/russiamonitoring_radar_bpla#russiamonitoring_radar_bpla/33290",
     "https://t.me/s/bplarussiaru#bplarussiaru/76435",
     "https://t.me/s/russiamonitoring_radar_bpla#russiamonitoring_radar_bpla/33299",
-    "https://t.me/s/bplarussiaru#bplarussiaru/76561"
+    "https://t.me/s/bplarussiaru#bplarussiaru/76561",
+    "https://t.me/s/russiamonitoring_radar_bpla#russiamonitoring_radar_bpla/33310"
   ],
   "activeSamara": {
     "drone": {
@@ -40,8 +41,8 @@
       "source": "мониторинг.рф"
     },
     "rocket": {
-      "active": true,
-      "time": 1798333506000,
+      "active": false,
+      "time": 1798421104000,
       "source": "мониторинг.рф"
     }
   }
