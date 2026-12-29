@@ -80,8 +80,8 @@ jobs:
             const prompt = buildEditorialPrompt(post, 0);
             console.log('Route B prompt length:', prompt.length);
             if (prompt.length > 3000) throw new Error('Prompt exceeds Worker 3000-character limit; no image request sent.');
-            if (!prompt.includes('unposed local-news photograph') ||
-                !prompt.includes('documentary camera realism over visual design')) {
+            if (!prompt.includes('unposed local-news photo') ||
+                !prompt.includes('Documentary camera realism, not design')) {
               throw new Error('The preview did not load the revised Route B prompt; no image request was sent.');
             }
 
