@@ -3,14 +3,14 @@
   "images": {
     "0f2164c81022632173a494cbde8f1a6b": "AYCBlWa5ndxnd-fLLZ4ZXQeYK88T0OQfiI5gYuLRzaIXuspycYFF1fX1UT6JVxuJpvOmbrk7cwX4OWSAvhI-V06gtLzLTYELRHMxzAaw4-Vl9-3spyjwBNZ0J8xFOz5wyswkuG_X9XndEH1FJQ7RExLre3PDCAlYuuzZUy7QV4bsOG8",
     "cbd98765408d3dc433a396ffa6e2d0c7": "AYCBlWa5ndxnd-fLLZ4ZTZ5laY2nI3pvpCb3m7V4pPhtXIxpeZej6udt1spMFoYMbxPHLSD0p9iL0V9hZIOf0IQhudrc11LzQ7SjN8wLVbIvsmwRmv_iXv7eKPQAMcuni6Ssjm4CaXD1QIjvATLTPW3fmpRjfgcc6YValkWa2Dx4E7o",
-    "7353418cbe1f136f1e43f224c6a5f2c6": "AYCBlWa5ndxnd-fLLZ4ZTIjTYhgdn7XPRdvRfNVfeQZoBsSo9HZ57AoLmTb17pLgh4Xd-U-ty-wVcPtDTIU71xYrj4EO9VQZ51XEBnJ_AmP2YmFhpb2cWGX7X_g7OnhoWbM_WemeopuKFpr_VbtMqLyZwLR7nCTpmkfVHDrLMMl7i6U"
+    "7353418cbe1f136f1e43f224c6a5f2c6": "AYCBlWa5ndxnd-fLLZ4ZTIjTYhgdn7XPRdvRfNVfeQZoBsSo9HZ57AoLmTb17pLgh4Xd-U-ty-wVcPtDTIU71xYrj4EO9VQZ51XEBnJ_AmP2YmFhpb2cWGX7X_g7OnhoWbM_WemeopuKFpr_VbtMqLyZwLR7nCTpmkfVHDrLMMl7i6U",
+    "d1293506ab7a573771b819bdc0f8ba9b": "AYCBlWa5ndxnd-fLLZ4Z8O8ll9KeHCItctZV8TQtJ2Vj4hd9jDEiCNPLbU9fJn37cAi3SdRSDGj4DNTC7ygZ-KHwiMivYC2Gj2d55w8Bf3xDeleT_LDko2-3rPD2RhtdPHD2zylkx7qIMC_FcuV-gqTtWSO2bjpwqJdLyYUpxcVbXE0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-52.vkuserphoto.ru/s/v1/ig2/p9Wm67BCaXgtjrcnEQYGV30bPjCiUSUS0Xz73zBVc1jkUUBqVYPlwnBddGbwq1qmNQ-vQBS7VouokXnuSrEKa5Z4.jpg?quality=96&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,900x1200&from=bu&cs=640x0",
       "https://samara-news.ru/img/20261208/229062b8410a5fae2a50ff1acfae4886_o.jpg",
       "https://karachenkov.ru/wp-content/uploads/2018/07/Vzyskanie-zadolzhennosti-1024x576.jpg",
       "https://staryjoskol-r31.gosweb.gosuslugi.ru/netcat_files/32/115/zaderzhanie_fsb.jpg",
@@ -309,10 +309,10 @@
       "editorial-svg-fallback://local",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "6a771478926ff68cd3253787c0e591b00a19417c",
       "f8953787e82efd32d664e67acef89cb63ca3d46e",
       "02fc791239a3a03bc23d188e1fa24b5a3db14f35",
       "cd64ffb23fcc5b4b6e6b97e5d6a0bb090401e8fe",
@@ -611,7 +611,8 @@
       "716facef7994a59af68fa15642fe254945311c09",
       "802723816d7b4919c8cb6c408038abc523dd3219",
       "d5b44bc56f69c1d020202287f319bd3297859299",
-      "661fbe3856877540db92436debd94934f55d9b3c"
+      "661fbe3856877540db92436debd94934f55d9b3c",
+      "2726165d834b626eb8532fc6ab6adacc6308b6e2"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8551,10 +8552,18 @@
       "sources": [
         "https://max.ru/smrgrad/AaK9K0y_YkM"
       ]
+    },
+    {
+      "publishedAt": "2026-12-29T11:21:36.549Z",
+      "title": "В Самаре отменили комплексную застройку участка у Волги на Советской Армии",
+      "text": "🏛 Министерство градостроительной политики Самарской области отменило решение мэрии о комплексном развитии территории в границах улицы Советской Армии и 3-го, 4-го просеков. Приказ подписала глава ведомства Екатерина Семенова.\n\n📍 Рядом с пляжем и дачей Головкина планировалось расселить и снести семь домов под новое жилье. В министерстве пояснили, что от застройки отказались по просьбе жителей, попросивших обустроить здесь зеленую зону.\n\n#Самара #Самарскаяобласть #новости #благоустройство",
+      "sources": [
+        "https://max.ru/samaradtp/AaK_4egxVqI"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798539404012,
+  "lastOrdinarySentAt": 1798543296548,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8564,10 +8573,11 @@
   "visualKinds": {
     "0f2164c81022632173a494cbde8f1a6b": "ai",
     "cbd98765408d3dc433a396ffa6e2d0c7": "ai",
-    "7353418cbe1f136f1e43f224c6a5f2c6": "ai"
+    "7353418cbe1f136f1e43f224c6a5f2c6": "ai",
+    "d1293506ab7a573771b819bdc0f8ba9b": "ai"
   },
-  "aiImageRequests": 3,
+  "aiImageRequests": 4,
   "aiImageBudgetDateUtc": "2026-12-29",
-  "aiImageRequestsUtc": 3,
+  "aiImageRequestsUtc": 4,
   "noImageReason": {}
 }
