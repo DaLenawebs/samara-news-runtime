@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
   "images": {
-    "0f2164c81022632173a494cbde8f1a6b": "AYCBlWa5ndxnd-fLLZ4ZXQeYK88T0OQfiI5gYuLRzaIXuspycYFF1fX1UT6JVxuJpvOmbrk7cwX4OWSAvhI-V06gtLzLTYELRHMxzAaw4-Vl9-3spyjwBNZ0J8xFOz5wyswkuG_X9XndEH1FJQ7RExLre3PDCAlYuuzZUy7QV4bsOG8"
+    "0f2164c81022632173a494cbde8f1a6b": "AYCBlWa5ndxnd-fLLZ4ZXQeYK88T0OQfiI5gYuLRzaIXuspycYFF1fX1UT6JVxuJpvOmbrk7cwX4OWSAvhI-V06gtLzLTYELRHMxzAaw4-Vl9-3spyjwBNZ0J8xFOz5wyswkuG_X9XndEH1FJQ7RExLre3PDCAlYuuzZUy7QV4bsOG8",
+    "cbd98765408d3dc433a396ffa6e2d0c7": "AYCBlWa5ndxnd-fLLZ4ZTZ5laY2nI3pvpCb3m7V4pPhtXIxpeZej6udt1spMFoYMbxPHLSD0p9iL0V9hZIOf0IQhudrc11LzQ7SjN8wLVbIvsmwRmv_iXv7eKPQAMcuni6Ssjm4CaXD1QIjvATLTPW3fmpRjfgcc6YValkWa2Dx4E7o"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://vse-na-katok.ru/wp-content/uploads/2023/01/kujbysheva-samara-2.jpg",
       "https://storage.mwsapis.ru/primamedia-files/original/5990/5989255.jpg?30e4606480fa43a72fb83a3255ff8173",
       "https://sun9-52.vkuserphoto.ru/s/v1/ig2/p9Wm67BCaXgtjrcnEQYGV30bPjCiUSUS0Xz73zBVc1jkUUBqVYPlwnBddGbwq1qmNQ-vQBS7VouokXnuSrEKa5Z4.jpg?quality=96&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,900x1200&from=bu&cs=640x0",
       "https://samara-news.ru/img/20261208/229062b8410a5fae2a50ff1acfae4886_o.jpg",
@@ -307,10 +307,10 @@
       "http://sjrs.ru/wp/wp-content/uploads/2015/03/Samara-v-otkrytkah2.jpg",
       "editorial-svg-fallback://local",
       "editorial-svg-fallback://local",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "bb9a6bd9e3c106d7c5c2a3e119a493be81c6b1da",
       "e460b2db6d834583769d8f771759604a812bea3b",
       "6a771478926ff68cd3253787c0e591b00a19417c",
       "f8953787e82efd32d664e67acef89cb63ca3d46e",
@@ -609,7 +609,8 @@
       "d89e9291e2ee51cae44f376be8a3ac16fb7135df",
       "716facef7994a59af68fa15642fe254945311c09",
       "716facef7994a59af68fa15642fe254945311c09",
-      "802723816d7b4919c8cb6c408038abc523dd3219"
+      "802723816d7b4919c8cb6c408038abc523dd3219",
+      "d5b44bc56f69c1d020202287f319bd3297859299"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8532,10 +8533,19 @@
         "https://max.ru/samara24onl/AaK9mENRCgI",
         "https://max.ru/samaradtp/AaK9RADRRg0"
       ]
+    },
+    {
+      "publishedAt": "2026-12-29T09:11:43.972Z",
+      "title": "В Самаре с 5 января начнут принимать новогодние ёлки: адреса пунктов",
+      "text": "🎄 АО «Экология» с 5 января установит в Самаре специальные бункеры для новогодних деревьев. Сдать ёлки можно будет до 15 января включительно.\n\n📍 Зелёные бункеры появятся в девяти районах города: на Маломосковской / Революционной, на 22 Партсъезда, 38 и Ново-Вокзальной / Физкультурной, на Физкультурной, 116, на Сергея Лазо, 21 у ДК «Чайка», на Белорусской, 131, на Алексея Толстого, 17 у Хлебной площади, на Чернореченской / Владимирской, на Маяковского, 97 и на Ново-Вокзальной, 217.\n\n✅ Ёлки принимают только очищенными от украшений, гирлянд и упаковочной ленты. Собранные деревья переработают в древесную щепу — она пойдёт на подстилку для лошадок.\n\n#Самара #Самарскаяобласть #новости #экология",
+      "sources": [
+        "https://vk.com/wall-168134633_10384",
+        "https://max.ru/smrgrad/AaK8C2hQWmo"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798531604375,
+  "lastOrdinarySentAt": 1798535503971,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8543,10 +8553,11 @@
     "276a40b160420a86121ef875744afb7c": true
   },
   "visualKinds": {
-    "0f2164c81022632173a494cbde8f1a6b": "ai"
+    "0f2164c81022632173a494cbde8f1a6b": "ai",
+    "cbd98765408d3dc433a396ffa6e2d0c7": "ai"
   },
-  "aiImageRequests": 1,
+  "aiImageRequests": 2,
   "aiImageBudgetDateUtc": "2026-12-29",
-  "aiImageRequestsUtc": 1,
+  "aiImageRequestsUtc": 2,
   "noImageReason": {}
 }
