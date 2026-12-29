@@ -1,12 +1,13 @@
 {
   "date": "2026-12-29",
-  "images": {},
+  "images": {
+    "0f2164c81022632173a494cbde8f1a6b": "AYCBlWa5ndxnd-fLLZ4ZXQeYK88T0OQfiI5gYuLRzaIXuspycYFF1fX1UT6JVxuJpvOmbrk7cwX4OWSAvhI-V06gtLzLTYELRHMxzAaw4-Vl9-3spyjwBNZ0J8xFOz5wyswkuG_X9XndEH1FJQ7RExLre3PDCAlYuuzZUy7QV4bsOG8"
+  },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "http://auto-babilon.roscontent.ru/uploads/news/image/65406/7897e08be383a34d7686ae5d136afcc3_14e36d53a1b49f62f8931d41f17e339d.jpg",
       "https://vse-na-katok.ru/wp-content/uploads/2023/01/kujbysheva-samara-2.jpg",
       "https://storage.mwsapis.ru/primamedia-files/original/5990/5989255.jpg?30e4606480fa43a72fb83a3255ff8173",
       "https://sun9-52.vkuserphoto.ru/s/v1/ig2/p9Wm67BCaXgtjrcnEQYGV30bPjCiUSUS0Xz73zBVc1jkUUBqVYPlwnBddGbwq1qmNQ-vQBS7VouokXnuSrEKa5Z4.jpg?quality=96&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,900x1200&from=bu&cs=640x0",
@@ -305,10 +306,10 @@
       "https://irecommend.ru/sites/default/files/imagecache/copyright1/user-images/946715/p4k2nHVoH9cYjXWSjEBa3Q.jpg",
       "http://sjrs.ru/wp/wp-content/uploads/2015/03/Samara-v-otkrytkah2.jpg",
       "editorial-svg-fallback://local",
-      "editorial-svg-fallback://local"
+      "editorial-svg-fallback://local",
+      "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "4cf1edc2416d6d043655642b63fdcca3727fd590",
       "bb9a6bd9e3c106d7c5c2a3e119a493be81c6b1da",
       "e460b2db6d834583769d8f771759604a812bea3b",
       "6a771478926ff68cd3253787c0e591b00a19417c",
@@ -607,7 +608,8 @@
       "ac4beb9219c161a434e8fc58ab0282608d5a38dc",
       "d89e9291e2ee51cae44f376be8a3ac16fb7135df",
       "716facef7994a59af68fa15642fe254945311c09",
-      "716facef7994a59af68fa15642fe254945311c09"
+      "716facef7994a59af68fa15642fe254945311c09",
+      "802723816d7b4919c8cb6c408038abc523dd3219"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8521,16 +8523,30 @@
         "https://vk.com/wall-40227415_103255",
         "https://vk.com/wall-139177113_1771115"
       ]
+    },
+    {
+      "publishedAt": "2026-12-29T08:06:44.376Z",
+      "title": "В Самарской области планируют построить два крематория: первый — на границе Тольятти и Ставропольского района",
+      "text": "🏛 В Самарской области планируют возвести два крематория. Об этом на пресс-конференции 28 декабря сообщил губернатор Вячеслав Федорищев.\n\n📍 Первый объект разместят на границе Тольятти и Ставропольского района. Строительство может начаться уже в июле, а первые решения по нему примут в январе.\n\n📄 Второй крематорий, по словам главы региона, появится в районе Тольятти. Точные сроки его возведения пока не называются.\n\n#Самара #Самарскаяобласть #новости #город",
+      "sources": [
+        "https://max.ru/samara24onl/AaK9mENRCgI",
+        "https://max.ru/samaradtp/AaK9RADRRg0"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798527690659,
+  "lastOrdinarySentAt": 1798531604375,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
     "8440f5af275f6f24eb563c742dd226a5": true,
     "276a40b160420a86121ef875744afb7c": true
   },
-  "visualKinds": {},
-  "aiImageRequests": 1
+  "visualKinds": {
+    "0f2164c81022632173a494cbde8f1a6b": "ai"
+  },
+  "aiImageRequests": 1,
+  "aiImageBudgetDateUtc": "2026-12-29",
+  "aiImageRequestsUtc": 1,
+  "noImageReason": {}
 }
