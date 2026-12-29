@@ -66,19 +66,8 @@ jobs:
           NODE_PATH: ${{ runner.temp }}/visual-tools/node_modules
           CODE_TOKEN: ${{ secrets.CODE_TOKEN }}
         run: |
-          # Temporary editorial pause for ordinary posts. Emergency publisher ran above.
-          node <<'NODE'
-          const fs = require('node:fs');
-          const file = 'news-samara/bot/publisher.js';
-          const source = fs.readFileSync(file, 'utf8');
-          const gate = 'const riaTextOnly = isTextOnly(post);';
-          if (source.split(gate).length !== 2) throw new Error('Ordinary text-only guard anchor not found');
-          const imageConfig = 'const WITH_IMAGES = cfg.withImages !== false;';
-          if (source.split(imageConfig).length !== 2) throw new Error('Image configuration anchor not found');
-          fs.writeFileSync(file, source
-            .replace(gate, 'const riaTextOnly = true;')
-            .replace(imageConfig, 'const WITH_IMAGES = false;'));
-          NODE
+          # Use the existing publisher with its configured image pipeline enabled.
+          # Ordinary posts still require a successfully prepared and uploaded visual.
           PUBLISHER_CONFIG="$RUNNER_TEMP/config.json" node news-samara/bot/publisher.js --once
 
       - name: Telegram admin poll
