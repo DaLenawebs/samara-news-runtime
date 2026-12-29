@@ -1,6 +1,5 @@
 name: Editorial visual pipeline tests
-# Validates manual rights evidence, incident prompts, inference quota guards, syntax, and no-inference deploy checks.
-
+# Validates visual policy and, on the one-off Route B preview PR, renders exactly one private editorial prompt for human review.
 on:
   pull_request:
     branches: [main]
@@ -12,16 +11,21 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: route-b-documentary-preview
+  cancel-in-progress: false
+
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: feat/ai-editorial-visuals
+          ref: fix/route-b-documentary-photorealism-2026-12-29
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
@@ -40,3 +44,98 @@ jobs:
 
       - name: Run editorial visual policy tests
         run: node --test _private/news-samara/bot/image-rights.test.js
+
+      - name: Install image metadata checker
+        run: npm install --prefix "$RUNNER_TEMP/flux-test" --no-audit --no-fund sharp@0.34.5
+
+      - name: Generate one Route B preview only (no MAX publication)
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'test/route-b-documentary-preview-2026-12-29'
+        env:
+          CODE_TOKEN: ${{ secrets.CODE_TOKEN }}
+          NODE_PATH: ${{ runner.temp }}/flux-test/node_modules
+          WORKER_URL: https://samara-news-cron.soft-field-7692.workers.dev
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const sharp = require('sharp');
+          const { buildEditorialPrompt, visualRoute } =
+            require('./_private/news-samara/bot/editorial-visuals.js');
+
+          (async () => {
+            const token = String(process.env.CODE_TOKEN || '').trim();
+            if (!token) throw new Error('CODE_TOKEN is unavailable; no image request was sent.');
+
+            const post = {
+              title: 'Визуальная проверка: обычная зимняя пешеходная дорожка в Самаре',
+              text: 'Нейтральная сезонная городская сцена для проверки фотореализма. Это тест изображения, а не утверждение о конкретном происшествии, работах или мероприятии.',
+              eventDate: '2026-12-29',
+              eventLocation: 'Самара, Самарская область, Россия',
+            };
+            if (visualRoute(post) !== 'B') throw new Error('Expected editorial Route B.');
+            const prompt = buildEditorialPrompt(post, 0);
+            if (!prompt.includes('unposed local-news photograph') ||
+                !prompt.includes('documentary camera realism over visual design')) {
+              throw new Error('The preview did not load the revised Route B prompt; no image request was sent.');
+            }
+
+            const response = await fetch(process.env.WORKER_URL + '/editorial-visual', {
+              method: 'POST',
+              headers: {
+                Authorization: 'Bearer ' + token,
+                'Content-Type': 'application/json',
+                Accept: 'image/*',
+              },
+              body: JSON.stringify({ prompt }),
+            });
+
+            if (!response.ok) {
+              const detail = (await response.text()).slice(0, 400);
+              throw new Error('FLUX Worker returned HTTP ' + response.status + ': ' + detail);
+            }
+
+            const bytes = Buffer.from(await response.arrayBuffer());
+            const metadata = await sharp(bytes).metadata();
+            if (metadata.width !== 1024 || metadata.height !== 768) {
+              throw new Error('Expected 1024x768; received ' + metadata.width + 'x' + metadata.height);
+            }
+            if (!['jpeg', 'png', 'webp'].includes(metadata.format)) {
+              throw new Error('Unsupported actual image format: ' + metadata.format);
+            }
+
+            const outDir = 'route-b-preview-output';
+            fs.mkdirSync(outDir, { recursive: true });
+            const label = Buffer.from(
+              '<svg width="1024" height="768" xmlns="http://www.w3.org/2000/svg">' +
+              '<text x="1004" y="748" text-anchor="end" font-family="Arial,sans-serif" ' +
+              'font-size="12" fill="#ffffff" fill-opacity="0.62">' +
+              'Иллюстрация создана с помощью ИИ</text></svg>'
+            );
+            const outPath = path.join(outDir, 'route-b-preview.jpg');
+            await sharp(bytes)
+              .composite([{ input: label, left: 0, top: 0 }])
+              .jpeg({ quality: 93, mozjpeg: true })
+              .toFile(outPath);
+
+            console.log('ROUTE B PREVIEW GENERATED');
+            console.log('Actual format:', metadata.format);
+            console.log('Worker Content-Type:', response.headers.get('content-type') || 'missing');
+            console.log('Dimensions:', metadata.width + 'x' + metadata.height);
+            console.log('Bytes:', bytes.length);
+            console.log('Model:', response.headers.get('X-Image-Model') || 'not reported');
+            console.log('Storage:', response.headers.get('X-Image-Storage') || 'not reported');
+            console.log('One inference only. The image was saved as an artifact; no MAX API or publication workflow was called.');
+          })().catch((error) => {
+            console.error(error.message || String(error));
+            process.exitCode = 1;
+          });
+          NODE
+
+      - name: Upload Route B preview
+        if: success() && github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'test/route-b-documentary-preview-2026-12-29'
+        uses: actions/upload-artifact@v4
+        with:
+          name: route-b-documentary-preview
+          path: route-b-preview-output/route-b-preview.jpg
+          if-no-files-found: error
+          retention-days: 1
