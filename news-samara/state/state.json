@@ -7,14 +7,14 @@
     "d1293506ab7a573771b819bdc0f8ba9b": "AYCBlWa5ndxnd-fLLZ4Z8O8ll9KeHCItctZV8TQtJ2Vj4hd9jDEiCNPLbU9fJn37cAi3SdRSDGj4DNTC7ygZ-KHwiMivYC2Gj2d55w8Bf3xDeleT_LDko2-3rPD2RhtdPHD2zylkx7qIMC_FcuV-gqTtWSO2bjpwqJdLyYUpxcVbXE0",
     "080136a03fb6a60117b631d2605b5864": "AYCBlWa5ndxnd-fLLZ4Z6ulMG0wqo26YOrcBfhZqRNbDk_swai9tx-NC_HBR7vSUTH1WANi-Hodp7vuaAPCXYhqXkmG6gdngUemk0QcrQvrhqc4ReMscQN1ohfOyI9l7wseaU5a99EYt1EjUg9UHt7_A_jG0m0KE5O6_dkLemo3zgTY",
     "367b720368a40e05b41bec759744fea5": "AYCBlWa5ndxnd-fLLZ4ZFHUAPrE0E9gQ7cozzVK-Nr6HAG6cEgtNcDDDCmfnAm1utVnf8GcJ6QalZALLu7cmWf_8cTVTF8UCSgGcMWYJl6osnY4ly8fqxxLEkUTkH04HHGSdU5W_SL1GMT_lVdfZZG8K9Gb8q1LC20VKoI_6q0QnXgA",
-    "930d9ad7b7588e73f62f70a3fe4e4e00": "AYCBlWa5ndxnd-fLLZ4ZwZq1vNi6-UPZdfjSehPWzuV79MJLiHglbhVqtRDYePS0l1aD9VcdD321bjVsKDkp5QNQmNzSe8P3p_mn3HtqsPmYichbzFNXcUWik7a3qSP8kjVGvmiWS_pc3ivsFkSMR7kUDBuKN12eG5Ss4jcghvbf67U"
+    "930d9ad7b7588e73f62f70a3fe4e4e00": "AYCBlWa5ndxnd-fLLZ4ZwZq1vNi6-UPZdfjSehPWzuV79MJLiHglbhVqtRDYePS0l1aD9VcdD321bjVsKDkp5QNQmNzSe8P3p_mn3HtqsPmYichbzFNXcUWik7a3qSP8kjVGvmiWS_pc3ivsFkSMR7kUDBuKN12eG5Ss4jcghvbf67U",
+    "4f9611fef290562bd0ae41eee0e04658": "AYCBlWa5ndxnd-fLLZ4Zr59yDDVxpz4dfsmW4gOo8Bl2wUj0g72YOhttgptA6Q8QA01CpBRy4LST5R1YrVWLwhnlCn7IXYJKur3Wc9OtLMUe3KeJ2GHMGGaU9RqX-xuvaChuiTmMUeyzpXAwyHFxXs7jXhKjubKdeUYq3wh0M4CqxPk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://i0.wp.com/gslimansky.ru/wp-content/uploads/2020/02/cropped-maxresdefault-1.jpg?fit=1280%2C720&ssl=1",
       "https://listaj.ru/wp-content/uploads/2026/09/ennnnnoen.jpg",
       "https://63.ru/html-to-img/og/9PpeeEAp72VyBysMiOCw0A/article-id6712206-16x9.jpg?1765725603",
       "https://img.ttransport.ru/photo/35/24/352414.jpg",
@@ -313,10 +313,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "06c148b613821392b0e0001cf73693df73a3ba72",
       "8a97fbb255c53dbe9c41c961bea9ee256594dad2",
       "bea8edfd6aa8d0e232517c4424ab386b43e5782e",
       "81a96b0ae574de69ded1c6dda7b651b857ca5c9e",
@@ -615,7 +615,8 @@
       "2726165d834b626eb8532fc6ab6adacc6308b6e2",
       "8ce8771f1cb1e5ef982a184e32c42a8de991f414",
       "b74fcda4ab073d8a2cb97cc8d6332847e58a116d",
-      "4b8a89cca6f12d14d67d05bbe89abf88f133580c"
+      "4b8a89cca6f12d14d67d05bbe89abf88f133580c",
+      "fa5ef99df1054bbcd3dbad9341e94fd296283f16"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8588,10 +8589,20 @@
       "sources": [
         "https://vk.com/wall-29721010_1152515"
       ]
+    },
+    {
+      "publishedAt": "2026-12-29T18:01:42.910Z",
+      "title": "В Кинель-Черкассах пресекли производство контрафактной газировки: изъято свыше 56 тысяч бутылок",
+      "text": "⚠️ В селе Кинель-Черкассы полиция пресекла производство газированных напитков под видом известных брендов. По данным МВД России от 28 декабря, в цехе и на складах изъяли две производственные линии и более 56 тысяч бутылок готовой продукции.\n\n📍 Место сбыта обнаружили на одном из рынков Самары. Там изъяли ещё более 5 тысяч бутылок напитков.\n\n📄 Возбуждено уголовное дело о незаконном использовании товарных знаков. Предполагаемый организатор находится под домашним арестом, двое других подозреваемых — под подпиской о невыезде.\n\n#Самара #Самарскаяобласть #новости #криминал",
+      "sources": [
+        "https://t.me/truekpru63/49696",
+        "https://max.ru/mvd/AaK7xd45WZk",
+        "https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/v-samarskoy-oblasti-politseyskie-presekli-nelegalnoe-proizvodstvo-gazirovannykh-napitkov-s-ispolzova/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798554460741,
+  "lastOrdinarySentAt": 1798567302909,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8605,10 +8616,11 @@
     "d1293506ab7a573771b819bdc0f8ba9b": "ai",
     "080136a03fb6a60117b631d2605b5864": "ai",
     "367b720368a40e05b41bec759744fea5": "ai",
-    "930d9ad7b7588e73f62f70a3fe4e4e00": "ai"
+    "930d9ad7b7588e73f62f70a3fe4e4e00": "ai",
+    "4f9611fef290562bd0ae41eee0e04658": "ai"
   },
-  "aiImageRequests": 7,
+  "aiImageRequests": 8,
   "aiImageBudgetDateUtc": "2026-12-29",
-  "aiImageRequestsUtc": 7,
+  "aiImageRequestsUtc": 8,
   "noImageReason": {}
 }
