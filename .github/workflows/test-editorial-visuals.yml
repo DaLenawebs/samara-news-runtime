@@ -139,3 +139,5 @@ jobs:
           path: route-b-preview-output/route-b-preview.jpg
           if-no-files-found: error
           retention-days: 1
+
+# Re-run after Route B incident prompt test was aligned with the revised documentary prompt.
