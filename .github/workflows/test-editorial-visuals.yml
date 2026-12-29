@@ -21,13 +21,17 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
           ref: fix/route-b-documentary-photorealism-2026-12-29
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
+          filter: blob:none
+          sparse-checkout: |
+            news-samara/bot
+          sparse-checkout-cone-mode: true
+          lfs: false
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
