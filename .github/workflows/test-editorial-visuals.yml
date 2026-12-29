@@ -47,7 +47,7 @@ jobs:
           node --check _private/news-samara/bot/editorial-visuals.js
 
       - name: Run editorial visual policy tests
-        run: node --test _private/news-samara/bot/image-rights.test.js
+        run: node --test _private/news-samara/bot/image-rights.test.js _private/news-samara/bot/editorial-visuals.test.js
 
       - name: Install image metadata checker
         run: npm install --prefix "$RUNNER_TEMP/flux-test" --no-audit --no-fund sharp@0.34.5
@@ -78,6 +78,8 @@ jobs:
             };
             if (visualRoute(post) !== 'B') throw new Error('Expected editorial Route B.');
             const prompt = buildEditorialPrompt(post, 0);
+            console.log('Route B prompt length:', prompt.length);
+            if (prompt.length > 3000) throw new Error('Prompt exceeds Worker 3000-character limit; no image request sent.');
             if (!prompt.includes('unposed local-news photograph') ||
                 !prompt.includes('documentary camera realism over visual design')) {
               throw new Error('The preview did not load the revised Route B prompt; no image request was sent.');
