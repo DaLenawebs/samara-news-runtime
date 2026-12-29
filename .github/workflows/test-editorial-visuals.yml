@@ -151,3 +151,5 @@ jobs:
 # Guard run_attempt to ensure exactly one inference even when a failed job is retried.
 
 # Re-run after compact Route B prompt and updated prompt regression assertions.
+
+# Re-run after synchronizing all prompt regression wording with the compact builder.
