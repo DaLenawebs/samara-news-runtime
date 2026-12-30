@@ -9,14 +9,14 @@
     "075cd75d62c7f013645d328b3a6199fb": "AYCBlWa5ndxnd-fLLZ4Zry7KjxPa_kvGa7ACubTB3P7Vh54Xylh9KeaenIGqRSVgRGv_BEjd44EMwiIaAk16VElPfVT7Ux6CYLxrdJI42a4ryYO1QninWjsgbt4HM7FYXA49Af7T8tp8gQWr6RIaKfP54BdEiolGreg1Nu3ivXm0x5o",
     "8def4de632e43ff6dd7b0ad0c214cd2a": "AYCBlWa5ndxnd-fLLZ4ZDJg6rKFCzyLbg4OAYuqF6IMgLLf3uhnNeF8qxyLZMraqgcTjF8igRvGBFIdBY2YIeWDLWDEPsc7JmPLcHuKy_DCHQAj91M3TS5bO9xpOrH2h4Ew5NXsL4xiFLGexNdSD6nLQO4wOubBnJflbje2gOhpQfoo",
     "cc8a653a8fcd188bc780d467f900f1df": "AYCBlWa5ndxnd-fLLZ4ZsiF8k83JGrmgr3zbuoMilz1W4CJj5vzSkA5qMgdJczlHP7UHCzFckdTjIxq7Wiijab5jlFHq22wbb2t3BFTNajWulK_Eg25XZuu924Kv1R51UdfKDd6nzsD3EdTYt1CfxonML2uuQWlyLgQG-bmyoG0UwH8",
-    "6f678e96f26112e58635c3a4a5508fd2": "AYCBlWa5ndxnd-fLLZ4ZhQE96-zTWimM0PTrZnLIaKXyNLRdzxvWt4XuWG_NEq3FiX5PgDav98gYLLeAUtYputpUXAIrwHyRW1Md3LkfHBoU0DE6KVJSsb3lQv9vl-H1hgvH4uK3HF8V8hPYlXHrjYZx64jUxUkN_bKEART3AZU6nJE"
+    "6f678e96f26112e58635c3a4a5508fd2": "AYCBlWa5ndxnd-fLLZ4ZhQE96-zTWimM0PTrZnLIaKXyNLRdzxvWt4XuWG_NEq3FiX5PgDav98gYLLeAUtYputpUXAIrwHyRW1Md3LkfHBoU0DE6KVJSsb3lQv9vl-H1hgvH4uK3HF8V8hPYlXHrjYZx64jUxUkN_bKEART3AZU6nJE",
+    "e6d76ff41799a233a5507daf62e93f0c": "AYCBlWa5ndxnd-fLLZ4Z3dlxKCYafqSs-ALiUEwTbHL8QWqMKhY0OfbZgH0VgvjtPXrH0p63pfh_aKewi5fIlX9xbaIS8rJLSA4aEJSKgd-_lNd-1DyHx0JWU-vHJ2RHj1QjBLPGyZi5pqQANTgLmh1_cl3WiLiRljQzW7G74UEa3Is"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://img.gazeta.ru/files3/56/20958056/TASS_80238608-pic_32ratio_900x600-900x600-49939.jpg",
       "https://aif-s3.aif.ru/images/035/857/f3cc92a9416f601b2ef1ad33b2a69bcc.jpg",
       "https://sun9-42.vkuserphoto.ru/s/v1/ig2/oLuMMtY-lLbd1S_feJqYlUoGj6IwAQfktWY_eanFOwxLj9UMU3wbuxaXDOYZwfg491uUBW6gQz6XSN0EF9uHdIAT.jpg?quality=96&as=32x21,48x31,72x46,108x70,160x103,240x155,360x232,480x310,540x348,640x413,720x464,1000x645&from=bu&u=8gS5MqWxo-37gWM5LKCirUPl3Y3tFFdkhoUPkJSz5JM&cs=1000x0",
       "https://samara-news.ru/img/20261209/735add1112e2d13bfaa5f900332049b8.jpg",
@@ -315,10 +315,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
-      "cloudflare-workers-ai://flux-2-klein-4b"
+      "cloudflare-workers-ai://flux-2-klein-4b",
+      "editorial-drawing://civic"
     ],
     "hashes": [
-      "fe7073ee6ade9bc974d78173e324aced294dfefb",
       "95039894599e143141448d81d06d2b3c948781f3",
       "1021c67a87191d4113deb2049d6aca72f8fbe225",
       "e1563506bb12d0123d2229187b986bee085398b4",
@@ -617,7 +617,8 @@
       "01760f3ab22b1a3f936bbe655fa19bf1fc51b2be",
       "dd705e254bd97d5a33fc29e2b8cc43958995527b",
       "62083c360003fa092ac8c4303f21fbfcac73b1d9",
-      "228fdbc338c963a9e9e442929c4ba9b685e4df04"
+      "228fdbc338c963a9e9e442929c4ba9b685e4df04",
+      "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8674,10 +8675,20 @@
       "sources": [
         "https://t.me/truekpru63/49738"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T18:08:04.793Z",
+      "title": "В Самарском областном суде продолжается процесс по делу об убийстве супругов Тарховых",
+      "text": "⚖️ В Самарском областном суде продолжается рассмотрение дела об убийстве бывшего мэра Самары Виктора Тархова и его супруги Натальи. Стороны заявили дополнительные ходатайства.\n\n📄 Гособвинение запросило сведения о пенсиях и дивидендах погибших и предложило допросить следователя и эксперта. Защита попросила приобщить дополнительные документы.\n\n💬 После завершения исследования доказательств суд должен перейти к прениям сторон. Ранее следующее заседание было намечено на 26 января 2027 года; точная дата начала прений пока не подтверждена.\n\n#Самара #Самарскаяобласть #новости #происшествия",
+      "sources": [
+        "https://max.ru/samaradtp/AaLFEwfcOF8",
+        "https://tvsamara.ru/news/v-sude-po-delu-tarkhovykh-predstavili-kharakteristiki-na-taisiyu-kiselevu/",
+        "https://volga.news/article/813694.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798650124684,
+  "lastOrdinarySentAt": 1798654084792,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8693,7 +8704,8 @@
     "075cd75d62c7f013645d328b3a6199fb": "ai",
     "8def4de632e43ff6dd7b0ad0c214cd2a": "ai",
     "cc8a653a8fcd188bc780d467f900f1df": "ai",
-    "6f678e96f26112e58635c3a4a5508fd2": "ai"
+    "6f678e96f26112e58635c3a4a5508fd2": "ai",
+    "e6d76ff41799a233a5507daf62e93f0c": "editorial"
   },
   "aiImageRequests": 9,
   "aiImageBudgetDateUtc": "2026-12-30",
