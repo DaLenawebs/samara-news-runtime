@@ -3,14 +3,14 @@
   "images": {
     "cc95822bb87e771cb107e1e183dc887d": "AYCBlWa5ndxnd-fLLZ4ZdFh-k1IX0t7JG_jMSQXmMpy5Yjn3469Cbt8XeZTux8W5FZMtfJyFH6WICRfvOuR67o4d3844CfaEpzWlqERb71h8O7DQDoAAjT6Y28rhAkLXQf01Cicdw4J4EiIV5nJCxBUkTcaFq4rUiO-nE3a8AHjNfiY",
     "1e3bc558e563bf56444832b29c973ffa": "AYCBlWa5ndxnd-fLLZ4ZKRw43RdjkjKjzqDRoPpytAT_fA-hUJEcov_YfK8PXU0p8wCSa3_uxuU63jY4Zy08Fcy2dj0kIptSK33Aq9aHFTAjI1Ll0lkKTbaLCE6fiYafw7sh5USPVIpMkPXG2-3ow3tBhucVz9p6yrP757XCy8SmU54",
-    "482da3ac66ac9445d7058241bd614a69": "AYCBlWa5ndxnd-fLLZ4Z5yWRqSQBR0S0VPnlfrLKubZjSUzPwilDY5q7JD2dWttp06RCXtSKS3T-7Br01ZrEJVfd2UXY9BpedbfpQ4bnjRC4rVZWpuI6osXUQ9L0FHiqBgfk8xqQj_jYvJTI4V2zNv-G62IY9MG3syZtEOFBqM4UJao"
+    "482da3ac66ac9445d7058241bd614a69": "AYCBlWa5ndxnd-fLLZ4Z5yWRqSQBR0S0VPnlfrLKubZjSUzPwilDY5q7JD2dWttp06RCXtSKS3T-7Br01ZrEJVfd2UXY9BpedbfpQ4bnjRC4rVZWpuI6osXUQ9L0FHiqBgfk8xqQj_jYvJTI4V2zNv-G62IY9MG3syZtEOFBqM4UJao",
+    "684c21806387e7854a57094f42322125": "AYCBlWa5ndxnd-fLLZ4ZjMwH15pN5_pBgkw8OYLsHAVM3sdlOz5esb3qvsp1yyg2sXda0FPdEfhlFvWyW5D-xjAEn4QgXIVByMniawg-jVWjYVYw3BvqpsvA-h6DKJizE999SDp8HyPGRcvS0VbgQZwvcePRYZdALI-EYlyfpS9VdhU"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://mf.b37mrtl.ru/russian/images/2026.01/article/696cc7dfae5ac95c9f51d89a.jpeg",
       "https://files.sudrf.ru/1159/user/prigovor.jpg",
       "https://multi-admin.ru/mediabank_blog/11/337759/44c3bdbdbcb66c62a991505b76696c4a_337759.jpg",
       "http://viola-samara.ru/img/pic/olga/zimnij-tramvaj.jpg",
@@ -309,10 +309,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "f3d9383ee627d35052b09499b3b8d928e666a162",
       "53205139cd5eac54888351d2bbcde5643cec6a6c",
       "1ebff9a05120f0627b6fd8a0ebde084b2602bef1",
       "f0875eac61cf9ecb506813201399651c94aad38e",
@@ -611,7 +611,8 @@
       "fa5ef99df1054bbcd3dbad9341e94fd296283f16",
       "156950c36330830a9cbd073312a07b59522da794",
       "ccf795d9a51d4e957bfc88f1d85ae9043e390d2d",
-      "a7ae408f2733a4907850b5b8439ca1be6acb2ca7"
+      "a7ae408f2733a4907850b5b8439ca1be6acb2ca7",
+      "d99864bc50c83d008f597396cbd186c1efb7b8cc"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8618,10 +8619,18 @@
       "sources": [
         "https://t.me/gtrksamara/77806"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T06:01:52.474Z",
+      "title": "В Самарской области выявили более 1,5 млн единиц нелегальной табачной продукции",
+      "text": "📄 В 2026 году таможенники Самарской области пресекли незаконный оборот более 1,5 млн единиц немаркированной табачной и никотинсодержащей продукции.\n\n📍 Основная часть незаконно ввезённых иностранных сигарет найдена в торговых точках Самары — почти 53,5 тыс. пачек. Ещё более 19,5 тыс. пачек выявили в Тольятти.\n\n💬 Об этом сообщил заместитель начальника Самарской таможни Вадим Арушанов.\n\n#Самара #Самарскаяобласть #новости #криминал",
+      "sources": [
+        "https://max.ru/samaradtp/AaLCuszgXoA"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798603940348,
+  "lastOrdinarySentAt": 1798610512474,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8631,10 +8640,11 @@
   "visualKinds": {
     "cc95822bb87e771cb107e1e183dc887d": "ai",
     "1e3bc558e563bf56444832b29c973ffa": "ai",
-    "482da3ac66ac9445d7058241bd614a69": "ai"
+    "482da3ac66ac9445d7058241bd614a69": "ai",
+    "684c21806387e7854a57094f42322125": "ai"
   },
-  "aiImageRequests": 3,
+  "aiImageRequests": 4,
   "aiImageBudgetDateUtc": "2026-12-30",
-  "aiImageRequestsUtc": 3,
+  "aiImageRequestsUtc": 4,
   "noImageReason": {}
 }
