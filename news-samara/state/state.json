@@ -5,14 +5,14 @@
     "1e3bc558e563bf56444832b29c973ffa": "AYCBlWa5ndxnd-fLLZ4ZKRw43RdjkjKjzqDRoPpytAT_fA-hUJEcov_YfK8PXU0p8wCSa3_uxuU63jY4Zy08Fcy2dj0kIptSK33Aq9aHFTAjI1Ll0lkKTbaLCE6fiYafw7sh5USPVIpMkPXG2-3ow3tBhucVz9p6yrP757XCy8SmU54",
     "482da3ac66ac9445d7058241bd614a69": "AYCBlWa5ndxnd-fLLZ4Z5yWRqSQBR0S0VPnlfrLKubZjSUzPwilDY5q7JD2dWttp06RCXtSKS3T-7Br01ZrEJVfd2UXY9BpedbfpQ4bnjRC4rVZWpuI6osXUQ9L0FHiqBgfk8xqQj_jYvJTI4V2zNv-G62IY9MG3syZtEOFBqM4UJao",
     "684c21806387e7854a57094f42322125": "AYCBlWa5ndxnd-fLLZ4ZjMwH15pN5_pBgkw8OYLsHAVM3sdlOz5esb3qvsp1yyg2sXda0FPdEfhlFvWyW5D-xjAEn4QgXIVByMniawg-jVWjYVYw3BvqpsvA-h6DKJizE999SDp8HyPGRcvS0VbgQZwvcePRYZdALI-EYlyfpS9VdhU",
-    "4607e85bd06d46c25fca0ead6cd2f249": "AYCBlWa5ndxnd-fLLZ4ZkWCiEjnsNfLh3t-UfPQbxIk4WgDXKb3rIc612WHjXQAepvxgjH6nkNsHuDSCPzoucXbFbV7Id-UdYiup5lbpCPD3ttiHPIhJd8_DcZq3zWJBPxzNYxWOID7eil3redh-X8X_rMrTLyHChz4c1Z1OnXtQn6o"
+    "4607e85bd06d46c25fca0ead6cd2f249": "AYCBlWa5ndxnd-fLLZ4ZkWCiEjnsNfLh3t-UfPQbxIk4WgDXKb3rIc612WHjXQAepvxgjH6nkNsHuDSCPzoucXbFbV7Id-UdYiup5lbpCPD3ttiHPIhJd8_DcZq3zWJBPxzNYxWOID7eil3redh-X8X_rMrTLyHChz4c1Z1OnXtQn6o",
+    "075cd75d62c7f013645d328b3a6199fb": "AYCBlWa5ndxnd-fLLZ4Zry7KjxPa_kvGa7ACubTB3P7Vh54Xylh9KeaenIGqRSVgRGv_BEjd44EMwiIaAk16VElPfVT7Ux6CYLxrdJI42a4ryYO1QninWjsgbt4HM7FYXA49Af7T8tp8gQWr6RIaKfP54BdEiolGreg1Nu3ivXm0x5o"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://multi-admin.ru/mediabank_blog/11/337759/44c3bdbdbcb66c62a991505b76696c4a_337759.jpg",
       "http://viola-samara.ru/img/pic/olga/zimnij-tramvaj.jpg",
       "https://osoboe-detstvo.ru/wp-content/uploads/2025/08/photo_2025-08-21_14-11-54.jpg",
       "https://sun9-22.vkuserphoto.ru/s/v1/ig2/_COrfJaIF1idZ-GGoQQquKxEyrgmgdp2CWD6E4Q-IoFSVCj5r_YUZR_tqWqlYRfYiw8vEXWOH2_lKcq0V0sjx3ex.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1080x1441,1280x1708,1440x1921,1919x2560&from=bu&cs=640x0",
@@ -311,10 +311,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "1ebff9a05120f0627b6fd8a0ebde084b2602bef1",
       "f0875eac61cf9ecb506813201399651c94aad38e",
       "634993f9ff2cab6c57bea44d84615d74a6613ac9",
       "bb5f6d1e9148db2b70356d941991da1efe250ff2",
@@ -613,7 +613,8 @@
       "ccf795d9a51d4e957bfc88f1d85ae9043e390d2d",
       "a7ae408f2733a4907850b5b8439ca1be6acb2ca7",
       "d99864bc50c83d008f597396cbd186c1efb7b8cc",
-      "f91ce8a85ff5a288344f49000feccec558d66233"
+      "f91ce8a85ff5a288344f49000feccec558d66233",
+      "01760f3ab22b1a3f936bbe655fa19bf1fc51b2be"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8636,10 +8637,19 @@
       "sources": [
         "https://t.me/Minprirody63/5400"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T09:01:49.650Z",
+      "title": "Где в Самаре бесплатно покататься на коньках в новогодние каникулы",
+      "text": "⛸️ В Самаре на новогодних каникулах пройдут бесплатные массовые сеансы катания на коньках в рамках акции «Декада спорта и здоровья».\n\n📍 Крытые катки: МТЛ-2 (ул. Советской Армии, 253в) — 3, 6 и 10 января с 13:30 до 15:30; «Ипподром-Арена» (пр. Кирова, 320а) — 3 января с 12:00 до 14:00, 4 января с 11:30 до 13:30, 9 января с 20:30 до 22:00; «Орбита» (ул. Ново-Вокзальная, 70а) — 3–6, 8 и 9 января с 14:30 до 15:45, с 16:15 до 17:30 и с 18:00 до 19:15, 10 января с 16:00 до 17:15 и с 17:45 до 19:00.\n\n📍 Открытые катки: «Чайка» (Красноглинское шоссе, 116) — 1 и 7 января с 09:00 до 17:00; «Салют» (Мехзавод, 15-й квартал, 26) — ежедневно с 28 декабря по 10 января с 09:00 до 22:00.\n\n#Самара #Самарскаяобласть #новости #афиша",
+      "sources": [
+        "https://max.ru/samarap/AaLCvtFHP9Y",
+        "https://www.niasam.ru/sport/v-dni-novogodnih-kanikul-zhiteli-samarskoj-oblasti-priglashayutsya-na-besplatnye-seansy-kataniya-na-konkah-288161.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798614405640,
+  "lastOrdinarySentAt": 1798621309650,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8651,10 +8661,11 @@
     "1e3bc558e563bf56444832b29c973ffa": "ai",
     "482da3ac66ac9445d7058241bd614a69": "ai",
     "684c21806387e7854a57094f42322125": "ai",
-    "4607e85bd06d46c25fca0ead6cd2f249": "ai"
+    "4607e85bd06d46c25fca0ead6cd2f249": "ai",
+    "075cd75d62c7f013645d328b3a6199fb": "ai"
   },
-  "aiImageRequests": 5,
+  "aiImageRequests": 6,
   "aiImageBudgetDateUtc": "2026-12-30",
-  "aiImageRequestsUtc": 5,
+  "aiImageRequestsUtc": 6,
   "noImageReason": {}
 }
