@@ -7,14 +7,14 @@
     "684c21806387e7854a57094f42322125": "AYCBlWa5ndxnd-fLLZ4ZjMwH15pN5_pBgkw8OYLsHAVM3sdlOz5esb3qvsp1yyg2sXda0FPdEfhlFvWyW5D-xjAEn4QgXIVByMniawg-jVWjYVYw3BvqpsvA-h6DKJizE999SDp8HyPGRcvS0VbgQZwvcePRYZdALI-EYlyfpS9VdhU",
     "4607e85bd06d46c25fca0ead6cd2f249": "AYCBlWa5ndxnd-fLLZ4ZkWCiEjnsNfLh3t-UfPQbxIk4WgDXKb3rIc612WHjXQAepvxgjH6nkNsHuDSCPzoucXbFbV7Id-UdYiup5lbpCPD3ttiHPIhJd8_DcZq3zWJBPxzNYxWOID7eil3redh-X8X_rMrTLyHChz4c1Z1OnXtQn6o",
     "075cd75d62c7f013645d328b3a6199fb": "AYCBlWa5ndxnd-fLLZ4Zry7KjxPa_kvGa7ACubTB3P7Vh54Xylh9KeaenIGqRSVgRGv_BEjd44EMwiIaAk16VElPfVT7Ux6CYLxrdJI42a4ryYO1QninWjsgbt4HM7FYXA49Af7T8tp8gQWr6RIaKfP54BdEiolGreg1Nu3ivXm0x5o",
-    "8def4de632e43ff6dd7b0ad0c214cd2a": "AYCBlWa5ndxnd-fLLZ4ZDJg6rKFCzyLbg4OAYuqF6IMgLLf3uhnNeF8qxyLZMraqgcTjF8igRvGBFIdBY2YIeWDLWDEPsc7JmPLcHuKy_DCHQAj91M3TS5bO9xpOrH2h4Ew5NXsL4xiFLGexNdSD6nLQO4wOubBnJflbje2gOhpQfoo"
+    "8def4de632e43ff6dd7b0ad0c214cd2a": "AYCBlWa5ndxnd-fLLZ4ZDJg6rKFCzyLbg4OAYuqF6IMgLLf3uhnNeF8qxyLZMraqgcTjF8igRvGBFIdBY2YIeWDLWDEPsc7JmPLcHuKy_DCHQAj91M3TS5bO9xpOrH2h4Ew5NXsL4xiFLGexNdSD6nLQO4wOubBnJflbje2gOhpQfoo",
+    "cc8a653a8fcd188bc780d467f900f1df": "AYCBlWa5ndxnd-fLLZ4ZsiF8k83JGrmgr3zbuoMilz1W4CJj5vzSkA5qMgdJczlHP7UHCzFckdTjIxq7Wiijab5jlFHq22wbb2t3BFTNajWulK_Eg25XZuu924Kv1R51UdfKDd6nzsD3EdTYt1CfxonML2uuQWlyLgQG-bmyoG0UwH8"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://osoboe-detstvo.ru/wp-content/uploads/2025/08/photo_2025-08-21_14-11-54.jpg",
       "https://sun9-22.vkuserphoto.ru/s/v1/ig2/_COrfJaIF1idZ-GGoQQquKxEyrgmgdp2CWD6E4Q-IoFSVCj5r_YUZR_tqWqlYRfYiw8vEXWOH2_lKcq0V0sjx3ex.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1080x1441,1280x1708,1440x1921,1919x2560&from=bu&cs=640x0",
       "https://img.gazeta.ru/files3/56/20958056/TASS_80238608-pic_32ratio_900x600-900x600-49939.jpg",
       "https://aif-s3.aif.ru/images/035/857/f3cc92a9416f601b2ef1ad33b2a69bcc.jpg",
@@ -313,10 +313,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "634993f9ff2cab6c57bea44d84615d74a6613ac9",
       "bb5f6d1e9148db2b70356d941991da1efe250ff2",
       "fe7073ee6ade9bc974d78173e324aced294dfefb",
       "95039894599e143141448d81d06d2b3c948781f3",
@@ -615,7 +615,8 @@
       "d99864bc50c83d008f597396cbd186c1efb7b8cc",
       "f91ce8a85ff5a288344f49000feccec558d66233",
       "01760f3ab22b1a3f936bbe655fa19bf1fc51b2be",
-      "dd705e254bd97d5a33fc29e2b8cc43958995527b"
+      "dd705e254bd97d5a33fc29e2b8cc43958995527b",
+      "62083c360003fa092ac8c4303f21fbfcac73b1d9"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8655,10 +8656,19 @@
       "sources": [
         "https://max.ru/smrgrad/AaLCUae0FBg"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T13:02:19.035Z",
+      "title": "В Самарской области в феврале планируют опросить жителей о работе здравоохранения",
+      "text": "🩺 На пресс-конференции 28 декабря губернатор Вячеслав Федорищев сообщил, что в феврале 2027 года власти намерены провести опрос жителей через «Госуслуги». Здравоохранение станет одной из основных тем.\n\n📄 Опрос анонсировали в ответ на вопрос о длительном ожидании КТ, МРТ и других обследований. Какие именно вопросы войдут в анкету, пока не уточняется.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/zasekinru/10579",
+        "https://63.ru/text/health/2026/12/28/76865073/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798625200238,
+  "lastOrdinarySentAt": 1798635739034,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8672,10 +8682,11 @@
     "684c21806387e7854a57094f42322125": "ai",
     "4607e85bd06d46c25fca0ead6cd2f249": "ai",
     "075cd75d62c7f013645d328b3a6199fb": "ai",
-    "8def4de632e43ff6dd7b0ad0c214cd2a": "ai"
+    "8def4de632e43ff6dd7b0ad0c214cd2a": "ai",
+    "cc8a653a8fcd188bc780d467f900f1df": "ai"
   },
-  "aiImageRequests": 7,
+  "aiImageRequests": 8,
   "aiImageBudgetDateUtc": "2026-12-30",
-  "aiImageRequestsUtc": 7,
+  "aiImageRequestsUtc": 8,
   "noImageReason": {}
 }
