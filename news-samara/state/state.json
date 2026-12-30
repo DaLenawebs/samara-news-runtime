@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
   "images": {
-    "cc95822bb87e771cb107e1e183dc887d": "AYCBlWa5ndxnd-fLLZ4ZdFh-k1IX0t7JG_jMSQXmMpy5Yjn3469Cbt8XeZTux8W5FZMtfJyFH6WICRfvOuR67o4d3844CfaEpzWlqERb71h8O7DQDoAAjT6Y28rhAkLXQf01Cicdw4J4EiIV5nJCxBUkTcaFq4rUiO-nE3a8AHjNfiY"
+    "cc95822bb87e771cb107e1e183dc887d": "AYCBlWa5ndxnd-fLLZ4ZdFh-k1IX0t7JG_jMSQXmMpy5Yjn3469Cbt8XeZTux8W5FZMtfJyFH6WICRfvOuR67o4d3844CfaEpzWlqERb71h8O7DQDoAAjT6Y28rhAkLXQf01Cicdw4J4EiIV5nJCxBUkTcaFq4rUiO-nE3a8AHjNfiY",
+    "1e3bc558e563bf56444832b29c973ffa": "AYCBlWa5ndxnd-fLLZ4ZKRw43RdjkjKjzqDRoPpytAT_fA-hUJEcov_YfK8PXU0p8wCSa3_uxuU63jY4Zy08Fcy2dj0kIptSK33Aq9aHFTAjI1Ll0lkKTbaLCE6fiYafw7sh5USPVIpMkPXG2-3ow3tBhucVz9p6yrP757XCy8SmU54"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://63.ru/html-to-img/og/9PpeeEAp72VyBysMiOCw0A/article-id6712206-16x9.jpg?1765725603",
       "https://img.ttransport.ru/photo/35/24/352414.jpg",
       "https://mf.b37mrtl.ru/russian/images/2026.01/article/696cc7dfae5ac95c9f51d89a.jpeg",
       "https://files.sudrf.ru/1159/user/prigovor.jpg",
@@ -307,10 +307,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "bea8edfd6aa8d0e232517c4424ab386b43e5782e",
       "81a96b0ae574de69ded1c6dda7b651b857ca5c9e",
       "f3d9383ee627d35052b09499b3b8d928e666a162",
       "53205139cd5eac54888351d2bbcde5643cec6a6c",
@@ -609,7 +609,8 @@
       "b74fcda4ab073d8a2cb97cc8d6332847e58a116d",
       "4b8a89cca6f12d14d67d05bbe89abf88f133580c",
       "fa5ef99df1054bbcd3dbad9341e94fd296283f16",
-      "156950c36330830a9cbd073312a07b59522da794"
+      "156950c36330830a9cbd073312a07b59522da794",
+      "ccf795d9a51d4e957bfc88f1d85ae9043e390d2d"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8600,10 +8601,18 @@
       "sources": [
         "https://t.me/news63ru/97522"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T03:07:33.940Z",
+      "title": "Под Сызранью до 07:00 30 декабря закрыт железнодорожный переезд",
+      "text": "🚧 Переезд на 10-м километре перегона Сызрань — Трофимовский закрыт для автомобилей с 23:00 29 декабря до 07:00 30 декабря.\n\n📍 В КбшЖД предложили два варианта объезда: через переезд на 13-м километре станции Кашпир и через переезд на 7-м километре перегона Сызрань-Город — Кашпир.\n\n⚠️ Необходимые дорожные знаки на подъездах уже установили.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://t.me/news63ru/97523"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798596105167,
+  "lastOrdinarySentAt": 1798600053940,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8611,10 +8620,11 @@
     "276a40b160420a86121ef875744afb7c": true
   },
   "visualKinds": {
-    "cc95822bb87e771cb107e1e183dc887d": "ai"
+    "cc95822bb87e771cb107e1e183dc887d": "ai",
+    "1e3bc558e563bf56444832b29c973ffa": "ai"
   },
-  "aiImageRequests": 1,
+  "aiImageRequests": 2,
   "aiImageBudgetDateUtc": "2026-12-30",
-  "aiImageRequestsUtc": 1,
+  "aiImageRequestsUtc": 2,
   "noImageReason": {}
 }
