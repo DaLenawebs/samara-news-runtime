@@ -4,14 +4,14 @@
     "cc95822bb87e771cb107e1e183dc887d": "AYCBlWa5ndxnd-fLLZ4ZdFh-k1IX0t7JG_jMSQXmMpy5Yjn3469Cbt8XeZTux8W5FZMtfJyFH6WICRfvOuR67o4d3844CfaEpzWlqERb71h8O7DQDoAAjT6Y28rhAkLXQf01Cicdw4J4EiIV5nJCxBUkTcaFq4rUiO-nE3a8AHjNfiY",
     "1e3bc558e563bf56444832b29c973ffa": "AYCBlWa5ndxnd-fLLZ4ZKRw43RdjkjKjzqDRoPpytAT_fA-hUJEcov_YfK8PXU0p8wCSa3_uxuU63jY4Zy08Fcy2dj0kIptSK33Aq9aHFTAjI1Ll0lkKTbaLCE6fiYafw7sh5USPVIpMkPXG2-3ow3tBhucVz9p6yrP757XCy8SmU54",
     "482da3ac66ac9445d7058241bd614a69": "AYCBlWa5ndxnd-fLLZ4Z5yWRqSQBR0S0VPnlfrLKubZjSUzPwilDY5q7JD2dWttp06RCXtSKS3T-7Br01ZrEJVfd2UXY9BpedbfpQ4bnjRC4rVZWpuI6osXUQ9L0FHiqBgfk8xqQj_jYvJTI4V2zNv-G62IY9MG3syZtEOFBqM4UJao",
-    "684c21806387e7854a57094f42322125": "AYCBlWa5ndxnd-fLLZ4ZjMwH15pN5_pBgkw8OYLsHAVM3sdlOz5esb3qvsp1yyg2sXda0FPdEfhlFvWyW5D-xjAEn4QgXIVByMniawg-jVWjYVYw3BvqpsvA-h6DKJizE999SDp8HyPGRcvS0VbgQZwvcePRYZdALI-EYlyfpS9VdhU"
+    "684c21806387e7854a57094f42322125": "AYCBlWa5ndxnd-fLLZ4ZjMwH15pN5_pBgkw8OYLsHAVM3sdlOz5esb3qvsp1yyg2sXda0FPdEfhlFvWyW5D-xjAEn4QgXIVByMniawg-jVWjYVYw3BvqpsvA-h6DKJizE999SDp8HyPGRcvS0VbgQZwvcePRYZdALI-EYlyfpS9VdhU",
+    "4607e85bd06d46c25fca0ead6cd2f249": "AYCBlWa5ndxnd-fLLZ4ZkWCiEjnsNfLh3t-UfPQbxIk4WgDXKb3rIc612WHjXQAepvxgjH6nkNsHuDSCPzoucXbFbV7Id-UdYiup5lbpCPD3ttiHPIhJd8_DcZq3zWJBPxzNYxWOID7eil3redh-X8X_rMrTLyHChz4c1Z1OnXtQn6o"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://files.sudrf.ru/1159/user/prigovor.jpg",
       "https://multi-admin.ru/mediabank_blog/11/337759/44c3bdbdbcb66c62a991505b76696c4a_337759.jpg",
       "http://viola-samara.ru/img/pic/olga/zimnij-tramvaj.jpg",
       "https://osoboe-detstvo.ru/wp-content/uploads/2025/08/photo_2025-08-21_14-11-54.jpg",
@@ -310,10 +310,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "53205139cd5eac54888351d2bbcde5643cec6a6c",
       "1ebff9a05120f0627b6fd8a0ebde084b2602bef1",
       "f0875eac61cf9ecb506813201399651c94aad38e",
       "634993f9ff2cab6c57bea44d84615d74a6613ac9",
@@ -612,7 +612,8 @@
       "156950c36330830a9cbd073312a07b59522da794",
       "ccf795d9a51d4e957bfc88f1d85ae9043e390d2d",
       "a7ae408f2733a4907850b5b8439ca1be6acb2ca7",
-      "d99864bc50c83d008f597396cbd186c1efb7b8cc"
+      "d99864bc50c83d008f597396cbd186c1efb7b8cc",
+      "f91ce8a85ff5a288344f49000feccec558d66233"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8627,10 +8628,18 @@
       "sources": [
         "https://max.ru/samaradtp/AaLCuszgXoA"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T07:06:45.641Z",
+      "title": "В Самарской области протестируют два мусоровоза нового поколения",
+      "text": "🚛 Самарская область вошла в число 20 регионов, где испытают новую отечественную спецтехнику для вывоза отходов.\n\n📄 АО «Экология» приобрело две машины на шасси КАМАЗ К5 по программе льготного лизинга. У мусоровозов задняя загрузка, кузов объёмом 14 кубометров, автоматическая коробка передач и камеры кругового обзора.\n\n🛠️ Ключевое отличие — переработанное шасси, которое распределяет вес отходов равномерно между осями, тогда как у большинства существующих машин при полном бункере перегружена задняя ось.\n\n📍 В 2027 году одну машину испытают в тесных самарских дворах, вторую — на сельских дорогах. Дорожные испытания пройдут при участии Ространснадзора, а водители оценят манёвренность и выносливость техники.\n\n#Самара #Самарскаяобласть #новости #жкх",
+      "sources": [
+        "https://t.me/Minprirody63/5400"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798610512474,
+  "lastOrdinarySentAt": 1798614405640,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8641,10 +8650,11 @@
     "cc95822bb87e771cb107e1e183dc887d": "ai",
     "1e3bc558e563bf56444832b29c973ffa": "ai",
     "482da3ac66ac9445d7058241bd614a69": "ai",
-    "684c21806387e7854a57094f42322125": "ai"
+    "684c21806387e7854a57094f42322125": "ai",
+    "4607e85bd06d46c25fca0ead6cd2f249": "ai"
   },
-  "aiImageRequests": 4,
+  "aiImageRequests": 5,
   "aiImageBudgetDateUtc": "2026-12-30",
-  "aiImageRequestsUtc": 4,
+  "aiImageRequestsUtc": 5,
   "noImageReason": {}
 }
