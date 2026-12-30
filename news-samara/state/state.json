@@ -1,21 +1,13 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "images": {
-    "0f2164c81022632173a494cbde8f1a6b": "AYCBlWa5ndxnd-fLLZ4ZXQeYK88T0OQfiI5gYuLRzaIXuspycYFF1fX1UT6JVxuJpvOmbrk7cwX4OWSAvhI-V06gtLzLTYELRHMxzAaw4-Vl9-3spyjwBNZ0J8xFOz5wyswkuG_X9XndEH1FJQ7RExLre3PDCAlYuuzZUy7QV4bsOG8",
-    "cbd98765408d3dc433a396ffa6e2d0c7": "AYCBlWa5ndxnd-fLLZ4ZTZ5laY2nI3pvpCb3m7V4pPhtXIxpeZej6udt1spMFoYMbxPHLSD0p9iL0V9hZIOf0IQhudrc11LzQ7SjN8wLVbIvsmwRmv_iXv7eKPQAMcuni6Ssjm4CaXD1QIjvATLTPW3fmpRjfgcc6YValkWa2Dx4E7o",
-    "7353418cbe1f136f1e43f224c6a5f2c6": "AYCBlWa5ndxnd-fLLZ4ZTIjTYhgdn7XPRdvRfNVfeQZoBsSo9HZ57AoLmTb17pLgh4Xd-U-ty-wVcPtDTIU71xYrj4EO9VQZ51XEBnJ_AmP2YmFhpb2cWGX7X_g7OnhoWbM_WemeopuKFpr_VbtMqLyZwLR7nCTpmkfVHDrLMMl7i6U",
-    "d1293506ab7a573771b819bdc0f8ba9b": "AYCBlWa5ndxnd-fLLZ4Z8O8ll9KeHCItctZV8TQtJ2Vj4hd9jDEiCNPLbU9fJn37cAi3SdRSDGj4DNTC7ygZ-KHwiMivYC2Gj2d55w8Bf3xDeleT_LDko2-3rPD2RhtdPHD2zylkx7qIMC_FcuV-gqTtWSO2bjpwqJdLyYUpxcVbXE0",
-    "080136a03fb6a60117b631d2605b5864": "AYCBlWa5ndxnd-fLLZ4Z6ulMG0wqo26YOrcBfhZqRNbDk_swai9tx-NC_HBR7vSUTH1WANi-Hodp7vuaAPCXYhqXkmG6gdngUemk0QcrQvrhqc4ReMscQN1ohfOyI9l7wseaU5a99EYt1EjUg9UHt7_A_jG0m0KE5O6_dkLemo3zgTY",
-    "367b720368a40e05b41bec759744fea5": "AYCBlWa5ndxnd-fLLZ4ZFHUAPrE0E9gQ7cozzVK-Nr6HAG6cEgtNcDDDCmfnAm1utVnf8GcJ6QalZALLu7cmWf_8cTVTF8UCSgGcMWYJl6osnY4ly8fqxxLEkUTkH04HHGSdU5W_SL1GMT_lVdfZZG8K9Gb8q1LC20VKoI_6q0QnXgA",
-    "930d9ad7b7588e73f62f70a3fe4e4e00": "AYCBlWa5ndxnd-fLLZ4ZwZq1vNi6-UPZdfjSehPWzuV79MJLiHglbhVqtRDYePS0l1aD9VcdD321bjVsKDkp5QNQmNzSe8P3p_mn3HtqsPmYichbzFNXcUWik7a3qSP8kjVGvmiWS_pc3ivsFkSMR7kUDBuKN12eG5Ss4jcghvbf67U",
-    "4f9611fef290562bd0ae41eee0e04658": "AYCBlWa5ndxnd-fLLZ4Zr59yDDVxpz4dfsmW4gOo8Bl2wUj0g72YOhttgptA6Q8QA01CpBRy4LST5R1YrVWLwhnlCn7IXYJKur3Wc9OtLMUe3KeJ2GHMGGaU9RqX-xuvaChuiTmMUeyzpXAwyHFxXs7jXhKjubKdeUYq3wh0M4CqxPk"
+    "cc95822bb87e771cb107e1e183dc887d": "AYCBlWa5ndxnd-fLLZ4ZdFh-k1IX0t7JG_jMSQXmMpy5Yjn3469Cbt8XeZTux8W5FZMtfJyFH6WICRfvOuR67o4d3844CfaEpzWlqERb71h8O7DQDoAAjT6Y28rhAkLXQf01Cicdw4J4EiIV5nJCxBUkTcaFq4rUiO-nE3a8AHjNfiY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://listaj.ru/wp-content/uploads/2026/09/ennnnnoen.jpg",
       "https://63.ru/html-to-img/og/9PpeeEAp72VyBysMiOCw0A/article-id6712206-16x9.jpg?1765725603",
       "https://img.ttransport.ru/photo/35/24/352414.jpg",
       "https://mf.b37mrtl.ru/russian/images/2026.01/article/696cc7dfae5ac95c9f51d89a.jpeg",
@@ -314,10 +306,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "8a97fbb255c53dbe9c41c961bea9ee256594dad2",
       "bea8edfd6aa8d0e232517c4424ab386b43e5782e",
       "81a96b0ae574de69ded1c6dda7b651b857ca5c9e",
       "f3d9383ee627d35052b09499b3b8d928e666a162",
@@ -616,7 +608,8 @@
       "8ce8771f1cb1e5ef982a184e32c42a8de991f414",
       "b74fcda4ab073d8a2cb97cc8d6332847e58a116d",
       "4b8a89cca6f12d14d67d05bbe89abf88f133580c",
-      "fa5ef99df1054bbcd3dbad9341e94fd296283f16"
+      "fa5ef99df1054bbcd3dbad9341e94fd296283f16",
+      "156950c36330830a9cbd073312a07b59522da794"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8599,10 +8592,18 @@
         "https://max.ru/mvd/AaK7xd45WZk",
         "https://www.mvdmedia.ru/news/ofitsialnyy-predstavitel/v-samarskoy-oblasti-politseyskie-presekli-nelegalnoe-proizvodstvo-gazirovannykh-napitkov-s-ispolzova/"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T02:01:45.168Z",
+      "title": "В Самарском наркодиспансере сменился руководитель: и. о. стал Алексей Катин",
+      "text": "🏛 В Самарском областном наркологическом диспансере впервые за 11 лет сменился главный врач. Исполняющим обязанности руководителя назначен 37-летний Алексей Катин.\n\n🩺 Катин возглавляет отделение помощи детям и подросткам в самом диспансере и одновременно является главным внештатным психиатром-наркологом регионального Минздрава.\n\n📄 Прежний руководитель Андрей Щербань возглавлял учреждение с 2015 года. Он неоднократно попадал в рейтинги самых обеспеченных главврачей Самарской области.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/news63ru/97522"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798567302909,
+  "lastOrdinarySentAt": 1798596105167,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8610,17 +8611,10 @@
     "276a40b160420a86121ef875744afb7c": true
   },
   "visualKinds": {
-    "0f2164c81022632173a494cbde8f1a6b": "ai",
-    "cbd98765408d3dc433a396ffa6e2d0c7": "ai",
-    "7353418cbe1f136f1e43f224c6a5f2c6": "ai",
-    "d1293506ab7a573771b819bdc0f8ba9b": "ai",
-    "080136a03fb6a60117b631d2605b5864": "ai",
-    "367b720368a40e05b41bec759744fea5": "ai",
-    "930d9ad7b7588e73f62f70a3fe4e4e00": "ai",
-    "4f9611fef290562bd0ae41eee0e04658": "ai"
+    "cc95822bb87e771cb107e1e183dc887d": "ai"
   },
-  "aiImageRequests": 8,
-  "aiImageBudgetDateUtc": "2026-12-29",
-  "aiImageRequestsUtc": 8,
+  "aiImageRequests": 1,
+  "aiImageBudgetDateUtc": "2026-12-30",
+  "aiImageRequestsUtc": 1,
   "noImageReason": {}
 }
