@@ -6,14 +6,14 @@
     "482da3ac66ac9445d7058241bd614a69": "AYCBlWa5ndxnd-fLLZ4Z5yWRqSQBR0S0VPnlfrLKubZjSUzPwilDY5q7JD2dWttp06RCXtSKS3T-7Br01ZrEJVfd2UXY9BpedbfpQ4bnjRC4rVZWpuI6osXUQ9L0FHiqBgfk8xqQj_jYvJTI4V2zNv-G62IY9MG3syZtEOFBqM4UJao",
     "684c21806387e7854a57094f42322125": "AYCBlWa5ndxnd-fLLZ4ZjMwH15pN5_pBgkw8OYLsHAVM3sdlOz5esb3qvsp1yyg2sXda0FPdEfhlFvWyW5D-xjAEn4QgXIVByMniawg-jVWjYVYw3BvqpsvA-h6DKJizE999SDp8HyPGRcvS0VbgQZwvcePRYZdALI-EYlyfpS9VdhU",
     "4607e85bd06d46c25fca0ead6cd2f249": "AYCBlWa5ndxnd-fLLZ4ZkWCiEjnsNfLh3t-UfPQbxIk4WgDXKb3rIc612WHjXQAepvxgjH6nkNsHuDSCPzoucXbFbV7Id-UdYiup5lbpCPD3ttiHPIhJd8_DcZq3zWJBPxzNYxWOID7eil3redh-X8X_rMrTLyHChz4c1Z1OnXtQn6o",
-    "075cd75d62c7f013645d328b3a6199fb": "AYCBlWa5ndxnd-fLLZ4Zry7KjxPa_kvGa7ACubTB3P7Vh54Xylh9KeaenIGqRSVgRGv_BEjd44EMwiIaAk16VElPfVT7Ux6CYLxrdJI42a4ryYO1QninWjsgbt4HM7FYXA49Af7T8tp8gQWr6RIaKfP54BdEiolGreg1Nu3ivXm0x5o"
+    "075cd75d62c7f013645d328b3a6199fb": "AYCBlWa5ndxnd-fLLZ4Zry7KjxPa_kvGa7ACubTB3P7Vh54Xylh9KeaenIGqRSVgRGv_BEjd44EMwiIaAk16VElPfVT7Ux6CYLxrdJI42a4ryYO1QninWjsgbt4HM7FYXA49Af7T8tp8gQWr6RIaKfP54BdEiolGreg1Nu3ivXm0x5o",
+    "8def4de632e43ff6dd7b0ad0c214cd2a": "AYCBlWa5ndxnd-fLLZ4ZDJg6rKFCzyLbg4OAYuqF6IMgLLf3uhnNeF8qxyLZMraqgcTjF8igRvGBFIdBY2YIeWDLWDEPsc7JmPLcHuKy_DCHQAj91M3TS5bO9xpOrH2h4Ew5NXsL4xiFLGexNdSD6nLQO4wOubBnJflbje2gOhpQfoo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "http://viola-samara.ru/img/pic/olga/zimnij-tramvaj.jpg",
       "https://osoboe-detstvo.ru/wp-content/uploads/2025/08/photo_2025-08-21_14-11-54.jpg",
       "https://sun9-22.vkuserphoto.ru/s/v1/ig2/_COrfJaIF1idZ-GGoQQquKxEyrgmgdp2CWD6E4Q-IoFSVCj5r_YUZR_tqWqlYRfYiw8vEXWOH2_lKcq0V0sjx3ex.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1080x1441,1280x1708,1440x1921,1919x2560&from=bu&cs=640x0",
       "https://img.gazeta.ru/files3/56/20958056/TASS_80238608-pic_32ratio_900x600-900x600-49939.jpg",
@@ -312,10 +312,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "f0875eac61cf9ecb506813201399651c94aad38e",
       "634993f9ff2cab6c57bea44d84615d74a6613ac9",
       "bb5f6d1e9148db2b70356d941991da1efe250ff2",
       "fe7073ee6ade9bc974d78173e324aced294dfefb",
@@ -614,7 +614,8 @@
       "a7ae408f2733a4907850b5b8439ca1be6acb2ca7",
       "d99864bc50c83d008f597396cbd186c1efb7b8cc",
       "f91ce8a85ff5a288344f49000feccec558d66233",
-      "01760f3ab22b1a3f936bbe655fa19bf1fc51b2be"
+      "01760f3ab22b1a3f936bbe655fa19bf1fc51b2be",
+      "dd705e254bd97d5a33fc29e2b8cc43958995527b"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8646,10 +8647,18 @@
         "https://max.ru/samarap/AaLCvtFHP9Y",
         "https://www.niasam.ru/sport/v-dni-novogodnih-kanikul-zhiteli-samarskoj-oblasti-priglashayutsya-na-besplatnye-seansy-kataniya-na-konkah-288161.html"
       ]
+    },
+    {
+      "publishedAt": "2026-12-30T10:06:40.238Z",
+      "title": "В ДК «Октябрь» на Мехзаводе сегодня по расписанию работает выставка «Сказка в дереве»",
+      "text": "🎉 В малом зале ДК «Октябрь» в посёлке Мехзавод (4-й квартал, 9) 30 декабря по расписанию с 10:00 до 16:00 работает выставка «Сказка в дереве» (6+). Вход свободный.\n\n🛠 Посетители смогут рассмотреть рельефные панно и резные работы студий «Резное дело» и «Золотые узоры».\n\n📄 До Нового года увидеть экспозицию можно 30 декабря. В январе она будет открыта с 4 по 8 января, а также 11 и 12 января.\n\n#Самара #Самарскаяобласть #новости #афиша",
+      "sources": [
+        "https://max.ru/smrgrad/AaLCUae0FBg"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798621309650,
+  "lastOrdinarySentAt": 1798625200238,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8662,10 +8671,11 @@
     "482da3ac66ac9445d7058241bd614a69": "ai",
     "684c21806387e7854a57094f42322125": "ai",
     "4607e85bd06d46c25fca0ead6cd2f249": "ai",
-    "075cd75d62c7f013645d328b3a6199fb": "ai"
+    "075cd75d62c7f013645d328b3a6199fb": "ai",
+    "8def4de632e43ff6dd7b0ad0c214cd2a": "ai"
   },
-  "aiImageRequests": 6,
+  "aiImageRequests": 7,
   "aiImageBudgetDateUtc": "2026-12-30",
-  "aiImageRequestsUtc": 6,
+  "aiImageRequestsUtc": 7,
   "noImageReason": {}
 }
