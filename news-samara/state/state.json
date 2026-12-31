@@ -6,14 +6,14 @@
     "544ea93518743600ff660115360e0ace": "AYCBlWa5ndxnd-fLLZ4ZhJQcoX-0EV3bNzsWrxWIJvOCz1az0_0w3vdsN5cGOSa8L4kYMzuG_iexhr4PI6TsDRmrk5vKeKP2y2HKJer__eo4tT76bMICaq6WUV-XDVPRUarmosbdzfMLHJ-lpzfBRXU2FrtWFvCqciRBxJ1fjuzXQoo",
     "b3e8be9cac8d8d90a23a3f421d3e68b2": "AYCJlWa5ndxnd-fLLZ4Z4-GGHew9Hx787Cq-NmcGVDQjOafqh-usLjBmmiHxR6P6-kBOiX0T232M9_jn4vusCgnBU6agbZJlmWDYkKREBRsTkcVrTDXS2sC5je_3hpq-qUN3T-6qvad9VKeT_GGinDea-hBSqvlmTXrpRH9AcAU_wybC09MD8ALLLQ",
     "28cc430fe95073b9a34f72592b89c8c8": "AYCJlWa5ndxnd-fLLZ4ZTv1sdEevs3PFiiEQ5apVm7vwCuK47K4tsK3UUV-Pbrru44ZHcp-vno-ZzrGLh-LrVfXhLTeImD9zISoOC4kaOVtLhSjuB57fJRVyV6q-YXLrJwF-5KeZeUAOAGjWq-y8gOsjP94n6b7qI62LjGGc8iuwUMF3ZUkdrqLeFA",
-    "6c5b3a0ea18848d67bef23a70e7562a8": "AYCBlWa5ndxnd-fLLZ4Z2Yc0WRhNqG1HVAtFf4hayZ6_h1se_0-JLx1E5UuAQJMMDoRVoedVBC5ghnKljJ9Owsec8bg7fOBRx3llXVvEeAvcmzyqiiIdrtrTTQkAaoSFyvjTUfHv7C7yR-v4xiPcAUbWDTpqIDkwu0a97Djo04-SM9s"
+    "6c5b3a0ea18848d67bef23a70e7562a8": "AYCBlWa5ndxnd-fLLZ4Z2Yc0WRhNqG1HVAtFf4hayZ6_h1se_0-JLx1E5UuAQJMMDoRVoedVBC5ghnKljJ9Owsec8bg7fOBRx3llXVvEeAvcmzyqiiIdrtrTTQkAaoSFyvjTUfHv7C7yR-v4xiPcAUbWDTpqIDkwu0a97Djo04-SM9s",
+    "ff31b46fbc08b786d49fada3d863fcfd": "AYCBlWa5ndxnd-fLLZ4ZA-z407BIik7lVopmKI4Ge9NxjQr5ux2TlOnfMNtEbDKjUwkM09amLFYoTXu5TwO6YzEwjtfkwviW8GqLiBW48ufZVKJaP0ExmdwVFWZUVJetMlmCytQYB16pg1h7_uM0O-PAqjUCUlyYYizmxX1uGy9i4m4"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://samaraintour.ru/Content/Img/page-34616-superbig.jpg",
       "https://cdnstatic.rg.ru/uploads/images/185/59/00/TASS_27690869.jpg",
       "https://mokshan.pnzreg.ru/upload/iblock/1ab/1ab6c95d4b5169afd3948af469f19e50.jpg",
       "https://u.9111s.ru/uploads/202211/10/1997c8701c5886bb8b9e70e59fb6ef32.jpg",
@@ -312,10 +312,10 @@
       "editorial-drawing://event",
       "editorial-drawing://civic",
       "editorial-drawing://civic",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "943135c55f3fd41d6e075821c2cb442a979515aa",
       "b1e71ddc5d6048cfd6d758c32b20d5aa56e8fcdc",
       "3dd0b023354d24be6f253f1f6981baabd80a3996",
       "f19ac29a4797d8d8e41a70fef15a628946bf0316",
@@ -614,7 +614,8 @@
       "e70cba22bfd05e667969d95afbe81303ed4f4130",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
-      "4f561ad0328f58883bf37ab209083d4c435f8645"
+      "4f561ad0328f58883bf37ab209083d4c435f8645",
+      "7a1a31943f8cae58194da58ebebde12b263c5d5b"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8745,10 +8746,19 @@
       "sources": [
         "https://t.me/rian_ru/352657"
       ]
+    },
+    {
+      "publishedAt": "2026-12-31T13:01:37.194Z",
+      "title": "В Самаре в новогоднюю ночь продлят работу общественного транспорта",
+      "text": "🚌 В ночь с 31 декабря на 1 января в Самаре 28 маршрутов наземного транспорта будут работать до 02:00.\n\n🚋 Трамваи: 3, 5, 13, 20, 22. Троллейбус: 6.\n🚌 Автобусы: 2, 5д, 17, 24, 26, 34, 39, 41, 47, 50, 61, 63, 67, 75, 90, 91, 93; также 48д, 84, 213, 226, 261 (нерегулируемые тарифы).\n\n🚇 Последние поезда метро отправятся от «Алабинской» и «Юнгородка» в 01:00. В праздничные дни до 10 января транспорт ходит по расписанию выходного дня.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://450media.ru/rubric/obshchestvo/stalo-izvestno-raspisanie-transporta-samarskoy-oblasti-v-novogodnie-prazdniki.html",
+        "https://www.kommersant.ru/doc/9226491"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798712233045,
+  "lastOrdinarySentAt": 1798722097193,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8761,10 +8771,11 @@
     "544ea93518743600ff660115360e0ace": "editorial",
     "b3e8be9cac8d8d90a23a3f421d3e68b2": "editorial",
     "28cc430fe95073b9a34f72592b89c8c8": "editorial",
-    "6c5b3a0ea18848d67bef23a70e7562a8": "ai"
+    "6c5b3a0ea18848d67bef23a70e7562a8": "ai",
+    "ff31b46fbc08b786d49fada3d863fcfd": "ai"
   },
-  "aiImageRequests": 1,
+  "aiImageRequests": 2,
   "aiImageBudgetDateUtc": "2026-12-31",
-  "aiImageRequestsUtc": 1,
+  "aiImageRequestsUtc": 2,
   "noImageReason": {}
 }
