@@ -7,14 +7,14 @@
     "b3e8be9cac8d8d90a23a3f421d3e68b2": "AYCJlWa5ndxnd-fLLZ4Z4-GGHew9Hx787Cq-NmcGVDQjOafqh-usLjBmmiHxR6P6-kBOiX0T232M9_jn4vusCgnBU6agbZJlmWDYkKREBRsTkcVrTDXS2sC5je_3hpq-qUN3T-6qvad9VKeT_GGinDea-hBSqvlmTXrpRH9AcAU_wybC09MD8ALLLQ",
     "28cc430fe95073b9a34f72592b89c8c8": "AYCJlWa5ndxnd-fLLZ4ZTv1sdEevs3PFiiEQ5apVm7vwCuK47K4tsK3UUV-Pbrru44ZHcp-vno-ZzrGLh-LrVfXhLTeImD9zISoOC4kaOVtLhSjuB57fJRVyV6q-YXLrJwF-5KeZeUAOAGjWq-y8gOsjP94n6b7qI62LjGGc8iuwUMF3ZUkdrqLeFA",
     "6c5b3a0ea18848d67bef23a70e7562a8": "AYCBlWa5ndxnd-fLLZ4Z2Yc0WRhNqG1HVAtFf4hayZ6_h1se_0-JLx1E5UuAQJMMDoRVoedVBC5ghnKljJ9Owsec8bg7fOBRx3llXVvEeAvcmzyqiiIdrtrTTQkAaoSFyvjTUfHv7C7yR-v4xiPcAUbWDTpqIDkwu0a97Djo04-SM9s",
-    "ff31b46fbc08b786d49fada3d863fcfd": "AYCBlWa5ndxnd-fLLZ4ZA-z407BIik7lVopmKI4Ge9NxjQr5ux2TlOnfMNtEbDKjUwkM09amLFYoTXu5TwO6YzEwjtfkwviW8GqLiBW48ufZVKJaP0ExmdwVFWZUVJetMlmCytQYB16pg1h7_uM0O-PAqjUCUlyYYizmxX1uGy9i4m4"
+    "ff31b46fbc08b786d49fada3d863fcfd": "AYCBlWa5ndxnd-fLLZ4ZA-z407BIik7lVopmKI4Ge9NxjQr5ux2TlOnfMNtEbDKjUwkM09amLFYoTXu5TwO6YzEwjtfkwviW8GqLiBW48ufZVKJaP0ExmdwVFWZUVJetMlmCytQYB16pg1h7_uM0O-PAqjUCUlyYYizmxX1uGy9i4m4",
+    "28eeda479cb8124ae1c69843bd444caa": "AYCBlWa5ndxnd-fLLZ4Z36RjgDq-cBD64m1w5JaAdBnL8YNlEOSsDA2YWMhIZIEcWno5ynhLH9kaI-SpMC6ZEjjNXNf60aFl04GXL4a8g6qPP0bysVYElXRz2M-xHivSyTDPS4rXz83rgvpVT2zXSwcwY8opMz1Ybp8ulqI4qa3lwMY"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdnstatic.rg.ru/uploads/images/185/59/00/TASS_27690869.jpg",
       "https://mokshan.pnzreg.ru/upload/iblock/1ab/1ab6c95d4b5169afd3948af469f19e50.jpg",
       "https://u.9111s.ru/uploads/202211/10/1997c8701c5886bb8b9e70e59fb6ef32.jpg",
       "https://static1-repo.aif.ru/1/01/3557673/c/46fe3c9faaa93ad4e5672a40875f67a7.webp",
@@ -313,10 +313,10 @@
       "editorial-drawing://civic",
       "editorial-drawing://civic",
       "cloudflare-workers-ai://flux-2-klein-4b",
-      "cloudflare-workers-ai://flux-2-klein-4b"
+      "cloudflare-workers-ai://flux-2-klein-4b",
+      "editorial-drawing://fire-response"
     ],
     "hashes": [
-      "b1e71ddc5d6048cfd6d758c32b20d5aa56e8fcdc",
       "3dd0b023354d24be6f253f1f6981baabd80a3996",
       "f19ac29a4797d8d8e41a70fef15a628946bf0316",
       "5fa9acc16fe0bc9aa0dfb06c0f8647f921bbee03",
@@ -615,7 +615,8 @@
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "4f561ad0328f58883bf37ab209083d4c435f8645",
-      "7a1a31943f8cae58194da58ebebde12b263c5d5b"
+      "7a1a31943f8cae58194da58ebebde12b263c5d5b",
+      "ff0746b20b004b9a9c144dcd1aeb2680b0f7e701"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8755,10 +8756,18 @@
         "https://450media.ru/rubric/obshchestvo/stalo-izvestno-raspisanie-transporta-samarskoy-oblasti-v-novogodnie-prazdniki.html",
         "https://www.kommersant.ru/doc/9226491"
       ]
+    },
+    {
+      "publishedAt": "2026-12-31T19:01:32.452Z",
+      "title": "Самарцам напомнили о правилах безопасности в новогодние праздники",
+      "text": "⚠️ В новогодние праздники возрастают риски несчастных случаев, пожаров и отравлений угарным газом. Главный внештатный специалист по медицине катастроф минздрава Самарской области Мария Горбунова призвала жителей соблюдать меры предосторожности.\n\n🚗 На дорогах из-за спешки и погодных условий растёт число аварий. Водителям рекомендуют исключить управление автомобилем в состоянии опьянения, соблюдать скоростной режим и перевозить детей только в удерживающих устройствах. Пешеходам в тёмное время суток стоит носить одежду со светоотражающими элементами.\n\n🔥 Основные причины пожаров — неисправная электропроводка, перегрузка сети и неосторожное обращение с огнём. Газовое оборудование требует ежегодного техобслуживания и проверки тяги.\n\n#Самара #Самарскаяобласть #новости #безопасность",
+      "sources": [
+        "https://vk.com/wall-158724912_53517"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798722097193,
+  "lastOrdinarySentAt": 1798743692451,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8772,7 +8781,8 @@
     "b3e8be9cac8d8d90a23a3f421d3e68b2": "editorial",
     "28cc430fe95073b9a34f72592b89c8c8": "editorial",
     "6c5b3a0ea18848d67bef23a70e7562a8": "ai",
-    "ff31b46fbc08b786d49fada3d863fcfd": "ai"
+    "ff31b46fbc08b786d49fada3d863fcfd": "ai",
+    "28eeda479cb8124ae1c69843bd444caa": "editorial"
   },
   "aiImageRequests": 2,
   "aiImageBudgetDateUtc": "2026-12-31",
