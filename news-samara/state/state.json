@@ -3,14 +3,14 @@
   "images": {
     "9f0c9f5db4495fe3d5c157703c4a98c9": "AYCBlWa5ndxnd-fLLZ4Z8jmSNtxwZlKGPHtRlivskK_PZOXTmvW6ZszMJyZE6Bl4Cv3NdH6NcByBYa7okajm4CA90xyBkG-Pb_uId3XXmYckuOkRUkVb8l_zzNpG1ouhoDTpFdtw7WgML6URfg-gg1IJDVMHXAsvxB3JBSUcS1yQp4w",
     "1c454822234ae00cda6e83b1f24f872e": "AYCBlWa5ndxnd-fLLZ4ZT0EMgVve_IOw7l_LEO7W0Ryyqpk38tAldOxZ908OV-l9Tz1sMvIsgJqSNgarHrirIZxjG4I2jfoAQaXEe5ndXmDBDBTNi7MbNLiTVCWz6chOzSWeKwpqxtloxuP81JQha-LuKx6aDEnX44V-x8d0QCVheqQ",
-    "544ea93518743600ff660115360e0ace": "AYCBlWa5ndxnd-fLLZ4ZhJQcoX-0EV3bNzsWrxWIJvOCz1az0_0w3vdsN5cGOSa8L4kYMzuG_iexhr4PI6TsDRmrk5vKeKP2y2HKJer__eo4tT76bMICaq6WUV-XDVPRUarmosbdzfMLHJ-lpzfBRXU2FrtWFvCqciRBxJ1fjuzXQoo"
+    "544ea93518743600ff660115360e0ace": "AYCBlWa5ndxnd-fLLZ4ZhJQcoX-0EV3bNzsWrxWIJvOCz1az0_0w3vdsN5cGOSa8L4kYMzuG_iexhr4PI6TsDRmrk5vKeKP2y2HKJer__eo4tT76bMICaq6WUV-XDVPRUarmosbdzfMLHJ-lpzfBRXU2FrtWFvCqciRBxJ1fjuzXQoo",
+    "b3e8be9cac8d8d90a23a3f421d3e68b2": "AYCJlWa5ndxnd-fLLZ4Z4-GGHew9Hx787Cq-NmcGVDQjOafqh-usLjBmmiHxR6P6-kBOiX0T232M9_jn4vusCgnBU6agbZJlmWDYkKREBRsTkcVrTDXS2sC5je_3hpq-qUN3T-6qvad9VKeT_GGinDea-hBSqvlmTXrpRH9AcAU_wybC09MD8ALLLQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://n1s1.hsmedia.ru/ad/db/a0/addba0c2dfc5dcf9dcff9371533542a9/1500x1000_0xrc1sQvub_1543673442474951065.jpg",
       "https://dailystorm.ru/media/images/2019/12/30/aa0660d3-aa8b-47d4-b5b0-76fc7338134b.jpg",
       "https://notariat.ru/media/news/bf/c4/bfc44a4366484592809c7126d43939bd.jpg",
       "https://samaraintour.ru/Content/Img/page-34616-superbig.jpg",
@@ -309,10 +309,10 @@
       "editorial-drawing://civic",
       "editorial-drawing://traffic",
       "editorial-drawing://urban-planning",
-      "editorial-drawing://event"
+      "editorial-drawing://event",
+      "editorial-drawing://civic"
     ],
     "hashes": [
-      "2bc6bf82d38b45b5cb908111112e5e6560f14cfd",
       "53156d17159262369e53069685dff6eac2cd1ffd",
       "932606093415f15b7643f3b21afe169236fa4780",
       "943135c55f3fd41d6e075821c2cb442a979515aa",
@@ -611,7 +611,8 @@
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "4fb316e128ad107ae97b06f2c32c628c72921eb1",
       "4eae90dc17d090546a8fe13d4a809b646e39e32f",
-      "e70cba22bfd05e667969d95afbe81303ed4f4130"
+      "e70cba22bfd05e667969d95afbe81303ed4f4130",
+      "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8704,10 +8705,21 @@
         "https://max.ru/smrgrad/AaLHeAlaCt0",
         "https://63.ru/text/entertainment/2026/12/30/76871993/"
       ]
+    },
+    {
+      "publishedAt": "2026-12-31T07:11:38.460Z",
+      "title": "В Самару привезли пять троллейбусов Volgabus с автономным ходом",
+      "text": "🚌 В Самару поступили пять новых троллейбусов Volgabus 5270Т «Пересвет» с автономным ходом. Надпись «Куйбышев» на кузове напоминает об историческом названии города. Об этом сообщили губернатор Вячеслав Федорищев и врип главы города Михаил Малыхин.\n\n🛠 Машины могут проехать до 40 км без подключения к контактной сети и вмещают до 90 пассажиров. Сейчас оформляют документы и проводят обкатку. До конца зимы, по словам губернатора, город получит ещё 16 таких троллейбусов.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://vk.com/wall-139177113_1772666",
+        "https://max.ru/samartop/AaLHdR63Qbw",
+        "https://tvsamara.ru/news/v-samare-pokazali-pervuyu-partiyu-trolleibusov-s-avtonomnym-khodom/",
+        "https://450media.ru/rubric/obshchestvo/vyacheslav-fedorischev-samara-poluchila-pyat-novyh-trolleybusov.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798697235297,
+  "lastOrdinarySentAt": 1798701098459,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8717,7 +8729,8 @@
   "visualKinds": {
     "9f0c9f5db4495fe3d5c157703c4a98c9": "editorial",
     "1c454822234ae00cda6e83b1f24f872e": "editorial",
-    "544ea93518743600ff660115360e0ace": "editorial"
+    "544ea93518743600ff660115360e0ace": "editorial",
+    "b3e8be9cac8d8d90a23a3f421d3e68b2": "editorial"
   },
   "aiImageRequests": 9,
   "aiImageBudgetDateUtc": "2026-12-30",
