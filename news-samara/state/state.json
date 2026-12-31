@@ -5,14 +5,14 @@
     "1c454822234ae00cda6e83b1f24f872e": "AYCBlWa5ndxnd-fLLZ4ZT0EMgVve_IOw7l_LEO7W0Ryyqpk38tAldOxZ908OV-l9Tz1sMvIsgJqSNgarHrirIZxjG4I2jfoAQaXEe5ndXmDBDBTNi7MbNLiTVCWz6chOzSWeKwpqxtloxuP81JQha-LuKx6aDEnX44V-x8d0QCVheqQ",
     "544ea93518743600ff660115360e0ace": "AYCBlWa5ndxnd-fLLZ4ZhJQcoX-0EV3bNzsWrxWIJvOCz1az0_0w3vdsN5cGOSa8L4kYMzuG_iexhr4PI6TsDRmrk5vKeKP2y2HKJer__eo4tT76bMICaq6WUV-XDVPRUarmosbdzfMLHJ-lpzfBRXU2FrtWFvCqciRBxJ1fjuzXQoo",
     "b3e8be9cac8d8d90a23a3f421d3e68b2": "AYCJlWa5ndxnd-fLLZ4Z4-GGHew9Hx787Cq-NmcGVDQjOafqh-usLjBmmiHxR6P6-kBOiX0T232M9_jn4vusCgnBU6agbZJlmWDYkKREBRsTkcVrTDXS2sC5je_3hpq-qUN3T-6qvad9VKeT_GGinDea-hBSqvlmTXrpRH9AcAU_wybC09MD8ALLLQ",
-    "28cc430fe95073b9a34f72592b89c8c8": "AYCJlWa5ndxnd-fLLZ4ZTv1sdEevs3PFiiEQ5apVm7vwCuK47K4tsK3UUV-Pbrru44ZHcp-vno-ZzrGLh-LrVfXhLTeImD9zISoOC4kaOVtLhSjuB57fJRVyV6q-YXLrJwF-5KeZeUAOAGjWq-y8gOsjP94n6b7qI62LjGGc8iuwUMF3ZUkdrqLeFA"
+    "28cc430fe95073b9a34f72592b89c8c8": "AYCJlWa5ndxnd-fLLZ4ZTv1sdEevs3PFiiEQ5apVm7vwCuK47K4tsK3UUV-Pbrru44ZHcp-vno-ZzrGLh-LrVfXhLTeImD9zISoOC4kaOVtLhSjuB57fJRVyV6q-YXLrJwF-5KeZeUAOAGjWq-y8gOsjP94n6b7qI62LjGGc8iuwUMF3ZUkdrqLeFA",
+    "6c5b3a0ea18848d67bef23a70e7562a8": "AYCBlWa5ndxnd-fLLZ4Z2Yc0WRhNqG1HVAtFf4hayZ6_h1se_0-JLx1E5UuAQJMMDoRVoedVBC5ghnKljJ9Owsec8bg7fOBRx3llXVvEeAvcmzyqiiIdrtrTTQkAaoSFyvjTUfHv7C7yR-v4xiPcAUbWDTpqIDkwu0a97Djo04-SM9s"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://notariat.ru/media/news/bf/c4/bfc44a4366484592809c7126d43939bd.jpg",
       "https://samaraintour.ru/Content/Img/page-34616-superbig.jpg",
       "https://cdnstatic.rg.ru/uploads/images/185/59/00/TASS_27690869.jpg",
       "https://mokshan.pnzreg.ru/upload/iblock/1ab/1ab6c95d4b5169afd3948af469f19e50.jpg",
@@ -311,10 +311,10 @@
       "editorial-drawing://urban-planning",
       "editorial-drawing://event",
       "editorial-drawing://civic",
-      "editorial-drawing://civic"
+      "editorial-drawing://civic",
+      "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "932606093415f15b7643f3b21afe169236fa4780",
       "943135c55f3fd41d6e075821c2cb442a979515aa",
       "b1e71ddc5d6048cfd6d758c32b20d5aa56e8fcdc",
       "3dd0b023354d24be6f253f1f6981baabd80a3996",
@@ -613,7 +613,8 @@
       "4eae90dc17d090546a8fe13d4a809b646e39e32f",
       "e70cba22bfd05e667969d95afbe81303ed4f4130",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
-      "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9"
+      "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
+      "4f561ad0328f58883bf37ab209083d4c435f8645"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8726,10 +8727,20 @@
         "https://t.me/zasekinru/10583",
         "https://progorodnsk.ru/news/view/na-leningradskoj-v-samare-ustanovili-tablo-do-450-letia-goroda"
       ]
+    },
+    {
+      "publishedAt": "2026-12-31T09:16:44.296Z",
+      "title": "В Самарской области в новогодние каникулы скорая, стационары и пять травмпунктов будут работать круглосуточно",
+      "text": "🩺 В новогодние каникулы в Самарской области скорая помощь и стационары будут работать круглосуточно.\n\n📍 Круглосуточные травмпункты Самары:\n• Больница им. Пирогова — Полевая, 80а.\n• Больница им. Семашко — Калинина, 32.\n• Больница № 7 — Крайняя, 17.\n• Больница № 10 — Медицинская, 4б.\n• Детский травмпункт больницы им. Середавина — Ташкентская, 159.\n\n☎️ При угрозе жизни звоните 103 или 112. Неотложная помощь в поликлиниках доступна ежедневно с 08:00 до 20:00; врача на дом можно вызвать по номеру 122 или через регистратуру. Графики специалистов уточняйте на сайтах поликлиник.\n\n#Самара #Самарскаяобласть #новости #медицина",
+      "sources": [
+        "https://t.me/news63ru/97554",
+        "https://450media.ru/rubric/obshchestvo/kak-budut-prinimat-bolnicy-samarskoy-oblasti-v-novogodnie-prazdnik-grafik-raboty.html",
+        "https://tvsamara.ru/news/samarcam-rasskazali-kak-budut-rabotat-polikliniki-v-novogodnie-prazdniki/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798704705666,
+  "lastOrdinarySentAt": 1798708604296,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8741,10 +8752,11 @@
     "1c454822234ae00cda6e83b1f24f872e": "editorial",
     "544ea93518743600ff660115360e0ace": "editorial",
     "b3e8be9cac8d8d90a23a3f421d3e68b2": "editorial",
-    "28cc430fe95073b9a34f72592b89c8c8": "editorial"
+    "28cc430fe95073b9a34f72592b89c8c8": "editorial",
+    "6c5b3a0ea18848d67bef23a70e7562a8": "ai"
   },
-  "aiImageRequests": 9,
-  "aiImageBudgetDateUtc": "2026-12-30",
-  "aiImageRequestsUtc": 9,
+  "aiImageRequests": 1,
+  "aiImageBudgetDateUtc": "2026-12-31",
+  "aiImageRequestsUtc": 1,
   "noImageReason": {}
 }
