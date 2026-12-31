@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
   "images": {
-    "9f0c9f5db4495fe3d5c157703c4a98c9": "AYCBlWa5ndxnd-fLLZ4Z8jmSNtxwZlKGPHtRlivskK_PZOXTmvW6ZszMJyZE6Bl4Cv3NdH6NcByBYa7okajm4CA90xyBkG-Pb_uId3XXmYckuOkRUkVb8l_zzNpG1ouhoDTpFdtw7WgML6URfg-gg1IJDVMHXAsvxB3JBSUcS1yQp4w"
+    "9f0c9f5db4495fe3d5c157703c4a98c9": "AYCBlWa5ndxnd-fLLZ4Z8jmSNtxwZlKGPHtRlivskK_PZOXTmvW6ZszMJyZE6Bl4Cv3NdH6NcByBYa7okajm4CA90xyBkG-Pb_uId3XXmYckuOkRUkVb8l_zzNpG1ouhoDTpFdtw7WgML6URfg-gg1IJDVMHXAsvxB3JBSUcS1yQp4w",
+    "1c454822234ae00cda6e83b1f24f872e": "AYCBlWa5ndxnd-fLLZ4ZT0EMgVve_IOw7l_LEO7W0Ryyqpk38tAldOxZ908OV-l9Tz1sMvIsgJqSNgarHrirIZxjG4I2jfoAQaXEe5ndXmDBDBTNi7MbNLiTVCWz6chOzSWeKwpqxtloxuP81JQha-LuKx6aDEnX44V-x8d0QCVheqQ"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://sun9-42.vkuserphoto.ru/s/v1/ig2/oLuMMtY-lLbd1S_feJqYlUoGj6IwAQfktWY_eanFOwxLj9UMU3wbuxaXDOYZwfg491uUBW6gQz6XSN0EF9uHdIAT.jpg?quality=96&as=32x21,48x31,72x46,108x70,160x103,240x155,360x232,480x310,540x348,640x413,720x464,1000x645&from=bu&u=8gS5MqWxo-37gWM5LKCirUPl3Y3tFFdkhoUPkJSz5JM&cs=1000x0",
       "https://samara-news.ru/img/20261209/735add1112e2d13bfaa5f900332049b8.jpg",
       "https://n1s1.hsmedia.ru/ad/db/a0/addba0c2dfc5dcf9dcff9371533542a9/1500x1000_0xrc1sQvub_1543673442474951065.jpg",
       "https://dailystorm.ru/media/images/2019/12/30/aa0660d3-aa8b-47d4-b5b0-76fc7338134b.jpg",
@@ -307,10 +307,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "editorial-drawing://civic",
-      "editorial-drawing://traffic"
+      "editorial-drawing://traffic",
+      "editorial-drawing://urban-planning"
     ],
     "hashes": [
-      "1021c67a87191d4113deb2049d6aca72f8fbe225",
       "e1563506bb12d0123d2229187b986bee085398b4",
       "2bc6bf82d38b45b5cb908111112e5e6560f14cfd",
       "53156d17159262369e53069685dff6eac2cd1ffd",
@@ -609,7 +609,8 @@
       "62083c360003fa092ac8c4303f21fbfcac73b1d9",
       "228fdbc338c963a9e9e442929c4ba9b685e4df04",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
-      "4fb316e128ad107ae97b06f2c32c628c72921eb1"
+      "4fb316e128ad107ae97b06f2c32c628c72921eb1",
+      "4eae90dc17d090546a8fe13d4a809b646e39e32f"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8684,10 +8685,19 @@
       "sources": [
         "https://max.ru/eshcho/AaLHl3U-C-Y"
       ]
+    },
+    {
+      "publishedAt": "2026-12-31T05:02:02.350Z",
+      "title": "Спасатели сняли со льда Волги троих школьников у улицы Лейтенанта Шмидта",
+      "text": "⚠️ В Октябрьском районе Самары трое детей 11–14 лет попытались перейти Волгу по льду, чтобы попасть на противоположный берег. Очевидцы заметили их около улицы Лейтенанта Шмидта и вызвали экстренные службы.\n\n🚒 Со станции «Центральная» вышел аэроглиссер «Север». Несмотря на высокие торосы, спасатели добрались до середины реки и забрали подростков со льда.\n\n✅ В 13:00 школьников доставили на спасательную станцию, провели с ними профилактическую беседу и передали родителям, сообщили в Поисково-спасательной службе Самарской области.\n\n#Самара #Самарскаяобласть #новости #происшествия",
+      "sources": [
+        "https://max.ru/samaradtp/AaLHmiCIfPQ",
+        "https://max.ru/samara_nov/AaLHsuHVFBU"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798682502361,
+  "lastOrdinarySentAt": 1798693322350,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8695,7 +8705,8 @@
     "276a40b160420a86121ef875744afb7c": true
   },
   "visualKinds": {
-    "9f0c9f5db4495fe3d5c157703c4a98c9": "editorial"
+    "9f0c9f5db4495fe3d5c157703c4a98c9": "editorial",
+    "1c454822234ae00cda6e83b1f24f872e": "editorial"
   },
   "aiImageRequests": 9,
   "aiImageBudgetDateUtc": "2026-12-30",
