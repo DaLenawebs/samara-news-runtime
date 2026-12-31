@@ -2,14 +2,14 @@
   "date": "2026-12-31",
   "images": {
     "9f0c9f5db4495fe3d5c157703c4a98c9": "AYCBlWa5ndxnd-fLLZ4Z8jmSNtxwZlKGPHtRlivskK_PZOXTmvW6ZszMJyZE6Bl4Cv3NdH6NcByBYa7okajm4CA90xyBkG-Pb_uId3XXmYckuOkRUkVb8l_zzNpG1ouhoDTpFdtw7WgML6URfg-gg1IJDVMHXAsvxB3JBSUcS1yQp4w",
-    "1c454822234ae00cda6e83b1f24f872e": "AYCBlWa5ndxnd-fLLZ4ZT0EMgVve_IOw7l_LEO7W0Ryyqpk38tAldOxZ908OV-l9Tz1sMvIsgJqSNgarHrirIZxjG4I2jfoAQaXEe5ndXmDBDBTNi7MbNLiTVCWz6chOzSWeKwpqxtloxuP81JQha-LuKx6aDEnX44V-x8d0QCVheqQ"
+    "1c454822234ae00cda6e83b1f24f872e": "AYCBlWa5ndxnd-fLLZ4ZT0EMgVve_IOw7l_LEO7W0Ryyqpk38tAldOxZ908OV-l9Tz1sMvIsgJqSNgarHrirIZxjG4I2jfoAQaXEe5ndXmDBDBTNi7MbNLiTVCWz6chOzSWeKwpqxtloxuP81JQha-LuKx6aDEnX44V-x8d0QCVheqQ",
+    "544ea93518743600ff660115360e0ace": "AYCBlWa5ndxnd-fLLZ4ZhJQcoX-0EV3bNzsWrxWIJvOCz1az0_0w3vdsN5cGOSa8L4kYMzuG_iexhr4PI6TsDRmrk5vKeKP2y2HKJer__eo4tT76bMICaq6WUV-XDVPRUarmosbdzfMLHJ-lpzfBRXU2FrtWFvCqciRBxJ1fjuzXQoo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://samara-news.ru/img/20261209/735add1112e2d13bfaa5f900332049b8.jpg",
       "https://n1s1.hsmedia.ru/ad/db/a0/addba0c2dfc5dcf9dcff9371533542a9/1500x1000_0xrc1sQvub_1543673442474951065.jpg",
       "https://dailystorm.ru/media/images/2019/12/30/aa0660d3-aa8b-47d4-b5b0-76fc7338134b.jpg",
       "https://notariat.ru/media/news/bf/c4/bfc44a4366484592809c7126d43939bd.jpg",
@@ -308,10 +308,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "editorial-drawing://civic",
       "editorial-drawing://traffic",
-      "editorial-drawing://urban-planning"
+      "editorial-drawing://urban-planning",
+      "editorial-drawing://event"
     ],
     "hashes": [
-      "e1563506bb12d0123d2229187b986bee085398b4",
       "2bc6bf82d38b45b5cb908111112e5e6560f14cfd",
       "53156d17159262369e53069685dff6eac2cd1ffd",
       "932606093415f15b7643f3b21afe169236fa4780",
@@ -610,7 +610,8 @@
       "228fdbc338c963a9e9e442929c4ba9b685e4df04",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "4fb316e128ad107ae97b06f2c32c628c72921eb1",
-      "4eae90dc17d090546a8fe13d4a809b646e39e32f"
+      "4eae90dc17d090546a8fe13d4a809b646e39e32f",
+      "e70cba22bfd05e667969d95afbe81303ed4f4130"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8694,10 +8695,19 @@
         "https://max.ru/samaradtp/AaLHmiCIfPQ",
         "https://max.ru/samara_nov/AaLHsuHVFBU"
       ]
+    },
+    {
+      "publishedAt": "2026-12-31T06:07:15.298Z",
+      "title": "В Самаре открылась Олимпийская деревня на новогодние каникулы",
+      "text": "🎉 У стадиона «Солидарность Самара Арена» начала работать Олимпийская деревня. Здесь можно погулять, покататься с горок на четвёртой аллее и пройтись по лыжне вдоль первой и второй аллей.\n\n⛺ На территории установили новогодние инсталляции. Рядом с детской площадкой работает пункт обогрева с 18:00 до 22:00. Парковка бесплатная.\n\n🎿 Проката спортивного инвентаря нет: лыжи и всё необходимое нужно взять с собой.\n\n📅 Олимпийская деревня будет открыта с 31 декабря по 10 января.\n\n#Самара #Самарскаяобласть #новости #афиша",
+      "sources": [
+        "https://max.ru/smrgrad/AaLHeAlaCt0",
+        "https://63.ru/text/entertainment/2026/12/30/76871993/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798693322350,
+  "lastOrdinarySentAt": 1798697235297,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8706,7 +8716,8 @@
   },
   "visualKinds": {
     "9f0c9f5db4495fe3d5c157703c4a98c9": "editorial",
-    "1c454822234ae00cda6e83b1f24f872e": "editorial"
+    "1c454822234ae00cda6e83b1f24f872e": "editorial",
+    "544ea93518743600ff660115360e0ace": "editorial"
   },
   "aiImageRequests": 9,
   "aiImageBudgetDateUtc": "2026-12-30",
