@@ -2,14 +2,14 @@
   "date": "2027-01-01",
   "images": {
     "50473d82a926af23169a479dfff3040a": "AYCJlWa5ndxnd-fLLZ4ZPV2priPMleHHpaxfIKQYGcA0qHn8T1IHk1sQNhDBHVPgtv4WBHRrtXbkeiHSj3TDqOsF2IgR2ebKMAjvq76CJizpVxyCqkTsuGZwLL6FLxoZqxbWLEcblac0F7kVd5cCf1ic4qoHi5Zx7M3A1Vk8B5YV4EQjUPCv4z6OFg",
-    "b5f666b8137e010ebc08d67b6ce2f0f5": "AYCBlWa5ndxnd-fLLZ4Z3wfzZuy8OCQ3-1v-Gz-6JFvXWT5VQ0EzR32ZOtbF3dhKT9N5ScJW6bN59eQ5qL-mWQKahiFNPLQxz2Z62Nkfi6lT-_6-2RPUbnIv0CRxMZY-ZIWAnZ5SEfVOOU1-_GWotQKYhYaS4iRt4qEDHeVozMuPCnQ"
+    "b5f666b8137e010ebc08d67b6ce2f0f5": "AYCBlWa5ndxnd-fLLZ4Z3wfzZuy8OCQ3-1v-Gz-6JFvXWT5VQ0EzR32ZOtbF3dhKT9N5ScJW6bN59eQ5qL-mWQKahiFNPLQxz2Z62Nkfi6lT-_6-2RPUbnIv0CRxMZY-ZIWAnZ5SEfVOOU1-_GWotQKYhYaS4iRt4qEDHeVozMuPCnQ",
+    "4ee1e24a7908033faf9247de6e8d46ad": "AYCBlWa5ndxnd-fLLZ4ZAcQIqZnZokYTiO0iIMT1bKSAI5E3MSzUe-4CbqfKKp4-EhqJGKLLIB3-f0qr9nLpJhWTctb1l4owKY6BMFriV4-cz6f4O_USkGEVGVNdxjley78udnDhQtRf6Zt8Yrbhnoj8X3jfKg_4Yj3_VFvggSb_Meo"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://static1-repo.aif.ru/1/01/3557673/c/46fe3c9faaa93ad4e5672a40875f67a7.webp",
       "https://samara.spravka.ru/uploads/0/0/QH/TQsNJcvIsLUJ6Ylp1yZ_0DvxEhSdtF/original_554c7ca640c088c4788b47ee_555718aa7be59.jpg",
       "https://novgorod-tv.ru/wp-content/uploads/2025/02/img_3621.png",
       "https://aif-s3.aif.ru/images/030/442/1aa276c1f1b1560c90e83aca95e69368.jpg",
@@ -308,10 +308,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "editorial-drawing://fire-response",
       "editorial-drawing://traffic",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "5fa9acc16fe0bc9aa0dfb06c0f8647f921bbee03",
       "660dff17ff988cc2635010de7a7e2daed8690a5f",
       "1850cb5636b86c768922201860494d409fc8e6f9",
       "1ec50beb2439009789206b68244b636e70c9a74b",
@@ -610,7 +610,8 @@
       "7a1a31943f8cae58194da58ebebde12b263c5d5b",
       "ff0746b20b004b9a9c144dcd1aeb2680b0f7e701",
       "4fb316e128ad107ae97b06f2c32c628c72921eb1",
-      "383393dfbf773935a5d03a69a4eb4ddbabbf5f67"
+      "383393dfbf773935a5d03a69a4eb4ddbabbf5f67",
+      "7dd3712c97ef3d7884fd2c5de934e7ca52b6e9ec"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8777,10 +8778,20 @@
         "https://450media.ru/rubric/kultura/v-samare-otkroetsya-vystavka-ikonopisi-pereosmyslennoy-cherez-abstrakciyu.html",
         "https://www.niasam.ru/obschestvo/v-zim-galeree-otkroetsya-vystavka-nesokratimoe-dmitriya-sorokina-288158.html"
       ]
+    },
+    {
+      "publishedAt": "2027-01-01T10:01:30.771Z",
+      "title": "С 1 января сведения о предпенсионном статусе будут приходить на Госуслуги автоматически",
+      "text": "📱 Соцфонд начнёт уведомлять россиян о получении предпенсионного статуса без заявления. Электронный документ поступит в личный кабинет на Госуслугах, когда у фонда появятся подтверждающие сведения.\n\n📄 В уведомлении укажут дату получения статуса и основание для предоставления льгот. Тем, кто не зарегистрирован на портале, по-прежнему можно обратиться в Соцфонд за справкой.\n\n#Самара #Самарскаяобласть #новости #соцподдержка",
+      "sources": [
+        "https://sfr.gov.ru/press_center/news~2027/01/01/288045",
+        "https://finance.rambler.ru/money/57701415-rossiyane-budut-avtomaticheski-uznavat-o-poluchenii-predpensionnogo-statusa/amp/",
+        "https://www.garant.ru/products/ipo/prime/doc/415257537/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798790494465,
+  "lastOrdinarySentAt": 1798797690770,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8789,10 +8800,11 @@
   },
   "visualKinds": {
     "50473d82a926af23169a479dfff3040a": "editorial",
-    "b5f666b8137e010ebc08d67b6ce2f0f5": "ai"
+    "b5f666b8137e010ebc08d67b6ce2f0f5": "ai",
+    "4ee1e24a7908033faf9247de6e8d46ad": "ai"
   },
-  "aiImageRequests": 1,
+  "aiImageRequests": 2,
   "aiImageBudgetDateUtc": "2027-01-01",
-  "aiImageRequestsUtc": 1,
+  "aiImageRequestsUtc": 2,
   "noImageReason": {}
 }
