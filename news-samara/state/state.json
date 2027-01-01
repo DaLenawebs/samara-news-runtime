@@ -8,14 +8,14 @@
     "b642808022ee395e52f62ee4508d33d3": "AYCBlWa5ndxnd-fLLZ4ZBfzSYxM9ggvc-AMM364WIIY8NSEzNloQe3C7uvkqN9G-44yG0aBiNU2xja7cG9GI3llGdYz-ztdzongjzIOqAM_MikQJZDLLcvgMTXS3rhHkLQIOgQy2-UnJgq4YxeQIZu5fn9cWbMlG36s6dG4psyNGukg",
     "fccb44d160ccda20c6ff384b4a38ea31": "AYCBlWa5ndxnd-fLLZ4ZapPitTwrIE2OQoLVXw3wbD8g6U-CS6MhU6N37hs0cL4OLGxX6cRxIGvPRVZ3eQ2C0rMjyKSKkGbIKzLUNisZVyeRQVyRzRUdRSfop3BmAmGal7_wEokgqnF4QSVSNT6EXnXY9vBQ8gIyIEWBVpEvUbQcvds",
     "c1ecb93866d8261563403f6d70a56c4d": "AYCBlWa5ndxnd-fLLZ4ZLc1A6XDltPjQUILrQ_gbFyJ-ea5uX_ROupSxcvQZRtEyUlp8NHNws9j60aqm8M2UXm158HSJS0t2zJYY52L1iX9XZAZ0MhtPsrCrY_2QBPBPhVdPybi7RMmGgD87ANyYCboqZQYINo_kP4gdKe9ZSmeAk-g",
-    "77b45d2408e5a3dbf0d9d030ba5b75fc": "AYCBlWa5ndxnd-fLLZ4ZdzCEPI1LJb_4t9RZvWLZdCRbI6XmQDW0TI3D-MF3UkNDVsJzg8wmCTb4aIktHjZIWUFEq-Nh2D4Dgc5mEkSw0244jUAl6JXoltmcDfFp4o0klAUnEhJXVFxDhXlHCDn1q26pOCrxqYYTrrrhBvB-nMhI-wE"
+    "77b45d2408e5a3dbf0d9d030ba5b75fc": "AYCBlWa5ndxnd-fLLZ4ZdzCEPI1LJb_4t9RZvWLZdCRbI6XmQDW0TI3D-MF3UkNDVsJzg8wmCTb4aIktHjZIWUFEq-Nh2D4Dgc5mEkSw0244jUAl6JXoltmcDfFp4o0klAUnEhJXVFxDhXlHCDn1q26pOCrxqYYTrrrhBvB-nMhI-wE",
+    "bc39e9bacbc30fc9f2385c6c26b85b41": "AYCBlWa5ndxnd-fLLZ4ZX9Yr8LCSxn3n4C-A5M0sTXFo55d_MsKdcdJpMvJhhmEupDf85ScfkDqGwpew_42nCD4L_5r9JHJCJdcjNi94DNrgCKzph6blsz8LFpdKMRthsekWMw9nHEkod7013zLCaetMnIqmFmYoyyuVVm6OsrGKWS0"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://samara.er.ru/media/news/May2025/TTgpy23NcwgX16787N68.jpg",
       "https://news-samara.ru/img/20261210/f7c22fea4210dbd4627033443972e0a0_o.jpg",
       "https://aif-s3.aif.ru/images/045/965/0fcff45b1314de10b9426b8fc47fc596.webp",
       "https://63.ru/html-to-img/og/7InsnMtUA1d_tHtFZ1sLJg/article-id2591364-16x9.jpg?1715063157",
@@ -314,10 +314,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "841a633e9c65ff8e7127a3081693872bb0457663",
       "d8d157c523a70e4e1a0e7bbb57795836156de9da",
       "772ccc6fe81bf0ff9731715be8025669a870d509",
       "8b9a073f43bf534074fc78f0c4a23c646f7b901f",
@@ -616,7 +616,8 @@
       "1e9434ee3d2a99e62d055a32aaf53d1483861363",
       "baf6a9677daa620016ec73bdacca69b78c504571",
       "dd8dd337e918d62e0247e7ca1a174bf5f0b7d4d1",
-      "06bf3f93ea12c29e9a88015498b6771a10481d20"
+      "06bf3f93ea12c29e9a88015498b6771a10481d20",
+      "4ecc4ee2dcf7767b042bcac90bce446d46152238"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8840,10 +8841,20 @@
         "https://max.ru/samarap/AaLMZ-ZMQu8",
         "https://www.niasam.ru/obschestvo/samartsy-rasskazali-kak-planiruyut-provesti-novogodnie-kanikuly-2027-288338.html"
       ]
+    },
+    {
+      "publishedAt": "2027-01-01T19:01:45.169Z",
+      "title": "С 1 января больше не вписывают детей в загранпаспорта родителей",
+      "text": "✈️ В России отменили возможность вносить новые записи о детях до 14 лет в загранпаспорта родителей. Для будущих зарубежных поездок нужно заранее проверить требования к документам ребёнка.\n\n📄 Если загранпаспорт родителя уже был выдан до 1 января 2027 года и сведения о ребёнке в нём есть, документ остаётся действительным до окончания срока. При этом у стран назначения могут быть свои правила въезда, поэтому их следует уточнить до поездки.\n\n#Самара #Самарскаяобласть #новости #путешествия",
+      "sources": [
+        "https://www.rbc.ru/rbcfreenews/6b2b30b4853af5cee015f1b8",
+        "https://www.interfax-russia.ru/index.php/tourism/news/mid-napomnil-ob-otmene-vpisyvaniya-detey-v-zagranpasporta-roditeley-s-1-yanvarya",
+        "https://www.garant.ru/news/2248108/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798823494757,
+  "lastOrdinarySentAt": 1798830105168,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8858,10 +8869,11 @@
     "b642808022ee395e52f62ee4508d33d3": "ai",
     "fccb44d160ccda20c6ff384b4a38ea31": "ai",
     "c1ecb93866d8261563403f6d70a56c4d": "ai",
-    "77b45d2408e5a3dbf0d9d030ba5b75fc": "ai"
+    "77b45d2408e5a3dbf0d9d030ba5b75fc": "ai",
+    "bc39e9bacbc30fc9f2385c6c26b85b41": "ai"
   },
-  "aiImageRequests": 7,
+  "aiImageRequests": 8,
   "aiImageBudgetDateUtc": "2027-01-01",
-  "aiImageRequestsUtc": 7,
+  "aiImageRequestsUtc": 8,
   "noImageReason": {}
 }
