@@ -6,14 +6,14 @@
     "4ee1e24a7908033faf9247de6e8d46ad": "AYCBlWa5ndxnd-fLLZ4ZAcQIqZnZokYTiO0iIMT1bKSAI5E3MSzUe-4CbqfKKp4-EhqJGKLLIB3-f0qr9nLpJhWTctb1l4owKY6BMFriV4-cz6f4O_USkGEVGVNdxjley78udnDhQtRf6Zt8Yrbhnoj8X3jfKg_4Yj3_VFvggSb_Meo",
     "5e42d09fc1f58b69b2aab9d4390d9128": "AYCBlWa5ndxnd-fLLZ4ZGgSkYKS3g4zBfEKW3-NN5qvt4oekjhoo72eLM7CpzUmvK1ju5Grdda07Ip4ghiqnWW6BumCBen4ofOq4bvPeBKxkJiGc56wQdIWgMn5VTz6v026sEYoY5qQy0eZM1SEL-zfXzXLAI8ESdBBZn65NBJBFWHM",
     "b642808022ee395e52f62ee4508d33d3": "AYCBlWa5ndxnd-fLLZ4ZBfzSYxM9ggvc-AMM364WIIY8NSEzNloQe3C7uvkqN9G-44yG0aBiNU2xja7cG9GI3llGdYz-ztdzongjzIOqAM_MikQJZDLLcvgMTXS3rhHkLQIOgQy2-UnJgq4YxeQIZu5fn9cWbMlG36s6dG4psyNGukg",
-    "fccb44d160ccda20c6ff384b4a38ea31": "AYCBlWa5ndxnd-fLLZ4ZapPitTwrIE2OQoLVXw3wbD8g6U-CS6MhU6N37hs0cL4OLGxX6cRxIGvPRVZ3eQ2C0rMjyKSKkGbIKzLUNisZVyeRQVyRzRUdRSfop3BmAmGal7_wEokgqnF4QSVSNT6EXnXY9vBQ8gIyIEWBVpEvUbQcvds"
+    "fccb44d160ccda20c6ff384b4a38ea31": "AYCBlWa5ndxnd-fLLZ4ZapPitTwrIE2OQoLVXw3wbD8g6U-CS6MhU6N37hs0cL4OLGxX6cRxIGvPRVZ3eQ2C0rMjyKSKkGbIKzLUNisZVyeRQVyRzRUdRSfop3BmAmGal7_wEokgqnF4QSVSNT6EXnXY9vBQ8gIyIEWBVpEvUbQcvds",
+    "c1ecb93866d8261563403f6d70a56c4d": "AYCBlWa5ndxnd-fLLZ4ZLc1A6XDltPjQUILrQ_gbFyJ-ea5uX_ROupSxcvQZRtEyUlp8NHNws9j60aqm8M2UXm158HSJS0t2zJYY52L1iX9XZAZ0MhtPsrCrY_2QBPBPhVdPybi7RMmGgD87ANyYCboqZQYINo_kP4gdKe9ZSmeAk-g"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://n1s1.hsmedia.ru/ef/ef/a9/efefa99eb012494192bd050408f48565/2560x1707_0xG1yUNl28_8613852909888896049.jpg",
       "https://kubnews.ru/upload/iblock/fa8/fa8c27287df3133d4bff40788d89e633.jpg",
       "https://samara.er.ru/media/news/May2025/TTgpy23NcwgX16787N68.jpg",
       "https://news-samara.ru/img/20261210/f7c22fea4210dbd4627033443972e0a0_o.jpg",
@@ -312,10 +312,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "d4e8f39886bb4235ea12b10c1575261c9935a08b",
       "a3b3fa92b4971107cd7192c99e88b96ea503993c",
       "841a633e9c65ff8e7127a3081693872bb0457663",
       "d8d157c523a70e4e1a0e7bbb57795836156de9da",
@@ -614,7 +614,8 @@
       "7dd3712c97ef3d7884fd2c5de934e7ca52b6e9ec",
       "6b55dcd3c435e142e2388f17ce8895892975527b",
       "1e9434ee3d2a99e62d055a32aaf53d1483861363",
-      "baf6a9677daa620016ec73bdacca69b78c504571"
+      "baf6a9677daa620016ec73bdacca69b78c504571",
+      "dd8dd337e918d62e0247e7ca1a174bf5f0b7d4d1"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8820,10 +8821,19 @@
         "https://www.spbvet.ru/news/novogodnie_prazdniki_i_pitomtsy_kak_otdokhnut_i_ostatsya_zdorovymi_rekomendatsii_veterinarnogo_vrach/",
         "https://tsn24.ru/2026/12/30/367821-stress-vyzyvayut-ne-odni-salyuty-kak-sdelat-novyy-god-bezopasnym-dlya-sobaki-i-koshki/"
       ]
+    },
+    {
+      "publishedAt": "2027-01-01T16:06:46.679Z",
+      "title": "В России с 1 января выросли страховые суммы по больничным для самозанятых",
+      "text": "💼 Самозанятые, которые присоединятся к программе добровольного страхования в 2027 году, смогут выбрать страховую сумму 37 000 или 53 000 рублей за полный месяц болезни. Ежемесячный взнос составит 1 420,80 или 2 035,20 рубля соответственно.\n\n📄 После полугода непрерывной уплаты взносов возникает право на получение 70% выбранной суммы, после года — 100%. Фактическое пособие зависит от страхового стажа и длительности больничного. Участники программы с 2026 года смогут выбрать новые условия после 12 месяцев уплаты взносов.\n\n#Самара #Самарскаяобласть #новости #самозанятые",
+      "sources": [
+        "https://www.rbc.ru/society/01/01/2027/6b27ef92818059310b6fab33",
+        "https://mintrud.gov.ru/social/insurance/88"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798815735990,
+  "lastOrdinarySentAt": 1798819606457,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8836,10 +8846,11 @@
     "4ee1e24a7908033faf9247de6e8d46ad": "ai",
     "5e42d09fc1f58b69b2aab9d4390d9128": "ai",
     "b642808022ee395e52f62ee4508d33d3": "ai",
-    "fccb44d160ccda20c6ff384b4a38ea31": "ai"
+    "fccb44d160ccda20c6ff384b4a38ea31": "ai",
+    "c1ecb93866d8261563403f6d70a56c4d": "ai"
   },
-  "aiImageRequests": 5,
+  "aiImageRequests": 6,
   "aiImageBudgetDateUtc": "2027-01-01",
-  "aiImageRequestsUtc": 5,
+  "aiImageRequestsUtc": 6,
   "noImageReason": {}
 }
