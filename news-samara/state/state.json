@@ -7,14 +7,14 @@
     "5e42d09fc1f58b69b2aab9d4390d9128": "AYCBlWa5ndxnd-fLLZ4ZGgSkYKS3g4zBfEKW3-NN5qvt4oekjhoo72eLM7CpzUmvK1ju5Grdda07Ip4ghiqnWW6BumCBen4ofOq4bvPeBKxkJiGc56wQdIWgMn5VTz6v026sEYoY5qQy0eZM1SEL-zfXzXLAI8ESdBBZn65NBJBFWHM",
     "b642808022ee395e52f62ee4508d33d3": "AYCBlWa5ndxnd-fLLZ4ZBfzSYxM9ggvc-AMM364WIIY8NSEzNloQe3C7uvkqN9G-44yG0aBiNU2xja7cG9GI3llGdYz-ztdzongjzIOqAM_MikQJZDLLcvgMTXS3rhHkLQIOgQy2-UnJgq4YxeQIZu5fn9cWbMlG36s6dG4psyNGukg",
     "fccb44d160ccda20c6ff384b4a38ea31": "AYCBlWa5ndxnd-fLLZ4ZapPitTwrIE2OQoLVXw3wbD8g6U-CS6MhU6N37hs0cL4OLGxX6cRxIGvPRVZ3eQ2C0rMjyKSKkGbIKzLUNisZVyeRQVyRzRUdRSfop3BmAmGal7_wEokgqnF4QSVSNT6EXnXY9vBQ8gIyIEWBVpEvUbQcvds",
-    "c1ecb93866d8261563403f6d70a56c4d": "AYCBlWa5ndxnd-fLLZ4ZLc1A6XDltPjQUILrQ_gbFyJ-ea5uX_ROupSxcvQZRtEyUlp8NHNws9j60aqm8M2UXm158HSJS0t2zJYY52L1iX9XZAZ0MhtPsrCrY_2QBPBPhVdPybi7RMmGgD87ANyYCboqZQYINo_kP4gdKe9ZSmeAk-g"
+    "c1ecb93866d8261563403f6d70a56c4d": "AYCBlWa5ndxnd-fLLZ4ZLc1A6XDltPjQUILrQ_gbFyJ-ea5uX_ROupSxcvQZRtEyUlp8NHNws9j60aqm8M2UXm158HSJS0t2zJYY52L1iX9XZAZ0MhtPsrCrY_2QBPBPhVdPybi7RMmGgD87ANyYCboqZQYINo_kP4gdKe9ZSmeAk-g",
+    "77b45d2408e5a3dbf0d9d030ba5b75fc": "AYCBlWa5ndxnd-fLLZ4ZdzCEPI1LJb_4t9RZvWLZdCRbI6XmQDW0TI3D-MF3UkNDVsJzg8wmCTb4aIktHjZIWUFEq-Nh2D4Dgc5mEkSw0244jUAl6JXoltmcDfFp4o0klAUnEhJXVFxDhXlHCDn1q26pOCrxqYYTrrrhBvB-nMhI-wE"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://kubnews.ru/upload/iblock/fa8/fa8c27287df3133d4bff40788d89e633.jpg",
       "https://samara.er.ru/media/news/May2025/TTgpy23NcwgX16787N68.jpg",
       "https://news-samara.ru/img/20261210/f7c22fea4210dbd4627033443972e0a0_o.jpg",
       "https://aif-s3.aif.ru/images/045/965/0fcff45b1314de10b9426b8fc47fc596.webp",
@@ -313,10 +313,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "a3b3fa92b4971107cd7192c99e88b96ea503993c",
       "841a633e9c65ff8e7127a3081693872bb0457663",
       "d8d157c523a70e4e1a0e7bbb57795836156de9da",
       "772ccc6fe81bf0ff9731715be8025669a870d509",
@@ -615,7 +615,8 @@
       "6b55dcd3c435e142e2388f17ce8895892975527b",
       "1e9434ee3d2a99e62d055a32aaf53d1483861363",
       "baf6a9677daa620016ec73bdacca69b78c504571",
-      "dd8dd337e918d62e0247e7ca1a174bf5f0b7d4d1"
+      "dd8dd337e918d62e0247e7ca1a174bf5f0b7d4d1",
+      "06bf3f93ea12c29e9a88015498b6771a10481d20"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8830,10 +8831,19 @@
         "https://www.rbc.ru/society/01/01/2027/6b27ef92818059310b6fab33",
         "https://mintrud.gov.ru/social/insurance/88"
       ]
+    },
+    {
+      "publishedAt": "2027-01-01T17:11:34.758Z",
+      "title": "36% опрошенных самарцев планируют провести большую часть каникул дома",
+      "text": "🏠 По опросу SuperJob, 36% респондентов выбрали домашний отдых на новогодних каникулах. Это самый популярный вариант, но не большинство опрошенных.\n\n📄 Работать в праздники собирались 24% участников, навестить близких — 8%, отдохнуть на даче — 5%. По России планировали путешествовать 4%, за рубежом — 1%.\n\nОпрос среди экономически активных жителей Самары проходил с 20 ноября по 9 декабря 2026 года.\n\n#Самара #Самарскаяобласть #новости #опрос",
+      "sources": [
+        "https://max.ru/samarap/AaLMZ-ZMQu8",
+        "https://www.niasam.ru/obschestvo/samartsy-rasskazali-kak-planiruyut-provesti-novogodnie-kanikuly-2027-288338.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798819606457,
+  "lastOrdinarySentAt": 1798823494757,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8847,10 +8857,11 @@
     "5e42d09fc1f58b69b2aab9d4390d9128": "ai",
     "b642808022ee395e52f62ee4508d33d3": "ai",
     "fccb44d160ccda20c6ff384b4a38ea31": "ai",
-    "c1ecb93866d8261563403f6d70a56c4d": "ai"
+    "c1ecb93866d8261563403f6d70a56c4d": "ai",
+    "77b45d2408e5a3dbf0d9d030ba5b75fc": "ai"
   },
-  "aiImageRequests": 6,
+  "aiImageRequests": 7,
   "aiImageBudgetDateUtc": "2027-01-01",
-  "aiImageRequestsUtc": 6,
+  "aiImageRequestsUtc": 7,
   "noImageReason": {}
 }
