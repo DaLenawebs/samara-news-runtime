@@ -112,8 +112,12 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
           PUBLISHER_CONFIG: ${{ runner.temp }}/config.json
           NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/news-samara/certs/russian_trusted_root_ca.pem
+          # Routine Telegram notifications remain disabled. The generator may send
+          # one critical alert only when confirmed fresh replacement news is unavailable.
           NEWS_TG_NOTIFICATIONS: '0'
         run: |
           node news-samara/bot/run-edition.js "${{ steps.plan.outputs.date }}" \
