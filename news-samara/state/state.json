@@ -5,14 +5,14 @@
     "b5f666b8137e010ebc08d67b6ce2f0f5": "AYCBlWa5ndxnd-fLLZ4Z3wfzZuy8OCQ3-1v-Gz-6JFvXWT5VQ0EzR32ZOtbF3dhKT9N5ScJW6bN59eQ5qL-mWQKahiFNPLQxz2Z62Nkfi6lT-_6-2RPUbnIv0CRxMZY-ZIWAnZ5SEfVOOU1-_GWotQKYhYaS4iRt4qEDHeVozMuPCnQ",
     "4ee1e24a7908033faf9247de6e8d46ad": "AYCBlWa5ndxnd-fLLZ4ZAcQIqZnZokYTiO0iIMT1bKSAI5E3MSzUe-4CbqfKKp4-EhqJGKLLIB3-f0qr9nLpJhWTctb1l4owKY6BMFriV4-cz6f4O_USkGEVGVNdxjley78udnDhQtRf6Zt8Yrbhnoj8X3jfKg_4Yj3_VFvggSb_Meo",
     "5e42d09fc1f58b69b2aab9d4390d9128": "AYCBlWa5ndxnd-fLLZ4ZGgSkYKS3g4zBfEKW3-NN5qvt4oekjhoo72eLM7CpzUmvK1ju5Grdda07Ip4ghiqnWW6BumCBen4ofOq4bvPeBKxkJiGc56wQdIWgMn5VTz6v026sEYoY5qQy0eZM1SEL-zfXzXLAI8ESdBBZn65NBJBFWHM",
-    "b642808022ee395e52f62ee4508d33d3": "AYCBlWa5ndxnd-fLLZ4ZBfzSYxM9ggvc-AMM364WIIY8NSEzNloQe3C7uvkqN9G-44yG0aBiNU2xja7cG9GI3llGdYz-ztdzongjzIOqAM_MikQJZDLLcvgMTXS3rhHkLQIOgQy2-UnJgq4YxeQIZu5fn9cWbMlG36s6dG4psyNGukg"
+    "b642808022ee395e52f62ee4508d33d3": "AYCBlWa5ndxnd-fLLZ4ZBfzSYxM9ggvc-AMM364WIIY8NSEzNloQe3C7uvkqN9G-44yG0aBiNU2xja7cG9GI3llGdYz-ztdzongjzIOqAM_MikQJZDLLcvgMTXS3rhHkLQIOgQy2-UnJgq4YxeQIZu5fn9cWbMlG36s6dG4psyNGukg",
+    "fccb44d160ccda20c6ff384b4a38ea31": "AYCBlWa5ndxnd-fLLZ4ZapPitTwrIE2OQoLVXw3wbD8g6U-CS6MhU6N37hs0cL4OLGxX6cRxIGvPRVZ3eQ2C0rMjyKSKkGbIKzLUNisZVyeRQVyRzRUdRSfop3BmAmGal7_wEokgqnF4QSVSNT6EXnXY9vBQ8gIyIEWBVpEvUbQcvds"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/030/442/1aa276c1f1b1560c90e83aca95e69368.jpg",
       "https://n1s1.hsmedia.ru/ef/ef/a9/efefa99eb012494192bd050408f48565/2560x1707_0xG1yUNl28_8613852909888896049.jpg",
       "https://kubnews.ru/upload/iblock/fa8/fa8c27287df3133d4bff40788d89e633.jpg",
       "https://samara.er.ru/media/news/May2025/TTgpy23NcwgX16787N68.jpg",
@@ -311,10 +311,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "1ec50beb2439009789206b68244b636e70c9a74b",
       "d4e8f39886bb4235ea12b10c1575261c9935a08b",
       "a3b3fa92b4971107cd7192c99e88b96ea503993c",
       "841a633e9c65ff8e7127a3081693872bb0457663",
@@ -613,7 +613,8 @@
       "383393dfbf773935a5d03a69a4eb4ddbabbf5f67",
       "7dd3712c97ef3d7884fd2c5de934e7ca52b6e9ec",
       "6b55dcd3c435e142e2388f17ce8895892975527b",
-      "1e9434ee3d2a99e62d055a32aaf53d1483861363"
+      "1e9434ee3d2a99e62d055a32aaf53d1483861363",
+      "baf6a9677daa620016ec73bdacca69b78c504571"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8809,10 +8810,20 @@
       "sources": [
         "https://t.me/minzdrav63region/22016"
       ]
+    },
+    {
+      "publishedAt": "2027-01-01T15:02:15.991Z",
+      "title": "Как защитить питомцев от салютов в новогодние каникулы",
+      "text": "🐾 Громкие хлопки и вспышки фейерверков могут сильно напугать домашних животных. Ветеринары рекомендуют на время салютов закрывать окна и шторы, приготовить тихое убежище, поставить воду и оставить рядом привычные игрушки.\n\n🐕 Выгуливайте собак до того, как на улице станет шумно, и не отпускайте их с поводка. Если питомец спрятался, не вытаскивайте его насильно. Спокойная музыка и ваше присутствие помогут создать более привычную обстановку.\n\n#Самара #Самарскаяобласть #новости #животные",
+      "sources": [
+        "https://max.ru/samarap/AaLM1b9kEG8",
+        "https://www.spbvet.ru/news/novogodnie_prazdniki_i_pitomtsy_kak_otdokhnut_i_ostatsya_zdorovymi_rekomendatsii_veterinarnogo_vrach/",
+        "https://tsn24.ru/2026/12/30/367821-stress-vyzyvayut-ne-odni-salyuty-kak-sdelat-novyy-god-bezopasnym-dlya-sobaki-i-koshki/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798805509100,
+  "lastOrdinarySentAt": 1798815735990,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8824,10 +8835,11 @@
     "b5f666b8137e010ebc08d67b6ce2f0f5": "ai",
     "4ee1e24a7908033faf9247de6e8d46ad": "ai",
     "5e42d09fc1f58b69b2aab9d4390d9128": "ai",
-    "b642808022ee395e52f62ee4508d33d3": "ai"
+    "b642808022ee395e52f62ee4508d33d3": "ai",
+    "fccb44d160ccda20c6ff384b4a38ea31": "ai"
   },
-  "aiImageRequests": 4,
+  "aiImageRequests": 5,
   "aiImageBudgetDateUtc": "2027-01-01",
-  "aiImageRequestsUtc": 4,
+  "aiImageRequestsUtc": 5,
   "noImageReason": {}
 }
