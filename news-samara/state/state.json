@@ -5,14 +5,14 @@
     "18b17e00c13024f6b8bea50bf05db6f0": "AYCBlWa5ndxnd-fLLZ4ZtivbVF_2U5q0d7N8P4Ts_r3BJl-xPIGZ_zsfhB1Hh2PndQnEdFDCPTOz3492gRTffFgGFl0VNmyI1EmIGGji_hRw5kskLZuxmww_LkDdv3pwPx5n0C7p9TTqi9v6RMdsc1oVlw6XVaUmpkNV81D6kBpi0VE",
     "b8e63dea8519d050f0d424ca869f001a": "AYCJlWa5ndxnd-fLLZ4ZcriTDJkhyQk2SLsj0EjqhMClGgRa-VetDvOG2NSwaeu5jTmdXk77D-mBDdybtzAO6XwzNIYnDTVlj7vDXkRIEpcTwPELwC2L3Fi4aOai3kOTfDLopiTx928Eqz8KLPvsQG4P61taHXlIV-Zs7bVXxakjVBETNuHlDpK22A",
     "f21b00a51d8373b2cff92e814e7224a3": "AYCBlWa5ndxnd-fLLZ4ZwWyoda3ZZON3o1RavMpPLUcXmFUyiLCoIwDDKKpowHFefePSMeOMK2iyregdACm1_mfhGRWPf0oN9K5nXl95iydJagI3Ue8F-kWoCYwm1uVt6vf1Htw_hmg7ZhlvlQUCXtrcWwXFQ5OM_Cnys49nKVm7Rbk",
-    "db3e118f3759b6c64bc338fa9235197f": "AYCBlWa5ndxnd-fLLZ4Z5_WBLS48y2OxHID3ijZc49T-jjA0jIv83rkXSjDDqz0V-IootmyEanJ2MZNygw1RZkkfOvKsi-_FiVZW-10U7cUKkH-MW_QgYnSrRffj81I8hfhLmflWaYTTio2fmJyiqwFIWP1t8UH3Umu7USAt9v5jLv8"
+    "db3e118f3759b6c64bc338fa9235197f": "AYCBlWa5ndxnd-fLLZ4Z5_WBLS48y2OxHID3ijZc49T-jjA0jIv83rkXSjDDqz0V-IootmyEanJ2MZNygw1RZkkfOvKsi-_FiVZW-10U7cUKkH-MW_QgYnSrRffj81I8hfhLmflWaYTTio2fmJyiqwFIWP1t8UH3Umu7USAt9v5jLv8",
+    "eed92d006a53fcb23f201f638972bd59": "AYCBlWa5ndxnd-fLLZ4Z0UEOo5cV4lM0BYhZ8rhriWozDvL7aixc5Xwu6TTnifqB4pfB6oWo6v-1sYu4-MWnQTfEAzU0A2L3ZpQP0Im6es9avE_VzpxmPAYPmHU337mUI2wP8DBER25hC_HZ26yy71ihppf5DVTZY-HihDZVMZ2aAKg"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://aif-s3.aif.ru/images/025/954/3441e0de26ab6b3dd63351572f53aa35.jpg",
       "https://fototerra.ru/photo/Russia/Samara/large-227599.jpg",
       "https://api.360.ru/get_resized/O87ZsbYukJsjP4e7oOq-kSahU7I=/1920x1080/filters:focal(0.5:0.5):format(webp)/YXJ0aWNsZXMvaW1hZ2UvMjAyMC85L2IyLzdjLzE1OTk1NjExNDMyOTg3NTIwOTUyNi5qcGc.webp",
       "https://aif-s3.aif.ru/images/007/776/35793be82dc12dd3f32b62463c3e9c53.jpg",
@@ -311,10 +311,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "editorial-drawing://event",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "445adaebe0ad7aa24842591058ab696e0cdb11d7",
       "6106f2dd14acd07cd5d0e9679a38d1ebb9b853e4",
       "d6a86590c8959cc71e0a0fdf7c78b7b5c8e5143a",
       "35699e0b50ff340c3f7deb50d8e53710466be8bd",
@@ -613,7 +613,8 @@
       "9e59b03c4a23ef0eb35e031fb69046f4e89c2db0",
       "e70cba22bfd05e667969d95afbe81303ed4f4130",
       "017b9b2d7b3db1a4dfe3e2040dbd1d692d0bd40b",
-      "b820d7ea02bb67feda35341b32c2fa8f727b1259"
+      "b820d7ea02bb67feda35341b32c2fa8f727b1259",
+      "2d0f10ac25d0070e4bf54cc0c6d33db2efa1f96f"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8891,10 +8892,19 @@
         "https://progorodsamara.ru/news/view/resursosnabzausie-organizacii-samary-rasskazali-o-grafike-raboty-na-prazdniki",
         "https://www.niasam.ru/zhkh/kontakty-operativnyh-sluzhb-rks-samara-s-31-dekabrya-po-10-yanvarya-288283.html"
       ]
+    },
+    {
+      "publishedAt": "2027-01-02T09:17:26.496Z",
+      "title": "В Самарской области с 1 января действуют три новых автобусных маршрута",
+      "text": "🚌 С 1 января по расписанию Минтранса региона начинают курсировать автобусы № 105 «Самара — Сухая Вязовка», № 182 «Сызрань — Дружба» и № 330 «Тольятти — Брусяны». Последний маршрут вернули по просьбам жителей, а № 105 заменил прежний № 118.\n\nВремя отправления до 30 апреля для № 105:\n• из Самары — 04:10, 08:00, 12:00, 17:30;\n• из Сухой Вязовки — 06:00, 09:50, 13:50, 19:20.\n\nДля № 182:\n• из Сызрани — 12:00, 16:00;\n• из Дружбы — 06:20, 13:00, 17:00.\n\nДля № 330:\n• из Тольятти — 04:30, 07:40, 13:00, 17:50;\n• из Брусян — 05:50, 09:35, 15:00, 19:40.\n\nВремя местное. У маршрута № 105 с 1 мая предусмотрено летнее расписание.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://samara-news.ru/society/2027/01/01/159443.html",
+        "https://tlt.ru/region/s-1-yanvarya-nachnet-rabotat-novyj-avtobusnyj-marshrut-tolyatti-brusyany/2289445/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798877782802,
+  "lastOrdinarySentAt": 1798881446496,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8906,10 +8916,11 @@
     "18b17e00c13024f6b8bea50bf05db6f0": "ai",
     "b8e63dea8519d050f0d424ca869f001a": "editorial",
     "f21b00a51d8373b2cff92e814e7224a3": "ai",
-    "db3e118f3759b6c64bc338fa9235197f": "ai"
+    "db3e118f3759b6c64bc338fa9235197f": "ai",
+    "eed92d006a53fcb23f201f638972bd59": "ai"
   },
-  "aiImageRequests": 3,
+  "aiImageRequests": 4,
   "aiImageBudgetDateUtc": "2027-01-02",
-  "aiImageRequestsUtc": 3,
+  "aiImageRequestsUtc": 4,
   "noImageReason": {}
 }
