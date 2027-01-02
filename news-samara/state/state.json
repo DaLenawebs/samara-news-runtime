@@ -9,14 +9,14 @@
     "eed92d006a53fcb23f201f638972bd59": "AYCBlWa5ndxnd-fLLZ4Z0UEOo5cV4lM0BYhZ8rhriWozDvL7aixc5Xwu6TTnifqB4pfB6oWo6v-1sYu4-MWnQTfEAzU0A2L3ZpQP0Im6es9avE_VzpxmPAYPmHU337mUI2wP8DBER25hC_HZ26yy71ihppf5DVTZY-HihDZVMZ2aAKg",
     "444afea2a008d20ed9d63491db8e9f0f": "AYCBlWa5ndxnd-fLLZ4ZQKatzMMkQQiFkuPemDMW60MjU4iicgGmgi1o-i0ECB0Hf87VDpDgR8FRWClESmwJVUIWiWS_I1B3-vuG1Y48k0VeHBdT6Nbpn5uiDldQ4ISPQWXwzWEjfcVdNWlyYAgTOHyIJcAmHGdviD0_Pn9n-OP3T2I",
     "36fdecba9bf75f3612fce644824e675e": "AYCBlWa5ndxnd-fLLZ4Z6oNnlDqj7OG-leGhpfZ6kntKiyxwEZ0ss86LbaoCjnHf34PozxRIi3s_2j5fkR9_e54C8tSb2nT1ViDNf-LLc7IFn1O1M_mWmTXM45Z9bRrqCVV_K76Vfc3kS87O11FChKAdyW6YGm9ujR4fQNmdUY9Bp6w",
-    "ab3f1b6e10314ec3a87586bf2cc7c805": "AYCJlWa5ndxnd-fLLZ4ZDTOFObqLv-bOIZerpCjFuyRE3hAzL6JNs22b7dZrIYAaRHYcNWHKEsJtSJzlJyou6HTo9C-84cCDas7ciIj0oBXOMpQiHWMN_pvfyV2ni3YkH_4gygz4wthKPkNmWGeeEno566KK6rniPhsg2AT5r7dqXm-hF63QyUzIFQ"
+    "ab3f1b6e10314ec3a87586bf2cc7c805": "AYCJlWa5ndxnd-fLLZ4ZDTOFObqLv-bOIZerpCjFuyRE3hAzL6JNs22b7dZrIYAaRHYcNWHKEsJtSJzlJyou6HTo9C-84cCDas7ciIj0oBXOMpQiHWMN_pvfyV2ni3YkH_4gygz4wthKPkNmWGeeEno566KK6rniPhsg2AT5r7dqXm-hF63QyUzIFQ",
+    "5468177bef47d522c1d22cb400bbc3bc": "AYCJlWa5ndxnd-fLLZ4ZBVysUpp3ljIgHYbRklPut73k_HRiGwgt8jM0Ct36ttSATLsvwh4C_p8ZUoEXvY4_0V-JNVDJOev6-s_J3TLSqcoOgVH3-cnQrlrI-XQ957qX__lVwgCKS8az02aolq-8SlWwv0QIPDqPuDLm51uybrZK9RhijL5w9W0iew"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://iv.kommersant.ru/Issues.photo/REGIONS/SAMARA_Online/2023/02/14/KSA_005649_00009_1_t218_185552.jpg",
       "https://dk-october.ru/wp-content/uploads/2012/09/%D0%A2%D0%9A%D0%9702.jpg",
       "https://sun9-74.vkuserphoto.ru/s/v1/ig2/_LGPhlFfVHGrpbmeMDAHLTZLI62KCDJr-CoSObQeNrnIiXC88AAFtAnKatX9MbFIq7bfT54oBoPLXSuLrvaNE8GE.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,736x1104&from=bu&cs=640x0",
       "https://news.sarbc.ru/images/orig/2025/02/img_KJvKqn.jpg",
@@ -315,10 +315,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "editorial-drawing://civic",
       "editorial-drawing://civic"
     ],
     "hashes": [
-      "25ad38e45d79f51bfa1b9e1a2f82bc030776db88",
       "b99d1298d93c95f56977ae233c19540323235cd9",
       "8bd94a3a04d87cafbe8c4655197de7cdb754ab12",
       "23cc42011fc57ecf98539f00e9ff0b7ff7081d5c",
@@ -617,6 +617,7 @@
       "2d0f10ac25d0070e4bf54cc0c6d33db2efa1f96f",
       "2e931ad159455b8b2203e8c14e6af0041121948f",
       "416adae500dc17278bafe8150a15c424fa073aa0",
+      "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9"
     ]
   },
@@ -8933,10 +8934,21 @@
         "https://www.f6.ru/media-center/press-releases/guest-bot-hijacker/",
         "https://tvatv.ru/news/obshchestvo/86846-chat-pereezzhaet-moshenniki-ispolzuyut-novuyu-skhemu-dlya-khishcheniya-uchetnykh-zapisey-v-telegram/"
       ]
+    },
+    {
+      "publishedAt": "2027-01-02T13:31:29.305Z",
+      "title": "Завершился объявленный на Новый год режим прекращения огня",
+      "text": "🕊 Объявленный на новогодние праздники режим прекращения огня завершился 2 января. Он был рассчитан на период с 31 декабря 2026 года по 2 января 2027 года.\n\n📄 Минобороны России 1 января заявило о 4 007 нарушениях со стороны ВСУ, одновременно сообщив о соблюдении режима российскими подразделениями. Киев также заявлял о нарушениях со стороны России. Эти сообщения отражают позиции сторон, независимого подтверждения заявленного числа нарушений нет.\n\n📅 В опубликованном МИД России бюллетене ранее сообщалось о плане ещё одного этапа прекращения огня 6–8 января к православному Рождеству. Это объявленный план, а не подтверждение его реализации.\n\n#Самара #Самарскаяобласть #новости #мир",
+      "sources": [
+        "https://www.mk.ru/svo/2027/01/02/v-zone-svo-zavershilsya-rezhim-prekrashheniya-ognya.html",
+        "https://www.kommersant.ru/doc/9227745",
+        "https://www.aa.com.tr/ru/мир/завершилось-новогоднее-перемирие-между-рф-и-украиной/4178353",
+        "https://mid.ru/upload/medialibrary/2f2/sern61l8hxyv3g2uk1fr3w10d0mv773s/Информационный_бюллетень_11-17_декабря_2026_года.pdf"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798893072194,
+  "lastOrdinarySentAt": 1798896689305,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8952,7 +8964,8 @@
     "eed92d006a53fcb23f201f638972bd59": "ai",
     "444afea2a008d20ed9d63491db8e9f0f": "ai",
     "36fdecba9bf75f3612fce644824e675e": "ai",
-    "ab3f1b6e10314ec3a87586bf2cc7c805": "editorial"
+    "ab3f1b6e10314ec3a87586bf2cc7c805": "editorial",
+    "5468177bef47d522c1d22cb400bbc3bc": "editorial"
   },
   "aiImageRequests": 6,
   "aiImageBudgetDateUtc": "2027-01-02",
