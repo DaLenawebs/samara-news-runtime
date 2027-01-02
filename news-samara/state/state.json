@@ -7,14 +7,14 @@
     "f21b00a51d8373b2cff92e814e7224a3": "AYCBlWa5ndxnd-fLLZ4ZwWyoda3ZZON3o1RavMpPLUcXmFUyiLCoIwDDKKpowHFefePSMeOMK2iyregdACm1_mfhGRWPf0oN9K5nXl95iydJagI3Ue8F-kWoCYwm1uVt6vf1Htw_hmg7ZhlvlQUCXtrcWwXFQ5OM_Cnys49nKVm7Rbk",
     "db3e118f3759b6c64bc338fa9235197f": "AYCBlWa5ndxnd-fLLZ4Z5_WBLS48y2OxHID3ijZc49T-jjA0jIv83rkXSjDDqz0V-IootmyEanJ2MZNygw1RZkkfOvKsi-_FiVZW-10U7cUKkH-MW_QgYnSrRffj81I8hfhLmflWaYTTio2fmJyiqwFIWP1t8UH3Umu7USAt9v5jLv8",
     "eed92d006a53fcb23f201f638972bd59": "AYCBlWa5ndxnd-fLLZ4Z0UEOo5cV4lM0BYhZ8rhriWozDvL7aixc5Xwu6TTnifqB4pfB6oWo6v-1sYu4-MWnQTfEAzU0A2L3ZpQP0Im6es9avE_VzpxmPAYPmHU337mUI2wP8DBER25hC_HZ26yy71ihppf5DVTZY-HihDZVMZ2aAKg",
-    "444afea2a008d20ed9d63491db8e9f0f": "AYCBlWa5ndxnd-fLLZ4ZQKatzMMkQQiFkuPemDMW60MjU4iicgGmgi1o-i0ECB0Hf87VDpDgR8FRWClESmwJVUIWiWS_I1B3-vuG1Y48k0VeHBdT6Nbpn5uiDldQ4ISPQWXwzWEjfcVdNWlyYAgTOHyIJcAmHGdviD0_Pn9n-OP3T2I"
+    "444afea2a008d20ed9d63491db8e9f0f": "AYCBlWa5ndxnd-fLLZ4ZQKatzMMkQQiFkuPemDMW60MjU4iicgGmgi1o-i0ECB0Hf87VDpDgR8FRWClESmwJVUIWiWS_I1B3-vuG1Y48k0VeHBdT6Nbpn5uiDldQ4ISPQWXwzWEjfcVdNWlyYAgTOHyIJcAmHGdviD0_Pn9n-OP3T2I",
+    "36fdecba9bf75f3612fce644824e675e": "AYCBlWa5ndxnd-fLLZ4Z6oNnlDqj7OG-leGhpfZ6kntKiyxwEZ0ss86LbaoCjnHf34PozxRIi3s_2j5fkR9_e54C8tSb2nT1ViDNf-LLc7IFn1O1M_mWmTXM45Z9bRrqCVV_K76Vfc3kS87O11FChKAdyW6YGm9ujR4fQNmdUY9Bp6w"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://api.360.ru/get_resized/O87ZsbYukJsjP4e7oOq-kSahU7I=/1920x1080/filters:focal(0.5:0.5):format(webp)/YXJ0aWNsZXMvaW1hZ2UvMjAyMC85L2IyLzdjLzE1OTk1NjExNDMyOTg3NTIwOTUyNi5qcGc.webp",
       "https://aif-s3.aif.ru/images/007/776/35793be82dc12dd3f32b62463c3e9c53.jpg",
       "https://iv.kommersant.ru/Issues.photo/REGIONS/SAMARA_Online/2023/02/14/KSA_005649_00009_1_t218_185552.jpg",
       "https://dk-october.ru/wp-content/uploads/2012/09/%D0%A2%D0%9A%D0%9702.jpg",
@@ -313,10 +313,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "d6a86590c8959cc71e0a0fdf7c78b7b5c8e5143a",
       "35699e0b50ff340c3f7deb50d8e53710466be8bd",
       "25ad38e45d79f51bfa1b9e1a2f82bc030776db88",
       "b99d1298d93c95f56977ae233c19540323235cd9",
@@ -615,7 +615,8 @@
       "017b9b2d7b3db1a4dfe3e2040dbd1d692d0bd40b",
       "b820d7ea02bb67feda35341b32c2fa8f727b1259",
       "2d0f10ac25d0070e4bf54cc0c6d33db2efa1f96f",
-      "2e931ad159455b8b2203e8c14e6af0041121948f"
+      "2e931ad159455b8b2203e8c14e6af0041121948f",
+      "416adae500dc17278bafe8150a15c424fa073aa0"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8912,10 +8913,19 @@
         "https://www.niasam.ru/spravka/kak-rabotayut-polikliniki-mfts-pochta-i-banki-v-samare-v-novogodnie-prazdniki-2027-287902.html",
         "https://mfc-samara.ru/about/mode/"
       ]
+    },
+    {
+      "publishedAt": "2027-01-02T11:26:33.979Z",
+      "title": "Самарский терапевт напомнила, когда в праздники нужно обращаться за медицинской помощью",
+      "text": "🩺 В опубликованных 1 января рекомендациях главный внештатный терапевт региона Ирина Золотовская напомнила: в праздники не стоит принимать ферменты и другие лекарства «на всякий случай» без назначения врача.\n\n⚠️ Повод срочно обратиться за медицинской помощью — сильная боль в животе, особенно с отдачей в спину, многократная рвота или признаки кровотечения. При выраженных тревожных симптомах не ждите, пока закончится праздник: вызывайте скорую по номеру 103 или 112.\n\n#Самара #Самарскаяобласть #новости #здоровье",
+      "sources": [
+        "https://tvsamara.ru/news/terapevt-irina-zolotovskaya-dala-sovety-samarcam-kak-izbezhat-problem-so-zdorovem-v/",
+        "https://tvsamara.ru/news/samarcam-rasskazali-kak-budet-organizovana-medicinskaya-pomosh-po-oms-v-novogodnie/"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798885324211,
+  "lastOrdinarySentAt": 1798889193979,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8929,10 +8939,11 @@
     "f21b00a51d8373b2cff92e814e7224a3": "ai",
     "db3e118f3759b6c64bc338fa9235197f": "ai",
     "eed92d006a53fcb23f201f638972bd59": "ai",
-    "444afea2a008d20ed9d63491db8e9f0f": "ai"
+    "444afea2a008d20ed9d63491db8e9f0f": "ai",
+    "36fdecba9bf75f3612fce644824e675e": "ai"
   },
-  "aiImageRequests": 5,
+  "aiImageRequests": 6,
   "aiImageBudgetDateUtc": "2027-01-02",
-  "aiImageRequestsUtc": 5,
+  "aiImageRequestsUtc": 6,
   "noImageReason": {}
 }
