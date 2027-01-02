@@ -2,21 +2,29 @@
   "posts": [
     {
       "time": "11:00",
-      "title": "На трассе М-5 в Красноярском районе столкнулись Hyundai Accent и Mitsubishi Pajero Sport",
-      "eventDate": "2027-01-01",
-      "scope": "regional",
-      "sourcePublishedAt": "2027-01-01T19:51:44.000Z",
-      "sourcePublishedUrl": "https://t.me/samara/19085",
-      "sourceCheckedAt": "2027-01-02T04:01:32.997Z",
-      "text": "🔥 Две иномарки столкнулись 1 января на 5-м километре трассы М-5 в Красноярском районе Самарской области. По данным канала @samara, авария произошла в третьем часу дня.\n\n🚒 Участниками ДТП стали Hyundai Accent и Mitsubishi Pajero Sport. Пострадавших в этой аварии нет.\n\n⚠️ Обстоятельства столкновения и то, кто находился за рулём, в сообщении не уточняются.\n\n#Самара #Самарскаяобласть #новости #происшествия",
+      "title": "Мультфильмы и мини-лекторий о космосе: бесплатная афиша Самары 2 января",
+      "eventDate": "2027-01-02",
+      "scope": "local",
+      "sourcePublishedAt": "2027-01-01T14:40:00.000Z",
+      "sourcePublishedUrl": "https://450media.ru/rubric/kultura/novogodnyaya-afisha-kuda-shodit-v-samare-2-yanvarya.html",
+      "sourceCheckedAt": "2027-01-02T06:17:40.749Z",
+      "text": "🎄 Сегодня, 2 января, в Самаре запланированы бесплатные занятия и кинопоказы для детей и родителей.\n\n🚀 В 12:00 и 16:00 — мини-лекторий «Как встречают Новый год на орбите» (6+) в МВЦ «Самара Космическая», ТК «Гуд’Ок», Красноармейская, 131, 2-й этаж. Основное здание музея на проспекте Ленина закрыто. Уточнить наличие мест можно по телефону +7 (846) 954-97-67.\n\n🎬 В 12:00 — советские мультфильмы в ДК «Волжанин», пос. Берёза, 1-й квартал, 11 (0+). В 14:00 — семейные мультпоказы в ДК «Чайка» в пос. Мехзавод, 4-й квартал, 9, и пос. Управленческий, ул. Сергея Лазо, 21 (0+).\n\n#Самара #Самарскаяобласть #новости #афиша",
       "sources": [
-        "https://t.me/samara/19085"
+        "https://450media.ru/rubric/kultura/novogodnyaya-afisha-kuda-shodit-v-samare-2-yanvarya.html",
+        "https://samaracosmos.ru/ru/muzey",
+        "https://news-samara.ru/society/2027/01/01/66086.html"
       ],
       "imageType": "illustration",
-      "imageQuery": "сотрудники ДПС на трассе зимой",
+      "imageQuery": "фотореалистичный новогодний натюрморт с моделью планеты и миниатюрными звёздами, без букв и реального зала",
       "imageSite": "",
       "visualRoute": "B",
-      "visualMode": "ai_illustration_at_publish"
+      "visualMode": "ai_illustration_at_publish",
+      "visualBrief": {
+        "concept": "open",
+        "mode": "thematic-photo",
+        "anchor": "мини-лекторий о космосе",
+        "hero": "мини-лекторий о космосе"
+      }
     },
     {
       "time": "15:00",
@@ -38,18 +46,20 @@
     },
     {
       "time": "16:00",
-      "title": "Пейзажи Стрельной горы показали в Самаре",
-      "eventDate": "2027-01-01",
-      "scope": "local",
-      "sourcePublishedAt": "2027-01-01T18:00:03.289Z",
-      "sourcePublishedUrl": "https://max.ru/samara24onl/AaLSaKXZCDU",
-      "sourceCheckedAt": "2027-01-02T04:01:32.997Z",
-      "text": "📍 В Самаре показали зимние пейзажи со Стрельной горы. Снимки опубликовал канал «Самара онлайн 24».\n\n📄 В сообщении указаны координаты точки съёмки: 53.435333, 49.756993. Автор кадров — «Кому на Волге».\n\n⚠️ Стрельная гора — одна из видовых точек Самарской Луки, откуда открывается панорама Волги.\n\n#Самара #Самарскаяобласть #новости #стараясамара",
+      "title": "Полиция предупреждает: как проверить сообщение о переносе чата в Telegram",
+      "eventDate": "2027-01-02",
+      "scope": "federal",
+      "sourcePublishedAt": "2027-01-02T05:02:00.000Z",
+      "sourcePublishedUrl": "https://samara-news.ru/incident/2027/01/02/159547.html",
+      "sourceCheckedAt": "2027-01-02T06:17:40.749Z",
+      "text": "📱 Киберполиция предупреждает о мошеннических сообщениях в домовых, родительских и рабочих чатах. Пользователям предлагают перейти в якобы новую группу и пройти «проверку», которая запрашивает код входа или облачный пароль.\n\n🔐 Если вам сообщают о переносе чата, уточните это у знакомого администратора отдельно. Для вступления в группу не нужно вводить код авторизации или пароль. Не сообщайте их другим людям и не вводите в незнакомые приложения.\n\n⚠️ Если данные уже переданы, откройте в Telegram раздел «Настройки» → «Устройства» и завершите неизвестные сеансы.\n\n#Самара #Самарскаяобласть #новости #безопасность",
       "sources": [
-        "https://max.ru/samara24onl/AaLSaKXZCDU"
+        "https://samara-news.ru/incident/2027/01/02/159547.html",
+        "https://www.f6.ru/media-center/press-releases/guest-bot-hijacker/",
+        "https://tvatv.ru/news/obshchestvo/86846-chat-pereezzhaet-moshenniki-ispolzuyut-novuyu-skhemu-dlya-khishcheniya-uchetnykh-zapisey-v-telegram/"
       ],
-      "imageType": "object",
-      "imageQuery": "Стрельная гора Самарская Лука зимой январь",
+      "imageType": "illustration",
+      "imageQuery": "фотореалистичный смартфон в руке и закрытый навесной замок на столе, без поддельного интерфейса и логотипов",
       "imageSite": "",
       "visualRoute": "B",
       "visualMode": "ai_illustration_at_publish"
@@ -71,6 +81,31 @@
       "imageSite": "",
       "visualRoute": "B",
       "visualMode": "ai_illustration_at_publish"
+    },
+    {
+      "time": "18:00",
+      "title": "На рейсах Самара — Похвистнево в каникулы выходят другие электрички",
+      "eventDate": "2027-01-02",
+      "scope": "regional",
+      "sourcePublishedAt": "2027-01-01T13:25:00.000Z",
+      "sourcePublishedUrl": "https://www.niasam.ru/spravka/elektrichki-po-prazdnichnomu-osobyj-grafik-prigorodnyh-poezdov-v-samarskoj-oblasti-do-11-yanvarya-288360.html",
+      "sourceCheckedAt": "2027-01-02T06:17:40.749Z",
+      "text": "🚆 Самарская ППК сообщила о замене подвижного состава на нескольких праздничных рейсах. Вечером 2 января электропоезд № 7528 отправляется из Самары в 19:37 и прибывает в Похвистнево в 22:17.\n\n📍 На 3 января замена состава предусмотрена в том числе на рейсах № 7510 Самара — Похвистнево (09:05–11:45), № 7503 Похвистнево — Самара (11:23–14:09) и № 7509 Похвистнево — Самара (15:46–18:38).\n\n📅 Речь о замене состава ЭД4М на ЭП2ДМ, а не об отмене этих рейсов. Время местное. Перед поездкой уточните актуальное расписание у перевозчика.\n\n#Самара #Самарскаяобласть #новости #транспорт",
+      "sources": [
+        "https://www.niasam.ru/spravka/elektrichki-po-prazdnichnomu-osobyj-grafik-prigorodnyh-poezdov-v-samarskoj-oblasti-do-11-yanvarya-288360.html",
+        "https://samppk.ru/all-news/izmeneniya-v-raspisanii/v-period-s-30-dekabrya-2026-goda-po-11-yanvarya-2027-goda-proizvoditsya-zamena-podvizhnogo-sostava-e/"
+      ],
+      "imageType": "illustration",
+      "imageQuery": "фотореалистичная нейтральная зимняя железнодорожная платформа и пригородный поезд без номеров, логотипов и имитации конкретной модели",
+      "imageSite": "",
+      "visualRoute": "B",
+      "visualMode": "ai_illustration_at_publish",
+      "visualBrief": {
+        "concept": "open",
+        "mode": "thematic-photo",
+        "anchor": "другие электрички",
+        "hero": "другие электрички"
+      }
     },
     {
       "time": "19:00",
@@ -147,21 +182,28 @@
     },
     {
       "time": "23:00",
-      "title": "В ЖК «Грин Ривер» в Самаре действуют новогодние скидки на квартиры",
-      "eventDate": "2027-01-02",
-      "scope": "local",
-      "sourcePublishedAt": "2027-01-02T03:04:41.867Z",
-      "sourcePublishedUrl": "https://max.ru/samara_nov/AaLUW0iLKgU",
-      "sourceCheckedAt": "2027-01-02T04:01:32.997Z",
-      "text": "🏠 В жилом комплексе «Грин Ривер» на берегу Волги в Самаре действуют новогодние скидки на готовые квартиры — до 10% на отдельные лоты и до 12% на другие.\n\n📍 В комплексе заявлены три класса жилья, два уровня паркинга с доступом из лифта, гранд-лобби с фонтаном, потолки до 5,23 м и окна до 3 м. Доступны лоты с террасами, пентхаусы, двусветные и двухуровневые квартиры.\n\n📄 Подробности можно узнать на сайте застройщика или по телефону 8 (846) 211-06-50. Финансовые услуги оказывает ПАО «Сбербанк».\n\n#Самара #Самарскаяобласть #новости #недвижимость",
+      "title": "В Самарской области ночью 3 января местами ожидаются морозы до −24°C",
+      "eventDate": "2027-01-03",
+      "scope": "regional",
+      "sourcePublishedAt": "2027-01-02T05:14:00.000Z",
+      "sourcePublishedUrl": "https://samara-news.ru/society/2027/01/02/159549.html",
+      "sourceCheckedAt": "2027-01-02T06:17:40.749Z",
+      "text": "❄️ К вечеру 2 января актуален прогноз Приволжского УГМС на воскресенье, 3 января. Ночью по области ожидается −14…−19 °C, в отдельных местах — до −24 °C. Днём прогнозируют −8…−13 °C, переменную облачность и отсутствие осадков.\n\n🌡 В понедельник, 4 января, синоптики ожидают небольшое потепление: ночью −10…−15 °C, местами до −20 °C, днём −5…−10 °C.\n\n#Самара #Самарскаяобласть #новости #погода",
       "sources": [
-        "https://max.ru/samara_nov/AaLUW0iLKgU"
+        "https://samara-news.ru/society/2027/01/02/159549.html",
+        "https://samara.aif.ru/society/details/v-konce-nedeli-v-samarskoy-oblasti-poholodaet-do-24-gradusov",
+        "https://pogoda-sv.ru/"
       ],
-      "imageType": "organization",
-      "imageQuery": "ЖК Грин Ривер Самара",
-      "imageSite": "greenriver.ru",
+      "imageType": "illustration",
+      "imageQuery": "фотореалистичный крупный план зимней ветки в изморози, морозный свет, без выдуманной улицы и текста",
+      "imageSite": "",
       "visualRoute": "B",
-      "visualMode": "ai_illustration_at_publish"
+      "visualMode": "ai_illustration_at_publish",
+      "visualBrief": {
+        "concept": "winter-weather",
+        "mode": "thematic-photo",
+        "anchor": "морозы до −24°C"
+      }
     }
   ]
 }
