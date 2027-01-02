@@ -1,22 +1,13 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "images": {
-    "50473d82a926af23169a479dfff3040a": "AYCJlWa5ndxnd-fLLZ4ZPV2priPMleHHpaxfIKQYGcA0qHn8T1IHk1sQNhDBHVPgtv4WBHRrtXbkeiHSj3TDqOsF2IgR2ebKMAjvq76CJizpVxyCqkTsuGZwLL6FLxoZqxbWLEcblac0F7kVd5cCf1ic4qoHi5Zx7M3A1Vk8B5YV4EQjUPCv4z6OFg",
-    "b5f666b8137e010ebc08d67b6ce2f0f5": "AYCBlWa5ndxnd-fLLZ4Z3wfzZuy8OCQ3-1v-Gz-6JFvXWT5VQ0EzR32ZOtbF3dhKT9N5ScJW6bN59eQ5qL-mWQKahiFNPLQxz2Z62Nkfi6lT-_6-2RPUbnIv0CRxMZY-ZIWAnZ5SEfVOOU1-_GWotQKYhYaS4iRt4qEDHeVozMuPCnQ",
-    "4ee1e24a7908033faf9247de6e8d46ad": "AYCBlWa5ndxnd-fLLZ4ZAcQIqZnZokYTiO0iIMT1bKSAI5E3MSzUe-4CbqfKKp4-EhqJGKLLIB3-f0qr9nLpJhWTctb1l4owKY6BMFriV4-cz6f4O_USkGEVGVNdxjley78udnDhQtRf6Zt8Yrbhnoj8X3jfKg_4Yj3_VFvggSb_Meo",
-    "5e42d09fc1f58b69b2aab9d4390d9128": "AYCBlWa5ndxnd-fLLZ4ZGgSkYKS3g4zBfEKW3-NN5qvt4oekjhoo72eLM7CpzUmvK1ju5Grdda07Ip4ghiqnWW6BumCBen4ofOq4bvPeBKxkJiGc56wQdIWgMn5VTz6v026sEYoY5qQy0eZM1SEL-zfXzXLAI8ESdBBZn65NBJBFWHM",
-    "b642808022ee395e52f62ee4508d33d3": "AYCBlWa5ndxnd-fLLZ4ZBfzSYxM9ggvc-AMM364WIIY8NSEzNloQe3C7uvkqN9G-44yG0aBiNU2xja7cG9GI3llGdYz-ztdzongjzIOqAM_MikQJZDLLcvgMTXS3rhHkLQIOgQy2-UnJgq4YxeQIZu5fn9cWbMlG36s6dG4psyNGukg",
-    "fccb44d160ccda20c6ff384b4a38ea31": "AYCBlWa5ndxnd-fLLZ4ZapPitTwrIE2OQoLVXw3wbD8g6U-CS6MhU6N37hs0cL4OLGxX6cRxIGvPRVZ3eQ2C0rMjyKSKkGbIKzLUNisZVyeRQVyRzRUdRSfop3BmAmGal7_wEokgqnF4QSVSNT6EXnXY9vBQ8gIyIEWBVpEvUbQcvds",
-    "c1ecb93866d8261563403f6d70a56c4d": "AYCBlWa5ndxnd-fLLZ4ZLc1A6XDltPjQUILrQ_gbFyJ-ea5uX_ROupSxcvQZRtEyUlp8NHNws9j60aqm8M2UXm158HSJS0t2zJYY52L1iX9XZAZ0MhtPsrCrY_2QBPBPhVdPybi7RMmGgD87ANyYCboqZQYINo_kP4gdKe9ZSmeAk-g",
-    "77b45d2408e5a3dbf0d9d030ba5b75fc": "AYCBlWa5ndxnd-fLLZ4ZdzCEPI1LJb_4t9RZvWLZdCRbI6XmQDW0TI3D-MF3UkNDVsJzg8wmCTb4aIktHjZIWUFEq-Nh2D4Dgc5mEkSw0244jUAl6JXoltmcDfFp4o0klAUnEhJXVFxDhXlHCDn1q26pOCrxqYYTrrrhBvB-nMhI-wE",
-    "bc39e9bacbc30fc9f2385c6c26b85b41": "AYCBlWa5ndxnd-fLLZ4ZX9Yr8LCSxn3n4C-A5M0sTXFo55d_MsKdcdJpMvJhhmEupDf85ScfkDqGwpew_42nCD4L_5r9JHJCJdcjNi94DNrgCKzph6blsz8LFpdKMRthsekWMw9nHEkod7013zLCaetMnIqmFmYoyyuVVm6OsrGKWS0"
+    "3d058156689b9b79fa5c301bd75cc527": "AYCJlWa5ndxnd-fLLZ4Zf_td8dKn8JfXreggYCIDodEmFAUZbnFO2EzsY-A3JN8MrkY6V3RStMXsxdWFrmroPddVRI8ioMTQHo98THpYvY9waNKIOpPunTL5Hvh0rHyGWmA_72SO4c7XT7-rLSfRImn7RjGVLF3OM2DIEeinxjd9s4TUUeAjLyLu2w"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://news-samara.ru/img/20261210/f7c22fea4210dbd4627033443972e0a0_o.jpg",
       "https://aif-s3.aif.ru/images/045/965/0fcff45b1314de10b9426b8fc47fc596.webp",
       "https://63.ru/html-to-img/og/7InsnMtUA1d_tHtFZ1sLJg/article-id2591364-16x9.jpg?1715063157",
       "https://aif-s3.aif.ru/images/024/254/8b39911fddec73eabf5b418c252fc8aa.jpeg",
@@ -315,10 +306,10 @@
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b",
-      "cloudflare-workers-ai://flux-2-klein-4b"
+      "cloudflare-workers-ai://flux-2-klein-4b",
+      "editorial-drawing://fire-response"
     ],
     "hashes": [
-      "d8d157c523a70e4e1a0e7bbb57795836156de9da",
       "772ccc6fe81bf0ff9731715be8025669a870d509",
       "8b9a073f43bf534074fc78f0c4a23c646f7b901f",
       "4bfc26cc6475702e69f87fd185bd8e7b3fc4bf4b",
@@ -617,7 +608,8 @@
       "baf6a9677daa620016ec73bdacca69b78c504571",
       "dd8dd337e918d62e0247e7ca1a174bf5f0b7d4d1",
       "06bf3f93ea12c29e9a88015498b6771a10481d20",
-      "4ecc4ee2dcf7767b042bcac90bce446d46152238"
+      "4ecc4ee2dcf7767b042bcac90bce446d46152238",
+      "ff0746b20b004b9a9c144dcd1aeb2680b0f7e701"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8851,10 +8843,19 @@
         "https://www.interfax-russia.ru/index.php/tourism/news/mid-napomnil-ob-otmene-vpisyvaniya-detey-v-zagranpasporta-roditeley-s-1-yanvarya",
         "https://www.garant.ru/news/2248108/"
       ]
+    },
+    {
+      "publishedAt": "2027-01-02T04:02:21.760Z",
+      "title": "В Тольятти при пожаре в дачном доме в «Вишнёвом саду» погибших и пострадавших нет",
+      "text": "🔥 1 января в 12:54 в пожарную охрану Тольятти поступило сообщение о возгорании в садовом товариществе «Вишнёвый сад». К прибытию подразделений горел дачный дом площадью 30 квадратных метров.\n\n🚒 Полностью потушить пожар удалось в 14:31. В ликвидации участвовали три единицы техники и десять специалистов. Погибших и пострадавших нет.\n\n⚠️ Предварительная причина — короткое замыкание электрической сети. МЧС рекомендует не перегружать розетки и удлинители, не оставлять электроприборы без присмотра и обесточивать сеть перед уходом.\n\n#Самара #Самарскаяобласть #новости #происшествия",
+      "sources": [
+        "https://max.ru/samara24onl/AaLR-vUcIRg",
+        "https://max.ru/id6315800812_gos/AaLRpeIWdYs"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798830105168,
+  "lastOrdinarySentAt": 1798862541760,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8862,15 +8863,7 @@
     "276a40b160420a86121ef875744afb7c": true
   },
   "visualKinds": {
-    "50473d82a926af23169a479dfff3040a": "editorial",
-    "b5f666b8137e010ebc08d67b6ce2f0f5": "ai",
-    "4ee1e24a7908033faf9247de6e8d46ad": "ai",
-    "5e42d09fc1f58b69b2aab9d4390d9128": "ai",
-    "b642808022ee395e52f62ee4508d33d3": "ai",
-    "fccb44d160ccda20c6ff384b4a38ea31": "ai",
-    "c1ecb93866d8261563403f6d70a56c4d": "ai",
-    "77b45d2408e5a3dbf0d9d030ba5b75fc": "ai",
-    "bc39e9bacbc30fc9f2385c6c26b85b41": "ai"
+    "3d058156689b9b79fa5c301bd75cc527": "editorial"
   },
   "aiImageRequests": 8,
   "aiImageBudgetDateUtc": "2027-01-01",
