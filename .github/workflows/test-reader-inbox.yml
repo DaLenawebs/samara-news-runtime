@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: feat/reader-submissions-inbox
+          ref: feat/fairytale-visuals-reader-inbox-group
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
@@ -32,6 +32,11 @@ jobs:
           node --check _private/news-samara/bot/tg.js
           node --check _private/news-samara/bot/submission-inbox.js
           node --check _private/news-samara/bot/submission-inbox.test.js
+          node --check _private/news-samara/bot/reader-cta.js
+          node --check _private/news-samara/bot/reader-cta.test.js
+          node --check _private/news-samara/bot/editorial-subject.js
+          node --check _private/news-samara/bot/editorial-visuals.js
+          node --check _private/news-samara/bot/publisher.js
           node - <<'NODE'
           const fs = require('fs');
           const tg = fs.readFileSync('_private/news-samara/bot/tg.js', 'utf8');
@@ -47,11 +52,18 @@ jobs:
           if (!tg.includes("case 'intake-link'")) {
             throw new Error('Editor intake link command is missing');
           }
+          if (!tg.includes('TG_INBOX_CHAT_ID') || !tg.includes('TG_MODERATOR_IDS')) {
+            throw new Error('Private group inbox and moderator environment settings are missing');
+          }
+          const publisher = fs.readFileSync('_private/news-samara/bot/publisher.js', 'utf8');
+          if (!publisher.includes('appendReaderCta(post, text, cfg.readerCtaUrl')) {
+            throw new Error('Publisher is not wired to the reader CTA helper');
+          }
           console.log('Polling, closed-by-default switch and editor controls verified.');
           NODE
 
       - name: Re-test reader intake, explicit rights choices and admin moderation permissions
-        run: node --test _private/news-samara/bot/submission-inbox.test.js
+        run: node --test _private/news-samara/bot/submission-inbox.test.js _private/news-samara/bot/reader-cta.test.js _private/news-samara/bot/editorial-subject.test.js _private/news-samara/bot/editorial-visuals.test.js
 
       - name: Verify the inbox cannot publish to MAX
         run: |
