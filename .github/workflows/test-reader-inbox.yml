@@ -17,11 +17,11 @@ jobs:
       - uses: actions/checkout@v4
 
       # Private source revision for the current visual + inbox regression checks:
-      # d6c0d7af6677e65ef755275cdd56d867b7be5f1f
+      # bfa57ef8d44605745e3bc69bccd2494eed01c0cf
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: d6c0d7af6677e65ef755275cdd56d867b7be5f1f
+          ref: bfa57ef8d44605745e3bc69bccd2494eed01c0cf
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
