@@ -16,6 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Private source revision for the current visual + inbox regression checks:
+      # 527292fa561a1a96cef899fa35197c92e9568283
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
