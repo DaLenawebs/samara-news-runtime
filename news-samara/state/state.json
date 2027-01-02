@@ -8,14 +8,14 @@
     "444afea2a008d20ed9d63491db8e9f0f": "AYCBlWa5ndxnd-fLLZ4ZQKatzMMkQQiFkuPemDMW60MjU4iicgGmgi1o-i0ECB0Hf87VDpDgR8FRWClESmwJVUIWiWS_I1B3-vuG1Y48k0VeHBdT6Nbpn5uiDldQ4ISPQWXwzWEjfcVdNWlyYAgTOHyIJcAmHGdviD0_Pn9n-OP3T2I",
     "36fdecba9bf75f3612fce644824e675e": "AYCBlWa5ndxnd-fLLZ4Z6oNnlDqj7OG-leGhpfZ6kntKiyxwEZ0ss86LbaoCjnHf34PozxRIi3s_2j5fkR9_e54C8tSb2nT1ViDNf-LLc7IFn1O1M_mWmTXM45Z9bRrqCVV_K76Vfc3kS87O11FChKAdyW6YGm9ujR4fQNmdUY9Bp6w",
     "43f5f5c255a2822a39fc0ed2cc07fbb6": "AYCBlWa5ndxnd-fLLZ4ZT7xh2AR2AvKVBAuCVwmiW_SlS4RBngrizDCCkDKUaZ50SFdNwzLavBLsFw8d7jzg7MYTqsexf1HhBGLgUSFotl40aKtaIp5uHEQOgNGy3PJUbm4zMqlAwdhRKnumMXmL0t_xsWbjBgujiQLaz236SgSOpDY",
-    "6b0f42ecb381c53199e787a9ff91f940": "AYCBlWa5ndxnd-fLLZ4ZQhSmmQ1Eeh6odBIKFrYB6X5FUsXtVruJIJZcqUZytgJ-RUyrgD4u5wSedKjyh1gzQeB3Cw8WiG5k9PzZnLBzg5l4VTW89bDJR2KP0bmtAaI9ssoJuYCxKoDTEVxefR5dW0T2rAqmjGLrvYvvr8eayRsDJ34"
+    "6b0f42ecb381c53199e787a9ff91f940": "AYCBlWa5ndxnd-fLLZ4ZQhSmmQ1Eeh6odBIKFrYB6X5FUsXtVruJIJZcqUZytgJ-RUyrgD4u5wSedKjyh1gzQeB3Cw8WiG5k9PzZnLBzg5l4VTW89bDJR2KP0bmtAaI9ssoJuYCxKoDTEVxefR5dW0T2rAqmjGLrvYvvr8eayRsDJ34",
+    "869e5705418eba78d42b38ad2030aa14": "AYCBlWa5ndxnd-fLLZ4ZJknRIWiepX07leusugVfBDW_cAW4T_OOTvf7dYjkprGbFZaPh8DXJMPq9VVrXxpCz_Mkg9XhIhhbERUIvxEfKuVjx7XIMEhS9BrwIkwYOMEHXzYuv3EhoxALe1v645kkmNuD_zYTuaizqmBFltTw39YAHBk"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://news.sarbc.ru/images/orig/2025/02/img_KJvKqn.jpg",
       "https://parki-samara.ru/wp-content/uploads/7020.jpg",
       "https://vsedomarossii.ru/photos/area_63/city_2468/street_42/134876_1.jpg",
       "https://n1s1.hsmedia.ru/4e/2e/6f/4e2e6fa24a72bc7c9b4b5eda96b57bb7/656x438_1_411e5c3f100e6d61f155306d4734abc8%401920x1280_0xVDjsu9uO_5865427696309865670.jpg.webp",
@@ -314,10 +314,10 @@
       "editorial-drawing://civic",
       "editorial-drawing://civic",
       "cloudflare-workers-ai://flux-2-klein-4b",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "23cc42011fc57ecf98539f00e9ff0b7ff7081d5c",
       "fbf17e12ab0f5211d24fad7a5a8fd8472a0579f2",
       "eb0b82900631e562d2d838655c3c359a1d6c3e62",
       "c3bc599dd2cb85cc2bd4e803134e21d3477bc3d9",
@@ -616,7 +616,8 @@
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "f0c6cb559fd4299369a3ba81ac8ea2c42ab7b7a9",
       "788df44eb3c12038cb07e69574bbc96f9f78bae5",
-      "286102e3993c9ddee19cdeb545906ae7b513d504"
+      "286102e3993c9ddee19cdeb545906ae7b513d504",
+      "e00b5437fcbad5a9b79795a6095ba99e28c38842"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8960,10 +8961,18 @@
       "sources": [
         "https://www.kommersant.ru/doc/9227705"
       ]
+    },
+    {
+      "publishedAt": "2027-01-02T16:36:44.465Z",
+      "title": "В центре Петербурга после рейда в полицию попали более 1000 иностранцев",
+      "text": "🏛 Более 1000 иностранцев оказались в полиции по итогам рейда в центре Санкт-Петербурга. Об этом сообщили в МВД.\n\n📄 Из них 136 человек нарушили миграционное законодательство. Полиция решает вопрос об их выдворении за пределы России.\n\n⚠️ Других деталей рейда в сообщении не приводится.\n\n#Самара #Самарскаяобласть #новости #полиция",
+      "sources": [
+        "https://t.me/rian_ru/352718"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798904190018,
+  "lastOrdinarySentAt": 1798907804464,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8978,10 +8987,11 @@
     "444afea2a008d20ed9d63491db8e9f0f": "ai",
     "36fdecba9bf75f3612fce644824e675e": "ai",
     "43f5f5c255a2822a39fc0ed2cc07fbb6": "ai",
-    "6b0f42ecb381c53199e787a9ff91f940": "ai"
+    "6b0f42ecb381c53199e787a9ff91f940": "ai",
+    "869e5705418eba78d42b38ad2030aa14": "ai"
   },
-  "aiImageRequests": 8,
+  "aiImageRequests": 9,
   "aiImageBudgetDateUtc": "2027-01-02",
-  "aiImageRequestsUtc": 8,
+  "aiImageRequestsUtc": 9,
   "noImageReason": {}
 }
