@@ -49,7 +49,7 @@ jobs:
         id: reader-bot
         continue-on-error: true
         env:
-          TG_BOT_TOKEN: \${{ secrets.TG_BOT_TOKEN }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
         run: |
           node - <<'NODE'
           const https = require('https');
@@ -89,10 +89,10 @@ jobs:
 
       - name: Prepare config
         env:
-          READER_CTA_URL: \${{ steps.reader-bot.outputs.reader_cta_url }}
-          TG_INBOX_CHAT_ID: \${{ secrets.TG_INBOX_CHAT_ID }}
+          READER_CTA_URL: ${{ steps.reader-bot.outputs.reader_cta_url }}
+          TG_INBOX_CHAT_ID: ${{ secrets.TG_INBOX_CHAT_ID }}
         run: |
-          echo "\${{ secrets.MAX_BOT_TOKEN }}" > "$RUNNER_TEMP/max-bot-token.txt"
+          echo "${{ secrets.MAX_BOT_TOKEN }}" > "$RUNNER_TEMP/max-bot-token.txt"
           node - <<'NODE'
           const fs = require('fs');
           const path = require('path');
