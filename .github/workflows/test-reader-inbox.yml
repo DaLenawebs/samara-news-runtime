@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: fix/visual-routing-and-reader-intake-20270102
+          ref: ef4a0b4a3f6908c8c4b9859581bccdbf99163d01
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
