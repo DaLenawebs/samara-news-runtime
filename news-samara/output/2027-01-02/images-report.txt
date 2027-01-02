@@ -1,3 +1,12 @@
+11:00 AI_ILLUSTRATION_REQUIRED route=B :: На трассе М-5 в Красноярском районе столкнулись Hyundai Accent и Mitsubishi Pajero Sport
+15:00 AI_ILLUSTRATION_REQUIRED route=B :: Врач скорой из Тольятти назвала главную причину праздничных вызовов
+16:00 AI_ILLUSTRATION_REQUIRED route=B :: Пейзажи Стрельной горы показали в Самаре
+17:00 AI_ILLUSTRATION_REQUIRED route=B :: Новогоднее перемирие России и Украины завершилось
+19:00 AI_ILLUSTRATION_REQUIRED route=B :: Минобороны РФ заявило о 4 007 нарушениях перемирия
+20:00 AI_ILLUSTRATION_REQUIRED route=B :: В центре Петербурга после рейда в полицию попали более 1000 иностранцев
+21:00 AI_ILLUSTRATION_REQUIRED route=B :: В Ивано-Франковской области поставили новый памятник Бандере
+22:00 AI_ILLUSTRATION_REQUIRED route=B :: Психолог рассказала, как пережить январский хаос с детьми
+23:00 AI_ILLUSTRATION_REQUIRED route=B :: В ЖК «Грин Ривер» в Самаре действуют новогодние скидки на квартиры
 08:00 AI_ILLUSTRATION_REQUIRED route=B :: В Тольятти при пожаре в дачном доме в «Вишнёвом саду» погибших и пострадавших нет
 09:00 AI_ILLUSTRATION_REQUIRED route=B :: Минздрав РФ: женатые мужчины живут дольше холостяков
 10:00 AI_ILLUSTRATION_REQUIRED route=B :: Педагог порекомендовал книги для чтения с детьми на новогодних каникулах
