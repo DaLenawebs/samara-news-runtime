@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DaLenawebs/dsh-workspace
-          ref: feat/fairytale-visuals-reader-inbox-group
+          ref: fix/visual-routing-and-reader-intake-20270102
           token: ${{ secrets.CODE_TOKEN }}
           path: _private
 
