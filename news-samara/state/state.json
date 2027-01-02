@@ -4,14 +4,14 @@
     "3d058156689b9b79fa5c301bd75cc527": "AYCJlWa5ndxnd-fLLZ4Zf_td8dKn8JfXreggYCIDodEmFAUZbnFO2EzsY-A3JN8MrkY6V3RStMXsxdWFrmroPddVRI8ioMTQHo98THpYvY9waNKIOpPunTL5Hvh0rHyGWmA_72SO4c7XT7-rLSfRImn7RjGVLF3OM2DIEeinxjd9s4TUUeAjLyLu2w",
     "18b17e00c13024f6b8bea50bf05db6f0": "AYCBlWa5ndxnd-fLLZ4ZtivbVF_2U5q0d7N8P4Ts_r3BJl-xPIGZ_zsfhB1Hh2PndQnEdFDCPTOz3492gRTffFgGFl0VNmyI1EmIGGji_hRw5kskLZuxmww_LkDdv3pwPx5n0C7p9TTqi9v6RMdsc1oVlw6XVaUmpkNV81D6kBpi0VE",
     "b8e63dea8519d050f0d424ca869f001a": "AYCJlWa5ndxnd-fLLZ4ZcriTDJkhyQk2SLsj0EjqhMClGgRa-VetDvOG2NSwaeu5jTmdXk77D-mBDdybtzAO6XwzNIYnDTVlj7vDXkRIEpcTwPELwC2L3Fi4aOai3kOTfDLopiTx928Eqz8KLPvsQG4P61taHXlIV-Zs7bVXxakjVBETNuHlDpK22A",
-    "f21b00a51d8373b2cff92e814e7224a3": "AYCBlWa5ndxnd-fLLZ4ZwWyoda3ZZON3o1RavMpPLUcXmFUyiLCoIwDDKKpowHFefePSMeOMK2iyregdACm1_mfhGRWPf0oN9K5nXl95iydJagI3Ue8F-kWoCYwm1uVt6vf1Htw_hmg7ZhlvlQUCXtrcWwXFQ5OM_Cnys49nKVm7Rbk"
+    "f21b00a51d8373b2cff92e814e7224a3": "AYCBlWa5ndxnd-fLLZ4ZwWyoda3ZZON3o1RavMpPLUcXmFUyiLCoIwDDKKpowHFefePSMeOMK2iyregdACm1_mfhGRWPf0oN9K5nXl95iydJagI3Ue8F-kWoCYwm1uVt6vf1Htw_hmg7ZhlvlQUCXtrcWwXFQ5OM_Cnys49nKVm7Rbk",
+    "db3e118f3759b6c64bc338fa9235197f": "AYCBlWa5ndxnd-fLLZ4Z5_WBLS48y2OxHID3ijZc49T-jjA0jIv83rkXSjDDqz0V-IootmyEanJ2MZNygw1RZkkfOvKsi-_FiVZW-10U7cUKkH-MW_QgYnSrRffj81I8hfhLmflWaYTTio2fmJyiqwFIWP1t8UH3Umu7USAt9v5jLv8"
   },
   "noImage": {},
   "attempts": {},
   "failed": {},
   "usedImages": {
     "urls": [
-      "https://cdn.ananasposter.ru/image/cache/catalog/poster/pos22/16/57278-1000x830.jpg",
       "https://aif-s3.aif.ru/images/025/954/3441e0de26ab6b3dd63351572f53aa35.jpg",
       "https://fototerra.ru/photo/Russia/Samara/large-227599.jpg",
       "https://api.360.ru/get_resized/O87ZsbYukJsjP4e7oOq-kSahU7I=/1920x1080/filters:focal(0.5:0.5):format(webp)/YXJ0aWNsZXMvaW1hZ2UvMjAyMC85L2IyLzdjLzE1OTk1NjExNDMyOTg3NTIwOTUyNi5qcGc.webp",
@@ -310,10 +310,10 @@
       "editorial-drawing://fire-response",
       "cloudflare-workers-ai://flux-2-klein-4b",
       "editorial-drawing://event",
+      "cloudflare-workers-ai://flux-2-klein-4b",
       "cloudflare-workers-ai://flux-2-klein-4b"
     ],
     "hashes": [
-      "3d2ca1bbdf0f28a08d6132f7966eddacfd9ea5fa",
       "445adaebe0ad7aa24842591058ab696e0cdb11d7",
       "6106f2dd14acd07cd5d0e9679a38d1ebb9b853e4",
       "d6a86590c8959cc71e0a0fdf7c78b7b5c8e5143a",
@@ -612,7 +612,8 @@
       "ff0746b20b004b9a9c144dcd1aeb2680b0f7e701",
       "9e59b03c4a23ef0eb35e031fb69046f4e89c2db0",
       "e70cba22bfd05e667969d95afbe81303ed4f4130",
-      "017b9b2d7b3db1a4dfe3e2040dbd1d692d0bd40b"
+      "017b9b2d7b3db1a4dfe3e2040dbd1d692d0bd40b",
+      "b820d7ea02bb67feda35341b32c2fa8f727b1259"
     ]
   },
   "loggedEmptyDate": "2026-11-22",
@@ -8881,10 +8882,19 @@
         "https://samaracosmos.ru/ru/muzey",
         "https://news-samara.ru/society/2027/01/01/66086.html"
       ]
+    },
+    {
+      "publishedAt": "2027-01-02T08:16:22.803Z",
+      "title": "Куда обращаться в Самаре при проблемах с холодной водой в каникулы",
+      "text": "💧 С 2 по 10 января включительно оперативные подразделения «РКС-Самара» продолжают круглосуточное дежурство. Если произошла авария на городских сетях холодного водоснабжения или канализации, заявку можно оставить по телефонам 334-75-12 и 311-05-05.\n\n📱 Есть также чат-бот «Водный сигнал» в MAX: нужно указать адрес аварии и приложить снимок. Вопросы по начислениям за холодную воду и канализацию снова будут принимать с 11 января.\n\n#Самара #Самарскаяобласть #новости #ЖКХ",
+      "sources": [
+        "https://progorodsamara.ru/news/view/resursosnabzausie-organizacii-samary-rasskazali-o-grafike-raboty-na-prazdniki",
+        "https://www.niasam.ru/zhkh/kontakty-operativnyh-sluzhb-rks-samara-s-31-dekabrya-po-10-yanvarya-288283.html"
+      ]
     }
   ],
   "publishedStoriesBackfilled": true,
-  "lastOrdinarySentAt": 1798873910039,
+  "lastOrdinarySentAt": 1798877782802,
   "incidentImageHold": {
     "87a63cf2aa130c3642e75d354630dd8d": true,
     "9ac1432dc9481f07e7f750162c4ed957": true,
@@ -8895,10 +8905,11 @@
     "3d058156689b9b79fa5c301bd75cc527": "editorial",
     "18b17e00c13024f6b8bea50bf05db6f0": "ai",
     "b8e63dea8519d050f0d424ca869f001a": "editorial",
-    "f21b00a51d8373b2cff92e814e7224a3": "ai"
+    "f21b00a51d8373b2cff92e814e7224a3": "ai",
+    "db3e118f3759b6c64bc338fa9235197f": "ai"
   },
-  "aiImageRequests": 2,
+  "aiImageRequests": 3,
   "aiImageBudgetDateUtc": "2027-01-02",
-  "aiImageRequestsUtc": 2,
+  "aiImageRequestsUtc": 3,
   "noImageReason": {}
 }
