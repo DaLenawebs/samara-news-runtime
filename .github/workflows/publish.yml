@@ -45,10 +45,89 @@ jobs:
           cp -R _code/news-samara/certs news-samara/certs
           rm -rf _code
 
-      - name: Prepare config
+      - name: Get existing Telegram bot link for reader CTA
+        id: reader-bot
+        continue-on-error: true
+        env:
+          TG_BOT_TOKEN: \${{ secrets.TG_BOT_TOKEN }}
         run: |
-          echo "${{ secrets.MAX_BOT_TOKEN }}" > "$RUNNER_TEMP/max-bot-token.txt"
-          node -e "const fs=require('fs');const t=process.env.RUNNER_TEMP;const w=process.env.GITHUB_WORKSPACE;fs.writeFileSync(t+'/config.json',JSON.stringify({chatId:-80128864591927,tokenFile:t+'/max-bot-token.txt',caFile:w+'/news-samara/certs/russian_trusted_root_ca.pem',queueDir:w+'/news-samara/queue',stateFile:w+'/news-samara/state/state.json',hashFile:w+'/news-samara/state/sent-hashes.json',tickSeconds:15,catchUpMinutes:240,maxAttempts:3,withImages:true,signature:'',timeZone:'Europe/Samara',imageSearchProxy:'https://samara-news-cron.soft-field-7692.workers.dev/img',imageGeneratorUrl:'https://samara-news-cron.soft-field-7692.workers.dev/editorial-visual'}))"
+          node - <<'NODE'
+          const https = require('https');
+          const fs = require('fs');
+          const token = String(process.env.TG_BOT_TOKEN || '').trim();
+          if (!token) {
+            console.log('Telegram token not configured; reader CTA stays disabled.');
+            process.exit(0);
+          }
+          const req = https.get({
+            hostname: 'api.telegram.org',
+            path: '/bot' + token + '/getMe',
+            timeout: 10000
+          }, (res) => {
+            let body = '';
+            res.setEncoding('utf8');
+            res.on('data', chunk => body += chunk);
+            res.on('end', () => {
+              try {
+                const data = JSON.parse(body);
+                const username = data && data.ok && data.result && data.result.username;
+                if (!username || !/^[A-Za-z0-9_]{5,32}$/.test(username)) {
+                  console.log('Telegram bot username unavailable; reader CTA stays disabled.');
+                  return;
+                }
+                fs.appendFileSync(process.env.GITHUB_OUTPUT,
+                  'reader_cta_url=https://t.me/' + username + '?start=news\n');
+                console.log('Existing Telegram bot link resolved; username not logged.');
+              } catch (_) {
+                console.log('Telegram identity response could not be read; reader CTA stays disabled.');
+              }
+            });
+          });
+          req.on('timeout', () => req.destroy(new Error('Telegram getMe timed out')));
+          req.on('error', () => console.log('Telegram getMe unavailable; reader CTA stays disabled.'));
+          NODE
+
+      - name: Prepare config
+        env:
+          READER_CTA_URL: \${{ steps.reader-bot.outputs.reader_cta_url }}
+          TG_INBOX_CHAT_ID: \${{ secrets.TG_INBOX_CHAT_ID }}
+        run: |
+          echo "\${{ secrets.MAX_BOT_TOKEN }}" > "$RUNNER_TEMP/max-bot-token.txt"
+          node - <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const temp = process.env.RUNNER_TEMP;
+          const workspace = process.env.GITHUB_WORKSPACE;
+          const stateFile = path.join(workspace, 'news-samara/state/tg-state.json');
+          let readerInboxEnabled = false;
+          try {
+            const state = JSON.parse(fs.readFileSync(stateFile, 'utf8'));
+            readerInboxEnabled = state.readerInboxEnabled === true;
+          } catch (_) {}
+          const inboxConfigured = /^-?\d{1,15}$/.test(String(process.env.TG_INBOX_CHAT_ID || '').trim());
+          const readerCtaUrl = readerInboxEnabled && inboxConfigured
+            ? String(process.env.READER_CTA_URL || '')
+            : '';
+          const config = {
+            chatId: -80128864591927,
+            tokenFile: path.join(temp, 'max-bot-token.txt'),
+            caFile: path.join(workspace, 'news-samara/certs/russian_trusted_root_ca.pem'),
+            queueDir: path.join(workspace, 'news-samara/queue'),
+            stateFile: path.join(workspace, 'news-samara/state/state.json'),
+            hashFile: path.join(workspace, 'news-samara/state/sent-hashes.json'),
+            tickSeconds: 15,
+            catchUpMinutes: 240,
+            maxAttempts: 3,
+            withImages: true,
+            signature: '',
+            timeZone: 'Europe/Samara',
+            imageSearchProxy: 'https://samara-news-cron.soft-field-7692.workers.dev/img',
+            imageGeneratorUrl: 'https://samara-news-cron.soft-field-7692.workers.dev/editorial-visual',
+            readerCtaUrl
+          };
+          fs.writeFileSync(path.join(temp, 'config.json'), JSON.stringify(config));
+          console.log(readerCtaUrl ? 'Reader CTA enabled (inbox is open and group is configured).' : 'Reader CTA disabled (inbox is not fully configured/open).');
+          NODE
 
       # Temporary fallback: keep emergency monitoring on the existing five-minute
       # publisher cycle until the one-minute Cloudflare Worker is deployed.
@@ -77,6 +156,8 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
           TG_STATE_FILE: ${{ github.workspace }}/news-samara/state/tg-state.json
+          TG_INBOX_CHAT_ID: ${{ secrets.TG_INBOX_CHAT_ID }}
+          TG_MODERATOR_IDS: ${{ secrets.TG_MODERATOR_IDS }}
           GITHUB_TOKEN: ${{ github.token }}
           # Let the Telegram pult reuse the publisher's already prepared MAX credentials.
           # The secret itself remains in the runner temp directory and is never committed.
